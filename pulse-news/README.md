@@ -26,4 +26,9 @@ Format d'un article (les plus récents en premier, 200 max) :
 }
 ```
 
+PHOTOS (Tania, 11/12) : chaque article a SA photo, en rapport avec le sujet, libre de droits Pexels, jamais deux fois la même.
+Trouver l'ID avec WebFetch sur https://www.pexels.com/search/<mots>/ (pexels.com est bloqué en direct), puis
+`"image": "https://images.pexels.com/photos/<ID>/pexels-photo-<ID>.jpeg?auto=compress&cs=tinysrgb&w=1200"`.
+Vérifier que l'ID n'est pas déjà utilisé dans index.json ni dans src/lib/pulse-news.ts.
+
 Le slug commence toujours par `news-`. Un article invalide est simplement ignoré par le site.

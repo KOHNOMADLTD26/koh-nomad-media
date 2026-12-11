@@ -1,0 +1,302 @@
+{
+ "version": 1,
+ "command": "social_saved_sync",
+ "requestedBy": "Founder",
+ "generatedAt": "2026-12-07T08:30:00.000Z",
+ "items": [
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.instagram.com/kopenhagencoffee/",
+    "creator": "kopenhagencoffee",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Kopenhagen Coffee Mont Kiara",
+    "aliases": [
+     "Kopenhagen Coffee"
+    ],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Mont Kiara",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Shoplot 7, Vista Kiara, Jalan Kiara 3, Mont Kiara, 50480 Kuala Lumpur",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.tatlerasia.com/dining/food/best-work-study-friendly-cafes-klang-valley",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/kopenhagencoffee/",
+    "description": "Sunny minimalist café that works well for laptop sessions.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.instagram.com/urbandaybreak/",
+    "creator": "urbandaybreak",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Urban Daybreak",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Bangsar",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "11, Jalan Telawi 5, Bangsar, 59100 Kuala Lumpur",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://klfoodie.com/20-best-cafes-in-kl-pj-2026-edition/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/urbandaybreak/",
+    "description": "Bright brunch café on Bangsar's Telawi strip.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.instagram.com/sincethen_bangsar/",
+    "creator": "sincethen_bangsar",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Since Then",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Bangsar",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "6, Jalan Liku, Bangsar, 59100 Kuala Lumpur",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://klfoodie.com/20-best-cafes-in-kl-pj-2026-edition/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/sincethen_bangsar/",
+    "description": "Stylish all-day café in a Bangsar house.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.instagram.com/donabakehouse/",
+    "creator": "donabakehouse",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Doña Bakehouse",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Imbi",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "L1-01, TSLAW Tower, 39 Jalan Kamuning, Imbi, 55100 Kuala Lumpur",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://klfoodie.com/20-best-cafes-in-kl-pj-2026-edition/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/donabakehouse/",
+    "description": "Pastry café in Imbi, calm in the morning.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.instagram.com/nikonekomatcha/",
+    "creator": "nikonekomatcha",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Niko Neko 3.0",
+    "aliases": [
+     "Niko Neko Bukit Damansara"
+    ],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Bukit Damansara",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "33-2 & 35-2, Jalan Medan Setia 1, Bukit Damansara, 50490 Kuala Lumpur",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://klfoodie.com/20-best-cafes-in-kl-pj-2026-edition/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/nikonekomatcha/",
+    "description": "Upstairs matcha café in Bukit Damansara.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://eatbook.sg/aesthetic-kuala-lumpur-cafes/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Tanuki by Crustz",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Taman Desa",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "26 Jalan Selera 1, 58200 Kuala Lumpur",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://eatbook.sg/aesthetic-kuala-lumpur-cafes/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Japanese-styled aesthetic café.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://eatbook.sg/aesthetic-kuala-lumpur-cafes/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Mingle Cafe",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "City Centre",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "55 Jalan Sultan, City Centre, 50000 Kuala Lumpur",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://eatbook.sg/aesthetic-kuala-lumpur-cafes/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Hostel café near Petaling Street.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://glitz.beautyinsider.my/working-friendly-cafe-kl/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Mukha",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Taman Tun Dr Ismail",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "15, Lorong Rahim Kajai 13, Taman Tun Dr Ismail, 60000 Kuala Lumpur",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://glitz.beautyinsider.my/working-friendly-cafe-kl/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Work-friendly café in TTDI.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://glitz.beautyinsider.my/working-friendly-cafe-kl/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "ALLO by The Owls Cafe",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Mont Kiara",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Lot G3A, Ground Floor, Arte, Jalan Sultan Haji Ahmad Shah, Mont Kiara, 50480 Kuala Lumpur",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://glitz.beautyinsider.my/working-friendly-cafe-kl/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Work-friendly café in Mont Kiara.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://glitz.beautyinsider.my/working-friendly-cafe-kl/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Lachér Patisserie",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Mont Kiara",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "LG 01-02, Menara The MET, Jalan Dutamas 2, Mont Kiara, 50480 Kuala Lumpur",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://glitz.beautyinsider.my/working-friendly-cafe-kl/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Quiet patisserie café with work tables.",
+    "confidence": "HIGH"
+   }
+  }
+ ]
+}

@@ -1,0 +1,277 @@
+{
+ "version": 1,
+ "command": "social_saved_sync",
+ "requestedBy": "Founder",
+ "generatedAt": "2026-11-30T03:00:00.000Z",
+ "items": [
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Bangkok",
+    "url": "https://www.instagram.com/un.hour/",
+    "creator": "un.hour",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "UN:HOUR",
+    "aliases": [
+     "Unhour"
+    ],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Suan Luang",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "588/2 Srinagarindra 16 Alley, Phatthanakan, Suan Luang, Bangkok 10250",
+    "latitude": 13.7364439,
+    "longitude": 100.6402603,
+    "verificationUrl": "https://www.timeout.com/bangkok/restaurants/unhour",
+    "coordinatesSourceUrl": "https://www.wongnai.com/restaurants/3339769jK-un-hour",
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/un.hour/",
+    "description": "Converted loft café-coworking in bare concrete; calm, focused weekday mornings.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Bangkok",
+    "url": "https://www.instagram.com/findfoundfounded.cafe/",
+    "creator": "findfoundfounded.cafe",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Findfoundfounded",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Pathum Wan",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "1174 Banthat Thong Road, Rong Mueang, Pathum Wan, Bangkok 10330",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.timeout.com/bangkok/restaurants/findfoundfounded",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/findfoundfounded.cafe/",
+    "description": "Lived-in house turned sourdough bakery-café near Chula-Samyan; quiet on weekdays.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Bangkok",
+    "url": "https://www.instagram.com/batchworks.collective/",
+    "creator": "batchworks.collective",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Batchworks Collective",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Phra Khanong",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "91/10 Soi Sukhumvit 54 Intersection 6, Phra Khanong Tai, Phra Khanong, Bangkok 10260",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.timeout.com/bangkok/restaurants/batchworks-collective",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/batchworks.collective/",
+    "description": "Coffee lab with rotating roasters off Sukhumvit 54.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.instagram.com/liku_likoo/",
+    "creator": "liku_likoo",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Liku-Likoo Bukit Bintang",
+    "aliases": [
+     "Liku-Likoo"
+    ],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Bukit Bintang",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "56, Lorong 1/77a, off Jalan Changkat Thambi Dollah, 55100 Kuala Lumpur",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://klfoodie.com/20-best-cafes-in-kl-pj-2026-edition/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/liku_likoo/",
+    "description": "Large café in a restored heritage building near Bukit Bintang.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.instagram.com/afloatcoffeeroaster/",
+    "creator": "afloatcoffeeroaster",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Afloat Coffee Roaster",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Bukit Jalil",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "2-15, Second Floor, Jalan Jalil Perkasa 13, Arked Esplanad, 57000 Kuala Lumpur",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://klfoodie.com/20-best-cafes-in-kl-pj-2026-edition/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/afloatcoffeeroaster/",
+    "description": "Laid-back minimalist roaster café, upstairs and calm.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.instagram.com/ra_ra_coffee/",
+    "creator": "ra_ra_coffee",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "RaRa Coffee Hartamas",
+    "aliases": [
+     "RaRa Coffee"
+    ],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Desa Sri Hartamas",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "22, Jalan 30/70a, Desa Sri Hartamas, 50480 Kuala Lumpur",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://klfoodie.com/20-best-cafes-in-kl-pj-2026-edition/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/ra_ra_coffee/",
+    "description": "Muji-inspired, airy café in Hartamas.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.instagram.com/monkey.coffee.cup/",
+    "creator": "monkey.coffee.cup",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Monkey Coffee Cup",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Taman Tun Dr Ismail",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "117, Jalan Aminuddin Baki, Taman Tun Dr Ismail, 60000 Kuala Lumpur",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://klfoodie.com/20-best-cafes-in-kl-pj-2026-edition/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/monkey.coffee.cup/",
+    "description": "Cosy Korean-style café in TTDI.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Koh Samui",
+    "url": "https://www.instagram.com/khanspace_official/",
+    "creator": "khanspace_official",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Khan Space",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Bophut",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "83/87 Moo 2, Bo Phut, Ko Samui, Surat Thani 84320",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.goatsontheroad.com/coworking-spaces-in-koh-samui-cafes/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/khanspace_official/",
+    "description": "Soundproofed air-conditioned coworking with very fast fibre and a garden out back.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Koh Samui",
+    "url": "https://www.instagram.com/izzy.coffee/",
+    "creator": "izzy.coffee",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Izzy's Coffee",
+    "aliases": [
+     "Izzy's Specialty Coffee"
+    ],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Fisherman's Village",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "H26C+JH6, Bo Phut, Ko Samui, Surat Thani 84320",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://fahthaimag.com/froth-and-friendship/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/izzy.coffee/",
+    "description": "Specialty coffee under a big mango tree near Fisherman's Village; reliable wifi.",
+    "confidence": "MEDIUM"
+   }
+  }
+ ]
+}

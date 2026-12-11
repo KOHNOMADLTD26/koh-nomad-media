@@ -1,0 +1,385 @@
+{
+ "version": 1,
+ "command": "social_saved_sync",
+ "requestedBy": "Founder",
+ "generatedAt": "2026-11-22T05:00:00.000Z",
+ "items": [
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Bangkok",
+    "url": "https://www.instagram.com/shaloba.bkk/",
+    "creator": "shaloba.bkk",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Shaloba Boutique Coffee",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Charoen Krung",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "2052/7-9, 2F Salil Riverside Hotel, Charoen Krung 72/1, Wat Phraya Krai, Bang Kho Laem, Bangkok 10120",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://wheretarawent.com/blog/best-cafes-bangkok-most-aesthetic-coffee-shops",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/shaloba.bkk/",
+    "description": "Riverside boutique café with sand-brewed coffee and Chao Phraya views.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Bangkok",
+    "url": "https://www.instagram.com/hansariverhouse/",
+    "creator": "hansariverhouse",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Hansa River House",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Song Wat",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "1616 Song Wat Road, Samphanthawong, Bangkok 10100",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.tatlerasia.com/dining/food/chao-phraya-riverside-restaurants-cafés-bangkok",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/hansariverhouse/",
+    "description": "Restored wooden house with a river-view balcony on Song Wat.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Bangkok",
+    "url": "https://www.instagram.com/beforesunset.bkk/",
+    "creator": "beforesunset.bkk",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Before Sunset",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Tha Tien",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "2F The Deck, 40/1 Pratu Nok Yung Alley, Phra Nakhon, Bangkok 10200",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.tatlerasia.com/dining/food/chao-phraya-riverside-restaurants-cafés-bangkok",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/beforesunset.bkk/",
+    "description": "Minimalist café facing Wat Arun across the river.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Bangkok",
+    "url": "https://www.instagram.com/floralcafe_napasorn/",
+    "creator": "floralcafe_napasorn",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Floral Café at Napasorn",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Pak Khlong Talat",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "67 Chakkraphet Road, Wang Burapha Phirom, Phra Nakhon, Bangkok 10200",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://wheretarawent.com/blog/best-cafes-bangkok-most-aesthetic-coffee-shops",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/floralcafe_napasorn/",
+    "description": "Flower-shop café near the flower market, dried-flower ceilings.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Bangkok",
+    "url": "https://www.instagram.com/handsandheart_coffeeroasters/",
+    "creator": "handsandheart_coffeeroasters",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Hands and Heart Coffee Roasters",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Thonglor",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "155 Soi Pridi Banomyong 25, Khlong Tan Nuea, Watthana, Bangkok 10110",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://wheretarawent.com/blog/best-cafes-bangkok-most-aesthetic-coffee-shops",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/handsandheart_coffeeroasters/",
+    "description": "All-white minimalist roastery café.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Bangkok",
+    "url": "https://www.instagram.com/gallerydripcoffee/",
+    "creator": "gallerydripcoffee",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Gallery Drip Coffee",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Pathum Wan",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "BACC, 939 Rama I Road, Wang Mai, Pathum Wan, Bangkok 10330",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://wheretarawent.com/blog/best-cafes-bangkok-most-aesthetic-coffee-shops",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/gallerydripcoffee/",
+    "description": "Hand-drip coffee inside the Bangkok Art and Culture Centre.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Bangkok",
+    "url": "https://www.instagram.com/luka.bangkok/",
+    "creator": "luka.bangkok",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Luka Café",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Silom",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "64/3 Pan Road, Silom, Bang Rak, Bangkok 10500",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://wheretarawent.com/blog/best-cafes-bangkok-most-aesthetic-coffee-shops",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/luka.bangkok/",
+    "description": "Four-floor concrete-and-wood shophouse, popular with remote workers.",
+    "confidence": "MEDIUM"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.instagram.com/merchantslane/",
+    "creator": "merchantslane",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Merchant's Lane",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Petaling Street",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "150 Jalan Petaling, 50000 Kuala Lumpur",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://eatbook.sg/aesthetic-kuala-lumpur-cafes/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/merchantslane/",
+    "description": "Heritage shophouse café in Chinatown with a tree growing on the wall.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.instagram.com/pokokbybh/",
+    "creator": "pokokbybh",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Pokok KL",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "MAHSA Avenue",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "Block B, MAHSA Avenue, Jalan Ilmu, 59100 Kuala Lumpur",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://eatbook.sg/aesthetic-kuala-lumpur-cafes/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/pokokbybh/",
+    "description": "Greenhouse-style glass-roof café with city views.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.instagram.com/thelemontree.my/",
+    "creator": "thelemontree.my",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "The Lemon Tree",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Bukit Bintang",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "PARKROYAL COLLECTION Kuala Lumpur, Jalan Sultan Ismail, Bukit Bintang, 50250 Kuala Lumpur",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://eatbook.sg/aesthetic-kuala-lumpur-cafes/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/thelemontree.my/",
+    "description": "Whimsical café built around lemon trees.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.instagram.com/breakfastthieveskl/",
+    "creator": "breakfastthieveskl",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Breakfast Thieves",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Bangsar",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "29-5 Jalan Riong, Bangsar, 59100 Kuala Lumpur",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://eatbook.sg/aesthetic-kuala-lumpur-cafes/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/breakfastthieveskl/",
+    "description": "Glasshouse interior with suspended stairs.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.instagram.com/transparent_kl/",
+    "creator": "transparent_kl",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Transparent Coffee",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Kampung Attap",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "Sam Mansion Flat, Jalan Tuba, Kampung Attap, 50460 Kuala Lumpur",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.pamper.my/news/lifestyle/top-10-instagramable-cafes-kuala-lumpur-2026",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/transparent_kl/",
+    "description": "Glass panels and earthy tones in a retro flat block.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Koh Samui",
+    "url": "https://www.instagram.com/deskandchairsamui/",
+    "creator": "deskandchairsamui",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Desk+Chair Samui",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Chaweng",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Ring road near Lotus Chaweng, opposite Banana IT, Bo Phut, Ko Samui, Surat Thani 84320",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.deskandchairsamui.com/our-location",
+    "coordinatesSourceUrl": null,
+    "website": "https://www.deskandchairsamui.com/",
+    "officialInstagram": "https://www.instagram.com/deskandchairsamui/",
+    "description": "24/7 coworking with café, near Chaweng.",
+    "confidence": "HIGH"
+   }
+  }
+ ]
+}

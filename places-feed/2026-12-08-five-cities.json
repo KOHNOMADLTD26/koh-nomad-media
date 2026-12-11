@@ -1,0 +1,536 @@
+{
+ "version": 1,
+ "command": "social_saved_sync",
+ "requestedBy": "Founder",
+ "generatedAt": "2026-12-08T08:30:00.000Z",
+ "items": [
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Bangkok",
+    "url": "https://www.instagram.com/bo__bkk/",
+    "creator": "bo__bkk",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Bo.bkk",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Sathorn",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "50/3 Soi Atthakan Prasit, Thung Maha Mek, Sathon, Bangkok 10120",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.timeout.com/bangkok/restaurants/bo-bkk",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/bo__bkk/",
+    "description": "Bagel café and runners' hub off Sathorn.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Bangkok",
+    "url": "https://www.instagram.com/sydnybagels/",
+    "creator": "sydnybagels",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Sydny Bagels Charoenkrung",
+    "aliases": [
+     "Sydny Bagels"
+    ],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Talat Noi",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "11 Charoen Krung 24, Talat Noi, Samphanthawong, Bangkok 10100",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.timeout.com/bangkok/restaurants/sydny-bagels-charoenkrung",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/sydnybagels/",
+    "description": "Renovated old Talat Noi building with a quiet back room.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://citynomads.com/best-cafes-for-remote-work-in-phnom-penh-cambodia/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Brown Coffee Vann Molyvann House",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Chamkarmon",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "245 Mao Tse Toung Blvd, Phnom Penh, Cambodia",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://citynomads.com/best-cafes-for-remote-work-in-phnom-penh-cambodia/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Café in a 1966 modernist villa by Vann Molyvann.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://citynomads.com/best-cafes-for-remote-work-in-phnom-penh-cambodia/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Suzie Time Café",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Toul Tom Poung",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "59A Street 350, Phnom Penh, Cambodia",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://citynomads.com/best-cafes-for-remote-work-in-phnom-penh-cambodia/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Work café with fast internet and hourly or day passes.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://citynomads.com/best-cafes-for-remote-work-in-phnom-penh-cambodia/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Endless Café",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Daun Penh",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "65 Preah Ang Phanavong St (240), Phnom Penh, Cambodia",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://citynomads.com/best-cafes-for-remote-work-in-phnom-penh-cambodia/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "24-hour café with free wifi and outlets.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://citynomads.com/best-cafes-for-remote-work-in-phnom-penh-cambodia/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Nutty Bakery",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Toul Tom Poung",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "23 Street 446, Phnom Penh, Cambodia",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://citynomads.com/best-cafes-for-remote-work-in-phnom-penh-cambodia/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Retro upstairs space, no time limit on tables.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://wander-lush.org/best-coffee-phnom-penh-cafes/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Backyard Cafe",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "BKK1",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "11B Street 246, Phnom Penh, Cambodia",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://wander-lush.org/best-coffee-phnom-penh-cafes/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Quiet, chic plant-based café.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://wander-lush.org/best-coffee-phnom-penh-cafes/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Lot 369 TTP",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Toul Tom Poung",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "44 Street 155, Phnom Penh, Cambodia",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://wander-lush.org/best-coffee-phnom-penh-cafes/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Courtyard café with a large mural.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://wander-lush.org/best-coffee-phnom-penh-cafes/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Farmhouse Coffee Space",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Toul Tom Poung",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "78 Street 454, Phnom Penh, Cambodia",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://wander-lush.org/best-coffee-phnom-penh-cafes/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Design café with a photogenic interior.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://freakingnomads.com/workspace/biolab-coffee-and-office",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "BioLAB Coffee & Office",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Wat Bo",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "418 Wat Bo Rd, Krong Siem Reap 17254, Cambodia",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://freakingnomads.com/workspace/biolab-coffee-and-office",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Coffee shop with an office space for remote workers.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://grantourismotravels.com/best-cafes-in-siem-reap/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "New Leaf Eatery and Book Cafe",
+    "aliases": [
+     "New Leaf Book Cafe"
+    ],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Old Market",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "306 Street 9, Old Market Quarter, Siem Reap, Cambodia",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://grantourismotravels.com/best-cafes-in-siem-reap/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Breezy book café in a renovated Chinese shophouse.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://silverkris.singaporeair.com/experience/food-drink/7-of-the-best-new-cafes-in-siem-reap/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Tang Mouy Coffee",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Wat Damnak",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "7 Makara Street, Wat Damnak Village, Siem Reap, Cambodia",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://silverkris.singaporeair.com/experience/food-drink/7-of-the-best-new-cafes-in-siem-reap/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Japanese-styled, air-conditioned riverside café.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://silverkris.singaporeair.com/experience/food-drink/7-of-the-best-new-cafes-in-siem-reap/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Kanmu",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Wat Damnak",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "Sombai Road corner Bamboo Street, Wat Damnak Village, Siem Reap, Cambodia",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://silverkris.singaporeair.com/experience/food-drink/7-of-the-best-new-cafes-in-siem-reap/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Open-air bamboo café in Japanese style.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.goatsontheroad.com/coworking-spaces-in-koh-samui-cafes/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Bao Bao Cafe",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Mae Nam",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "203/4 Tambon Mae Nam, Ko Samui, Surat Thani 84330",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.goatsontheroad.com/coworking-spaces-in-koh-samui-cafes/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Café with a large patio, fast free wifi with a purchase.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.goatsontheroad.com/coworking-spaces-in-koh-samui-cafes/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Zone6 Coworking",
+    "aliases": [
+     "Zone6 Coworking Beach Apartment"
+    ],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Bangrak",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "27/12-13 Moo 4, Bangrak Beach, Ko Samui, Surat Thani 84320",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.goatsontheroad.com/coworking-spaces-in-koh-samui-cafes/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Beachfront coworking with a communal terrace.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.goatsontheroad.com/coworking-spaces-in-koh-samui-cafes/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "The Jungle Club",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Chaweng Noi",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "44/11 Soi Panyadee, Bo Phut, Ko Samui, Surat Thani 84320",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.goatsontheroad.com/coworking-spaces-in-koh-samui-cafes/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Hillside restaurant over Chaweng Bay with good wifi.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.goatsontheroad.com/coworking-spaces-in-koh-samui-cafes/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "For Rest Bar",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Ang Thong",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "59/42 Ban Bang Makham, Ang Thong, Ko Samui, Surat Thani 84140",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.goatsontheroad.com/coworking-spaces-in-koh-samui-cafes/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Beachfront spot with sunset views and fast wifi.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.anantara.com/en/lawana-koh-samui/restaurants/palette-cafe-and-studio",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Palette Cafe & Studio",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Chaweng",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "Anantara Lawana Koh Samui Resort, 92/1 Moo 2, Bo Phut, Ko Samui, Surat Thani 84320",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.anantara.com/en/lawana-koh-samui/restaurants/palette-cafe-and-studio",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Art-themed coffee bar in a beach resort.",
+    "confidence": "HIGH"
+   }
+  }
+ ]
+}

@@ -1,0 +1,385 @@
+{
+  "version": 1,
+  "command": "social_saved_sync",
+  "requestedBy": "Founder",
+  "generatedAt": "2026-12-11T07:30:00.000Z",
+  "items": [
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Phnom Penh",
+        "url": "https://wander-lush.org/best-coffee-phnom-penh-cafes/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Shop Riverside",
+        "aliases": [],
+        "city": "Phnom Penh",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Daun Penh",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "#1B Street 102, Daun Penh, Phnom Penh",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://wander-lush.org/best-coffee-phnom-penh-cafes/",
+        "coordinatesSourceUrl": null,
+        "website": "https://theshop-cambodia.com",
+        "officialInstagram": null,
+        "description": "Bakery-cafe near the riverside, salads, pastries and coffee; easy daytime laptop stop.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Phnom Penh",
+        "url": "https://wander-lush.org/best-coffee-phnom-penh-cafes/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Enso Cafe",
+        "aliases": [],
+        "city": "Phnom Penh",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "BKK1",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "#50B Street 240, Phnom Penh",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://wander-lush.org/best-coffee-phnom-penh-cafes/",
+        "coordinatesSourceUrl": null,
+        "website": "https://enso-cafe.com",
+        "officialInstagram": null,
+        "description": "Calm café on Street 240 with healthy plates and coffee; quiet corners for focused work.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Phnom Penh",
+        "url": "https://wander-lush.org/best-coffee-phnom-penh-cafes/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "La Chronique",
+        "aliases": [],
+        "city": "Phnom Penh",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Toul Tom Poung",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Street 135 corner Street 446, Toul Tom Poung, Phnom Penh",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://wander-lush.org/best-coffee-phnom-penh-cafes/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.facebook.com/La.Chroniquecafebistro",
+        "officialInstagram": null,
+        "description": "Café-bistro near the Russian Market, good stop between laptop sessions.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Phnom Penh",
+        "url": "https://wander-lush.org/best-coffee-phnom-penh-cafes/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Ministry of Cat",
+        "aliases": [],
+        "city": "Phnom Penh",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Toul Tom Poung",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "#5 Street 442, Toul Tom Poung, Phnom Penh",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://wander-lush.org/best-coffee-phnom-penh-cafes/",
+        "coordinatesSourceUrl": null,
+        "website": "https://ministryofcat.com",
+        "officialInstagram": null,
+        "description": "Cat café near the Russian Market, relaxed setting for a slow work afternoon.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Phnom Penh",
+        "url": "https://wander-lush.org/best-coffee-phnom-penh-cafes/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Farm to Table",
+        "aliases": [],
+        "city": "Phnom Penh",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Toul Tom Poung",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "#16 Street 360, Phnom Penh",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://wander-lush.org/best-coffee-phnom-penh-cafes/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.facebook.com/FarmToTablePP",
+        "officialInstagram": null,
+        "description": "Garden café with farm-fresh food, shaded tables and a calm vibe.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Phnom Penh",
+        "url": "https://wander-lush.org/best-coffee-phnom-penh-cafes/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Pelican Food Company",
+        "aliases": [],
+        "city": "Phnom Penh",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "BKK3",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "#52B Street 282, Phnom Penh",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://wander-lush.org/best-coffee-phnom-penh-cafes/",
+        "coordinatesSourceUrl": null,
+        "website": "https://pelicanfoodcompany.com",
+        "officialInstagram": null,
+        "description": "Café and bakery with healthy brunch, a quiet daytime spot to work.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Phnom Penh",
+        "url": "https://wander-lush.org/best-coffee-phnom-penh-cafes/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Maison Kayser Phnom Penh",
+        "aliases": [],
+        "city": "Phnom Penh",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Riverside",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "275 Preah Sisowath Quay, Phnom Penh",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://wander-lush.org/best-coffee-phnom-penh-cafes/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.facebook.com/maisonKaysercambodia",
+        "officialInstagram": null,
+        "description": "French artisan bakery-café on the riverside, coffee and croissants with river views.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Siem Reap",
+        "url": "https://tableagent.com/siem-reap/common-grounds-cafe/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Common Grounds Cafe",
+        "aliases": [],
+        "city": "Siem Reap",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Mondul 1",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "#719 Mondul 1 Village, Street 14, Krong Siem Reap",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://tableagent.com/siem-reap/common-grounds-cafe/",
+        "coordinatesSourceUrl": null,
+        "website": "http://commongroundscafes.org/",
+        "officialInstagram": null,
+        "description": "Social-enterprise café with strong wifi, AC and long tables; a classic remote-work base.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Siem Reap",
+        "url": "https://www.madmonkeyhostels.com/post/best-cafes-siem-reap-cambodia/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Sister Srey Cafe",
+        "aliases": [],
+        "city": "Siem Reap",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Old Market",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "#9 Old Market Bridge area, Mondul 1, Siem Reap",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.madmonkeyhostels.com/post/best-cafes-siem-reap-cambodia/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.facebook.com/sistersreycafe",
+        "officialInstagram": null,
+        "description": "Riverside social-enterprise café near the Old Market, wifi and healthy brunch.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Siem Reap",
+        "url": "https://www.madmonkeyhostels.com/post/best-cafes-siem-reap-cambodia/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Brother Bong Cafe",
+        "aliases": [],
+        "city": "Siem Reap",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Steung Thmey",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Fluay Vong, Steung Thmey Village, Krong Siem Reap",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.madmonkeyhostels.com/post/best-cafes-siem-reap-cambodia/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.facebook.com/brotherbongcafe/",
+        "officialInstagram": null,
+        "description": "Relaxed local café with coffee, smoothies and tables to work.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Siem Reap",
+        "url": "https://www.madmonkeyhostels.com/post/best-cafes-siem-reap-cambodia/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Missing Socks Laundry Cafe",
+        "aliases": [],
+        "city": "Siem Reap",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Steung Thmey",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "#55 Steung Thmey Village, Siem Reap",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.madmonkeyhostels.com/post/best-cafes-siem-reap-cambodia/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.facebook.com/themissingsocks",
+        "officialInstagram": null,
+        "description": "Quirky laundry café: work on your laptop while your clothes wash.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Siem Reap",
+        "url": "https://www.madmonkeyhostels.com/post/best-cafes-siem-reap-cambodia/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Peace Cafe Angkor",
+        "aliases": [],
+        "city": "Siem Reap",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Slor Kram",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "#115 Boeung Daun Pa Village, Sangkat Slor Kram, Siem Reap",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.madmonkeyhostels.com/post/best-cafes-siem-reap-cambodia/",
+        "coordinatesSourceUrl": null,
+        "website": "http://www.peacecafeangkor.org/",
+        "officialInstagram": null,
+        "description": "Vegetarian garden café with yoga, quiet and green, good for a calm work session.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Siem Reap",
+        "url": "https://grantourismotravels.com/best-cafes-in-siem-reap/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Pages Cafe",
+        "aliases": [],
+        "city": "Siem Reap",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Wat Bo",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Street 24, off Wat Bo Road, Siem Reap",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://grantourismotravels.com/best-cafes-in-siem-reap/",
+        "coordinatesSourceUrl": null,
+        "website": "https://pages-siemreap.com",
+        "officialInstagram": null,
+        "description": "Café of Pages boutique hotel in the Wat Bo area, calm space to work.",
+        "confidence": "MEDIUM"
+      }
+    }
+  ]
+}

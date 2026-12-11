@@ -1,0 +1,333 @@
+{
+ "version": 1,
+ "command": "social_saved_sync",
+ "requestedBy": "Founder",
+ "generatedAt": "2026-12-07T05:00:00.000Z",
+ "items": [
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Siem Reap",
+    "url": "https://www.instagram.com/commune_siemreap/",
+    "creator": "commune_siemreap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Commune Work",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Rose Apple Square",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Rose Apple Rd, Krong Siem Reap 17252, Cambodia",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.communekh.com/work",
+    "coordinatesSourceUrl": null,
+    "website": "https://www.communekh.com/work",
+    "officialInstagram": "https://www.instagram.com/commune_siemreap/",
+    "description": "Coworking with day passes and private offices at Rose Apple Square.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Phnom Penh",
+    "url": "https://www.instagram.com/mekong.space/",
+    "creator": "mekong.space",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Mekong Space",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Chroy Changvar",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "191 Tonle Sap Road, Phnom Penh, Cambodia",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.mekong-space.com/coworking-space",
+    "coordinatesSourceUrl": null,
+    "website": "https://www.mekong-space.com/coworking-space",
+    "officialInstagram": "https://www.instagram.com/mekong.space/",
+    "description": "Riverside coworking on the Chroy Changvar peninsula with Mekong views.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Phnom Penh",
+    "url": "https://www.instagram.com/ws_by_factory/",
+    "creator": "ws_by_factory",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Workspace by Factory",
+    "aliases": [
+     "Workspace 1"
+    ],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Mean Chey",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "1159 National Road 2, Phnom Penh, Cambodia",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://citynomads.com/best-cafes-for-remote-work-in-phnom-penh-cambodia/",
+    "coordinatesSourceUrl": null,
+    "website": "https://factoryphnompenh.com/workspace-1/",
+    "officialInstagram": "https://www.instagram.com/ws_by_factory/",
+    "description": "Coworking at Factory Phnom Penh: fast internet, call booths, Fulcrum café next door.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://thelittleredfoxespresso.com/contact-us",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "The Little Red Fox Espresso",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Kandal Village",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "593 Hap Guan Street, Kandal Village, Siem Reap, Cambodia",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://thelittleredfoxespresso.com/contact-us",
+    "coordinatesSourceUrl": null,
+    "website": "https://thelittleredfoxespresso.com/",
+    "officialInstagram": null,
+    "description": "Independent espresso bar with an upstairs work room.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://silverkris.singaporeair.com/experience/food-drink/7-of-the-best-new-cafes-in-siem-reap/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Dialogue 26",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Wat Bo",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "26 Wat Bo Road, corner Street 26, Wat Bo Village, Siem Reap, Cambodia",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://silverkris.singaporeair.com/experience/food-drink/7-of-the-best-new-cafes-in-siem-reap/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Design café with a co-working space in Wat Bo.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://silverkris.singaporeair.com/experience/food-drink/7-of-the-best-new-cafes-in-siem-reap/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "The Bean Embassy",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Wat Damnak",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "52 Chocolate Road, off Sala Kamreuk Market, Wat Damnak Village, Siem Reap, Cambodia",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://silverkris.singaporeair.com/experience/food-drink/7-of-the-best-new-cafes-in-siem-reap/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Award-winning specialty coffee in Wat Damnak.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://silverkris.singaporeair.com/experience/food-drink/7-of-the-best-new-cafes-in-siem-reap/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Chocolate Garden",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Wat Damnak",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "56 Chocolate Road, off Sala Kamreuk Market Road, Wat Damnak Village, Siem Reap, Cambodia",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://silverkris.singaporeair.com/experience/food-drink/7-of-the-best-new-cafes-in-siem-reap/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Garden café with a library, family friendly.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://wander-lush.org/best-coffee-phnom-penh-cafes/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Java Creative Café",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "BKK1",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "56 Sihanouk Boulevard, Phnom Penh, Cambodia",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://wander-lush.org/best-coffee-phnom-penh-cafes/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Gallery café with laptop tables and fast wifi.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://wander-lush.org/best-coffee-phnom-penh-cafes/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Connecting Hands Training Cafe",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Daun Penh",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "42 Street 178, Phnom Penh, Cambodia",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://wander-lush.org/best-coffee-phnom-penh-cafes/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Social-enterprise training café, fast wifi and air-con.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://wander-lush.org/best-coffee-phnom-penh-cafes/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Vibe Café",
+    "aliases": [
+     "Vibe"
+    ],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Toul Tom Poung",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "26A Street 446, Phnom Penh, Cambodia",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://wander-lush.org/best-coffee-phnom-penh-cafes/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Plant-based café with long work tables and a rooftop.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://wander-lush.org/best-coffee-phnom-penh-cafes/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Feel Good Cafe & Coffee Roasters 2",
+    "aliases": [
+     "Feel Good Cafe Botanico"
+    ],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Toul Tom Poung",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "9B Street 29 (inside Botanico), Phnom Penh, Cambodia",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://wander-lush.org/best-coffee-phnom-penh-cafes/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Leafy courtyard café that works well for laptop sessions.",
+    "confidence": "HIGH"
+   }
+  }
+ ]
+}

@@ -1,0 +1,304 @@
+{
+ "version": 1,
+ "command": "social_saved_sync",
+ "requestedBy": "Founder",
+ "generatedAt": "2026-12-08T14:30:00.000Z",
+ "items": [
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Bangkok",
+    "url": "https://www.instagram.com/pinkisdeli.bkk/",
+    "creator": "pinkisdeli.bkk",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Pinki's Deli",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Ekkamai",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Room 108, 1st floor, 7/1 Soi Sukhumvit 63, Khlong Tan Nuea, Watthana, Bangkok 10110",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.timeout.com/bangkok/restaurants/bangkok-best-new-cafes-of-2026",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/pinkisdeli.bkk/",
+    "description": "Deli café at Earth Ekamai.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.timeout.com/bangkok/restaurants/back-of-house-pattakarn",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Back of House Pattakarn",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Suan Luang",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "414/1 Phatthanakan 30, Suan Luang, Bangkok 10250",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.timeout.com/bangkok/restaurants/back-of-house-pattakarn",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Cosy café where staying around three hours is welcome.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.timeout.com/bangkok/restaurants/the-ten-best-restaurants-and-cafes-in-ekkamai",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "CUM Coffee",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Thonglor",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "125/1 Soi Sukhumvit 63, Khlong Tan Nuea, Watthana, Bangkok 10110",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.timeout.com/bangkok/restaurants/the-ten-best-restaurants-and-cafes-in-ekkamai",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Coffee kiosk inside The Office coworking in Thonglor.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Koh Samui",
+    "url": "https://www.instagram.com/greenlightcafebarsamui/",
+    "creator": "greenlightcafebarsamui",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Greenlight Cafe",
+    "aliases": [
+     "GREENLIGHT Café"
+    ],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Fisherman's Village",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "3/28 Moo 1, Fisherman's Village, Bo Phut, Ko Samui, Surat Thani 84320",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.arrivalguides.com/en/Travelguide/KOHSAMUI/cafes/greenlight-cafe-128239",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/greenlightcafebarsamui/",
+    "description": "All-day café-bar in Fisherman's Village.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.arrivalguides.com/en/Travelguide/KOHSAMUI/cafes/boy-s-organic-coffee-39143",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Boy's Organic Coffee",
+    "aliases": [
+     "Boys Organic Coffee"
+    ],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Taling Ngam",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "30/5 Ban Thongkrut, Taling Ngam, Ko Samui, Surat Thani 84140",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.arrivalguides.com/en/Travelguide/KOHSAMUI/cafes/boy-s-organic-coffee-39143",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Farm-chic open-air café with ocean views.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.instagram.com/lacherpatisserie/",
+    "creator": "lacherpatisserie",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Lachér Patisserie",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Mont Kiara",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "LG 01-02, Menara The MET, Jalan Dutamas 2, Mont Kiara, 50480 Kuala Lumpur",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://klfoodie.com/20-best-cafes-in-kl-pj-2026-edition/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/lacherpatisserie/",
+    "description": "Quiet patisserie café with work tables.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.instagram.com/shioartisans/",
+    "creator": "shioartisans",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Shio Artisans",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Taman Tun Dr Ismail",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Lorong Datuk Sulaiman 1, Taman Tun Dr Ismail, 60000 Kuala Lumpur",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://harpersbazaar.my/lifestyle/new-cafes-in-kl-guide-2026-edition/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/shioartisans/",
+    "description": "Flagship bakery café in TTDI.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.instagram.com/amusecafe.my/",
+    "creator": "amusecafe.my",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Amuse Cafe",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Sri Petaling",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "71-3, Jalan Radin Bagus, Bandar Baru Sri Petaling, 57000 Kuala Lumpur",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://harpersbazaar.my/lifestyle/new-cafes-in-kl-guide-2026-edition/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/amusecafe.my/",
+    "description": "Calm café above a Pilates studio.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://klfoodie.com/20-best-cafes-in-kl-pj-2026-edition/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "House of Wheat Chow Kit",
+    "aliases": [
+     "House of Wheat"
+    ],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Chow Kit",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "15 & 17, Lorong Tiong Nam 2, Chow Kit, 50350 Kuala Lumpur",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://klfoodie.com/20-best-cafes-in-kl-pj-2026-edition/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Cave-themed design café.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://klfoodie.com/20-best-cafes-in-kl-pj-2026-edition/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Grumpy Bagels",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Imbi",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "5, Jalan Kamuning, off Jalan Imbi, 55100 Kuala Lumpur",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://klfoodie.com/20-best-cafes-in-kl-pj-2026-edition/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Bagel café in Imbi.",
+    "confidence": "HIGH"
+   }
+  }
+ ]
+}

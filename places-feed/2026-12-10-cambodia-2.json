@@ -1,0 +1,414 @@
+{
+ "version": 1,
+ "command": "social_saved_sync",
+ "requestedBy": "Founder",
+ "generatedAt": "2026-12-10T06:50:00.000Z",
+ "items": [
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.facebook.com/thedeskcoworkingspace",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "The Desk Coworking Space",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Chamkar Mon",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "206 Eo, Preah Norodom Blvd, Chamkar Mon, Phnom Penh",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.thedigitalnomad.asia/coworking-spaces/cambodia/coworking-spaces-in-phnom-penh/",
+    "coordinatesSourceUrl": null,
+    "website": "https://thedeskcambodia.com",
+    "officialInstagram": null,
+    "description": "Coworking on Norodom Blvd, Mon-Fri 8am-8pm, Sat 8am-12pm.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.facebook.com/sahakaoffices",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Sahaka Coworking Space",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Chamkar Mon",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "No.17, Street 484, Chamkarmon, Phnom Penh",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.thedigitalnomad.asia/coworking-spaces/cambodia/coworking-spaces-in-phnom-penh/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Coworking and small offices, Mon-Fri 8:30am-8pm, Sat mornings.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Phnom Penh",
+    "url": "https://www.instagram.com/theatom.vattanac/",
+    "creator": "theatom.vattanac",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "The Atom (Vattanac Capital)",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Daun Penh",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Vattanac Capital, 66 Preah Monivong Blvd, Phnom Penh",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.thedigitalnomad.asia/coworking-spaces/cambodia/coworking-spaces-in-phnom-penh/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/theatom.vattanac/",
+    "description": "Business coworking inside Vattanac Capital tower, Mon-Fri 8am-8pm.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.facebook.com/theworkbarcoffeeandeatery",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "The Work Bar Coffee & Lounge",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Chroy Changvar",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "271 Yothapol Khemarak Phoumin Blvd, Phnom Penh",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.thedigitalnomad.asia/coworking-spaces/cambodia/coworking-spaces-in-phnom-penh/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Work-friendly coffee lounge, daily 7am-7pm.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.facebook.com/omohub",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "OMO Hub",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Tuol Kouk",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "76 Street 299, Boeung Kok 2, Tuol Kouk, Phnom Penh 12152",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.thedigitalnomad.asia/coworking-spaces/cambodia/coworking-spaces-in-phnom-penh/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Coworking hub (UrbanCo) in Toul Kork, Mon-Fri 8am-8pm.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.facebook.com/maloop.garden",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Maloop",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Boeng Tumpun",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "209 Ta Phon Street, 12BT, Boeng Tumpun, Phnom Penh",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://citynomads.com/best-cafes-for-remote-work-in-phnom-penh-cambodia/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Garden café good for laptop work, Tue-Sun 9am-10:30pm.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.facebook.com/TheLighthouseTTP",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "The Lighthouse",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Chroy Changvar",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "C05 Street 10CW, Borey Sopheak Mongkol, Chroy Changvar, Phnom Penh",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://citynomads.com/best-cafes-for-remote-work-in-phnom-penh-cambodia/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Riverside café on the Chroy Changvar peninsula, daily.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://formatcowork.com/en/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Format Cowork",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Siem Reap centre",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Siem Reap (near the main tourist area), Cambodia",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://digitalnomads.world/city-guide/siem-reap/",
+    "coordinatesSourceUrl": null,
+    "website": "https://formatcowork.com/en/",
+    "officialInstagram": null,
+    "description": "Coworking with 24/7 access, from $40/week.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://silverkris.singaporeair.com/guide/cambodia/rep/eat-siem-reap/footprint-cafe/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Footprint Cafe Hub",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Siem Reap centre",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Footprint Cafe, Siem Reap, Cambodia",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://digitalnomads.world/city-guide/siem-reap/",
+    "coordinatesSourceUrl": null,
+    "website": "https://footprintcafes.org",
+    "officialInstagram": null,
+    "description": "Charity café with a work hub, $5/entry or $65/month.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://digitalnomads.world/city-guide/siem-reap/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Ellen Coffee",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Siem Reap",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Siem Reap, Cambodia",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://digitalnomads.world/city-guide/siem-reap/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Café recommended for working (address to confirm).",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://digitalnomads.world/city-guide/siem-reap/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Romsai",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Siem Reap",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Siem Reap, Cambodia",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://digitalnomads.world/city-guide/siem-reap/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Café recommended for working (address to confirm).",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://kbcambodia.com/businesses/brown-coffee-and-bakery-siem-reap",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Brown Coffee and Bakery Siem Reap",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Siem Reap",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Siem Reap, Cambodia",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://digitalnomads.world/city-guide/siem-reap/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Cambodian coffee chain, air-con and wifi (branch to confirm).",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://silverkris.singaporeair.com/inspiration/food-drink/coffee-tea/7-of-the-best-new-cafes-in-siem-reap",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Snack & Relax",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Wat Bo Village",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "86 Street 26, Wat Bo Village, Siem Reap",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://silverkris.singaporeair.com/inspiration/food-drink/coffee-tea/7-of-the-best-new-cafes-in-siem-reap",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "New café in Wat Bo.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://silverkris.singaporeair.com/inspiration/food-drink/coffee-tea/7-of-the-best-new-cafes-in-siem-reap",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "The Muffin Man",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Wat Bo Village",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Street 27 corner Wat Bo Road, Wat Bo Village, Siem Reap",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://silverkris.singaporeair.com/inspiration/food-drink/coffee-tea/7-of-the-best-new-cafes-in-siem-reap",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Bakery café in Wat Bo.",
+    "confidence": "HIGH"
+   }
+  }
+ ]
+}

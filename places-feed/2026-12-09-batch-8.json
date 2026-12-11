@@ -1,0 +1,472 @@
+{
+ "version": 1,
+ "command": "social_saved_sync",
+ "requestedBy": "Founder",
+ "generatedAt": "2026-12-09T06:45:00.000Z",
+ "items": [
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.instagram.com/cool.cats.coffee/",
+    "creator": "cool.cats.coffee",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Cool Cats Coffee",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Sentul",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "DG1, Plaza Pekeliling, Jalan Tun Razak, Sentul Selatan, 50400 Kuala Lumpur",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://thesmartlocal.my/cafes-restaurants-kl-2026/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/cool.cats.coffee/",
+    "description": "New neighbourhood café near Titiwangsa.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.instagram.com/smaibakery/",
+    "creator": "smaibakery",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Smai Bakery",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "City Centre",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "3 Jalan Sang Guna, off Jalan Tun H S Lee, City Centre, 50000 Kuala Lumpur",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://thesmartlocal.my/cafes-restaurants-kl-2026/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/smaibakery/",
+    "description": "Bakery café in old town KL.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.instagram.com/spaceofkoan/",
+    "creator": "spaceofkoan",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Koan Bakery & Coffee",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Taman OUG",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "33 Jalan Hujan, Taman Overseas Union, 58200 Kuala Lumpur",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://thesmartlocal.my/cafes-restaurants-kl-2026/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/spaceofkoan/",
+    "description": "Calm design bakery café in OUG.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.instagram.com/itsherbs_sense/",
+    "creator": "itsherbs_sense",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "It's Herbs Sense",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "City Centre",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Ground Floor, REXKL, 80 Jalan Sultan, City Centre, 50000 Kuala Lumpur",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://thesmartlocal.my/cafes-restaurants-kl-2026/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/itsherbs_sense/",
+    "description": "Herbal café inside the REXKL cultural hub.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.instagram.com/mizuniwa_cafe/",
+    "creator": "mizuniwa_cafe",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Mizuniwa Aquascape Cafe",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Bandar Sri Damansara",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "5G Jalan Ara SD 7/3b, Bandar Sri Damansara, 52200 Kuala Lumpur",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://thesmartlocal.my/cafes-restaurants-kl-2026/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/mizuniwa_cafe/",
+    "description": "Aquascape café with green water tanks.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.instagram.com/lazycouch.cafe/",
+    "creator": "lazycouch.cafe",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Lazy Couch Cafe",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Menjalara",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "5 Jalan 4/62a, Bandar Menjalara, 52200 Kuala Lumpur",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://thesmartlocal.my/cafes-restaurants-kl-2026/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/lazycouch.cafe/",
+    "description": "Relaxed couch café in Menjalara.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.timeout.com/bangkok/restaurants/bangkoks-best-new-cafes-of-2025",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Rough & Round",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Song Wat",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "496/4 Song Wat Rd, Samphanthawong, Bangkok 10100",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.timeout.com/bangkok/restaurants/bangkoks-best-new-cafes-of-2025",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Minimalist café on historic Song Wat Road.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.timeout.com/bangkok/restaurants/bangkoks-best-new-cafes-of-2025",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Kurasu Thonglor",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Thonglor",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "1109/2 Sukhumvit 57 Road, Khlong Tan Nuea, Watthana, Bangkok 10110",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.timeout.com/bangkok/restaurants/bangkoks-best-new-cafes-of-2025",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Bright Kyoto coffee brand outpost.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.timeout.com/bangkok/restaurants/bangkoks-best-new-cafes-of-2025",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Sauce Coffee at Friend Friend",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Phrom Phong",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "3/F Emporium, 622 Sukhumvit Rd, Khlong Tan, Khlong Toei, Bangkok 10110",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.timeout.com/bangkok/restaurants/bangkoks-best-new-cafes-of-2025",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Art-space café with cosy corners at Emporium.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.timeout.com/bangkok/restaurants/bangkoks-best-new-cafes-of-2025",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Morgen Coffee",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Phrom Phong",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "3/5 Soi Phromsri 1, Khlong Tan Nuea, Watthana, Bangkok 10110",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.timeout.com/bangkok/restaurants/bangkoks-best-new-cafes-of-2025",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Compact concrete-and-wood café.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.timeout.com/bangkok/restaurants/bangkoks-best-new-cafes-of-2025",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Halfway Brunch & Roastery",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Sathorn",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "8 Ngam Duphli Alley, Thung Maha Mek, Sathon, Bangkok 10120",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.timeout.com/bangkok/restaurants/bangkoks-best-new-cafes-of-2025",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Brutalist shell with mismatched furniture.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.timeout.com/bangkok/restaurants/bangkoks-best-new-cafes-of-2025",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Little Giant",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Ratchathewi",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "452/2 Ratchawithi Rd, Thanon Phaya Thai, Ratchathewi, Bangkok 10400",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.timeout.com/bangkok/restaurants/bangkoks-best-new-cafes-of-2025",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Small calm café with window seats.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.timeout.com/bangkok/restaurants/bangkoks-best-new-cafes-of-2025",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Thirdbase",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Phrom Phong",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "38 Charoen Chai Alley, Khlong Tan Nuea, Watthana, Bangkok 10110",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.timeout.com/bangkok/restaurants/bangkoks-best-new-cafes-of-2025",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Low-lit corners made for long stays.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.timeout.com/bangkok/restaurants/bangkoks-best-new-cafes-of-2025",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Edspaze Cafe",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Taling Chan",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "5 Ratchaphruek Rd, Bang Ramat, Taling Chan, Bangkok 10170",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.timeout.com/bangkok/restaurants/bangkoks-best-new-cafes-of-2025",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Minimalist café with a coworking floor upstairs.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.arrivalguides.com/en/Travelguide/KOHSAMUI/cafes/sweet-sisters-cafe-128236",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Sweet Sisters Cafe",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Na Mueang",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "Baan Bang Kao Road (corner of routes 4173 and 4170), Na Mueang, Ko Samui, Surat Thani 84140",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.arrivalguides.com/en/Travelguide/KOHSAMUI/cafes/sweet-sisters-cafe-128236",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Pastel organic café with hanging greenery.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.arrivalguides.com/en/Travelguide/KOHSAMUI/cafes/about-cafe-128238",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "About Cafe",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Mae Nam",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "160/1 Moo 1, Mae Nam, Ko Samui, Surat Thani 84330",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.arrivalguides.com/en/Travelguide/KOHSAMUI/cafes/about-cafe-128238",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "description": "Simple café, laptop-usable with limited plugs.",
+    "confidence": "HIGH"
+   }
+  }
+ ]
+}

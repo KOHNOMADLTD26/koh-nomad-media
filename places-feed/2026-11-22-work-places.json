@@ -1,0 +1,733 @@
+{
+ "version": 1,
+ "command": "social_saved_sync",
+ "requestedBy": "Founder",
+ "generatedAt": "2026-11-22T05:30:00.000Z",
+ "items": [
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Bangkok",
+    "url": "https://www.instagram.com/bonescafebangkok/",
+    "creator": "bonescafebangkok",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Bones Cafe",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Khlong Chan",
+    "category": "cafe",
+    "mode": "WORK",
+    "address": "Soi Yothin Phatthana, Khlong Chan, Bang Kapi, Bangkok",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.timeout.com/bangkok/restaurants/bangkok-best-new-cafes-of-2026",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/bonescafebangkok/",
+    "description": "Sculptural stone-and-wood café, one of Bangkok's most photogenic new spots.",
+    "confidence": "HIGH",
+    "track": "extraordinary"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Bangkok",
+    "url": "https://www.instagram.com/onibuscoffee_bkk/",
+    "creator": "onibuscoffee_bkk",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Onibus Coffee Bangkok",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Silom",
+    "category": "cafe",
+    "mode": "WORK",
+    "address": "Central Park, Rama IV Road, Silom, Bang Rak, Bangkok 10500",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.timeout.com/bangkok/restaurants/bangkok-best-new-cafes-of-2026",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/onibuscoffee_bkk/",
+    "description": "Tokyo specialty roaster in Central Park, soft afternoon light, calm for focused work.",
+    "confidence": "HIGH",
+    "track": "extraordinary"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Bangkok",
+    "url": "https://www.instagram.com/ksana.bkk/",
+    "creator": "ksana.bkk",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Ksana Central Park",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Silom",
+    "category": "cafe",
+    "mode": "WORK",
+    "address": "4F Central Park, Rama IV Road, Silom, Bang Rak, Bangkok 10500",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.timeout.com/bangkok/restaurants/bangkok-best-new-cafes-of-2026",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/ksana.bkk/",
+    "description": "All-white, cave-like matcha café. Pure aesthetic spot.",
+    "confidence": "HIGH",
+    "track": "extraordinary"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Bangkok",
+    "url": "https://www.instagram.com/normans.collective/",
+    "creator": "normans.collective",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Norman's Collective",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Chatuchak",
+    "category": "cafe",
+    "mode": "WORK",
+    "address": "Kamphaeng Phet Road (MRT Kamphaeng Phet exit 1), Chatuchak, Bangkok 10900",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.timeout.com/bangkok/restaurants/bangkok-best-new-cafes-of-2026",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/normans.collective/",
+    "description": "Mismatched furniture and beautiful light near Chatuchak.",
+    "confidence": "MEDIUM",
+    "track": "extraordinary"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Bangkok",
+    "url": "https://www.instagram.com/roast8ry_bkk/",
+    "creator": "roast8ry_bkk",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Roast8ry BKK",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Talat Noi",
+    "category": "cafe",
+    "mode": "WORK",
+    "address": "25/1 Anuwong Road, Samphanthawong, Bangkok 10100",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.timeout.com/bangkok/restaurants/bangkok-best-new-cafes-of-2026",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/roast8ry_bkk/",
+    "description": "Award-winning latte-art bar in old-town Bangkok.",
+    "confidence": "HIGH",
+    "track": "extraordinary"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Bangkok",
+    "url": "https://www.instagram.com/rocketcoffeebar/",
+    "creator": "rocketcoffeebar",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Rocket Coffeebar Sathorn",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Sathorn",
+    "category": "cafe",
+    "mode": "WORK",
+    "address": "149 Sathorn Soi 12, Silom, Bang Rak, Bangkok 10500",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.tripzilla.com/work-friendly-cafe-bangkok/152088",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/rocketcoffeebar/",
+    "description": "Scandinavian-style café with indoor and outdoor seating, good for laptop mornings.",
+    "confidence": "HIGH",
+    "track": "discovery"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Bangkok",
+    "url": "https://www.instagram.com/casalapin/",
+    "creator": "casalapin",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Casa Lapin X26",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Sukhumvit 26",
+    "category": "cafe",
+    "mode": "WORK",
+    "address": "51 Sukhumvit 26 Alley, Khlong Tan, Khlong Toei, Bangkok 10110",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://nomadflag.com/best-cafe-bangkok/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/casalapin/",
+    "description": "Bright café with a coworking corner and natural light.",
+    "confidence": "HIGH",
+    "track": "discovery"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.instagram.com/vcrlovesyou/",
+    "creator": "vcrlovesyou",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "VCR",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Bukit Bintang",
+    "category": "cafe",
+    "mode": "WORK",
+    "address": "2 Jalan Galloway, Bukit Bintang, 50150 Kuala Lumpur",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://eatbook.sg/work-friendly-cafes-kl/amp",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/vcrlovesyou/",
+    "description": "Iconic heritage-house café; the upstairs floor has wifi and charging points.",
+    "confidence": "HIGH",
+    "track": "extraordinary"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.instagram.com/loklcoffee/",
+    "creator": "loklcoffee",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "LOKL Coffee Co",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "City Centre",
+    "category": "cafe",
+    "mode": "WORK",
+    "address": "30 Jalan Tun H.S. Lee, 50000 Kuala Lumpur",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://eatbook.sg/work-friendly-cafes-kl/amp",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/loklcoffee/",
+    "description": "Restored shophouse café in the old town, fast wifi and plenty of sockets.",
+    "confidence": "HIGH",
+    "track": "extraordinary"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.instagram.com/superluna.kl/",
+    "creator": "superluna.kl",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Superluna KL",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "KL Eco City",
+    "category": "cafe",
+    "mode": "WORK",
+    "address": "Lot G-01, KLEC Mall, 3 Jalan Bangsar, 59200 Kuala Lumpur",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://eatbook.sg/work-friendly-cafes-kl/amp",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/superluna.kl/",
+    "description": "Space-themed café with strong wifi and charging.",
+    "confidence": "HIGH",
+    "track": "extraordinary"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.instagram.com/v88_starhill/",
+    "creator": "v88_starhill",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "V88 Starhill",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Bukit Bintang",
+    "category": "cafe",
+    "mode": "WORK",
+    "address": "Level 1, The Starhill, 181 Jalan Bukit Bintang, 55100 Kuala Lumpur",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://eatbook.sg/work-friendly-cafes-kl/amp",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/v88_starhill/",
+    "description": "Elegant late-night café in The Starhill, for work or slow evenings.",
+    "confidence": "HIGH",
+    "track": "extraordinary"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.instagram.com/beanbrothers.my/",
+    "creator": "beanbrothers.my",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Bean Brothers KL",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Ampang Park",
+    "category": "cafe",
+    "mode": "WORK",
+    "address": "G-1, The LINC, 360 Jalan Tun Razak, 50400 Kuala Lumpur",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://eatbook.sg/work-friendly-cafes-kl/amp",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/beanbrothers.my/",
+    "description": "Loft café with wifi and charging, popular with remote workers.",
+    "confidence": "HIGH",
+    "track": "discovery"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.instagram.com/feekacoffeeroasters/",
+    "creator": "feekacoffeeroasters",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Feeka Coffee Roasters",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Bukit Bintang",
+    "category": "cafe",
+    "mode": "WORK",
+    "address": "19 Jalan Mesui, 50200 Kuala Lumpur",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://eatbook.sg/work-friendly-cafes-kl/amp",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/feekacoffeeroasters/",
+    "description": "Reliable wifi, plug points and great coffee off Changkat.",
+    "confidence": "HIGH",
+    "track": "discovery"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.instagram.com/commongrindtherow/",
+    "creator": "commongrindtherow",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Common Grind The Row",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Chow Kit",
+    "category": "cafe",
+    "mode": "WORK",
+    "address": "42 Jalan Doraisamy, 50300 Kuala Lumpur",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://eatbook.sg/work-friendly-cafes-kl/amp",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/commongrindtherow/",
+    "description": "Plug points and fast wifi on The Row, calm on weekends.",
+    "confidence": "HIGH",
+    "track": "discovery"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.instagram.com/pucksandfriends/",
+    "creator": "pucksandfriends",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Pucks Coffee",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "City Centre",
+    "category": "cafe",
+    "mode": "WORK",
+    "address": "180 Jalan Tun H.S. Lee, 50000 Kuala Lumpur",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://eatbook.sg/work-friendly-cafes-kl/amp",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/pucksandfriends/",
+    "description": "Open-plan café with communal work tables in the old town.",
+    "confidence": "HIGH",
+    "track": "discovery"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.instagram.com/pausecafe_kl/",
+    "creator": "pausecafe_kl",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Pause Cafe",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Kampung Attap",
+    "category": "cafe",
+    "mode": "WORK",
+    "address": "140 Jalan Choo Cheng Khay, 50460 Kuala Lumpur",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://eatbook.sg/work-friendly-cafes-kl/amp",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/pausecafe_kl/",
+    "description": "Quiet café with wifi and charging, pet friendly.",
+    "confidence": "HIGH",
+    "track": "discovery"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.instagram.com/kofiby77_/",
+    "creator": "kofiby77_",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Kofi by 77",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Mont Kiara",
+    "category": "cafe",
+    "mode": "WORK",
+    "address": "Shoplot 7, Vista Kiara, 3 Jalan Kiara, 50480 Kuala Lumpur",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://eatbook.sg/work-friendly-cafes-kl/amp",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/kofiby77_/",
+    "description": "Wifi, bay-window bar seats and a projector room in Mont Kiara.",
+    "confidence": "HIGH",
+    "track": "discovery"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.instagram.com/collective.my/",
+    "creator": "collective.my",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Collective",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Bukit Damansara",
+    "category": "cafe",
+    "mode": "WORK",
+    "address": "E-GF-01, Block E, The Five @ KPD, Jalan Dungun, 50490 Kuala Lumpur",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.tatlerasia.com/dining/food/best-work-study-friendly-cafes-klang-valley",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/collective.my/",
+    "description": "Quiet, focused café in Bukit Damansara.",
+    "confidence": "HIGH",
+    "track": "discovery"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.instagram.com/thehubcoffeeroaster/",
+    "creator": "thehubcoffeeroaster",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "The Hub Coffee Roasters",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Taman OUG",
+    "category": "cafe",
+    "mode": "WORK",
+    "address": "61 Jalan Hujan Rahmat 3, Taman OUG, 58200 Kuala Lumpur",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://eatbook.sg/work-friendly-cafes-kl/amp",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/thehubcoffeeroaster/",
+    "description": "Roastery café with charging points and natural light.",
+    "confidence": "HIGH",
+    "track": "discovery"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Koh Samui",
+    "url": "https://www.instagram.com/l.o.t.samui/",
+    "creator": "l.o.t.samui",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "L.O.T. Samui",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Nathon",
+    "category": "cafe",
+    "mode": "WORK",
+    "address": "Nathon, next to Siam Commercial Bank, Ang Thong, Ko Samui, Surat Thani 84140",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.atly.com/thailand/chang-wat-surat-thani/koh-samui/best-nice-view-work-friendly",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/l.o.t.samui/",
+    "description": "Sea-view café with sunset and boutique furniture upstairs, wifi and calm.",
+    "confidence": "HIGH",
+    "track": "extraordinary"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Koh Samui",
+    "url": "https://www.instagram.com/wonderwall_samui/",
+    "creator": "wonderwall_samui",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Wonderwall Cafe",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Nathon",
+    "category": "cafe",
+    "mode": "WORK",
+    "address": "239 Ang Thong Road, Ang Thong, Ko Samui, Surat Thani 84140",
+    "latitude": 9.532497,
+    "longitude": 99.935845,
+    "verificationUrl": "https://wanderlog.com/place/details/10841595/wonderwall-cafe",
+    "coordinatesSourceUrl": "https://wanderlog.com/place/details/10841595/wonderwall-cafe",
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/wonderwall_samui/",
+    "description": "Newly opened design café near Nathon pier.",
+    "confidence": "HIGH",
+    "track": "extraordinary"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Koh Samui",
+    "url": "https://www.instagram.com/coffeecollectivesamui/",
+    "creator": "coffeecollectivesamui",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Coffee Collective Samui",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Maenam",
+    "category": "cafe",
+    "mode": "WORK",
+    "address": "70/38 Moo 1, Maenam, Ko Samui, Surat Thani 84330",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.atly.com/location/CoffeeCollectiveSamui.md",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/coffeecollectivesamui/",
+    "description": "Minimalist glass café with shaded seating, work friendly.",
+    "confidence": "HIGH",
+    "track": "discovery"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Koh Samui",
+    "url": "https://www.instagram.com/roasteryvillage_samui/",
+    "creator": "roasteryvillage_samui",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Roastery Village",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Maenam",
+    "category": "cafe",
+    "mode": "WORK",
+    "address": "45 Moo 1, Mae Nam, Ko Samui, Surat Thani 84330",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.atly.com/location/RoasteryVillage.md",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/roasteryvillage_samui/",
+    "description": "Roastery café village in Maenam, spacious seating.",
+    "confidence": "HIGH",
+    "track": "discovery"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Koh Samui",
+    "url": "https://www.instagram.com/catscafesamui/",
+    "creator": "catscafesamui",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Cats Cafe Samui Coffee & Co-Working",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Bophut",
+    "category": "coworking",
+    "mode": "WORK",
+    "address": "Bophut, Ko Samui, Surat Thani 84320",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.khaosanroad.com/places/cats-cafe-samui-coffee-co-working",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/catscafesamui/",
+    "description": "Café with 24/7 coworking access for members.",
+    "confidence": "MEDIUM",
+    "track": "discovery"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Koh Samui",
+    "url": "https://www.instagram.com/herecoffeeandeatery/",
+    "creator": "herecoffeeandeatery",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "HERE Coffee and Eatery",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "address": "Route 4169, Ko Samui, Surat Thani",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.atly.com/location/HERECOFFEEANDEATERY.md",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": "https://www.instagram.com/herecoffeeandeatery/",
+    "description": "Quiet café with good wifi.",
+    "confidence": "MEDIUM",
+    "track": "discovery"
+   }
+  }
+ ]
+}

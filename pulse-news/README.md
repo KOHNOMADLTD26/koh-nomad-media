@@ -9,6 +9,7 @@ Règles (Tania, 11/12/2026 : « il faut vraiment être d'actu ») :
 - nos propres mots, jamais de texte copié ; anglais ; ton clair, angle « ce que ça change pour toi » (fondateurs, nomades) ;
 - argent : toujours « not financial advice » ; jamais de rumeur non confirmée ;
 - thèmes : business, bourse, trading, crypto, IA, cybersécurité, monde, grands acteurs (Musk, Buffett…).
+- APPLIS NOMADES (Tania, 11/12) : au moins 1 article par semaine sur les nouveautés d'applis utiles aux nomades, NON concurrentes de Koh Nomad (banques en ligne, voyage/réservation, eSIM, assurance, visas). Slug `news-apps-AAAA-MM-JJ-…` → rubrique « Nomad apps ». Éditorial jamais payé, dire quand on n'a pas testé ; jamais Airwallex. Une appli qui veut être mise en avant passe par Nomad Ads (koh-nomad.app/nomad-ads, sponsor de rubrique « Nomad apps », toujours marqué Sponsored).
 
 Format d'un article (les plus récents en premier, 200 max) :
 

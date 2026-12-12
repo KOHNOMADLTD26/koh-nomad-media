@@ -1,4 +1,255 @@
 {
-  "updated": "2026-12-11T09:00:00Z",
-  "articles": []
+  "updated": "2026-12-12T05:43:28Z",
+  "articles": [
+    {
+      "slug": "news-2026-12-12-the-brief",
+      "published": "2026-12-12",
+      "reviewed": "12 December 2026",
+      "title": "The Brief, 12 December",
+      "description": "Stocks slide, bitcoin slips under $48k, an Anthropic-linked data center is paused and US Cyber Command gets hacked. Your 2-minute catch-up.",
+      "intro": "Four stories that matter this morning, explained in plain words for founders, freelancers and nomads.",
+      "image": "https://images.pexels.com/photos/35675762/pexels-photo-35675762.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "Money and markets",
+          "paragraphs": [
+            "The Dow lost 3.1% on 10 December and fell back below 50,000 as core inflation rose and the Fed signalled more hikes.",
+            "Bitcoin gave back its jump above $50,000 and fell below $48,000 the next day.",
+            "This is news and context, not financial advice."
+          ],
+          "links": [
+            {
+              "label": "Wall Street's worst day in weeks",
+              "href": "/guides/news-2026-12-12-wall-street-worst-day-dow-below-50000"
+            },
+            {
+              "label": "Bitcoin back below $48,000",
+              "href": "/guides/news-2026-12-12-bitcoin-slips-below-48000"
+            }
+          ]
+        },
+        {
+          "heading": "AI and security",
+          "paragraphs": [
+            "Nscale paused its West Virginia campus built for Anthropic while it seeks financing.",
+            "A foreign adversary reportedly breached two internal US Cyber Command networks."
+          ],
+          "links": [
+            {
+              "label": "The AI money crunch",
+              "href": "/guides/news-2026-12-12-nscale-pauses-anthropic-data-center"
+            },
+            {
+              "label": "Cyber Command breach",
+              "href": "/guides/news-2026-12-12-us-cyber-command-networks-breached"
+            },
+            {
+              "label": "Find a work-ready café",
+              "href": "/explore"
+            }
+          ]
+        }
+      ],
+      "checklist": [
+        "Check your runway and cash buffer.",
+        "Turn on 2FA on your key accounts today."
+      ],
+      "sources": [
+        {
+          "label": "AP (via La Nación) – How major US stock indexes fared Thursday 12/10/2026",
+          "href": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12102026-nid10122026/"
+        },
+        {
+          "label": "Bloomberg (via Bloomberg Law) – Bitcoin's rebound stalls",
+          "href": "https://news.bloomberglaw.com/crypto/bitcoins-rebound-to-50-000-falters-as-fed-signals-more-hikes"
+        },
+        {
+          "label": "TechCrunch – Nscale's Anthropic data center on hold",
+          "href": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+        },
+        {
+          "label": "Newsweek – Cyber Command hack",
+          "href": "https://newsweek.com/cyber-command-hack-cyberattack-ai-military-pentagon-hegseth-12813537"
+        }
+      ]
+    },
+    {
+      "slug": "news-2026-12-12-wall-street-worst-day-dow-below-50000",
+      "published": "2026-12-12",
+      "reviewed": "12 December 2026",
+      "title": "Wall Street's worst day in weeks: the Dow falls back below 50,000",
+      "description": "US stocks dropped about 3% on 10 December as hotter core inflation and more Fed hikes spooked investors. Here's what it means if you earn, save or invest across borders.",
+      "intro": "On Thursday 10 December 2026 the Dow Jones lost 1,586 points (3.1%) to close at 49,148.59, back under the 50,000 mark. The S&P 500 fell 2.9% to 7,046.57 and the Nasdaq dropped 3% to 23,334.34. It was the worst session for the big indexes since 5 November.",
+      "image": "https://images.pexels.com/photos/38877604/pexels-photo-38877604.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "What happened",
+          "paragraphs": [
+            "Consumer prices came in as expected, but annual core inflation climbed to its highest level since May. That landed one day after the Federal Reserve raised rates again, and markets now expect more hikes next year.",
+            "AI stocks added pressure: a paused data center project linked to Anthropic revived doubts about how the AI build-out will be financed. Chipmaker Nvidia was among the biggest drags on the Dow."
+          ],
+          "links": [
+            {
+              "label": "Why the Anthropic-linked data center was paused",
+              "href": "/guides/news-2026-12-12-nscale-pauses-anthropic-data-center"
+            }
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Founders: higher rates for longer usually mean tighter funding and pickier investors. Stretch your runway and keep cash costs low.",
+            "Freelancers and nomads paid in dollars: a strong-rate environment tends to support the dollar, which can help if you spend in baht, ringgit or riel. Volatile days are a bad time to make panic moves with long-term savings.",
+            "This is news and context, not financial advice."
+          ]
+        }
+      ],
+      "checklist": [
+        "Check how many months of runway or savings you have at current spending.",
+        "Avoid selling long-term investments on a single bad day without a plan.",
+        "If you invoice in USD, review when you convert to local currency."
+      ],
+      "sources": [
+        {
+          "label": "AP (via La Nación) – How major US stock indexes fared Thursday 12/10/2026",
+          "href": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12102026-nid10122026/"
+        },
+        {
+          "label": "Schaeffer's (via Finviz) – Dow sinks below 50,000 as inflation fears fester",
+          "href": "https://finviz.com/news/432557/dow-sinks-below-50000-as-inflation-fears-fester"
+        }
+      ]
+    },
+    {
+      "slug": "news-2026-12-12-bitcoin-slips-below-48000",
+      "published": "2026-12-12",
+      "reviewed": "12 December 2026",
+      "title": "Bitcoin's rebound stalls: back below $48,000 as tech stocks slide",
+      "description": "One day after briefly topping $50,000, bitcoin fell as much as 5.7% on 10 December, dragged by AI funding fears and the prospect of more Fed hikes.",
+      "intro": "Bitcoin dropped as much as 5.7% on Thursday 10 December 2026 to below $48,000, according to Bloomberg. The day before, it had jumped 5.5% and briefly crossed $50,000. The reversal came as a sell-off in technology stocks and expectations of further US rate hikes cooled appetite for risky assets.",
+      "image": "https://images.pexels.com/photos/6764554/pexels-photo-6764554.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "Why it moved",
+          "paragraphs": [
+            "Crypto is trading like a high-risk tech asset right now. When worries about financing the AI infrastructure boom hit tech shares, bitcoin followed them down.",
+            "Interest rates matter too: when the Fed keeps raising borrowing costs, safer assets pay more and speculative ones tend to lose some shine."
+          ],
+          "links": [
+            {
+              "label": "Read: Wall Street's worst day in weeks",
+              "href": "/guides/news-2026-12-12-wall-street-worst-day-dow-below-50000"
+            }
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "If you hold crypto, swings of 5% in a day are normal in this market. Never keep money you need for rent, flights or visas in a volatile asset.",
+            "Nomads who get paid in stablecoins or crypto should convert what they need for the month ahead rather than gamble on timing.",
+            "This is news and context, not financial advice."
+          ]
+        }
+      ],
+      "checklist": [
+        "Keep at least 3 months of living costs in a stable currency.",
+        "Turn on 2-factor authentication on every exchange account.",
+        "Write down your plan (buy, hold, sell levels) before the next big swing."
+      ],
+      "sources": [
+        {
+          "label": "Bloomberg (via Bloomberg Law) – Bitcoin's rebound stalls as AI funding fears hit risk appetite",
+          "href": "https://news.bloomberglaw.com/crypto/bitcoins-rebound-to-50-000-falters-as-fed-signals-more-hikes"
+        }
+      ]
+    },
+    {
+      "slug": "news-2026-12-12-nscale-pauses-anthropic-data-center",
+      "published": "2026-12-12",
+      "reviewed": "12 December 2026",
+      "title": "AI money crunch: Nscale pauses the West Virginia data center built for Anthropic",
+      "description": "UK developer Nscale is winding down work on its Monarch campus while it looks for financing, a sign that the AI build-out is hitting money limits.",
+      "intro": "Nscale, a UK-based data center developer, is pausing work on its Monarch Compute Campus in West Virginia to sort out project financing, TechCrunch reported on 10 December 2026. Anthropic, the maker of Claude, had said it would spend up to $45 billion to use Nvidia chips hosted there, and was set to take about a third of the site's first 1.38 gigawatts.",
+      "image": "https://images.pexels.com/photos/17489163/pexels-photo-17489163.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "What happened",
+          "paragraphs": [
+            "Nscale says it hopes to close new financing in the first quarter of 2027, but that current market conditions are slowing things down. Its planned IPO has also slipped to next year.",
+            "TechCrunch notes that Nvidia, which has often backed data center deals financially, is rethinking that role. The news weighed on AI stocks the same day."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "For founders, it's a reminder that even the hottest sector depends on cheap money. When rates rise, big projects get delayed first.",
+            "For everyday users of AI tools, nothing changes overnight. But compute is expensive, so expect AI providers to keep adjusting prices and usage limits. Building your business on several tools, not just one, is a smart hedge."
+          ],
+          "links": [
+            {
+              "label": "Learn the basics in our free course",
+              "href": "/free-course"
+            }
+          ]
+        }
+      ],
+      "checklist": [
+        "List the AI tools your business depends on and their monthly cost.",
+        "Have a backup tool for your most important AI workflow.",
+        "Watch for price or limit changes from your AI providers."
+      ],
+      "sources": [
+        {
+          "label": "TechCrunch – Nscale's Anthropic data center on hold as Nvidia's austerity bites",
+          "href": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+        }
+      ]
+    },
+    {
+      "slug": "news-2026-12-12-us-cyber-command-networks-breached",
+      "published": "2026-12-12",
+      "reviewed": "12 December 2026",
+      "title": "Even the cyber defenders got hacked: two US Cyber Command networks breached",
+      "description": "A foreign adversary reportedly got into two internal networks of US Cyber Command. If the military can be breached, your laptop can too.",
+      "intro": "A foreign adversary accessed two internal US Cyber Command networks, NBC News reported on 10 December 2026, citing two people familiar with the matter. The Pentagon has ordered software development work taken offline and isolated until new security rules are published. A Defense Department spokesperson described the shutdowns as planned upgrades with no impact on critical or classified systems.",
+      "image": "https://images.pexels.com/photos/5380682/pexels-photo-5380682.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "What we know",
+          "paragraphs": [
+            "The extent of the intrusion is unclear, and it has not been established whether classified information was reached. Reports say attackers targeted several software development platforms, and a commercial vendor said its source code had been tampered with.",
+            "Separately, Reuters reported that the Air Force restricted its Platform One software environment after Chinese-made code was found in some programs."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Attackers increasingly go after the tools developers use, not just the final product. If you build apps, sites or automations, your accounts on GitHub, hosting and app stores are prime targets.",
+            "On the road, public Wi-Fi and shared devices add risk. Basic hygiene stops most attacks."
+          ],
+          "links": [
+            {
+              "label": "Our cybersecurity guide for digital nomads",
+              "href": "/guides/cybersecurity-for-digital-nomads"
+            }
+          ]
+        }
+      ],
+      "checklist": [
+        "Use a password manager and unique passwords everywhere.",
+        "Turn on app-based or key-based 2FA on GitHub, email and hosting.",
+        "Review which third-party apps can access your code and accounts."
+      ],
+      "sources": [
+        {
+          "label": "Newsweek – Cyber Command hack: foreign adversary got into two networks",
+          "href": "https://newsweek.com/cyber-command-hack-cyberattack-ai-military-pentagon-hegseth-12813537"
+        },
+        {
+          "label": "TechStartups – U.S. Cyber Command hacked by foreign adversary, two internal military networks breached",
+          "href": "https://techstartups.com/2026/12/10/u-s-cyber-command-hacked-by-foreign-adversary-two-internal-military-networks-breached-report/"
+        }
+      ]
+    }
+  ]
 }

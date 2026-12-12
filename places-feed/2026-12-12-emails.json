@@ -1,0 +1,308 @@
+{
+  "version": 1,
+  "command": "social_saved_sync",
+  "requestedBy": "Founder",
+  "generatedAt": "2026-12-12T04:30:00.000Z",
+  "items": [
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.komunecowork.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Komune Coworking The Vertical",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Bangsar South",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Level 8, Vertical Corporate Tower B, Avenue 10, The Vertical, Bangsar South City, Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.komunecowork.com/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.komunecowork.com/",
+        "officialInstagram": null,
+        "email": "hello@komunecowork.com",
+        "description": "Large coworking in Bangsar South, 5 minutes on foot from Kerinchi LRT; hot desks, meeting rooms and community events.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.alphaworkskl.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Alpha Works KL",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Mont Kiara",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Block B2, Level 3A, Unit 13A, Publika Solaris Dutamas, 1 Jalan Dutamas 1, 50480 Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.alphaworkskl.com/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.alphaworkskl.com/",
+        "officialInstagram": null,
+        "email": "alphaworkskl@gmail.com",
+        "description": "Coworking and office suites inside Publika, Solaris Dutamas; cafés and shops downstairs.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://hspace.co/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "H Space Bangsar South",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Bangsar South",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Level 28, Vertical Corporate Office Tower B, Bangsar South City, Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://hspace.co/",
+        "coordinatesSourceUrl": null,
+        "website": "https://hspace.co/",
+        "officialInstagram": null,
+        "email": "connect@hspace.co",
+        "description": "High-floor coworking in Bangsar South with city views, hot desks and private offices.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://co-labs.asia/locations/co-labs-coworking-naza-tower",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Co-labs Coworking Naza Tower",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "KLCC",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Platinum Park, Level 23A-25 Naza Tower, 10 Persiaran KLCC, 50088 Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://co-labs.asia/locations/co-labs-coworking-naza-tower",
+        "coordinatesSourceUrl": null,
+        "website": "https://co-labs.asia/locations/co-labs-coworking-naza-tower",
+        "officialInstagram": null,
+        "email": "hello@co-labs.asia",
+        "description": "Coworking a short walk from the Twin Towers, between MRT Conlay and Persiaran KLCC.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.escapebyetiqa.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Escape by Etiqa",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Bangsar",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Level 16, Menara Etiqa, No. 3 Jalan Bangsar Utama 1, 59000 Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.escapebyetiqa.com/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.escapebyetiqa.com/",
+        "officialInstagram": null,
+        "email": "hello@escapebyetiqa.com",
+        "description": "Bright coworking and event space in Bangsar; book a visit first, open 8:45 am to 5:45 pm.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Phnom Penh",
+        "url": "https://raintreecambodia.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Raintree Cambodia",
+        "aliases": [],
+        "city": "Phnom Penh",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Daun Penh",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "#299 Preah Ang Duong, Sangkat Wat Phnom, Khan Daun Penh, 120211 Phnom Penh",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://raintreecambodia.com/",
+        "coordinatesSourceUrl": null,
+        "website": "https://raintreecambodia.com/",
+        "officialInstagram": null,
+        "email": "hello@raintreecambodia.com",
+        "description": "Creative office hub near Wat Phnom with flexible shared offices (The Core) and a café downstairs.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://poolsubspace.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Poolsub Space",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Khlong San",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "56/5 Charoen Nakorn Soi 8, Khlong Ton Sai, Khlong San, Bangkok 10600",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://poolsubspace.com/",
+        "coordinatesSourceUrl": null,
+        "website": "https://poolsubspace.com/",
+        "officialInstagram": null,
+        "email": "poolsubspace@gmail.com",
+        "description": "Coworking in Khlong San, across the river, with private offices, desks and an event room.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thehive.com/thailand/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Hive Thonglor",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Thonglor",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "46/9 Soi Sukhumvit 49, Khlong Ton Nuea, Watthana, Bangkok",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thehive.com/thailand/",
+        "coordinatesSourceUrl": null,
+        "website": "https://thehive.com/thailand/",
+        "officialInstagram": null,
+        "email": "thonglor@thehive.co.th",
+        "description": "Coworking with rooftop terrace and café in a quiet Sukhumvit 49 soi, near Thong Lo BTS.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Phnom Penh",
+        "url": "https://wander-lush.org/best-coffee-phnom-penh-cafes/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Shop Riverside",
+        "aliases": [],
+        "city": "Phnom Penh",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Daun Penh",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "#1B Street 102, Daun Penh, Phnom Penh",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://wander-lush.org/best-coffee-phnom-penh-cafes/",
+        "coordinatesSourceUrl": null,
+        "website": "https://theshop-cambodia.com",
+        "officialInstagram": null,
+        "description": "Bakery-cafe near the riverside, salads, pastries and coffee; easy daytime laptop stop.",
+        "confidence": "HIGH",
+        "email": "shop102@theshop-cambodia.com"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Siem Reap",
+        "url": "https://www.madmonkeyhostels.com/post/best-cafes-siem-reap-cambodia/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Peace Cafe Angkor",
+        "aliases": [],
+        "city": "Siem Reap",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Slor Kram",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "#115 Boeung Daun Pa Village, Sangkat Slor Kram, Siem Reap",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.madmonkeyhostels.com/post/best-cafes-siem-reap-cambodia/",
+        "coordinatesSourceUrl": null,
+        "website": "http://www.peacecafeangkor.org/",
+        "officialInstagram": null,
+        "description": "Vegetarian garden café with yoga, quiet and green, good for a calm work session.",
+        "confidence": "HIGH",
+        "email": "peacecafeangkor@gmail.com"
+      }
+    }
+  ]
+}

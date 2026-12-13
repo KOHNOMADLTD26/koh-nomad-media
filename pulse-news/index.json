@@ -1,6 +1,365 @@
 {
-  "updated": "2026-12-12T05:43:28Z",
+  "updated": "2026-12-13T05:45:32Z",
   "articles": [
+    {
+      "slug": "news-2026-12-13-the-brief",
+      "title": "The Brief, 13 December",
+      "description": "GPT-6.3 Astra lands, Finom raises $300M for freelancers, Wall Street's rough week, the FBI breach, Thailand's flight subsidies and a new Israeli PM. Your 2-minute catch-up.",
+      "intro": "Six stories that matter this weekend, explained in plain words for founders, freelancers and nomads.",
+      "image": "https://images.pexels.com/photos/16037278/pexels-photo-16037278.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "Work",
+          "paragraphs": [
+            "OpenAI released GPT-6.3 Astra: faster, same API price, more usage on paid plans.",
+            "Finom extended its General Catalyst facility to $300M to win more freelancers and small businesses.",
+            "A missed security update let hackers steal data on 100,000+ people from FBI systems."
+          ],
+          "links": [
+            {
+              "label": "GPT-6.3 Astra explained",
+              "href": "/guides/news-2026-12-13-openai-gpt-6-3-astra"
+            },
+            {
+              "label": "Finom's $300M",
+              "href": "/guides/news-2026-12-13-finom-300m-general-catalyst-freelancers"
+            },
+            {
+              "label": "The FBI breach",
+              "href": "/guides/news-2026-12-13-shinyhunters-fbi-breach-100000"
+            }
+          ]
+        },
+        {
+          "heading": "Grow",
+          "paragraphs": [
+            "The S&P 500 lost 3.2% this week despite a Friday tech bounce. This is news and context, not financial advice."
+          ],
+          "links": [
+            {
+              "label": "Wall Street's rough week",
+              "href": "/guides/news-2026-12-13-wall-street-weekly-loss-nasdaq-rebound"
+            }
+          ]
+        },
+        {
+          "heading": "Live",
+          "paragraphs": [
+            "Thailand launches THB100M in flight subsidies from 15 December as Vietnam overtakes it on Chinese visitors."
+          ],
+          "links": [
+            {
+              "label": "Thailand Winter Blast",
+              "href": "/guides/news-2026-12-13-thailand-winter-blast-flight-subsidies"
+            }
+          ]
+        },
+        {
+          "heading": "World",
+          "paragraphs": [
+            "Gadi Eisenkot replaced Benjamin Netanyahu as Israel's prime minister after a 58-50 vote."
+          ],
+          "links": [
+            {
+              "label": "Israel's new PM",
+              "href": "/guides/news-2026-12-13-eisenkot-replaces-netanyahu-israel"
+            }
+          ]
+        }
+      ],
+      "checklist": [
+        "Pick one story and take one action today",
+        "Share Pulse with a friend who travels and works"
+      ],
+      "sources": [
+        {
+          "label": "Fortune – OpenAI launches new frontier model GPT-6.3",
+          "href": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/"
+        },
+        {
+          "label": "tech.eu – Finom extends General Catalyst financing facility to $300M",
+          "href": "https://tech.eu/2026/12/10/finom-extends-general-catalyst-financing-facility-to-300m/"
+        },
+        {
+          "label": "La Nación (news services) – How major US stock indexes fared Friday, 12/11/2026",
+          "href": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"
+        },
+        {
+          "label": "Saxo via LiquidityFinder – Market Quick Take, 11 December 2026",
+          "href": "https://liquidityfinder.com/post/market-quick-take-nosedive-in-global-risk-sentiment-continues-11-december-2026-osQlut"
+        },
+        {
+          "label": "BleepingComputer – ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+          "href": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/"
+        },
+        {
+          "label": "Reuters via Devdiscourse – World News Summary, 10 December 2026",
+          "href": "https://www.devdiscourse.com/article/international/4019423-reuters-world-news-summary"
+        },
+        {
+          "label": "The Nation – Thailand set to miss 5m Chinese tourist target as Vietnam gains ground",
+          "href": "https://www.nationthailand.com/news/tourism/40074429"
+        },
+        {
+          "label": "AP via OPB – Gadi Eisenkot wins vote to become Israel's prime minister, unseating Benjamin Netanyahu",
+          "href": "https://www.opb.org/article/2026/12/10/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu/"
+        }
+      ],
+      "published": "2026-12-13",
+      "reviewed": "13 December 2026"
+    },
+    {
+      "slug": "news-2026-12-13-openai-gpt-6-3-astra",
+      "title": "OpenAI launches GPT-6.3 Astra: what changes for your daily work",
+      "description": "OpenAI's new flagship model reads audio and on-screen actions, runs 25% faster in the API and keeps the same price. Here is what it means for solo founders.",
+      "intro": "On 11 December OpenAI released GPT-6.3 Astra, its new flagship model. It is rolling out in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users, and in the API under the name gpt-6.3-astra.",
+      "image": "https://images.pexels.com/photos/16037282/pexels-photo-16037282.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "What is new",
+          "paragraphs": [
+            "OpenAI says the model is better at coding, visual design and collaboration. It is also the company's first model that can take audio and actions on your computer as context.",
+            "API prices stay the same as GPT-6.2 Astra: $8 per million input tokens and $40 per million output tokens. Both standard and fast API modes run 25% faster, and Plus, Pro and Business plans get three times more included Astra usage.",
+            "Sam Altman openly admitted that users disliked parts of GPT-6.2, which testers found powerful but hard to work with. The new version is pitched as easier to steer and better at understanding intent."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "If you pay for ChatGPT Plus, you get more of the top model for the same money. That is a good moment to retest the tasks you gave up on: proposals, landing page drafts, small code fixes.",
+            "If you build on the API, same price plus faster answers means lower waiting time for your users. Test on a copy of your workflow before switching everything."
+          ],
+          "links": [
+            {
+              "label": "Free course: work smarter with AI",
+              "href": "/free-course"
+            }
+          ]
+        }
+      ],
+      "checklist": [
+        "Rerun one real task you struggled with on GPT-6.2 and compare the result",
+        "If you use the API, test gpt-6.3-astra on a staging copy before switching",
+        "Check your plan's new usage limits so you do not pay for extra seats you no longer need"
+      ],
+      "sources": [
+        {
+          "label": "Fortune – OpenAI launches new frontier model GPT-6.3",
+          "href": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/"
+        }
+      ],
+      "published": "2026-12-13",
+      "reviewed": "13 December 2026"
+    },
+    {
+      "slug": "news-2026-12-13-finom-300m-general-catalyst-freelancers",
+      "title": "Finom gets $300M to win freelancers: the bank-for-solopreneurs race heats up",
+      "description": "The European business account for freelancers and small companies extends its General Catalyst facility to $300M. Why non-dilutive growth money matters for founders.",
+      "intro": "Finom, the Dutch-born business account for freelancers and small companies, has secured a $195M extension of its facility with General Catalyst's Customer Value Fund, tech.eu reported on 10 December. The total facility now reaches $300M, up from $105M in May 2025.",
+      "image": "https://images.pexels.com/photos/4841737/pexels-photo-4841737.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "The deal in plain words",
+          "paragraphs": [
+            "This is not a classic equity round. The money pays for customer acquisition and is repaid from a share of the revenue those new customers bring in, so Finom raises growth cash without giving away more shares.",
+            "Finom says it serves more than 300,000 small businesses and freelancers in Germany, France, Italy, Spain and the Netherlands, with online banking, cards, payments, invoicing and FX."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "For freelancers in Europe, more money behind challenger banks usually means more features and promotions aimed at you. Compare fees on FX and card payments abroad before you move your business account.",
+            "For founders, revenue-based growth funding is a real option once your customer economics are proven: you keep your equity, but you need clean numbers on what one customer costs and earns."
+          ],
+          "links": [
+            {
+              "label": "Explore work spots on KOH NOMAD",
+              "href": "/explore"
+            }
+          ]
+        }
+      ],
+      "checklist": [
+        "List what your business account really costs you per year (fees, FX, cards)",
+        "Know your customer acquisition cost and lifetime value before talking to any funder",
+        "Read the repayment terms of any revenue-based deal, not just the headline amount"
+      ],
+      "sources": [
+        {
+          "label": "tech.eu – Finom extends General Catalyst financing facility to $300M",
+          "href": "https://tech.eu/2026/12/10/finom-extends-general-catalyst-financing-facility-to-300m/"
+        }
+      ],
+      "published": "2026-12-13",
+      "reviewed": "13 December 2026"
+    },
+    {
+      "slug": "news-2026-12-13-wall-street-weekly-loss-nasdaq-rebound",
+      "title": "Wall Street ends its worst week in months with a small tech rebound",
+      "description": "The S&P 500 lost 3.2% this week and the Dow 3.5%, even after a Friday bounce in tech. What the week tells nomads paid in dollars and investors. Not financial advice.",
+      "intro": "US stocks closed Friday 11 December with mixed moves after a brutal week. The Nasdaq rose 1.1% on the day, but all major indexes finished the week clearly lower.",
+      "image": "https://images.pexels.com/photos/7567223/pexels-photo-7567223.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "The numbers",
+          "paragraphs": [
+            "Friday close: S&P 500 at 7,066.17 (+0.3%), Dow at 48,993.88 (-0.3%), Nasdaq at 23,587.96 (+1.1%), Russell 2000 at 2,646.16 (-0.3%).",
+            "Over the week, the S&P 500 fell 3.2%, the Dow 3.5%, the Nasdaq 2.5% and the small-cap Russell 2000 4.6%.",
+            "The sell-off followed a Fed rate hike, worries about how the AI boom is financed and core inflation at a five-month high. Bitcoin slipped below $47,000 on Friday and the dollar hit new highs against the euro."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "A stronger dollar is good news if you earn in dollars and spend in baht, ringgit or riel, and bad news if you earn in euros. Watch the rate before big payments like rent.",
+            "Volatile weeks are when people make rushed decisions. If you invest, stick to your plan and your timeline rather than the headlines.",
+            "This is news and context, not financial advice."
+          ]
+        }
+      ],
+      "checklist": [
+        "Check how the dollar move changes your monthly budget in your current city",
+        "Keep an emergency fund in the currency you spend, not only in investments",
+        "Avoid buying or selling on one bad day: review your plan instead"
+      ],
+      "sources": [
+        {
+          "label": "La Nación (news services) – How major US stock indexes fared Friday, 12/11/2026",
+          "href": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"
+        },
+        {
+          "label": "Saxo via LiquidityFinder – Market Quick Take, 11 December 2026",
+          "href": "https://liquidityfinder.com/post/market-quick-take-nosedive-in-global-risk-sentiment-continues-11-december-2026-osQlut"
+        }
+      ],
+      "published": "2026-12-13",
+      "reviewed": "13 December 2026"
+    },
+    {
+      "slug": "news-2026-12-13-shinyhunters-fbi-breach-100000",
+      "title": "FBI breach hits 100,000+ people: the missed update behind it",
+      "description": "Hackers got in through a contractor platform that skipped a security patch. The FBI breach is a clear lesson for anyone running a small business online.",
+      "intro": "The ShinyHunters hacking group stole data on at least 100,000 people in a breach of FBI systems, according to a 9 December letter from Representative Jamie Raskin reported by BleepingComputer and Reuters. The FBI told Congress the final number will likely be significantly higher.",
+      "sections": [
+        {
+          "heading": "What happened",
+          "paragraphs": [
+            "The stolen records include personnel files for FBI and other law enforcement officers, and security clearance materials for White House staff, federal judges and congressional staffers.",
+            "The group says it entered through the FBIJobs.gov recruitment portal. The FBI later said the breach came from a third-party, contractor-managed platform that missed a security update; Oracle had released the fix in June.",
+            "The FBI replied on X that Raskin \"may be misinformed\" and denied hiding anything."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Even the FBI got hit through an unpatched tool run by someone else. Small businesses have the same weak spot: plugins, booking tools, website builders and freelancers with admin access.",
+            "If a service you use reports a breach, assume your email and phone number may be used for convincing phishing in the following weeks."
+          ],
+          "links": [
+            {
+              "label": "Cybersecurity for digital nomads",
+              "href": "/guides/cybersecurity-for-digital-nomads"
+            }
+          ]
+        }
+      ],
+      "checklist": [
+        "List every third-party tool with access to your data and remove the ones you no longer use",
+        "Turn on automatic updates for your website, plugins and devices",
+        "Use a password manager and two-factor login on email, bank and payment accounts"
+      ],
+      "sources": [
+        {
+          "label": "BleepingComputer – ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+          "href": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/"
+        },
+        {
+          "label": "Reuters via Devdiscourse – World News Summary, 10 December 2026",
+          "href": "https://www.devdiscourse.com/article/international/4019423-reuters-world-news-summary"
+        }
+      ],
+      "published": "2026-12-13",
+      "reviewed": "13 December 2026"
+    },
+    {
+      "slug": "news-2026-12-13-thailand-winter-blast-flight-subsidies",
+      "title": "Thailand puts THB100M into flights as Vietnam overtakes it on Chinese visitors",
+      "description": "Thailand's Winter Blast campaign subsidises flights from 15 December to 28 February, as Vietnam pulls ahead on Chinese arrivals. What it means for Bangkok and the islands.",
+      "intro": "Thailand is set to miss its target of 5 million Chinese visitors in 2026, the Association of Thai Travel Agents told The Nation on 9 December. To win travellers back, the Tourism Authority of Thailand has announced THB100 million in flight subsidies under its Thailand Winter Blast campaign, running 15 December 2026 to 28 February 2027.",
+      "image": "https://images.pexels.com/photos/30970845/pexels-photo-30970845.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "The numbers",
+          "paragraphs": [
+            "Thailand welcomed 4,517,123 Chinese visitors from January to November, up 10.13% on last year. Vietnam received 4.82 million over the same period and is now ahead.",
+            "Arrivals from China fell about 14% in October and 17% in November after a Chinese Embassy advisory about fraudulent job offers. Some low-cost carriers, including Thai AirAsia and Thai Lion Air, also cut flights as fuel prices rose."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Subsidised routes can mean cheaper flights in and around Thailand this winter. Fewer group tours also means calmer cafés and coworkings in Bangkok and on Koh Samui.",
+            "Vietnam's rise is one more reason Da Nang is on many nomads' 2027 list. Compare both before you book long stays."
+          ],
+          "links": [
+            {
+              "label": "Find work-ready cafés in Bangkok",
+              "href": "/explore"
+            }
+          ]
+        }
+      ],
+      "checklist": [
+        "Watch Thai airline deals from 15 December if you plan a winter trip",
+        "Book flexible fares: low-cost routes can still be cut at short notice",
+        "Compare monthly costs in Bangkok and Da Nang before a long stay"
+      ],
+      "sources": [
+        {
+          "label": "The Nation – Thailand set to miss 5m Chinese tourist target as Vietnam gains ground",
+          "href": "https://www.nationthailand.com/news/tourism/40074429"
+        }
+      ],
+      "published": "2026-12-13",
+      "reviewed": "13 December 2026"
+    },
+    {
+      "slug": "news-2026-12-13-eisenkot-replaces-netanyahu-israel",
+      "title": "Netanyahu is out: Gadi Eisenkot becomes Israel's prime minister",
+      "description": "Israel's parliament approved a minority government led by retired general Gadi Eisenkot by 58 votes to 50, ending Benjamin Netanyahu's long run in power.",
+      "intro": "On 10 December Israel's Knesset approved a new government led by Gadi Eisenkot in a 58-50 confidence vote, the Associated Press reported. Benjamin Netanyahu, who led Israel for 19 of the past 30 years, moves into the opposition and has vowed to return.",
+      "image": "https://images.pexels.com/photos/27358607/pexels-photo-27358607.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "Who is Eisenkot",
+          "paragraphs": [
+            "A retired general and leader of the Yashar party, Eisenkot left Netanyahu's war cabinet in 2024. He lost a son in Gaza.",
+            "His government is a minority one, with fewer than 61 of 120 seats. It won with help from Arab lawmakers outside the coalition, including eight from Ra'am, and from ultra-Orthodox members who used to back Netanyahu.",
+            "He has promised a public inquiry into the 7 October security failures within weeks, support for the stalled US Gaza peace plan, a crackdown on settler violence and a reversal of the judicial overhaul."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "A minority government can fall quickly, so expect more headlines. For travellers, regional flight schedules and fuel prices remain linked to the Middle East: they already pushed some Asian low-cost carriers to cut routes this year.",
+            "Always check your government's travel advice before flying through the region."
+          ]
+        }
+      ],
+      "checklist": [
+        "Check official travel advice before any trip through the Middle East",
+        "Choose flexible tickets for routes that cross the region",
+        "Follow one reliable wire service rather than social media for updates"
+      ],
+      "sources": [
+        {
+          "label": "AP via OPB – Gadi Eisenkot wins vote to become Israel's prime minister, unseating Benjamin Netanyahu",
+          "href": "https://www.opb.org/article/2026/12/10/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu/"
+        }
+      ],
+      "published": "2026-12-13",
+      "reviewed": "13 December 2026"
+    },
     {
       "slug": "news-2026-12-12-the-brief",
       "published": "2026-12-12",

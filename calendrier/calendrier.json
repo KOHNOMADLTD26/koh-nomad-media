@@ -1,6 +1,38 @@
 [
  {
   "date": "2026-12-13",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : How to test GPT-6.3 Astra: 5 smart steps for solo founders",
+  "source": "pinterest/2026-12-13/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/2026-12-13/news-2026-12-13-openai-gpt-6-3-astra.jpg"
+  ],
+  "texte": "How to test GPT-6.3 Astra: 5 smart steps for solo founders\n\nOpenAI's new GPT-6.3 Astra is faster and gives paid ChatGPT plans more usage. A 5-step checklist to test it on real work before you switch your AI tools. Read on KOH NOMAD Pulse.\n\nTableau : AI & Tools · Lien : https://koh-nomad.app/guides/news-2026-12-13-openai-gpt-6-3-astra",
+  "id": "2026-12-13 09:00 Épingle : How to test GPT-6.3 Astra: 5 smart steps for solo founders"
+ },
+ {
+  "date": "2026-12-13",
+  "heure": "11:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : How to pick the right business bank as a freelancer",
+  "source": "pinterest/2026-12-13/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/2026-12-13/news-2026-12-13-finom-300m-general-catalyst-freelancers.jpg"
+  ],
+  "texte": "How to pick the right business bank as a freelancer\n\nFees, FX costs, invoicing: a simple checklist to choose a business account as a freelancer or digital nomad, as challenger banks like Finom raise more money. Read on KOH NOMAD Pulse.\n\nTableau : Business & Startups · Lien : https://koh-nomad.app/guides/news-2026-12-13-finom-300m-general-catalyst-freelancers",
+  "id": "2026-12-13 11:00 Épingle : How to pick the right business bank as a freelancer"
+ },
+ {
+  "date": "2026-12-13",
   "heure": "12:00",
   "canaux": [
    "TikTok"
@@ -40,6 +72,22 @@
  },
  {
   "date": "2026-12-13",
+  "heure": "13:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : 5 security habits every small business needs",
+  "source": "pinterest/2026-12-13/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/2026-12-13/news-2026-12-13-shinyhunters-fbi-breach-100000.jpg"
+  ],
+  "texte": "5 security habits every small business needs\n\nA missed update exposed FBI data on 100,000+ people. Five simple cybersecurity habits for freelancers and small businesses: tool audit, updates, password manager, two-factor login. Read on KOH NOMAD Pulse.\n\nTableau : Cybersecurity · Lien : https://koh-nomad.app/guides/news-2026-12-13-shinyhunters-fbi-breach-100000",
+  "id": "2026-12-13 13:00 Épingle : 5 security habits every small business needs"
+ },
+ {
+  "date": "2026-12-13",
   "heure": "15:00",
   "canaux": [
    "Instagram post",
@@ -57,6 +105,38 @@
  },
  {
   "date": "2026-12-13",
+  "heure": "15:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : What a strong dollar means for digital nomads",
+  "source": "pinterest/2026-12-13/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/2026-12-13/news-2026-12-13-wall-street-weekly-loss-nasdaq-rebound.jpg"
+  ],
+  "texte": "What a strong dollar means for digital nomads\n\nEarning in dollars and spending in Asia? How a volatile week on Wall Street and a stronger dollar change your monthly budget abroad. News and context, not financial advice. Read on KOH NOMAD Pulse.\n\nTableau : Money · Lien : https://koh-nomad.app/guides/news-2026-12-13-wall-street-weekly-loss-nasdaq-rebound",
+  "id": "2026-12-13 15:00 Épingle : What a strong dollar means for digital nomads"
+ },
+ {
+  "date": "2026-12-13",
+  "heure": "18:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : Israel's new prime minister Gadi Eisenkot, explained",
+  "source": "pinterest/2026-12-13/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/2026-12-13/news-2026-12-13-eisenkot-replaces-netanyahu-israel.jpg"
+  ],
+  "texte": "Israel's new prime minister Gadi Eisenkot, explained\n\nGadi Eisenkot replaces Benjamin Netanyahu after a 58-50 vote in the Knesset. Who he is, what he promised and what travellers should watch. Read on KOH NOMAD Pulse.\n\nTableau : World News · Lien : https://koh-nomad.app/guides/news-2026-12-13-eisenkot-replaces-netanyahu-israel",
+  "id": "2026-12-13 18:00 Épingle : Israel's new prime minister Gadi Eisenkot, explained"
+ },
+ {
+  "date": "2026-12-13",
   "heure": "20:00",
   "canaux": [
    "Groupe Facebook (1 groupe)"
@@ -66,6 +146,38 @@
   "statut": "à publier",
   "par": "Muse",
   "id": "2026-12-13 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2026-12-13",
+  "heure": "20:30",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle city guide : Where to work in Kuala Lumpur",
+  "source": "pinterest/city-guides/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/city-guides/where-to-work-in-kuala-lumpur.jpg"
+  ],
+  "texte": "Where to work in Kuala Lumpur: cafés & coworking for digital nomads\n\nThe best laptop-friendly cafés, coworking spaces and remote-work spots in Kuala Lumpur, picked for digital nomads: wifi, sockets, quiet corners. Read on KOH NOMAD Pulse.\n\nTableau : Southeast Asia · Lien : https://koh-nomad.app/coworking/kuala-lumpur",
+  "id": "2026-12-13 20:30 Épingle city guide : Where to work in Kuala Lumpur"
+ },
+ {
+  "date": "2026-12-13",
+  "heure": "21:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : Cheaper flights to Thailand this winter: Winter Blast guide",
+  "source": "pinterest/2026-12-13/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/2026-12-13/news-2026-12-13-thailand-winter-blast-flight-subsidies.jpg"
+  ],
+  "texte": "Cheaper flights to Thailand this winter: Winter Blast guide\n\nThailand puts THB100 million into flight subsidies from 15 December to 28 February. What it means for trips to Bangkok and the islands, plus tips for digital nomads. Read on KOH NOMAD Pulse.\n\nTableau : Southeast Asia · Lien : https://koh-nomad.app/guides/news-2026-12-13-thailand-winter-blast-flight-subsidies",
+  "id": "2026-12-13 21:00 Épingle : Cheaper flights to Thailand this winter: Winter Blast guide"
  },
  {
   "date": "2026-12-14",
@@ -197,6 +309,22 @@
   "id": "2026-12-14 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
  },
  {
+  "date": "2026-12-14",
+  "heure": "20:30",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle city guide : Where to work in Bangkok",
+  "source": "pinterest/city-guides/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/city-guides/where-to-work-in-bangkok.jpg"
+  ],
+  "texte": "Where to work in Bangkok: cafés & coworking for digital nomads\n\nThe best laptop-friendly cafés, coworking spaces and remote-work spots in Bangkok, picked for digital nomads: wifi, sockets, quiet corners. Read on KOH NOMAD Pulse.\n\nTableau : Southeast Asia · Lien : https://koh-nomad.app/coworking/bangkok",
+  "id": "2026-12-14 20:30 Épingle city guide : Where to work in Bangkok"
+ },
+ {
   "date": "2026-12-15",
   "heure": "01:00",
   "canaux": [
@@ -326,6 +454,22 @@
   ],
   "texte": "If you're planning Asia in 2027: our Founding Nomad offer (€49/year, locked for life) includes complete work-spot guides for Bangkok, Koh Samui and KL. Open until 31 Dec. https://koh-nomad.app/member/pass",
   "id": "2026-12-15 20:00 Founding Nomad (offre de décembre)"
+ },
+ {
+  "date": "2026-12-15",
+  "heure": "20:30",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle city guide : Where to work in Koh Samui",
+  "source": "pinterest/city-guides/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/city-guides/where-to-work-in-koh-samui.jpg"
+  ],
+  "texte": "Where to work in Koh Samui: cafés & coworking for digital nomads\n\nThe best laptop-friendly cafés, coworking spaces and remote-work spots in Koh Samui, picked for digital nomads: wifi, sockets, quiet corners. Read on KOH NOMAD Pulse.\n\nTableau : Southeast Asia · Lien : https://koh-nomad.app/coworking/koh-samui",
+  "id": "2026-12-15 20:30 Épingle city guide : Where to work in Koh Samui"
  },
  {
   "date": "2026-12-16",
@@ -478,6 +622,22 @@
   "id": "2026-12-16 20:00 City guides « Where to work »"
  },
  {
+  "date": "2026-12-16",
+  "heure": "20:30",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle city guide : Where to work in Siem Reap",
+  "source": "pinterest/city-guides/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/city-guides/where-to-work-in-siem-reap.jpg"
+  ],
+  "texte": "Where to work in Siem Reap: cafés & coworking for digital nomads\n\nThe best laptop-friendly cafés, coworking spaces and remote-work spots in Siem Reap, picked for digital nomads: wifi, sockets, quiet corners. Read on KOH NOMAD Pulse.\n\nTableau : Southeast Asia · Lien : https://koh-nomad.app/explore",
+  "id": "2026-12-16 20:30 Épingle city guide : Where to work in Siem Reap"
+ },
+ {
   "date": "2026-12-17",
   "heure": "01:00",
   "canaux": [
@@ -500,22 +660,6 @@
   "statut": "à publier",
   "par": "Muse",
   "id": "2026-12-17 08:30 Post suivant de linkedin/queue.json"
- },
- {
-  "date": "2026-12-17",
-  "heure": "09:00",
-  "canaux": [
-   "Pinterest"
-  ],
-  "quoi": "City guides « Where to work »",
-  "source": "calendrier/campagnes/city-guides/campagne.json",
-  "statut": "attend lancement (vérifier la condition)",
-  "par": "Muse",
-  "media": [
-   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/city-guides/where-to-work-in-bangkok.jpg"
-  ],
-  "texte": "Where to work in Bangkok: cafés & coworking for digital nomads",
-  "id": "2026-12-17 09:00 City guides « Where to work »"
  },
  {
   "date": "2026-12-17",
@@ -653,6 +797,22 @@
   "id": "2026-12-17 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
  },
  {
+  "date": "2026-12-17",
+  "heure": "20:30",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle city guide : Where to work in Phnom Penh",
+  "source": "pinterest/city-guides/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/city-guides/where-to-work-in-phnom-penh.jpg"
+  ],
+  "texte": "Where to work in Phnom Penh: cafés & coworking for digital nomads\n\nThe best laptop-friendly cafés, coworking spaces and remote-work spots in Phnom Penh, picked for digital nomads: wifi, sockets, quiet corners. Read on KOH NOMAD Pulse.\n\nTableau : Southeast Asia · Lien : https://koh-nomad.app/explore",
+  "id": "2026-12-17 20:30 Épingle city guide : Where to work in Phnom Penh"
+ },
+ {
   "date": "2026-12-18",
   "heure": "01:00",
   "canaux": [
@@ -695,22 +855,6 @@
   ],
   "texte": "Land like a local in Bangkok, KL or Koh Samui: Boarding Pass mini guide, €0.99",
   "id": "2026-12-18 09:00 Boarding Pass (mini guide d'arrivée)"
- },
- {
-  "date": "2026-12-18",
-  "heure": "09:00",
-  "canaux": [
-   "Pinterest"
-  ],
-  "quoi": "City guides « Where to work »",
-  "source": "calendrier/campagnes/city-guides/campagne.json",
-  "statut": "attend lancement (vérifier la condition)",
-  "par": "Muse",
-  "media": [
-   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/city-guides/where-to-work-in-kuala-lumpur.jpg"
-  ],
-  "texte": "Where to work in Kuala Lumpur: cafés & coworking for digital nomads",
-  "id": "2026-12-18 09:00 City guides « Where to work »"
  },
  {
   "date": "2026-12-18",
@@ -864,22 +1008,6 @@
  },
  {
   "date": "2026-12-19",
-  "heure": "09:00",
-  "canaux": [
-   "Pinterest"
-  ],
-  "quoi": "City guides « Where to work »",
-  "source": "calendrier/campagnes/city-guides/campagne.json",
-  "statut": "attend lancement (vérifier la condition)",
-  "par": "Muse",
-  "media": [
-   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/city-guides/where-to-work-in-koh-samui.jpg"
-  ],
-  "texte": "Where to work in Koh Samui: cafés & coworking for digital nomads",
-  "id": "2026-12-19 09:00 City guides « Where to work »"
- },
- {
-  "date": "2026-12-19",
   "heure": "10:00",
   "canaux": [
    "Instagram Story",
@@ -983,22 +1111,6 @@
   "statut": "programmé (auto)",
   "par": "Metricool",
   "id": "2026-12-20 01:00 4 businesses you can run from a café"
- },
- {
-  "date": "2026-12-20",
-  "heure": "09:00",
-  "canaux": [
-   "Pinterest"
-  ],
-  "quoi": "City guides « Where to work »",
-  "source": "calendrier/campagnes/city-guides/campagne.json",
-  "statut": "attend lancement (vérifier la condition)",
-  "par": "Muse",
-  "media": [
-   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/city-guides/where-to-work-in-siem-reap.jpg"
-  ],
-  "texte": "Where to work in Siem Reap: cafés & coworking for digital nomads",
-  "id": "2026-12-20 09:00 City guides « Where to work »"
  },
  {
   "date": "2026-12-20",
@@ -1144,22 +1256,6 @@
   "statut": "à publier",
   "par": "Muse",
   "id": "2026-12-21 08:30 Post suivant de linkedin/queue.json"
- },
- {
-  "date": "2026-12-21",
-  "heure": "09:00",
-  "canaux": [
-   "Pinterest"
-  ],
-  "quoi": "City guides « Where to work »",
-  "source": "calendrier/campagnes/city-guides/campagne.json",
-  "statut": "attend lancement (vérifier la condition)",
-  "par": "Muse",
-  "media": [
-   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/city-guides/where-to-work-in-phnom-penh.jpg"
-  ],
-  "texte": "Where to work in Phnom Penh: cafés & coworking for digital nomads",
-  "id": "2026-12-21 09:00 City guides « Where to work »"
  },
  {
   "date": "2026-12-21",

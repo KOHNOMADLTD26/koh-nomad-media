@@ -1,5 +1,6 @@
 # Carrousels Pulse n°2 à 10 (13/12/2026) — À VALIDER, rien n'est programmé
 Format 1080x1350, 7 slides, ordre slide-01 → slide-07. Design Pulse validé (12/12) + couverture combinée avec la slide 1 de Muse (PULSE + battement, photo encadrée, Source, Flash).
+Alternance jour (clair) / nuit (sombre) des 2 fonds Pulse, une couverture sur deux en clair.
 Mots-clés DM en anglais : AI, NOMAD, BANGKOK, KL, SOLO, VC, TOOLS, CAMBODIA, BUDGET (Muse doit mettre ses déclencheurs à jour : IA→AI, OUTILS→TOOLS, CAMBODGE→CAMBODIA).
 
 ## 02-ia-vc

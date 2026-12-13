@@ -1,6 +1,6 @@
 # Muse : posts Passeport KOH NOMAD (exemple fictif « Lina »)
 
-**Statut : À VALIDER par Tania avant publication.** Quand c'est validé, `statut` passe à « à publier ».
+**Statut : VALIDÉ par Tania le 13/12, à publier selon le planning.** Après chaque post : `statut` = « publié » + lien dans le journal de Muse.
 
 - Profil « Lina Moreau » = exemple FICTIF (ne pas dire que c'est une vraie membre).
 - Mot-clé DM : **PASSPORT** → réponse : https://koh-nomad.app/member/passport

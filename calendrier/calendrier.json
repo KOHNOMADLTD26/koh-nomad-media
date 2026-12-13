@@ -1,0 +1,4410 @@
+[
+ {
+  "date": "2026-12-13",
+  "heure": "12:00",
+  "canaux": [
+   "TikTok"
+  ],
+  "quoi": "Carrousel tour de l'appli",
+  "source": "Metricool",
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "id": "2026-12-13 12:00 Carrousel tour de l'appli"
+ },
+ {
+  "date": "2026-12-13",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram (carrousel)",
+   "Facebook (album)",
+   "TikTok (photo mode)",
+   "LinkedIn (document/carrousel, jour ouvré sinon lundi suivant)",
+   "Threads"
+  ],
+  "quoi": "Carrousel Pulse 02-ia-vc",
+  "source": "pulse/carrousels-pulse-dec13/planning.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/02-ia-vc/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/02-ia-vc/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/02-ia-vc/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/02-ia-vc/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/02-ia-vc/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/02-ia-vc/slide-06.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/02-ia-vc/slide-07.jpg"
+  ],
+  "texte": "75% of venture money went to AI in November 2026: $37B of $50B, per @crunchbase. No clear AI angle? Your nomad product waits in line 👇\nComment AI for the full breakdown. #pulse #kohnomad #ai #startup #venturecapital",
+  "mot_cle_dm": "AI",
+  "id": "2026-12-13 12:00 Carrousel Pulse 02-ia-vc"
+ },
+ {
+  "date": "2026-12-13",
+  "heure": "15:00",
+  "canaux": [
+   "Instagram post",
+   "Facebook page"
+  ],
+  "quoi": "Muse post #2 (pulse)",
+  "source": "muse-posts/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/KOHNOMADLTD26/koh-nomad-media/main/muse-posts/images/pulse-01-feed.jpg"
+  ],
+  "texte": "Your feed shows you lives. Not news.\n\nPulse is the news that matters when you work from anywhere: AI, startups, travel, money and cities, in 2 minutes. Free, no account.\n\n👉 Link in bio\n\n#ainews #startups #digitalnomad #kohnomad #workfromanywhere #technews #founders #solopreneur #remotelife",
+  "id": "2026-12-13 15:00 Muse post #2 (pulse)"
+ },
+ {
+  "date": "2026-12-13",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2026-12-13 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2026-12-14",
+  "heure": "01:00",
+  "canaux": [
+   "Instagram Reel + TikTok"
+  ],
+  "quoi": "3 AI e-books for €19.99",
+  "source": "Metricool",
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "id": "2026-12-14 01:00 3 AI e-books for €19.99"
+ },
+ {
+  "date": "2026-12-14",
+  "heure": "08:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Founding Nomad (offre de décembre)",
+  "source": "calendrier/campagnes/founding-nomad/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/founding-nomad/slide-01.jpg"
+  ],
+  "texte": "December only: become a Founding Nomad of KOH NOMAD.\n\n€49 a year, price locked for life. Includes the Economy pass, the e-book “100 Steps to Become a Digital Nomad” and our complete city guides for Bangkok, Koh Samui and Kuala Lumpur.\n\nThe offer closes on 31 December.\n\n👉 https://koh-nomad.app/member/pass\n\n#digitalnomad #remotework #kohnomad",
+  "id": "2026-12-14 08:30 Founding Nomad (offre de décembre)"
+ },
+ {
+  "date": "2026-12-14",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram (carrousel)",
+   "Facebook (album)",
+   "TikTok (photo mode)",
+   "LinkedIn (document/carrousel, jour ouvré sinon lundi suivant)",
+   "Threads"
+  ],
+  "quoi": "Carrousel Pulse 03-nomad",
+  "source": "pulse/carrousels-pulse-dec13/planning.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/03-nomad/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/03-nomad/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/03-nomad/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/03-nomad/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/03-nomad/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/03-nomad/slide-06.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/03-nomad/slide-07.jpg"
+  ],
+  "texte": "~43 million digital nomads in 2026, 18.5M in the US alone (MBO Partners). Visas, coworkings, communities: this is a market now 👇\nComment NOMAD for the free Koh Nomad map. #pulse #kohnomad #digitalnomad #remotework",
+  "mot_cle_dm": "NOMAD",
+  "id": "2026-12-14 12:00 Carrousel Pulse 03-nomad"
+ },
+ {
+  "date": "2026-12-14",
+  "heure": "15:00",
+  "canaux": [
+   "Instagram post",
+   "Facebook page"
+  ],
+  "quoi": "Muse post #3 (place)",
+  "source": "muse-posts/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/KOHNOMADLTD26/koh-nomad-media/main/muse-posts/images/lieu-01-sarnies.jpg"
+  ],
+  "texte": "Work spot of the day · Bangkok ☕\n\nSarnies, Charoen Krung: a restored heritage café in the Creative District. Specialty coffee, all-day food, free Wi-Fi and power sockets.\n\nSaved on the KOH NOMAD map.\n\n👉 Link in bio\n\n#bangkok #workfromcafe #digitalnomad #kohnomad #workfromanywhere #cafeswithwifi #coworkingspace #solopreneur #remotelife",
+  "id": "2026-12-14 15:00 Muse post #3 (place)"
+ },
+ {
+  "date": "2026-12-14",
+  "heure": "17:00",
+  "canaux": [
+   "Instagram Reel",
+   "TikTok",
+   "Facebook Reel",
+   "YouTube Shorts"
+  ],
+  "quoi": "Passport · Reel",
+  "source": "passport/posts-muse-dec13/planning.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/passport/posts-muse-dec13/reel-1-pas-un-lien-en-bio.mp4"
+  ],
+  "texte": "Not a link in bio. It's a Passport ✈️ Your networks as a departures board, a stamp in every city, the cafés you love. Free, 30 seconds. Comment PASSPORT and we send you the link. #kohnomad #digitalnomad #remotework #linkinbio #nomadlife",
+  "id": "2026-12-14 17:00 Passport · Reel"
+ },
+ {
+  "date": "2026-12-14",
+  "heure": "19:00",
+  "canaux": [
+   "Instagram carrousel",
+   "Facebook page (album)",
+   "TikTok (photo mode)",
+   "Threads"
+  ],
+  "quoi": "Founding Nomad (offre de décembre)",
+  "source": "calendrier/campagnes/founding-nomad/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/founding-nomad/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/founding-nomad/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/founding-nomad/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/founding-nomad/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/founding-nomad/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/founding-nomad/slide-06.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/founding-nomad/slide-07.jpg"
+  ],
+  "texte": "€49 a year. Locked for life ✨\nBecome a Founding Nomad: the Economy pass, the e-book 100 Steps to Become a Digital Nomad and the complete city guides for Bangkok, Koh Samui and Kuala Lumpur. December only.\nComment FOUNDER for the link 👇\n#foundingmember #digitalnomad #remotework #kohnomad",
+  "mot_cle_dm": "FOUNDER",
+  "id": "2026-12-14 19:00 Founding Nomad (offre de décembre)"
+ },
+ {
+  "date": "2026-12-14",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2026-12-14 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2026-12-15",
+  "heure": "01:00",
+  "canaux": [
+   "Instagram Reel + TikTok"
+  ],
+  "quoi": "Next stop: Cambodia",
+  "source": "Metricool",
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "id": "2026-12-15 01:00 Next stop: Cambodia"
+ },
+ {
+  "date": "2026-12-15",
+  "heure": "08:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2026-12-15 08:30 Post suivant de linkedin/queue.json"
+ },
+ {
+  "date": "2026-12-15",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram (carrousel)",
+   "Facebook (album)",
+   "TikTok (photo mode)",
+   "LinkedIn (document/carrousel, jour ouvré sinon lundi suivant)",
+   "Threads"
+  ],
+  "quoi": "Carrousel Pulse 04-bangkok",
+  "source": "pulse/carrousels-pulse-dec13/planning.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/04-bangkok/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/04-bangkok/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/04-bangkok/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/04-bangkok/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/04-bangkok/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/04-bangkok/slide-06.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/04-bangkok/slide-07.jpg"
+  ],
+  "texte": "Thailand's DTV: 180 days per entry, 5-year multiple-entry visa, 500,000 THB savings to show, 10,000 THB fees. Always check the official source, news not legal advice 👇\nComment BANGKOK for our work spots. #pulse #kohnomad #bangkok #thailandvisa #digitalnomad",
+  "mot_cle_dm": "BANGKOK",
+  "id": "2026-12-15 12:00 Carrousel Pulse 04-bangkok"
+ },
+ {
+  "date": "2026-12-15",
+  "heure": "15:00",
+  "canaux": [
+   "Instagram post",
+   "Facebook page"
+  ],
+  "quoi": "Muse post #4 (app)",
+  "source": "muse-posts/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/KOHNOMADLTD26/koh-nomad-media/main/muse-posts/images/app-02-best-table.jpg"
+  ],
+  "texte": "The table with a socket and fast Wi-Fi. Held for you by the venue.\n\n“Book the best table” is live in Bangkok, Kuala Lumpur and Koh Samui. Free for nomads.\n\n👉 Link in bio\n\n#remotework #laptoplife #coworking #kohnomad #workfromanywhere #nomadapp #worklife #solopreneur #remotelife",
+  "id": "2026-12-15 15:00 Muse post #4 (app)"
+ },
+ {
+  "date": "2026-12-15",
+  "heure": "17:00",
+  "canaux": [
+   "Instagram",
+   "Facebook",
+   "TikTok (photo)",
+   "LinkedIn",
+   "Threads"
+  ],
+  "quoi": "Passport · Carrousel",
+  "source": "passport/posts-muse-dec13/planning.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/passport/posts-muse-dec13/carrousel-1-le-passeport/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/passport/posts-muse-dec13/carrousel-1-le-passeport/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/passport/posts-muse-dec13/carrousel-1-le-passeport/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/passport/posts-muse-dec13/carrousel-1-le-passeport/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/passport/posts-muse-dec13/carrousel-1-le-passeport/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/passport/posts-muse-dec13/carrousel-1-le-passeport/slide-06.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/passport/posts-muse-dec13/carrousel-1-le-passeport/slide-07.jpg"
+  ],
+  "texte": "Your whole nomad life, one Passport 🛂 1. One link, every gate 2. A stamp in every city 3. Your favourite cafés 4. What inspires you 5. Live on Pulse. Free on KOH NOMAD. Comment PASSPORT. #kohnomad #digitalnomad #remotework #linkinbio #nomadlife",
+  "id": "2026-12-15 17:00 Passport · Carrousel"
+ },
+ {
+  "date": "2026-12-15",
+  "heure": "19:00",
+  "canaux": [
+   "Instagram Reel",
+   "TikTok",
+   "Facebook Reel",
+   "YouTube Shorts"
+  ],
+  "quoi": "Founding Nomad (offre de décembre)",
+  "source": "calendrier/campagnes/founding-nomad/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/founding-nomad/reel.mp4"
+  ],
+  "texte": "€49 a year, locked for life. Founding Nomad closes 31 Dec ✨ Comment FOUNDER for the link.\n#digitalnomad #foundingmember #kohnomad",
+  "mot_cle_dm": "FOUNDER",
+  "musique": "Ajouter un son tendance (fichier muet)",
+  "id": "2026-12-15 19:00 Founding Nomad (offre de décembre)"
+ },
+ {
+  "date": "2026-12-15",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Founding Nomad (offre de décembre)",
+  "source": "calendrier/campagnes/founding-nomad/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/founding-nomad/slide-01.jpg"
+  ],
+  "texte": "If you're planning Asia in 2027: our Founding Nomad offer (€49/year, locked for life) includes complete work-spot guides for Bangkok, Koh Samui and KL. Open until 31 Dec. https://koh-nomad.app/member/pass",
+  "id": "2026-12-15 20:00 Founding Nomad (offre de décembre)"
+ },
+ {
+  "date": "2026-12-16",
+  "heure": "01:00",
+  "canaux": [
+   "Instagram Reel + TikTok"
+  ],
+  "quoi": "Founding Nomad €49/year",
+  "source": "Metricool",
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "id": "2026-12-16 01:00 Founding Nomad €49/year"
+ },
+ {
+  "date": "2026-12-16",
+  "heure": "08:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "City guides « Where to work »",
+  "source": "calendrier/campagnes/city-guides/campagne.json",
+  "statut": "attend lancement (vérifier la condition)",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/city-guides/slide-01.jpg"
+  ],
+  "texte": "New on KOH NOMAD: city guides that only answer one question. Where can I work today?\n\nTop 10 cafés, coworkings and hotels checked for laptop days, free, in Bangkok, Kuala Lumpur, Koh Samui, Siem Reap and Phnom Penh. The full guide (€3.99) updates in the app and as an offline PDF every month.\n\n👉 ⟨lien à confirmer⟩\n\n#remotework #digitalnomad #coworking #kohnomad",
+  "id": "2026-12-16 08:30 City guides « Where to work »"
+ },
+ {
+  "date": "2026-12-16",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Stories",
+   "Facebook Stories"
+  ],
+  "quoi": "Passport · Stories (3)",
+  "source": "passport/posts-muse-dec13/planning.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/passport/posts-muse-dec13/stories/story-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/passport/posts-muse-dec13/stories/story-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/passport/posts-muse-dec13/stories/story-03.jpg"
+  ],
+  "texte": "Story 2 : ajouter le sticker SONDAGE (Instagram / TikTok) dans le cadre pointillé. Story 3 : ajouter le sticker LIEN vers https://koh-nomad.app/member/passport dans le cadre pointillé.",
+  "id": "2026-12-16 10:00 Passport · Stories (3)"
+ },
+ {
+  "date": "2026-12-16",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "Founding Nomad (offre de décembre)",
+  "source": "calendrier/campagnes/founding-nomad/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/founding-nomad/slide-01.jpg"
+  ],
+  "texte": "Sticker lien : https://koh-nomad.app/member/pass · Sticker compte à rebours « Founding Nomad closes » (31/12)",
+  "id": "2026-12-16 10:00 Founding Nomad (offre de décembre)"
+ },
+ {
+  "date": "2026-12-16",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram (carrousel)",
+   "Facebook (album)",
+   "TikTok (photo mode)",
+   "LinkedIn (document/carrousel, jour ouvré sinon lundi suivant)",
+   "Threads"
+  ],
+  "quoi": "Carrousel Pulse 05-kl",
+  "source": "pulse/carrousels-pulse-dec13/planning.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/05-kl/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/05-kl/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/05-kl/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/05-kl/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/05-kl/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/05-kl/slide-06.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/05-kl/slide-07.jpg"
+  ],
+  "texte": "Kuala Lumpur, comfortable: $790–1,480 a month, condo + coworking. DE Rantau (tech): $36,000 a year income bar. Legal, English-speaking, affordable 👇\nComment KL for our places. #pulse #kohnomad #kualalumpur #digitalnomad",
+  "mot_cle_dm": "KL",
+  "id": "2026-12-16 12:00 Carrousel Pulse 05-kl"
+ },
+ {
+  "date": "2026-12-16",
+  "heure": "15:00",
+  "canaux": [
+   "Instagram post",
+   "Facebook page"
+  ],
+  "quoi": "Muse post #5 (place)",
+  "source": "muse-posts/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/KOHNOMADLTD26/koh-nomad-media/main/muse-posts/images/lieu-02-merchants-lane.jpg"
+  ],
+  "texte": "Work spot of the day · Kuala Lumpur 🌿\n\nMerchant's Lane, Petaling Street: a heritage shophouse café in Chinatown, with a tree growing on the wall.\n\nFind it on the KOH NOMAD map.\n\n👉 Link in bio\n\n#kualalumpur #cafehopping #digitalnomad #kohnomad #workfromanywhere #cafeswithwifi #coworkingspace #solopreneur #remotelife",
+  "id": "2026-12-16 15:00 Muse post #5 (place)"
+ },
+ {
+  "date": "2026-12-16",
+  "heure": "19:00",
+  "canaux": [
+   "Instagram carrousel",
+   "Facebook page (album)",
+   "TikTok (photo mode)",
+   "Threads"
+  ],
+  "quoi": "City guides « Where to work »",
+  "source": "calendrier/campagnes/city-guides/campagne.json",
+  "statut": "attend lancement (vérifier la condition)",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/city-guides/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/city-guides/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/city-guides/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/city-guides/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/city-guides/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/city-guides/slide-06.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/city-guides/slide-07.jpg"
+  ],
+  "texte": "Where to work in 5 cities, without 40 Google tabs 💻\nBangkok, Kuala Lumpur, Koh Samui, Siem Reap, Phnom Penh: the top 10 work spots per city, free. The full guide is €3.99 and updates every month.\nComment GUIDE and we send you the link 👇\n#digitalnomad #remotework #coworking #citiguide #kohnomad",
+  "mot_cle_dm": "GUIDE",
+  "id": "2026-12-16 19:00 City guides « Where to work »"
+ },
+ {
+  "date": "2026-12-16",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "City guides « Where to work »",
+  "source": "calendrier/campagnes/city-guides/campagne.json",
+  "statut": "attend lancement (vérifier la condition)",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/city-guides/slide-01.jpg"
+  ],
+  "texte": "Made this for anyone landing in Southeast Asia with a laptop: the top 10 places to work in Bangkok, KL, Koh Samui, Siem Reap and Phnom Penh, free. Wi-Fi, sockets, quiet corners. Happy to add your favourite spot if it's missing 🙏 ⟨lien à confirmer⟩",
+  "id": "2026-12-16 20:00 City guides « Where to work »"
+ },
+ {
+  "date": "2026-12-17",
+  "heure": "01:00",
+  "canaux": [
+   "TikTok"
+  ],
+  "quoi": "Nomad truths #2",
+  "source": "Metricool",
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "id": "2026-12-17 01:00 Nomad truths #2"
+ },
+ {
+  "date": "2026-12-17",
+  "heure": "08:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2026-12-17 08:30 Post suivant de linkedin/queue.json"
+ },
+ {
+  "date": "2026-12-17",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "City guides « Where to work »",
+  "source": "calendrier/campagnes/city-guides/campagne.json",
+  "statut": "attend lancement (vérifier la condition)",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/city-guides/where-to-work-in-bangkok.jpg"
+  ],
+  "texte": "Where to work in Bangkok: cafés & coworking for digital nomads",
+  "id": "2026-12-17 09:00 City guides « Where to work »"
+ },
+ {
+  "date": "2026-12-17",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Founding Nomad (offre de décembre)",
+  "source": "calendrier/campagnes/founding-nomad/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/founding-nomad/slide-01.jpg"
+  ],
+  "texte": "Founding Nomad: €49 a year, locked for life (December only)",
+  "id": "2026-12-17 09:00 Founding Nomad (offre de décembre)"
+ },
+ {
+  "date": "2026-12-17",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "Founding Nomad (offre de décembre)",
+  "source": "calendrier/campagnes/founding-nomad/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/founding-nomad/slide-02.jpg"
+  ],
+  "texte": "Sticker lien : https://koh-nomad.app/member/pass · Sondage « Locked for life: worth it? »",
+  "id": "2026-12-17 10:00 Founding Nomad (offre de décembre)"
+ },
+ {
+  "date": "2026-12-17",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram (carrousel)",
+   "Facebook (album)",
+   "TikTok (photo mode)",
+   "LinkedIn (document/carrousel, jour ouvré sinon lundi suivant)",
+   "Threads"
+  ],
+  "quoi": "Carrousel Pulse 06-solo",
+  "source": "pulse/carrousels-pulse-dec13/planning.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/06-solo/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/06-solo/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/06-solo/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/06-solo/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/06-solo/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/06-solo/slide-06.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/06-solo/slide-07.jpg"
+  ],
+  "texte": "82% of solo founders in a sample of 592 report zero revenue (Startup Project, self-reported, not the whole market). Building is not selling 👇\nComment SOLO for the full story. #pulse #kohnomad #solofounder #solopreneur",
+  "mot_cle_dm": "SOLO",
+  "id": "2026-12-17 12:00 Carrousel Pulse 06-solo"
+ },
+ {
+  "date": "2026-12-17",
+  "heure": "15:00",
+  "canaux": [
+   "Instagram post",
+   "Facebook page"
+  ],
+  "quoi": "Muse post #6 (pulse)",
+  "source": "muse-posts/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/KOHNOMADLTD26/koh-nomad-media/main/muse-posts/images/pulse-02-market.jpg"
+  ],
+  "texte": "A stock market for stories 📈\n\nIn Pulse Market, every read, save and share moves a story's index. Real reader activity, nothing faked. What's rising today?\n\n👉 Link in bio\n\n#pulse #trending #startups #kohnomad #workfromanywhere #technews #founders #solopreneur #remotelife",
+  "id": "2026-12-17 15:00 Muse post #6 (pulse)"
+ },
+ {
+  "date": "2026-12-17",
+  "heure": "17:00",
+  "canaux": [
+   "Instagram",
+   "Facebook",
+   "TikTok (photo)",
+   "LinkedIn",
+   "Threads"
+  ],
+  "quoi": "Passport · Carrousel",
+  "source": "passport/posts-muse-dec13/planning.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/passport/posts-muse-dec13/carrousel-2-creer-son-passeport/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/passport/posts-muse-dec13/carrousel-2-creer-son-passeport/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/passport/posts-muse-dec13/carrousel-2-creer-son-passeport/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/passport/posts-muse-dec13/carrousel-2-creer-son-passeport/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/passport/posts-muse-dec13/carrousel-2-creer-son-passeport/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/passport/posts-muse-dec13/carrousel-2-creer-son-passeport/slide-06.jpg"
+  ],
+  "texte": "How to create your KOH NOMAD Passport in 4 steps 🛂 Choose your KN ID, add your networks, make it yours, share it everywhere. Free, no app to install. Comment PASSPORT. #kohnomad #digitalnomad #remotework #linkinbio #nomadlife",
+  "id": "2026-12-17 17:00 Passport · Carrousel"
+ },
+ {
+  "date": "2026-12-17",
+  "heure": "19:00",
+  "canaux": [
+   "Instagram Reel",
+   "TikTok",
+   "Facebook Reel",
+   "YouTube Shorts"
+  ],
+  "quoi": "City guides « Where to work »",
+  "source": "calendrier/campagnes/city-guides/campagne.json",
+  "statut": "attend lancement (vérifier la condition)",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/city-guides/reel.mp4"
+  ],
+  "texte": "Your office for the next city is already picked ☕💻 Top 10 work spots, free, in 5 cities. Comment GUIDE for the link.\n#digitalnomad #workfromanywhere #coworking #kohnomad",
+  "mot_cle_dm": "GUIDE",
+  "musique": "Ajouter un son tendance (fichier muet)",
+  "id": "2026-12-17 19:00 City guides « Where to work »"
+ },
+ {
+  "date": "2026-12-17",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2026-12-17 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2026-12-18",
+  "heure": "01:00",
+  "canaux": [
+   "Instagram Reel + TikTok"
+  ],
+  "quoi": "Add to cart: nomad starter kit",
+  "source": "Metricool",
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "id": "2026-12-18 01:00 Add to cart: nomad starter kit"
+ },
+ {
+  "date": "2026-12-18",
+  "heure": "08:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Boarding Pass (mini guide d'arrivée)",
+  "source": "calendrier/campagnes/boarding-pass/campagne.json",
+  "statut": "attend lancement (vérifier la condition)",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/boarding-pass/slide-01.jpg"
+  ],
+  "texte": "Less than a coffee: €0.99 for a Boarding Pass, our mini guide for your first day in a new city. Visa basics, money, SIM, transport, nomad tips and a map, offline on your phone.\n\nBangkok, Kuala Lumpur, Koh Samui.\n\n👉 ⟨lien à confirmer⟩\n\n#travel #digitalnomad #remotework #kohnomad",
+  "id": "2026-12-18 08:30 Boarding Pass (mini guide d'arrivée)"
+ },
+ {
+  "date": "2026-12-18",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Boarding Pass (mini guide d'arrivée)",
+  "source": "calendrier/campagnes/boarding-pass/campagne.json",
+  "statut": "attend lancement (vérifier la condition)",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/boarding-pass/slide-01.jpg"
+  ],
+  "texte": "Land like a local in Bangkok, KL or Koh Samui: Boarding Pass mini guide, €0.99",
+  "id": "2026-12-18 09:00 Boarding Pass (mini guide d'arrivée)"
+ },
+ {
+  "date": "2026-12-18",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "City guides « Where to work »",
+  "source": "calendrier/campagnes/city-guides/campagne.json",
+  "statut": "attend lancement (vérifier la condition)",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/city-guides/where-to-work-in-kuala-lumpur.jpg"
+  ],
+  "texte": "Where to work in Kuala Lumpur: cafés & coworking for digital nomads",
+  "id": "2026-12-18 09:00 City guides « Where to work »"
+ },
+ {
+  "date": "2026-12-18",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "City guides « Where to work »",
+  "source": "calendrier/campagnes/city-guides/campagne.json",
+  "statut": "attend lancement (vérifier la condition)",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/city-guides/where-to-work-in-bangkok.jpg"
+  ],
+  "texte": "Where to work in Bangkok 💻 Sticker lien : ⟨lien à confirmer⟩ · Sondage « Been to Bangkok? »",
+  "id": "2026-12-18 10:00 City guides « Where to work »"
+ },
+ {
+  "date": "2026-12-18",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram (carrousel)",
+   "Facebook (album)",
+   "TikTok (photo mode)",
+   "LinkedIn (document/carrousel, jour ouvré sinon lundi suivant)",
+   "Threads"
+  ],
+  "quoi": "Carrousel Pulse 07-vc",
+  "source": "pulse/carrousels-pulse-dec13/planning.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/07-vc/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/07-vc/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/07-vc/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/07-vc/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/07-vc/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/07-vc/slide-06.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/07-vc/slide-07.jpg"
+  ],
+  "texte": "$50B raised in November 2026, and 11 AI deals took more than half, per @crunchbase. For small founders: revenue beats a pitch 👇\nComment VC for the full story. #pulse #kohnomad #venturecapital #founders",
+  "mot_cle_dm": "VC",
+  "id": "2026-12-18 12:00 Carrousel Pulse 07-vc"
+ },
+ {
+  "date": "2026-12-18",
+  "heure": "15:00",
+  "canaux": [
+   "Instagram post",
+   "Facebook page"
+  ],
+  "quoi": "Muse post #7 (app)",
+  "source": "muse-posts/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/KOHNOMADLTD26/koh-nomad-media/main/muse-posts/images/app-03-departures.jpg"
+  ],
+  "texte": "Next stop: Cambodia ✈️\n\nKOH NOMAD departs for Siem Reap (4–12 Jan 2027), then Phnom Penh (12 Jan – 12 Mar 2027). New cafés and coworkings land on the map every day.\n\nCafé or coworking owner there? Join for free.\n\n👉 Link in bio\n\n#cambodia #siemreap #phnompenh #kohnomad #workfromanywhere #nomadapp #worklife #solopreneur #remotelife",
+  "id": "2026-12-18 15:00 Muse post #7 (app)"
+ },
+ {
+  "date": "2026-12-18",
+  "heure": "17:00",
+  "canaux": [
+   "Instagram Reel",
+   "TikTok",
+   "Facebook Reel",
+   "YouTube Shorts"
+  ],
+  "quoi": "Passport · Reel",
+  "source": "passport/posts-muse-dec13/planning.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/passport/posts-muse-dec13/reel-2-tour-du-passeport.mp4"
+  ],
+  "texte": "Take a tour of Lina's Passport ✈️ Networks, stamps, favourite cafés, pinned books, Pulse. Yours is free. Comment PASSPORT. #kohnomad #digitalnomad #remotework #linkinbio #nomadlife",
+  "id": "2026-12-18 17:00 Passport · Reel"
+ },
+ {
+  "date": "2026-12-18",
+  "heure": "19:00",
+  "canaux": [
+   "Instagram carrousel",
+   "Facebook page (album)",
+   "TikTok (photo mode)",
+   "Threads"
+  ],
+  "quoi": "Boarding Pass (mini guide d'arrivée)",
+  "source": "calendrier/campagnes/boarding-pass/campagne.json",
+  "statut": "attend lancement (vérifier la condition)",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/boarding-pass/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/boarding-pass/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/boarding-pass/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/boarding-pass/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/boarding-pass/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/boarding-pass/slide-06.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/boarding-pass/slide-07.jpg"
+  ],
+  "texte": "Land like a local for €0.99 ✈️\nVisa basics, money, SIM, getting out of the airport, nomad tips and a small map: one phone-sized guide instead of 40 tabs. Bangkok, Kuala Lumpur, Koh Samui.\nComment PASS for the link 👇\n#travelhacks #digitalnomad #bangkok #kualalumpur #kohnomad",
+  "mot_cle_dm": "PASS",
+  "id": "2026-12-18 19:00 Boarding Pass (mini guide d'arrivée)"
+ },
+ {
+  "date": "2026-12-18",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Boarding Pass (mini guide d'arrivée)",
+  "source": "calendrier/campagnes/boarding-pass/campagne.json",
+  "statut": "attend lancement (vérifier la condition)",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/boarding-pass/slide-01.jpg"
+  ],
+  "texte": "For anyone flying into Bangkok, KL or Koh Samui soon: we made a tiny arrival guide (visa basics, money, SIM, airport transport, tips), €0.99. Questions welcome here too 🙂 ⟨lien à confirmer⟩",
+  "id": "2026-12-18 20:00 Boarding Pass (mini guide d'arrivée)"
+ },
+ {
+  "date": "2026-12-19",
+  "heure": "01:00",
+  "canaux": [
+   "TikTok"
+  ],
+  "quoi": "Me: I haven't done much this year",
+  "source": "Metricool",
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "id": "2026-12-19 01:00 Me: I haven't done much this year"
+ },
+ {
+  "date": "2026-12-19",
+  "heure": "08:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "City guides « Where to work »",
+  "source": "calendrier/campagnes/city-guides/campagne.json",
+  "statut": "attend lancement (vérifier la condition)",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/city-guides/where-to-work-in-bangkok.jpg"
+  ],
+  "texte": "The question I get most from people moving to Asia: “where do you actually work?”\n\nSo we turned the answer into city guides. Top 10 work spots per city, free, kept up to date every month.\n\n👉 ⟨lien à confirmer⟩\n\n#remotework #bangkok #kualalumpur #kohnomad",
+  "id": "2026-12-19 08:30 City guides « Where to work »"
+ },
+ {
+  "date": "2026-12-19",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "City guides « Where to work »",
+  "source": "calendrier/campagnes/city-guides/campagne.json",
+  "statut": "attend lancement (vérifier la condition)",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/city-guides/where-to-work-in-koh-samui.jpg"
+  ],
+  "texte": "Where to work in Koh Samui: cafés & coworking for digital nomads",
+  "id": "2026-12-19 09:00 City guides « Where to work »"
+ },
+ {
+  "date": "2026-12-19",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "City guides « Where to work »",
+  "source": "calendrier/campagnes/city-guides/campagne.json",
+  "statut": "attend lancement (vérifier la condition)",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/city-guides/where-to-work-in-kuala-lumpur.jpg"
+  ],
+  "texte": "Where to work in Kuala Lumpur 💻 Sticker lien : ⟨lien à confirmer⟩ · Sondage « Been to Kuala Lumpur? »",
+  "id": "2026-12-19 10:00 City guides « Where to work »"
+ },
+ {
+  "date": "2026-12-19",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram (carrousel)",
+   "Facebook (album)",
+   "TikTok (photo mode)",
+   "LinkedIn (document/carrousel, jour ouvré sinon lundi suivant)",
+   "Threads"
+  ],
+  "quoi": "Carrousel Pulse 08-outils",
+  "source": "pulse/carrousels-pulse-dec13/planning.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/08-outils/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/08-outils/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/08-outils/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/08-outils/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/08-outils/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/08-outils/slide-06.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/08-outils/slide-07.jpg"
+  ],
+  "texte": "89% of digital nomads use AI every day (MBO Partners). Your edge is no longer the tool, it's the workflow 👇\nComment TOOLS for the full story. #pulse #kohnomad #ai #productivity #digitalnomad",
+  "mot_cle_dm": "TOOLS",
+  "id": "2026-12-19 12:00 Carrousel Pulse 08-outils"
+ },
+ {
+  "date": "2026-12-19",
+  "heure": "15:00",
+  "canaux": [
+   "Instagram post",
+   "Facebook page"
+  ],
+  "quoi": "Muse post #8 (place)",
+  "source": "muse-posts/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/KOHNOMADLTD26/koh-nomad-media/main/muse-posts/images/lieu-03-be-productive.jpg"
+  ],
+  "texte": "Work spot of the day · Koh Samui 🌴\n\nBe Productive, Lamai: a quiet workspace for digital workers. Ergonomic desks, call rooms, monitors, air-con, 24/7 member access.\n\n👉 Link in bio\n\n#kohsamui #coworking #digitalnomad #kohnomad #workfromanywhere #cafeswithwifi #coworkingspace #solopreneur #remotelife",
+  "id": "2026-12-19 15:00 Muse post #8 (place)"
+ },
+ {
+  "date": "2026-12-19",
+  "heure": "19:00",
+  "canaux": [
+   "Instagram Reel",
+   "TikTok",
+   "Facebook Reel",
+   "YouTube Shorts"
+  ],
+  "quoi": "Boarding Pass (mini guide d'arrivée)",
+  "source": "calendrier/campagnes/boarding-pass/campagne.json",
+  "statut": "attend lancement (vérifier la condition)",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/boarding-pass/reel.mp4"
+  ],
+  "texte": "Day one in a new city, sorted for €0.99 ✈️ Comment PASS for the link.\n#travelhacks #digitalnomad #kohnomad",
+  "mot_cle_dm": "PASS",
+  "musique": "Ajouter un son tendance (fichier muet)",
+  "id": "2026-12-19 19:00 Boarding Pass (mini guide d'arrivée)"
+ },
+ {
+  "date": "2026-12-19",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2026-12-19 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2026-12-20",
+  "heure": "01:00",
+  "canaux": [
+   "Instagram Reel + TikTok"
+  ],
+  "quoi": "4 businesses you can run from a café",
+  "source": "Metricool",
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "id": "2026-12-20 01:00 4 businesses you can run from a café"
+ },
+ {
+  "date": "2026-12-20",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "City guides « Where to work »",
+  "source": "calendrier/campagnes/city-guides/campagne.json",
+  "statut": "attend lancement (vérifier la condition)",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/city-guides/where-to-work-in-siem-reap.jpg"
+  ],
+  "texte": "Where to work in Siem Reap: cafés & coworking for digital nomads",
+  "id": "2026-12-20 09:00 City guides « Where to work »"
+ },
+ {
+  "date": "2026-12-20",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Stories",
+   "Facebook Stories"
+  ],
+  "quoi": "Passport · Stories (rediffusion)",
+  "source": "passport/posts-muse-dec13/planning.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/passport/posts-muse-dec13/stories/story-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/passport/posts-muse-dec13/stories/story-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/passport/posts-muse-dec13/stories/story-03.jpg"
+  ],
+  "texte": "Même consignes stickers que le 16/12.",
+  "id": "2026-12-20 10:00 Passport · Stories (rediffusion)"
+ },
+ {
+  "date": "2026-12-20",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "Boarding Pass (mini guide d'arrivée)",
+  "source": "calendrier/campagnes/boarding-pass/campagne.json",
+  "statut": "attend lancement (vérifier la condition)",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/boarding-pass/slide-01.jpg"
+  ],
+  "texte": "Sticker lien : ⟨lien à confirmer⟩ · Quiz « Which city is next for you? »",
+  "id": "2026-12-20 10:00 Boarding Pass (mini guide d'arrivée)"
+ },
+ {
+  "date": "2026-12-20",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "City guides « Where to work »",
+  "source": "calendrier/campagnes/city-guides/campagne.json",
+  "statut": "attend lancement (vérifier la condition)",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/city-guides/where-to-work-in-koh-samui.jpg"
+  ],
+  "texte": "Where to work in Koh Samui 💻 Sticker lien : ⟨lien à confirmer⟩ · Sondage « Been to Koh Samui? »",
+  "id": "2026-12-20 10:00 City guides « Where to work »"
+ },
+ {
+  "date": "2026-12-20",
+  "heure": "12:00",
+  "canaux": [
+   "TikTok"
+  ],
+  "quoi": "Carrousel 6 lieux en Asie du Sud-Est",
+  "source": "Metricool",
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "id": "2026-12-20 12:00 Carrousel 6 lieux en Asie du Sud-Est"
+ },
+ {
+  "date": "2026-12-20",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram (carrousel)",
+   "Facebook (album)",
+   "TikTok (photo mode)",
+   "LinkedIn (document/carrousel, jour ouvré sinon lundi suivant)",
+   "Threads"
+  ],
+  "quoi": "Carrousel Pulse 09-cambodge",
+  "source": "pulse/carrousels-pulse-dec13/planning.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/09-cambodge/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/09-cambodge/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/09-cambodge/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/09-cambodge/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/09-cambodge/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/09-cambodge/slide-06.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/09-cambodge/slide-07.jpg"
+  ],
+  "texte": "Cambodia: no dedicated nomad visa (Dec 2026), $35 e-visa E, 30 days, extensions possible. Check the official site. Siem Reap and Phnom Penh are coming to Koh Nomad 👇\nComment CAMBODIA for the full story. #pulse #kohnomad #cambodia #siemreap #phnompenh",
+  "mot_cle_dm": "CAMBODIA",
+  "id": "2026-12-20 12:00 Carrousel Pulse 09-cambodge"
+ },
+ {
+  "date": "2026-12-20",
+  "heure": "15:00",
+  "canaux": [
+   "Instagram post",
+   "Facebook page"
+  ],
+  "quoi": "Muse post #9 (pulse)",
+  "source": "muse-posts/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/KOHNOMADLTD26/koh-nomad-media/main/muse-posts/images/pulse-03-debate.jpg"
+  ],
+  "texte": "Siem Reap or Bangkok in January? Pick a side 🥊\n\nPulse Debate: drop your take in 140 characters. The crowd pulses the best ones to the top.\n\n👉 Link in bio\n\n#digitalnomad #siemreap #bangkok #kohnomad #workfromanywhere #technews #founders #solopreneur #remotelife",
+  "id": "2026-12-20 15:00 Muse post #9 (pulse)"
+ },
+ {
+  "date": "2026-12-20",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2026-12-20 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2026-12-21",
+  "heure": "01:00",
+  "canaux": [
+   "TikTok"
+  ],
+  "quoi": "KL underrated workspaces",
+  "source": "Metricool",
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "id": "2026-12-21 01:00 KL underrated workspaces"
+ },
+ {
+  "date": "2026-12-21",
+  "heure": "08:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2026-12-21 08:30 Post suivant de linkedin/queue.json"
+ },
+ {
+  "date": "2026-12-21",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "City guides « Where to work »",
+  "source": "calendrier/campagnes/city-guides/campagne.json",
+  "statut": "attend lancement (vérifier la condition)",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/city-guides/where-to-work-in-phnom-penh.jpg"
+  ],
+  "texte": "Where to work in Phnom Penh: cafés & coworking for digital nomads",
+  "id": "2026-12-21 09:00 City guides « Where to work »"
+ },
+ {
+  "date": "2026-12-21",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "City guides « Where to work »",
+  "source": "calendrier/campagnes/city-guides/campagne.json",
+  "statut": "attend lancement (vérifier la condition)",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/city-guides/where-to-work-in-siem-reap.jpg"
+  ],
+  "texte": "Where to work in Siem Reap 💻 Sticker lien : ⟨lien à confirmer⟩ · Sondage « Been to Siem Reap? »",
+  "id": "2026-12-21 10:00 City guides « Where to work »"
+ },
+ {
+  "date": "2026-12-21",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram (carrousel)",
+   "Facebook (album)",
+   "TikTok (photo mode)",
+   "LinkedIn (document/carrousel, jour ouvré sinon lundi suivant)",
+   "Threads"
+  ],
+  "quoi": "Carrousel Pulse 10-budget",
+  "source": "pulse/carrousels-pulse-dec13/planning.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/10-budget/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/10-budget/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/10-budget/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/10-budget/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/10-budget/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/10-budget/slide-06.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pulse/carrousels-pulse-dec13/10-budget/slide-07.jpg"
+  ],
+  "texte": "Bangkok, comfortable solo: 40,000–80,000 THB a month. Coworking 3,000–6,000 THB, day pass 300–500 THB 👇\nComment BUDGET for the free Bangkok map. #pulse #kohnomad #bangkok #costofliving #digitalnomad",
+  "mot_cle_dm": "BUDGET",
+  "id": "2026-12-21 12:00 Carrousel Pulse 10-budget"
+ },
+ {
+  "date": "2026-12-21",
+  "heure": "15:00",
+  "canaux": [
+   "Instagram post",
+   "Facebook page"
+  ],
+  "quoi": "Muse post #10 (app)",
+  "source": "muse-posts/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/KOHNOMADLTD26/koh-nomad-media/main/muse-posts/images/app-04-map.jpg"
+  ],
+  "texte": "62 places. Zero account needed.\n\nBrowse where to work and live on the KOH NOMAD map, freely. Create an account only when you want to save, book or get your Passport.\n\n👉 Link in bio\n\n#remotework #coworking #travelmap #kohnomad #workfromanywhere #nomadapp #worklife #solopreneur #remotelife",
+  "id": "2026-12-21 15:00 Muse post #10 (app)"
+ },
+ {
+  "date": "2026-12-21",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2026-12-21 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2026-12-22",
+  "heure": "01:00",
+  "canaux": [
+   "Instagram Reel + TikTok"
+  ],
+  "quoi": "Temples at sunrise (Siem Reap)",
+  "source": "Metricool",
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "id": "2026-12-22 01:00 Temples at sunrise (Siem Reap)"
+ },
+ {
+  "date": "2026-12-22",
+  "heure": "08:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2026-12-22 08:30 Post suivant de linkedin/queue.json"
+ },
+ {
+  "date": "2026-12-22",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : Siem Reap J-13",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Couverture du carrousel du jour, lien Pulse ou produit.",
+  "id": "2026-12-22 09:00 Épingle : Siem Reap J-13"
+ },
+ {
+  "date": "2026-12-22",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "City guides « Where to work »",
+  "source": "calendrier/campagnes/city-guides/campagne.json",
+  "statut": "attend lancement (vérifier la condition)",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/city-guides/where-to-work-in-phnom-penh.jpg"
+  ],
+  "texte": "Where to work in Phnom Penh 💻 Sticker lien : ⟨lien à confirmer⟩ · Sondage « Been to Phnom Penh? »",
+  "id": "2026-12-22 10:00 City guides « Where to work »"
+ },
+ {
+  "date": "2026-12-22",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram carrousel",
+   "Facebook page",
+   "TikTok (photo mode)",
+   "Threads"
+  ],
+  "quoi": "Siem Reap J-13",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Compte à rebours Cambodge : pourquoi Siem Reap, e-visa, coût de vie (sources citées).",
+  "id": "2026-12-22 12:00 Siem Reap J-13"
+ },
+ {
+  "date": "2026-12-22",
+  "heure": "15:00",
+  "canaux": [
+   "Instagram post",
+   "Facebook page"
+  ],
+  "quoi": "Muse post #11 (place)",
+  "source": "muse-posts/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/KOHNOMADLTD26/koh-nomad-media/main/muse-posts/images/lieu-04-justco.jpg"
+  ],
+  "texte": "Certified work spot · Bangkok ✅\n\nJustCo One City Centre, Phloen Chit: high-rise coworking with hot desks, meeting rooms and phone booths, next to BTS Phloen Chit.\n\n👉 Link in bio\n\n#bangkok #coworking #remotework #kohnomad #workfromanywhere #cafeswithwifi #coworkingspace #solopreneur #remotelife",
+  "id": "2026-12-22 15:00 Muse post #11 (place)"
+ },
+ {
+  "date": "2026-12-22",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2026-12-22 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2026-12-23",
+  "heure": "08:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2026-12-23 08:30 Post suivant de linkedin/queue.json"
+ },
+ {
+  "date": "2026-12-23",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : Pulse news de la semaine",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Couverture du carrousel du jour, lien Pulse ou produit.",
+  "id": "2026-12-23 09:00 Épingle : Pulse news de la semaine"
+ },
+ {
+  "date": "2026-12-23",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram carrousel",
+   "Facebook page",
+   "TikTok (photo mode)",
+   "Threads"
+  ],
+  "quoi": "Pulse news de la semaine",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Actu IA/startups/nomades de la semaine, sources citées, CTA koh-nomad.app/pulse.",
+  "id": "2026-12-23 12:00 Pulse news de la semaine"
+ },
+ {
+  "date": "2026-12-23",
+  "heure": "15:00",
+  "canaux": [
+   "Instagram post",
+   "Facebook page"
+  ],
+  "quoi": "Muse post #12 (app)",
+  "source": "muse-posts/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/KOHNOMADLTD26/koh-nomad-media/main/muse-posts/images/app-05-world.jpg"
+  ],
+  "texte": "Your nomad city, live 🌍\n\nKOH NOMAD WORLD: find where to work, meet nomads around you and open your own member shop. Follow what you need, not accounts.\n\n👉 Link in bio\n\n#digitalnomad #community #nomadlife #kohnomad #workfromanywhere #nomadapp #worklife #solopreneur #remotelife",
+  "id": "2026-12-23 15:00 Muse post #12 (app)"
+ },
+ {
+  "date": "2026-12-23",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2026-12-23 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2026-12-24",
+  "heure": "01:00",
+  "canaux": [
+   "Instagram Reel + TikTok"
+  ],
+  "quoi": "Solo founder Christmas",
+  "source": "Metricool",
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "id": "2026-12-24 01:00 Solo founder Christmas"
+ },
+ {
+  "date": "2026-12-24",
+  "heure": "08:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2026-12-24 08:30 Post suivant de linkedin/queue.json"
+ },
+ {
+  "date": "2026-12-24",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : Gift guide nomade",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Couverture du carrousel du jour, lien Pulse ou produit.",
+  "id": "2026-12-24 09:00 Épingle : Gift guide nomade"
+ },
+ {
+  "date": "2026-12-24",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "Founding Nomad (offre de décembre)",
+  "source": "calendrier/campagnes/founding-nomad/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/founding-nomad/slide-05.jpg"
+  ],
+  "texte": "Rappel Noël · Sticker lien : https://koh-nomad.app/member/pass",
+  "id": "2026-12-24 10:00 Founding Nomad (offre de décembre)"
+ },
+ {
+  "date": "2026-12-24",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram carrousel",
+   "Facebook page",
+   "TikTok (photo mode)",
+   "Threads"
+  ],
+  "quoi": "Gift guide nomade",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Idées cadeaux : Planner 2027 (19 €), e-books 9,99 €, Founding Nomad. Prix réels du site seulement.",
+  "id": "2026-12-24 12:00 Gift guide nomade"
+ },
+ {
+  "date": "2026-12-24",
+  "heure": "15:00",
+  "canaux": [
+   "Instagram post",
+   "Facebook page"
+  ],
+  "quoi": "Muse post #13 (place)",
+  "source": "muse-posts/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/KOHNOMADLTD26/koh-nomad-media/main/muse-posts/images/lieu-05-lokl.jpg"
+  ],
+  "texte": "Work spot of the day · Kuala Lumpur ☕\n\nLOKL Coffee Co: a restored shophouse café in the old town. Fast wifi and plenty of sockets.\n\n👉 Link in bio\n\n#kualalumpur #workfromcafe #digitalnomad #kohnomad #workfromanywhere #cafeswithwifi #coworkingspace #solopreneur #remotelife",
+  "id": "2026-12-24 15:00 Muse post #13 (place)"
+ },
+ {
+  "date": "2026-12-24",
+  "heure": "17:00",
+  "canaux": [
+   "Instagram Reel",
+   "TikTok",
+   "Facebook Reel",
+   "YouTube Shorts"
+  ],
+  "quoi": "Réel : Gift guide nomade",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Carrousel du jour animé, son tendance ajouté par Muse.",
+  "id": "2026-12-24 17:00 Réel : Gift guide nomade"
+ },
+ {
+  "date": "2026-12-24",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2026-12-24 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2026-12-25",
+  "heure": "08:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2026-12-25 08:30 Post suivant de linkedin/queue.json"
+ },
+ {
+  "date": "2026-12-25",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : Merry Christmas : tout ce qui est gratuit",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Couverture du carrousel du jour, lien Pulse ou produit.",
+  "id": "2026-12-25 09:00 Épingle : Merry Christmas : tout ce qui est gratuit"
+ },
+ {
+  "date": "2026-12-25",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram carrousel",
+   "Facebook page",
+   "TikTok (photo mode)",
+   "Threads"
+  ],
+  "quoi": "Merry Christmas : tout ce qui est gratuit",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Passport gratuit, top 10 city guides gratuits, carte des cafés, cours gratuits.",
+  "id": "2026-12-25 12:00 Merry Christmas : tout ce qui est gratuit"
+ },
+ {
+  "date": "2026-12-25",
+  "heure": "15:00",
+  "canaux": [
+   "Instagram post",
+   "Facebook page"
+  ],
+  "quoi": "Muse post #14 (place)",
+  "source": "muse-posts/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/KOHNOMADLTD26/koh-nomad-media/main/muse-posts/images/lieu-06-chill-inn.jpg"
+  ],
+  "texte": "Work spot of the day · Koh Samui 🌊\n\nChill Inn CoWorking, Chaweng Noi: desks, fast internet, café and bar, meeting rooms and showers.\n\n👉 Link in bio\n\n#kohsamui #coworking #nomadlife #kohnomad #workfromanywhere #cafeswithwifi #coworkingspace #solopreneur #remotelife",
+  "id": "2026-12-25 15:00 Muse post #14 (place)"
+ },
+ {
+  "date": "2026-12-25",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2026-12-25 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2026-12-26",
+  "heure": "01:00",
+  "canaux": [
+   "Instagram Reel + TikTok"
+  ],
+  "quoi": "Merry Christmas: everything free",
+  "source": "Metricool",
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "id": "2026-12-26 01:00 Merry Christmas: everything free"
+ },
+ {
+  "date": "2026-12-26",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : Koh Nomad 2026 en chiffres",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Couverture du carrousel du jour, lien Pulse ou produit.",
+  "id": "2026-12-26 09:00 Épingle : Koh Nomad 2026 en chiffres"
+ },
+ {
+  "date": "2026-12-26",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram carrousel",
+   "Facebook page",
+   "TikTok (photo mode)",
+   "Threads"
+  ],
+  "quoi": "Koh Nomad 2026 en chiffres",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Bilan de l'année avec chiffres RÉELS (Radar/Stripe/Product Hunt), rien d'inventé.",
+  "id": "2026-12-26 12:00 Koh Nomad 2026 en chiffres"
+ },
+ {
+  "date": "2026-12-26",
+  "heure": "17:00",
+  "canaux": [
+   "Instagram Reel",
+   "TikTok",
+   "Facebook Reel",
+   "YouTube Shorts"
+  ],
+  "quoi": "Réel : Koh Nomad 2026 en chiffres",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Carrousel du jour animé, son tendance ajouté par Muse.",
+  "id": "2026-12-26 17:00 Réel : Koh Nomad 2026 en chiffres"
+ },
+ {
+  "date": "2026-12-26",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2026-12-26 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2026-12-27",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : Mind & money : se reposer sans culpabiliser",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Couverture du carrousel du jour, lien Pulse ou produit.",
+  "id": "2026-12-27 09:00 Épingle : Mind & money : se reposer sans culpabiliser"
+ },
+ {
+  "date": "2026-12-27",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram carrousel",
+   "Facebook page",
+   "TikTok (photo mode)",
+   "Threads"
+  ],
+  "quoi": "Mind & money : se reposer sans culpabiliser",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Santé mentale des entrepreneurs, CTA 100 Days to Change Your Life.",
+  "id": "2026-12-27 12:00 Mind & money : se reposer sans culpabiliser"
+ },
+ {
+  "date": "2026-12-27",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2026-12-27 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2026-12-28",
+  "heure": "01:00",
+  "canaux": [
+   "Instagram Reel + TikTok"
+  ],
+  "quoi": "Before, I waited. Now I ship",
+  "source": "Metricool",
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "id": "2026-12-28 01:00 Before, I waited. Now I ship"
+ },
+ {
+  "date": "2026-12-28",
+  "heure": "08:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2026-12-28 08:30 Post suivant de linkedin/queue.json"
+ },
+ {
+  "date": "2026-12-28",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : Plan 2027 en 5 étapes",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Couverture du carrousel du jour, lien Pulse ou produit.",
+  "id": "2026-12-28 09:00 Épingle : Plan 2027 en 5 étapes"
+ },
+ {
+  "date": "2026-12-28",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram carrousel",
+   "Facebook page",
+   "TikTok (photo mode)",
+   "Threads"
+  ],
+  "quoi": "Plan 2027 en 5 étapes",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "CTA The Digital Nomad Planner 2027 (19 €).",
+  "id": "2026-12-28 12:00 Plan 2027 en 5 étapes"
+ },
+ {
+  "date": "2026-12-28",
+  "heure": "17:00",
+  "canaux": [
+   "Instagram Reel",
+   "TikTok",
+   "Facebook Reel",
+   "YouTube Shorts"
+  ],
+  "quoi": "Réel : Plan 2027 en 5 étapes",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Carrousel du jour animé, son tendance ajouté par Muse.",
+  "id": "2026-12-28 17:00 Réel : Plan 2027 en 5 étapes"
+ },
+ {
+  "date": "2026-12-28",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2026-12-28 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2026-12-29",
+  "heure": "08:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2026-12-29 08:30 Post suivant de linkedin/queue.json"
+ },
+ {
+  "date": "2026-12-29",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : Where to work in Bangkok : top 3",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Couverture du carrousel du jour, lien Pulse ou produit.",
+  "id": "2026-12-29 09:00 Épingle : Where to work in Bangkok : top 3"
+ },
+ {
+  "date": "2026-12-29",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram carrousel",
+   "Facebook page",
+   "TikTok (photo mode)",
+   "Threads"
+  ],
+  "quoi": "Where to work in Bangkok : top 3",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "3 lieux du top 10 Bangkok (vrais lieux de la plateforme), CTA top 10 gratuit.",
+  "id": "2026-12-29 12:00 Where to work in Bangkok : top 3"
+ },
+ {
+  "date": "2026-12-29",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2026-12-29 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2026-12-30",
+  "heure": "01:00",
+  "canaux": [
+   "Instagram Reel + TikTok"
+  ],
+  "quoi": "2027: new cities, same laptop",
+  "source": "Metricool",
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "id": "2026-12-30 01:00 2027: new cities, same laptop"
+ },
+ {
+  "date": "2026-12-30",
+  "heure": "08:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2026-12-30 08:30 Post suivant de linkedin/queue.json"
+ },
+ {
+  "date": "2026-12-30",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : Founding Nomad : derniers jours",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Couverture du carrousel du jour, lien Pulse ou produit.",
+  "id": "2026-12-30 09:00 Épingle : Founding Nomad : derniers jours"
+ },
+ {
+  "date": "2026-12-30",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram carrousel",
+   "Facebook page",
+   "TikTok (photo mode)",
+   "Threads"
+  ],
+  "quoi": "Founding Nomad : derniers jours",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Variante du carrousel Founding Nomad, offre close le 31/12.",
+  "id": "2026-12-30 12:00 Founding Nomad : derniers jours"
+ },
+ {
+  "date": "2026-12-30",
+  "heure": "19:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story",
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Founding Nomad (offre de décembre)",
+  "source": "calendrier/campagnes/founding-nomad/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/founding-nomad/slide-05.jpg"
+  ],
+  "texte": "Last 2 days: Founding Nomad closes 31 Dec · https://koh-nomad.app/member/pass",
+  "id": "2026-12-30 19:00 Founding Nomad (offre de décembre)"
+ },
+ {
+  "date": "2026-12-30",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2026-12-30 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2026-12-31",
+  "heure": "08:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2026-12-31 08:30 Post suivant de linkedin/queue.json"
+ },
+ {
+  "date": "2026-12-31",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : Departures 2027",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Couverture du carrousel du jour, lien Pulse ou produit.",
+  "id": "2026-12-31 09:00 Épingle : Departures 2027"
+ },
+ {
+  "date": "2026-12-31",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story",
+   "LinkedIn"
+  ],
+  "quoi": "Founding Nomad (offre de décembre)",
+  "source": "calendrier/campagnes/founding-nomad/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/founding-nomad/slide-05.jpg"
+  ],
+  "texte": "Last day to become a Founding Nomad: €49 a year, locked for life. Closes tonight. https://koh-nomad.app/member/pass",
+  "id": "2026-12-31 10:00 Founding Nomad (offre de décembre)"
+ },
+ {
+  "date": "2026-12-31",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram carrousel",
+   "Facebook page",
+   "TikTok (photo mode)",
+   "Threads"
+  ],
+  "quoi": "Departures 2027",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Tableau d'aéroport : Siem Reap 4/01, Phnom Penh 12/01, Da Nang ON TIME.",
+  "id": "2026-12-31 12:00 Departures 2027"
+ },
+ {
+  "date": "2026-12-31",
+  "heure": "17:00",
+  "canaux": [
+   "Instagram Reel",
+   "TikTok",
+   "Facebook Reel",
+   "YouTube Shorts"
+  ],
+  "quoi": "Réel : Departures 2027",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Carrousel du jour animé, son tendance ajouté par Muse.",
+  "id": "2026-12-31 17:00 Réel : Departures 2027"
+ },
+ {
+  "date": "2026-12-31",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2026-12-31 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2027-01-01",
+  "heure": "01:00",
+  "canaux": [
+   "Instagram + TikTok"
+  ],
+  "quoi": "Carrousel: café en 5 minutes",
+  "source": "Metricool",
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "id": "2027-01-01 01:00 Carrousel: café en 5 minutes"
+ },
+ {
+  "date": "2027-01-01",
+  "heure": "08:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-01 08:30 Post suivant de linkedin/queue.json"
+ },
+ {
+  "date": "2027-01-01",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : Happy 2027 from Koh Nomad",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Couverture du carrousel du jour.",
+  "id": "2027-01-01 09:00 Épingle : Happy 2027 from Koh Nomad"
+ },
+ {
+  "date": "2027-01-01",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "Story : Happy 2027 from Koh Nomad",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Sondage ou quiz sur le sujet du jour + sticker lien.",
+  "id": "2027-01-01 10:00 Story : Happy 2027 from Koh Nomad"
+ },
+ {
+  "date": "2027-01-01",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram carrousel",
+   "Facebook page",
+   "TikTok (photo mode)",
+   "Threads"
+  ],
+  "quoi": "Happy 2027 from Koh Nomad",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Vœux + départs 2027 (tableau d'aéroport).",
+  "id": "2027-01-01 12:00 Happy 2027 from Koh Nomad"
+ },
+ {
+  "date": "2027-01-01",
+  "heure": "17:00",
+  "canaux": [
+   "Instagram Reel",
+   "TikTok",
+   "Facebook Reel",
+   "YouTube Shorts"
+  ],
+  "quoi": "Réel : Happy 2027 from Koh Nomad",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Carrousel du jour animé (ffmpeg), son tendance ajouté par Muse.",
+  "id": "2027-01-01 17:00 Réel : Happy 2027 from Koh Nomad"
+ },
+ {
+  "date": "2027-01-01",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-01 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2027-01-02",
+  "heure": "01:00",
+  "canaux": [
+   "Instagram Reel + TikTok"
+  ],
+  "quoi": "Rest is part of the work",
+  "source": "Metricool",
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "id": "2027-01-02 01:00 Rest is part of the work"
+ },
+ {
+  "date": "2027-01-02",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : Mind & money",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Couverture du carrousel du jour.",
+  "id": "2027-01-02 09:00 Épingle : Mind & money"
+ },
+ {
+  "date": "2027-01-02",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "Story : Mind & money",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Sondage ou quiz sur le sujet du jour + sticker lien.",
+  "id": "2027-01-02 10:00 Story : Mind & money"
+ },
+ {
+  "date": "2027-01-02",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram carrousel",
+   "Facebook page",
+   "TikTok (photo mode)",
+   "Threads"
+  ],
+  "quoi": "Mind & money",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Santé mentale / santé financière des entrepreneurs, CTA e-book lié.",
+  "id": "2027-01-02 12:00 Mind & money"
+ },
+ {
+  "date": "2027-01-02",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-02 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2027-01-03",
+  "heure": "01:00",
+  "canaux": [
+   "Instagram Reel + TikTok"
+  ],
+  "quoi": "Prompt IA nouvelle ville",
+  "source": "Metricool",
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "id": "2027-01-03 01:00 Prompt IA nouvelle ville"
+ },
+ {
+  "date": "2027-01-03",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : Pulse Debate",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Couverture du carrousel du jour.",
+  "id": "2027-01-03 09:00 Épingle : Pulse Debate"
+ },
+ {
+  "date": "2027-01-03",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "Story : Pulse Debate",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Sondage ou quiz sur le sujet du jour + sticker lien.",
+  "id": "2027-01-03 10:00 Story : Pulse Debate"
+ },
+ {
+  "date": "2027-01-03",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram carrousel",
+   "Facebook page",
+   "TikTok (photo mode)",
+   "Threads"
+  ],
+  "quoi": "Pulse Debate",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Question à 2 camps tirée de src/lib/pulse-debates.ts, CTA voter sur Pulse.",
+  "id": "2027-01-03 12:00 Pulse Debate"
+ },
+ {
+  "date": "2027-01-03",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-03 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2027-01-04",
+  "heure": "01:00",
+  "canaux": [
+   "Instagram Reel + TikTok"
+  ],
+  "quoi": "Solo mum building abroad",
+  "source": "Metricool",
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "id": "2027-01-04 01:00 Solo mum building abroad"
+ },
+ {
+  "date": "2027-01-04",
+  "heure": "08:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-04 08:30 Post suivant de linkedin/queue.json"
+ },
+ {
+  "date": "2027-01-04",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : Siem Reap is LIVE",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Couverture du carrousel du jour.",
+  "id": "2027-01-04 09:00 Épingle : Siem Reap is LIVE"
+ },
+ {
+  "date": "2027-01-04",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "Story : Siem Reap is LIVE",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Sondage ou quiz sur le sujet du jour + sticker lien.",
+  "id": "2027-01-04 10:00 Story : Siem Reap is LIVE"
+ },
+ {
+  "date": "2027-01-04",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram carrousel",
+   "Facebook page",
+   "TikTok (photo mode)",
+   "Threads"
+  ],
+  "quoi": "Siem Reap is LIVE",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Tableau d'aéroport : Siem Reap LIVE, Bangkok/KL/Samui DEPARTED, Phnom Penh ON TIME. CTA top 10 Siem Reap.",
+  "id": "2027-01-04 12:00 Siem Reap is LIVE"
+ },
+ {
+  "date": "2027-01-04",
+  "heure": "17:00",
+  "canaux": [
+   "Instagram Reel",
+   "TikTok",
+   "Facebook Reel",
+   "YouTube Shorts"
+  ],
+  "quoi": "Réel : Siem Reap is LIVE",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Carrousel du jour animé (ffmpeg), son tendance ajouté par Muse.",
+  "id": "2027-01-04 17:00 Réel : Siem Reap is LIVE"
+ },
+ {
+  "date": "2027-01-04",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-04 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2027-01-05",
+  "heure": "08:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-05 08:30 Post suivant de linkedin/queue.json"
+ },
+ {
+  "date": "2027-01-05",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : Pulse news de la semaine",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Couverture du carrousel du jour.",
+  "id": "2027-01-05 09:00 Épingle : Pulse news de la semaine"
+ },
+ {
+  "date": "2027-01-05",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "Story : Pulse news de la semaine",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Sondage ou quiz sur le sujet du jour + sticker lien.",
+  "id": "2027-01-05 10:00 Story : Pulse news de la semaine"
+ },
+ {
+  "date": "2027-01-05",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram carrousel",
+   "Facebook page",
+   "TikTok (photo mode)",
+   "Threads"
+  ],
+  "quoi": "Pulse news de la semaine",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Actu de la semaine (IA, startups, voyage, nomades), sources citées.",
+  "id": "2027-01-05 12:00 Pulse news de la semaine"
+ },
+ {
+  "date": "2027-01-05",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-05 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2027-01-06",
+  "heure": "01:00",
+  "canaux": [
+   "Instagram Reel + TikTok"
+  ],
+  "quoi": "5 free tools",
+  "source": "Metricool",
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "id": "2027-01-06 01:00 5 free tools"
+ },
+ {
+  "date": "2027-01-06",
+  "heure": "08:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-06 08:30 Post suivant de linkedin/queue.json"
+ },
+ {
+  "date": "2027-01-06",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : Where to work in Siem Reap : top 3",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Couverture du carrousel du jour.",
+  "id": "2027-01-06 09:00 Épingle : Where to work in Siem Reap : top 3"
+ },
+ {
+  "date": "2027-01-06",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "Story : Where to work in Siem Reap : top 3",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Sondage ou quiz sur le sujet du jour + sticker lien.",
+  "id": "2027-01-06 10:00 Story : Where to work in Siem Reap : top 3"
+ },
+ {
+  "date": "2027-01-06",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram carrousel",
+   "Facebook page",
+   "TikTok (photo mode)",
+   "Threads"
+  ],
+  "quoi": "Where to work in Siem Reap : top 3",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "3 lieux du top 10 de Siem Reap (vrais lieux), CTA top 10 gratuit / guide complet 3,99 €.",
+  "id": "2027-01-06 12:00 Where to work in Siem Reap : top 3"
+ },
+ {
+  "date": "2027-01-06",
+  "heure": "17:00",
+  "canaux": [
+   "Instagram Reel",
+   "TikTok",
+   "Facebook Reel",
+   "YouTube Shorts"
+  ],
+  "quoi": "Réel : Where to work in Siem Reap : top 3",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Carrousel du jour animé (ffmpeg), son tendance ajouté par Muse.",
+  "id": "2027-01-06 17:00 Réel : Where to work in Siem Reap : top 3"
+ },
+ {
+  "date": "2027-01-06",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-06 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2027-01-07",
+  "heure": "08:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-07 08:30 Post suivant de linkedin/queue.json"
+ },
+ {
+  "date": "2027-01-07",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : Lieu certifié de la semaine (Siem Reap)",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Couverture du carrousel du jour.",
+  "id": "2027-01-07 09:00 Épingle : Lieu certifié de la semaine (Siem Reap)"
+ },
+ {
+  "date": "2027-01-07",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "Story : Lieu certifié de la semaine (Siem Reap)",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Sondage ou quiz sur le sujet du jour + sticker lien.",
+  "id": "2027-01-07 10:00 Story : Lieu certifié de la semaine (Siem Reap)"
+ },
+ {
+  "date": "2027-01-07",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram carrousel",
+   "Facebook page",
+   "TikTok (photo mode)",
+   "Threads"
+  ],
+  "quoi": "Lieu certifié de la semaine (Siem Reap)",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Un vrai lieu certifié de la plateforme : photo, wifi, prises, offre Koh Nomad si elle existe.",
+  "id": "2027-01-07 12:00 Lieu certifié de la semaine (Siem Reap)"
+ },
+ {
+  "date": "2027-01-07",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-07 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2027-01-08",
+  "heure": "01:00",
+  "canaux": [
+   "Instagram Reel + TikTok"
+  ],
+  "quoi": "Start an online business with €0",
+  "source": "Metricool",
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "id": "2027-01-08 01:00 Start an online business with €0"
+ },
+ {
+  "date": "2027-01-08",
+  "heure": "08:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-08 08:30 Post suivant de linkedin/queue.json"
+ },
+ {
+  "date": "2027-01-08",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : Passport : fonction de la semaine",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Couverture du carrousel du jour.",
+  "id": "2027-01-08 09:00 Épingle : Passport : fonction de la semaine"
+ },
+ {
+  "date": "2027-01-08",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "Story : Passport : fonction de la semaine",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Sondage ou quiz sur le sujet du jour + sticker lien.",
+  "id": "2027-01-08 10:00 Story : Passport : fonction de la semaine"
+ },
+ {
+  "date": "2027-01-08",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram carrousel",
+   "Facebook page",
+   "TikTok (photo mode)",
+   "Threads"
+  ],
+  "quoi": "Passport : fonction de la semaine",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Une fonction du Passport gratuit (tampons, tableau des départs, liens), CTA PASSPORT.",
+  "id": "2027-01-08 12:00 Passport : fonction de la semaine"
+ },
+ {
+  "date": "2027-01-08",
+  "heure": "17:00",
+  "canaux": [
+   "Instagram Reel",
+   "TikTok",
+   "Facebook Reel",
+   "YouTube Shorts"
+  ],
+  "quoi": "Réel : Passport : fonction de la semaine",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Carrousel du jour animé (ffmpeg), son tendance ajouté par Muse.",
+  "id": "2027-01-08 17:00 Réel : Passport : fonction de la semaine"
+ },
+ {
+  "date": "2027-01-08",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-08 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2027-01-09",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : Mind & money",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Couverture du carrousel du jour.",
+  "id": "2027-01-09 09:00 Épingle : Mind & money"
+ },
+ {
+  "date": "2027-01-09",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "Story : Mind & money",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Sondage ou quiz sur le sujet du jour + sticker lien.",
+  "id": "2027-01-09 10:00 Story : Mind & money"
+ },
+ {
+  "date": "2027-01-09",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram carrousel",
+   "Facebook page",
+   "TikTok (photo mode)",
+   "Threads"
+  ],
+  "quoi": "Mind & money",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Santé mentale / santé financière des entrepreneurs, CTA e-book lié.",
+  "id": "2027-01-09 12:00 Mind & money"
+ },
+ {
+  "date": "2027-01-09",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-09 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2027-01-10",
+  "heure": "01:00",
+  "canaux": [
+   "Instagram Reel + TikTok"
+  ],
+  "quoi": "Test the café wifi",
+  "source": "Metricool",
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "id": "2027-01-10 01:00 Test the café wifi"
+ },
+ {
+  "date": "2027-01-10",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : Pulse Debate",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Couverture du carrousel du jour.",
+  "id": "2027-01-10 09:00 Épingle : Pulse Debate"
+ },
+ {
+  "date": "2027-01-10",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "Story : Pulse Debate",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Sondage ou quiz sur le sujet du jour + sticker lien.",
+  "id": "2027-01-10 10:00 Story : Pulse Debate"
+ },
+ {
+  "date": "2027-01-10",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram carrousel",
+   "Facebook page",
+   "TikTok (photo mode)",
+   "Threads"
+  ],
+  "quoi": "Pulse Debate",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Question à 2 camps tirée de src/lib/pulse-debates.ts, CTA voter sur Pulse.",
+  "id": "2027-01-10 12:00 Pulse Debate"
+ },
+ {
+  "date": "2027-01-10",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-10 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2027-01-11",
+  "heure": "08:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-11 08:30 Post suivant de linkedin/queue.json"
+ },
+ {
+  "date": "2027-01-11",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : City Pulse : Siem Reap",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Couverture du carrousel du jour.",
+  "id": "2027-01-11 09:00 Épingle : City Pulse : Siem Reap"
+ },
+ {
+  "date": "2027-01-11",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "Story : City Pulse : Siem Reap",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Sondage ou quiz sur le sujet du jour + sticker lien.",
+  "id": "2027-01-11 10:00 Story : City Pulse : Siem Reap"
+ },
+ {
+  "date": "2027-01-11",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram carrousel",
+   "Facebook page",
+   "TikTok (photo mode)",
+   "Threads"
+  ],
+  "quoi": "City Pulse : Siem Reap",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Visa, coût de vie, quartiers pour travailler à Siem Reap (sources officielles citées).",
+  "id": "2027-01-11 12:00 City Pulse : Siem Reap"
+ },
+ {
+  "date": "2027-01-11",
+  "heure": "17:00",
+  "canaux": [
+   "Instagram Reel",
+   "TikTok",
+   "Facebook Reel",
+   "YouTube Shorts"
+  ],
+  "quoi": "Réel : City Pulse : Siem Reap",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Carrousel du jour animé (ffmpeg), son tendance ajouté par Muse.",
+  "id": "2027-01-11 17:00 Réel : City Pulse : Siem Reap"
+ },
+ {
+  "date": "2027-01-11",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-11 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2027-01-12",
+  "heure": "01:00",
+  "canaux": [
+   "Instagram Reel + TikTok"
+  ],
+  "quoi": "Kuala Lumpur cheat sheet",
+  "source": "Metricool",
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "id": "2027-01-12 01:00 Kuala Lumpur cheat sheet"
+ },
+ {
+  "date": "2027-01-12",
+  "heure": "08:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-12 08:30 Post suivant de linkedin/queue.json"
+ },
+ {
+  "date": "2027-01-12",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : Phnom Penh is LIVE",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Couverture du carrousel du jour.",
+  "id": "2027-01-12 09:00 Épingle : Phnom Penh is LIVE"
+ },
+ {
+  "date": "2027-01-12",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "Story : Phnom Penh is LIVE",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Sondage ou quiz sur le sujet du jour + sticker lien.",
+  "id": "2027-01-12 10:00 Story : Phnom Penh is LIVE"
+ },
+ {
+  "date": "2027-01-12",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram carrousel",
+   "Facebook page",
+   "TikTok (photo mode)",
+   "Threads"
+  ],
+  "quoi": "Phnom Penh is LIVE",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Tableau d'aéroport : Phnom Penh LIVE, Siem Reap DEPARTED. CTA top 10 Phnom Penh.",
+  "id": "2027-01-12 12:00 Phnom Penh is LIVE"
+ },
+ {
+  "date": "2027-01-12",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-12 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2027-01-13",
+  "heure": "01:00",
+  "canaux": [
+   "Instagram Reel + TikTok"
+  ],
+  "quoi": "3 AI prompts for captions",
+  "source": "Metricool",
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "id": "2027-01-13 01:00 3 AI prompts for captions"
+ },
+ {
+  "date": "2027-01-13",
+  "heure": "08:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-13 08:30 Post suivant de linkedin/queue.json"
+ },
+ {
+  "date": "2027-01-13",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : Where to work in Phnom Penh : top 3",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Couverture du carrousel du jour.",
+  "id": "2027-01-13 09:00 Épingle : Where to work in Phnom Penh : top 3"
+ },
+ {
+  "date": "2027-01-13",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "Story : Where to work in Phnom Penh : top 3",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Sondage ou quiz sur le sujet du jour + sticker lien.",
+  "id": "2027-01-13 10:00 Story : Where to work in Phnom Penh : top 3"
+ },
+ {
+  "date": "2027-01-13",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram carrousel",
+   "Facebook page",
+   "TikTok (photo mode)",
+   "Threads"
+  ],
+  "quoi": "Where to work in Phnom Penh : top 3",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "3 lieux du top 10 de Phnom Penh (vrais lieux), CTA top 10 gratuit / guide complet 3,99 €.",
+  "id": "2027-01-13 12:00 Where to work in Phnom Penh : top 3"
+ },
+ {
+  "date": "2027-01-13",
+  "heure": "17:00",
+  "canaux": [
+   "Instagram Reel",
+   "TikTok",
+   "Facebook Reel",
+   "YouTube Shorts"
+  ],
+  "quoi": "Réel : Where to work in Phnom Penh : top 3",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Carrousel du jour animé (ffmpeg), son tendance ajouté par Muse.",
+  "id": "2027-01-13 17:00 Réel : Where to work in Phnom Penh : top 3"
+ },
+ {
+  "date": "2027-01-13",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-13 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2027-01-14",
+  "heure": "08:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-14 08:30 Post suivant de linkedin/queue.json"
+ },
+ {
+  "date": "2027-01-14",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : Lieu certifié de la semaine (Phnom Penh)",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Couverture du carrousel du jour.",
+  "id": "2027-01-14 09:00 Épingle : Lieu certifié de la semaine (Phnom Penh)"
+ },
+ {
+  "date": "2027-01-14",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "Story : Lieu certifié de la semaine (Phnom Penh)",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Sondage ou quiz sur le sujet du jour + sticker lien.",
+  "id": "2027-01-14 10:00 Story : Lieu certifié de la semaine (Phnom Penh)"
+ },
+ {
+  "date": "2027-01-14",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram carrousel",
+   "Facebook page",
+   "TikTok (photo mode)",
+   "Threads"
+  ],
+  "quoi": "Lieu certifié de la semaine (Phnom Penh)",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Un vrai lieu certifié de la plateforme : photo, wifi, prises, offre Koh Nomad si elle existe.",
+  "id": "2027-01-14 12:00 Lieu certifié de la semaine (Phnom Penh)"
+ },
+ {
+  "date": "2027-01-14",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-14 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2027-01-15",
+  "heure": "01:00",
+  "canaux": [
+   "Instagram Reel + TikTok"
+  ],
+  "quoi": "New city first-week checklist",
+  "source": "Metricool",
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "id": "2027-01-15 01:00 New city first-week checklist"
+ },
+ {
+  "date": "2027-01-15",
+  "heure": "08:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-15 08:30 Post suivant de linkedin/queue.json"
+ },
+ {
+  "date": "2027-01-15",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : Passport : fonction de la semaine",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Couverture du carrousel du jour.",
+  "id": "2027-01-15 09:00 Épingle : Passport : fonction de la semaine"
+ },
+ {
+  "date": "2027-01-15",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "Story : Passport : fonction de la semaine",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Sondage ou quiz sur le sujet du jour + sticker lien.",
+  "id": "2027-01-15 10:00 Story : Passport : fonction de la semaine"
+ },
+ {
+  "date": "2027-01-15",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram carrousel",
+   "Facebook page",
+   "TikTok (photo mode)",
+   "Threads"
+  ],
+  "quoi": "Passport : fonction de la semaine",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Une fonction du Passport gratuit (tampons, tableau des départs, liens), CTA PASSPORT.",
+  "id": "2027-01-15 12:00 Passport : fonction de la semaine"
+ },
+ {
+  "date": "2027-01-15",
+  "heure": "17:00",
+  "canaux": [
+   "Instagram Reel",
+   "TikTok",
+   "Facebook Reel",
+   "YouTube Shorts"
+  ],
+  "quoi": "Réel : Passport : fonction de la semaine",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Carrousel du jour animé (ffmpeg), son tendance ajouté par Muse.",
+  "id": "2027-01-15 17:00 Réel : Passport : fonction de la semaine"
+ },
+ {
+  "date": "2027-01-15",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-15 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2027-01-16",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : Mind & money",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Couverture du carrousel du jour.",
+  "id": "2027-01-16 09:00 Épingle : Mind & money"
+ },
+ {
+  "date": "2027-01-16",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "Story : Mind & money",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Sondage ou quiz sur le sujet du jour + sticker lien.",
+  "id": "2027-01-16 10:00 Story : Mind & money"
+ },
+ {
+  "date": "2027-01-16",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram carrousel",
+   "Facebook page",
+   "TikTok (photo mode)",
+   "Threads"
+  ],
+  "quoi": "Mind & money",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Santé mentale / santé financière des entrepreneurs, CTA e-book lié.",
+  "id": "2027-01-16 12:00 Mind & money"
+ },
+ {
+  "date": "2027-01-16",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-16 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2027-01-17",
+  "heure": "01:00",
+  "canaux": [
+   "Instagram Reel + TikTok"
+  ],
+  "quoi": "5 mistakes building alone",
+  "source": "Metricool",
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "id": "2027-01-17 01:00 5 mistakes building alone"
+ },
+ {
+  "date": "2027-01-17",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : Pulse Debate",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Couverture du carrousel du jour.",
+  "id": "2027-01-17 09:00 Épingle : Pulse Debate"
+ },
+ {
+  "date": "2027-01-17",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "Story : Pulse Debate",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Sondage ou quiz sur le sujet du jour + sticker lien.",
+  "id": "2027-01-17 10:00 Story : Pulse Debate"
+ },
+ {
+  "date": "2027-01-17",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram carrousel",
+   "Facebook page",
+   "TikTok (photo mode)",
+   "Threads"
+  ],
+  "quoi": "Pulse Debate",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Question à 2 camps tirée de src/lib/pulse-debates.ts, CTA voter sur Pulse.",
+  "id": "2027-01-17 12:00 Pulse Debate"
+ },
+ {
+  "date": "2027-01-17",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-17 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2027-01-18",
+  "heure": "01:00",
+  "canaux": [
+   "Instagram Reel + TikTok"
+  ],
+  "quoi": "Business in one sentence",
+  "source": "Metricool",
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "id": "2027-01-18 01:00 Business in one sentence"
+ },
+ {
+  "date": "2027-01-18",
+  "heure": "08:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-18 08:30 Post suivant de linkedin/queue.json"
+ },
+ {
+  "date": "2027-01-18",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : City Pulse : Phnom Penh",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Couverture du carrousel du jour.",
+  "id": "2027-01-18 09:00 Épingle : City Pulse : Phnom Penh"
+ },
+ {
+  "date": "2027-01-18",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "Story : City Pulse : Phnom Penh",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Sondage ou quiz sur le sujet du jour + sticker lien.",
+  "id": "2027-01-18 10:00 Story : City Pulse : Phnom Penh"
+ },
+ {
+  "date": "2027-01-18",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram carrousel",
+   "Facebook page",
+   "TikTok (photo mode)",
+   "Threads"
+  ],
+  "quoi": "City Pulse : Phnom Penh",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Visa, coût de vie, quartiers pour travailler à Phnom Penh (sources officielles citées).",
+  "id": "2027-01-18 12:00 City Pulse : Phnom Penh"
+ },
+ {
+  "date": "2027-01-18",
+  "heure": "17:00",
+  "canaux": [
+   "Instagram Reel",
+   "TikTok",
+   "Facebook Reel",
+   "YouTube Shorts"
+  ],
+  "quoi": "Réel : City Pulse : Phnom Penh",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Carrousel du jour animé (ffmpeg), son tendance ajouté par Muse.",
+  "id": "2027-01-18 17:00 Réel : City Pulse : Phnom Penh"
+ },
+ {
+  "date": "2027-01-18",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-18 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2027-01-19",
+  "heure": "08:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-19 08:30 Post suivant de linkedin/queue.json"
+ },
+ {
+  "date": "2027-01-19",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : Pulse news de la semaine",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Couverture du carrousel du jour.",
+  "id": "2027-01-19 09:00 Épingle : Pulse news de la semaine"
+ },
+ {
+  "date": "2027-01-19",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "Story : Pulse news de la semaine",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Sondage ou quiz sur le sujet du jour + sticker lien.",
+  "id": "2027-01-19 10:00 Story : Pulse news de la semaine"
+ },
+ {
+  "date": "2027-01-19",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram carrousel",
+   "Facebook page",
+   "TikTok (photo mode)",
+   "Threads"
+  ],
+  "quoi": "Pulse news de la semaine",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Actu de la semaine (IA, startups, voyage, nomades), sources citées.",
+  "id": "2027-01-19 12:00 Pulse news de la semaine"
+ },
+ {
+  "date": "2027-01-19",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-19 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2027-01-20",
+  "heure": "01:00",
+  "canaux": [
+   "Instagram Reel + TikTok"
+  ],
+  "quoi": "Bangkok areas",
+  "source": "Metricool",
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "id": "2027-01-20 01:00 Bangkok areas"
+ },
+ {
+  "date": "2027-01-20",
+  "heure": "08:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-20 08:30 Post suivant de linkedin/queue.json"
+ },
+ {
+  "date": "2027-01-20",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : Where to work in Bangkok : top 3",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Couverture du carrousel du jour.",
+  "id": "2027-01-20 09:00 Épingle : Where to work in Bangkok : top 3"
+ },
+ {
+  "date": "2027-01-20",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "Story : Where to work in Bangkok : top 3",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Sondage ou quiz sur le sujet du jour + sticker lien.",
+  "id": "2027-01-20 10:00 Story : Where to work in Bangkok : top 3"
+ },
+ {
+  "date": "2027-01-20",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram carrousel",
+   "Facebook page",
+   "TikTok (photo mode)",
+   "Threads"
+  ],
+  "quoi": "Where to work in Bangkok : top 3",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "3 lieux du top 10 de Bangkok (vrais lieux), CTA top 10 gratuit / guide complet 3,99 €.",
+  "id": "2027-01-20 12:00 Where to work in Bangkok : top 3"
+ },
+ {
+  "date": "2027-01-20",
+  "heure": "17:00",
+  "canaux": [
+   "Instagram Reel",
+   "TikTok",
+   "Facebook Reel",
+   "YouTube Shorts"
+  ],
+  "quoi": "Réel : Where to work in Bangkok : top 3",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Carrousel du jour animé (ffmpeg), son tendance ajouté par Muse.",
+  "id": "2027-01-20 17:00 Réel : Where to work in Bangkok : top 3"
+ },
+ {
+  "date": "2027-01-20",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-20 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2027-01-21",
+  "heure": "08:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-21 08:30 Post suivant de linkedin/queue.json"
+ },
+ {
+  "date": "2027-01-21",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : Lieu certifié de la semaine (Kuala Lumpur)",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Couverture du carrousel du jour.",
+  "id": "2027-01-21 09:00 Épingle : Lieu certifié de la semaine (Kuala Lumpur)"
+ },
+ {
+  "date": "2027-01-21",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "Story : Lieu certifié de la semaine (Kuala Lumpur)",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Sondage ou quiz sur le sujet du jour + sticker lien.",
+  "id": "2027-01-21 10:00 Story : Lieu certifié de la semaine (Kuala Lumpur)"
+ },
+ {
+  "date": "2027-01-21",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram carrousel",
+   "Facebook page",
+   "TikTok (photo mode)",
+   "Threads"
+  ],
+  "quoi": "Lieu certifié de la semaine (Kuala Lumpur)",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Un vrai lieu certifié de la plateforme : photo, wifi, prises, offre Koh Nomad si elle existe.",
+  "id": "2027-01-21 12:00 Lieu certifié de la semaine (Kuala Lumpur)"
+ },
+ {
+  "date": "2027-01-21",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-21 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2027-01-22",
+  "heure": "01:00",
+  "canaux": [
+   "Instagram Reel + TikTok"
+  ],
+  "quoi": "Voice note into a post",
+  "source": "Metricool",
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "id": "2027-01-22 01:00 Voice note into a post"
+ },
+ {
+  "date": "2027-01-22",
+  "heure": "08:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-22 08:30 Post suivant de linkedin/queue.json"
+ },
+ {
+  "date": "2027-01-22",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : Passport : fonction de la semaine",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Couverture du carrousel du jour.",
+  "id": "2027-01-22 09:00 Épingle : Passport : fonction de la semaine"
+ },
+ {
+  "date": "2027-01-22",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "Story : Passport : fonction de la semaine",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Sondage ou quiz sur le sujet du jour + sticker lien.",
+  "id": "2027-01-22 10:00 Story : Passport : fonction de la semaine"
+ },
+ {
+  "date": "2027-01-22",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram carrousel",
+   "Facebook page",
+   "TikTok (photo mode)",
+   "Threads"
+  ],
+  "quoi": "Passport : fonction de la semaine",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Une fonction du Passport gratuit (tampons, tableau des départs, liens), CTA PASSPORT.",
+  "id": "2027-01-22 12:00 Passport : fonction de la semaine"
+ },
+ {
+  "date": "2027-01-22",
+  "heure": "17:00",
+  "canaux": [
+   "Instagram Reel",
+   "TikTok",
+   "Facebook Reel",
+   "YouTube Shorts"
+  ],
+  "quoi": "Réel : Passport : fonction de la semaine",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Carrousel du jour animé (ffmpeg), son tendance ajouté par Muse.",
+  "id": "2027-01-22 17:00 Réel : Passport : fonction de la semaine"
+ },
+ {
+  "date": "2027-01-22",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-22 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2027-01-23",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : Mind & money",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Couverture du carrousel du jour.",
+  "id": "2027-01-23 09:00 Épingle : Mind & money"
+ },
+ {
+  "date": "2027-01-23",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "Story : Mind & money",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Sondage ou quiz sur le sujet du jour + sticker lien.",
+  "id": "2027-01-23 10:00 Story : Mind & money"
+ },
+ {
+  "date": "2027-01-23",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram carrousel",
+   "Facebook page",
+   "TikTok (photo mode)",
+   "Threads"
+  ],
+  "quoi": "Mind & money",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Santé mentale / santé financière des entrepreneurs, CTA e-book lié.",
+  "id": "2027-01-23 12:00 Mind & money"
+ },
+ {
+  "date": "2027-01-23",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-23 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2027-01-24",
+  "heure": "01:00",
+  "canaux": [
+   "Instagram Reel + TikTok"
+  ],
+  "quoi": "6-line budget",
+  "source": "Metricool",
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "id": "2027-01-24 01:00 6-line budget"
+ },
+ {
+  "date": "2027-01-24",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : Pulse Debate",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Couverture du carrousel du jour.",
+  "id": "2027-01-24 09:00 Épingle : Pulse Debate"
+ },
+ {
+  "date": "2027-01-24",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "Story : Pulse Debate",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Sondage ou quiz sur le sujet du jour + sticker lien.",
+  "id": "2027-01-24 10:00 Story : Pulse Debate"
+ },
+ {
+  "date": "2027-01-24",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram carrousel",
+   "Facebook page",
+   "TikTok (photo mode)",
+   "Threads"
+  ],
+  "quoi": "Pulse Debate",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Question à 2 camps tirée de src/lib/pulse-debates.ts, CTA voter sur Pulse.",
+  "id": "2027-01-24 12:00 Pulse Debate"
+ },
+ {
+  "date": "2027-01-24",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-24 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2027-01-25",
+  "heure": "08:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-25 08:30 Post suivant de linkedin/queue.json"
+ },
+ {
+  "date": "2027-01-25",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : City Pulse : Bangkok",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Couverture du carrousel du jour.",
+  "id": "2027-01-25 09:00 Épingle : City Pulse : Bangkok"
+ },
+ {
+  "date": "2027-01-25",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "Story : City Pulse : Bangkok",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Sondage ou quiz sur le sujet du jour + sticker lien.",
+  "id": "2027-01-25 10:00 Story : City Pulse : Bangkok"
+ },
+ {
+  "date": "2027-01-25",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram carrousel",
+   "Facebook page",
+   "TikTok (photo mode)",
+   "Threads"
+  ],
+  "quoi": "City Pulse : Bangkok",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Visa, coût de vie, quartiers pour travailler à Bangkok (sources officielles citées).",
+  "id": "2027-01-25 12:00 City Pulse : Bangkok"
+ },
+ {
+  "date": "2027-01-25",
+  "heure": "17:00",
+  "canaux": [
+   "Instagram Reel",
+   "TikTok",
+   "Facebook Reel",
+   "YouTube Shorts"
+  ],
+  "quoi": "Réel : City Pulse : Bangkok",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Carrousel du jour animé (ffmpeg), son tendance ajouté par Muse.",
+  "id": "2027-01-25 17:00 Réel : City Pulse : Bangkok"
+ },
+ {
+  "date": "2027-01-25",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-25 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2027-01-26",
+  "heure": "01:00",
+  "canaux": [
+   "Instagram Reel + TikTok"
+  ],
+  "quoi": "One month per city",
+  "source": "Metricool",
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "id": "2027-01-26 01:00 One month per city"
+ },
+ {
+  "date": "2027-01-26",
+  "heure": "08:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-26 08:30 Post suivant de linkedin/queue.json"
+ },
+ {
+  "date": "2027-01-26",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : Pulse news de la semaine",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Couverture du carrousel du jour.",
+  "id": "2027-01-26 09:00 Épingle : Pulse news de la semaine"
+ },
+ {
+  "date": "2027-01-26",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "Story : Pulse news de la semaine",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Sondage ou quiz sur le sujet du jour + sticker lien.",
+  "id": "2027-01-26 10:00 Story : Pulse news de la semaine"
+ },
+ {
+  "date": "2027-01-26",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram carrousel",
+   "Facebook page",
+   "TikTok (photo mode)",
+   "Threads"
+  ],
+  "quoi": "Pulse news de la semaine",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Actu de la semaine (IA, startups, voyage, nomades), sources citées.",
+  "id": "2027-01-26 12:00 Pulse news de la semaine"
+ },
+ {
+  "date": "2027-01-26",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-26 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2027-01-27",
+  "heure": "01:00",
+  "canaux": [
+   "Instagram Reel + TikTok"
+  ],
+  "quoi": "Meet people abroad",
+  "source": "Metricool",
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "id": "2027-01-27 01:00 Meet people abroad"
+ },
+ {
+  "date": "2027-01-27",
+  "heure": "08:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-27 08:30 Post suivant de linkedin/queue.json"
+ },
+ {
+  "date": "2027-01-27",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : Where to work in Koh Samui : top 3",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Couverture du carrousel du jour.",
+  "id": "2027-01-27 09:00 Épingle : Where to work in Koh Samui : top 3"
+ },
+ {
+  "date": "2027-01-27",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "Story : Where to work in Koh Samui : top 3",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Sondage ou quiz sur le sujet du jour + sticker lien.",
+  "id": "2027-01-27 10:00 Story : Where to work in Koh Samui : top 3"
+ },
+ {
+  "date": "2027-01-27",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram carrousel",
+   "Facebook page",
+   "TikTok (photo mode)",
+   "Threads"
+  ],
+  "quoi": "Where to work in Koh Samui : top 3",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "3 lieux du top 10 de Koh Samui (vrais lieux), CTA top 10 gratuit / guide complet 3,99 €.",
+  "id": "2027-01-27 12:00 Where to work in Koh Samui : top 3"
+ },
+ {
+  "date": "2027-01-27",
+  "heure": "17:00",
+  "canaux": [
+   "Instagram Reel",
+   "TikTok",
+   "Facebook Reel",
+   "YouTube Shorts"
+  ],
+  "quoi": "Réel : Where to work in Koh Samui : top 3",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Carrousel du jour animé (ffmpeg), son tendance ajouté par Muse.",
+  "id": "2027-01-27 17:00 Réel : Where to work in Koh Samui : top 3"
+ },
+ {
+  "date": "2027-01-27",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-27 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2027-01-28",
+  "heure": "08:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-28 08:30 Post suivant de linkedin/queue.json"
+ },
+ {
+  "date": "2027-01-28",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : Lieu certifié de la semaine (Koh Samui)",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Couverture du carrousel du jour.",
+  "id": "2027-01-28 09:00 Épingle : Lieu certifié de la semaine (Koh Samui)"
+ },
+ {
+  "date": "2027-01-28",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "Story : Lieu certifié de la semaine (Koh Samui)",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Sondage ou quiz sur le sujet du jour + sticker lien.",
+  "id": "2027-01-28 10:00 Story : Lieu certifié de la semaine (Koh Samui)"
+ },
+ {
+  "date": "2027-01-28",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram carrousel",
+   "Facebook page",
+   "TikTok (photo mode)",
+   "Threads"
+  ],
+  "quoi": "Lieu certifié de la semaine (Koh Samui)",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Un vrai lieu certifié de la plateforme : photo, wifi, prises, offre Koh Nomad si elle existe.",
+  "id": "2027-01-28 12:00 Lieu certifié de la semaine (Koh Samui)"
+ },
+ {
+  "date": "2027-01-28",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-28 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2027-01-29",
+  "heure": "01:00",
+  "canaux": [
+   "Instagram Reel + TikTok"
+  ],
+  "quoi": "Koh Samui for remote workers",
+  "source": "Metricool",
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "id": "2027-01-29 01:00 Koh Samui for remote workers"
+ },
+ {
+  "date": "2027-01-29",
+  "heure": "08:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-29 08:30 Post suivant de linkedin/queue.json"
+ },
+ {
+  "date": "2027-01-29",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : Passport : fonction de la semaine",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Couverture du carrousel du jour.",
+  "id": "2027-01-29 09:00 Épingle : Passport : fonction de la semaine"
+ },
+ {
+  "date": "2027-01-29",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "Story : Passport : fonction de la semaine",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Sondage ou quiz sur le sujet du jour + sticker lien.",
+  "id": "2027-01-29 10:00 Story : Passport : fonction de la semaine"
+ },
+ {
+  "date": "2027-01-29",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram carrousel",
+   "Facebook page",
+   "TikTok (photo mode)",
+   "Threads"
+  ],
+  "quoi": "Passport : fonction de la semaine",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Une fonction du Passport gratuit (tampons, tableau des départs, liens), CTA PASSPORT.",
+  "id": "2027-01-29 12:00 Passport : fonction de la semaine"
+ },
+ {
+  "date": "2027-01-29",
+  "heure": "17:00",
+  "canaux": [
+   "Instagram Reel",
+   "TikTok",
+   "Facebook Reel",
+   "YouTube Shorts"
+  ],
+  "quoi": "Réel : Passport : fonction de la semaine",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Carrousel du jour animé (ffmpeg), son tendance ajouté par Muse.",
+  "id": "2027-01-29 17:00 Réel : Passport : fonction de la semaine"
+ },
+ {
+  "date": "2027-01-29",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-29 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2027-01-30",
+  "heure": "01:00",
+  "canaux": [
+   "Instagram Reel + TikTok"
+  ],
+  "quoi": "AI prompt: business idea",
+  "source": "Metricool",
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "id": "2027-01-30 01:00 AI prompt: business idea"
+ },
+ {
+  "date": "2027-01-30",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : Mind & money",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Couverture du carrousel du jour.",
+  "id": "2027-01-30 09:00 Épingle : Mind & money"
+ },
+ {
+  "date": "2027-01-30",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "Story : Mind & money",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Sondage ou quiz sur le sujet du jour + sticker lien.",
+  "id": "2027-01-30 10:00 Story : Mind & money"
+ },
+ {
+  "date": "2027-01-30",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram carrousel",
+   "Facebook page",
+   "TikTok (photo mode)",
+   "Threads"
+  ],
+  "quoi": "Mind & money",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Santé mentale / santé financière des entrepreneurs, CTA e-book lié.",
+  "id": "2027-01-30 12:00 Mind & money"
+ },
+ {
+  "date": "2027-01-30",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-30 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ },
+ {
+  "date": "2027-01-31",
+  "heure": "01:00",
+  "canaux": [
+   "Instagram Reel + TikTok"
+  ],
+  "quoi": "Why I'm building Koh Nomad",
+  "source": "Metricool",
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "id": "2027-01-31 01:00 Why I'm building Koh Nomad"
+ },
+ {
+  "date": "2027-01-31",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : Pulse Debate",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Couverture du carrousel du jour.",
+  "id": "2027-01-31 09:00 Épingle : Pulse Debate"
+ },
+ {
+  "date": "2027-01-31",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "Story : Pulse Debate",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Sondage ou quiz sur le sujet du jour + sticker lien.",
+  "id": "2027-01-31 10:00 Story : Pulse Debate"
+ },
+ {
+  "date": "2027-01-31",
+  "heure": "12:00",
+  "canaux": [
+   "Instagram carrousel",
+   "Facebook page",
+   "TikTok (photo mode)",
+   "Threads"
+  ],
+  "quoi": "Pulse Debate",
+  "source": "calendrier/plan-a-produire.json",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "texte": "Question à 2 camps tirée de src/lib/pulse-debates.ts, CTA voter sur Pulse.",
+  "id": "2027-01-31 12:00 Pulse Debate"
+ },
+ {
+  "date": "2027-01-31",
+  "heure": "20:00",
+  "canaux": [
+   "Groupe Facebook (1 groupe)"
+  ],
+  "quoi": "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-31 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
+ }
+]

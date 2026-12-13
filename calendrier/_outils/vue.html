@@ -1,0 +1,64 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calendrier éditorial Koh Nomad</title>
+<meta name="claude:search" content="Calendrier éditorial jour par jour, heure par heure, de tous les posts Koh Nomad sur Instagram, TikTok, Facebook, Pinterest, LinkedIn et YouTube. On filtre par canal ou par statut. Planning de publication façon tableau des départs d'aéroport, vert sombre et citron.">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f7ee,#06140c);--card:light-dark(#fff,#0d2216);--ink:light-dark(#0b2a17,#eef3e6);--mut:light-dark(#5b6e60,#9fb3a4);--lime:#d5f78a;--deep:#0b2a17;--line:light-dark(#e2e9dc,#1c3626)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Jost,system-ui,sans-serif;overflow-x:clip}
+header{background:var(--deep);color:#eef3e6;padding:28px 16px 22px}
+header div,main{max-width:860px;margin:auto}
+h1{font-size:clamp(30px,6vw,46px);line-height:1.05;margin:0 0 8px;font-weight:800}
+h1 b{color:var(--lime)}
+header p{margin:0;color:#b9cbbd}
+.kpi{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.kpi span{background:rgba(255,255,255,.08);border-radius:14px;padding:8px 14px;font-size:14px}
+.kpi strong{display:block;font-size:24px;color:var(--lime)}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 16px}
+nav div{max-width:860px;margin:auto;display:flex;gap:8px;overflow-x:auto}
+button{flex:none;font:600 15px Jost,sans-serif;min-height:44px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--deep);color:var(--lime);border-color:var(--deep)}
+button:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
+main{padding:8px 16px 60px}
+h2{font-size:20px;margin:28px 0 10px;display:flex;gap:10px;align-items:baseline}
+h2 small{color:var(--mut);font-weight:400;font-size:15px}
+.today h2:after{content:"Aujourd'hui";background:var(--lime);color:var(--deep);font-size:13px;border-radius:99px;padding:2px 10px}
+.row{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin-bottom:8px}
+.t{font-weight:800;font-size:18px;font-variant-numeric:tabular-nums}
+.q{font-weight:600}
+.c{color:var(--mut);font-size:14px}
+.s{display:inline-block;font-size:13px;border-radius:99px;padding:1px 10px;margin-top:4px;font-weight:600}
+.auto{background:light-dark(#e6ecf7,#1d2a44);color:light-dark(#2d4a80,#a9c0f0)}
+.pub{background:var(--lime);color:var(--deep)}
+.wait{background:light-dark(#fdf0d2,#3c2f12);color:light-dark(#7a5408,#f3d58f)}
+.prod{background:light-dark(#f1e4f6,#33213b);color:light-dark(#6c2c86,#e2b8f2)}
+.done{background:light-dark(#dff3e3,#163a20);color:light-dark(#1d6b32,#9de0ae)}
+</style></head><body>
+<header><div><h1>Calendrier <b>éditorial</b></h1><p>Tous les posts Koh Nomad, heure de Bangkok. Généré depuis les files du dépôt koh-nomad-media.</p><div class="kpi" id="kpi"></div></div></header>
+<nav><div id="f"></div></nav>
+<main id="m"></main>
+<script>{
+const E=/*DATA*/[];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const cls=s=>s.startsWith("programmé")?["auto","Metricool (auto)"]:s.startsWith("attend")?["wait","Attend lancement"]:s.startsWith("à produire")?["prod","Claude produit"]:s==="publié"?["done","Publié"]:["pub","Muse publie"];
+const F=[["all","Tout"],["Instagram","Instagram"],["TikTok","TikTok"],["Facebook","Facebook"],["Groupe","Groupes FB"],["Pinterest","Pinterest"],["LinkedIn","LinkedIn"],["YouTube","YouTube"],["wait","En attente"],["prod","À produire"]];
+let cur="all";try{cur=localStorage.getItem("kn-cal-f")||"all"}catch(e){}
+const d=new Date(),today=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+const J=["dim","lun","mar","mer","jeu","ven","sam"];
+const k=(n,l)=>`<span><strong>${n}</strong>${l}</span>`;
+document.getElementById("kpi").innerHTML=k(E.length,"posts prévus")+k(E.filter(e=>cls(e.statut)[0]==="auto").length,"Metricool")+k(E.filter(e=>cls(e.statut)[0]==="pub").length,"Muse")+k(E.filter(e=>cls(e.statut)[0]==="prod").length,"à produire");
+function draw(){
+ const L=E.filter(e=>cur==="all"||(cur==="wait"||cur==="prod"?cls(e.statut)[0]===cur:e.canaux.join(" ").includes(cur)));
+ let h="",day="";
+ for(const e of L){ if(e.date!==day){ if(day)h+="</section>"; day=e.date; const x=new Date(day+"T12:00:00");
+   h+=`<section class="${day===today?"today":""}" id="d${day}"><h2>${J[x.getDay()]} ${x.getDate()}/${x.getMonth()+1}<small>${x.getFullYear()}</small></h2>`;}
+  const [c,l]=cls(e.statut);
+  h+=`<div class="row"><div class="t">${esc(e.heure)}</div><div><div class="q">${esc(e.quoi)}</div><div class="c">${esc(e.canaux.join(" · "))}</div><span class="s ${c}">${l}</span></div></div>`;}
+ document.getElementById("m").innerHTML=h+(day?"</section>":"<p>Rien pour ce filtre.</p>");
+ document.getElementById("f").innerHTML=F.map(([v,l])=>`<button id="f-${v}" aria-pressed="${v===cur}" data-v="${v}">${l}</button>`).join("");
+}
+document.getElementById("f").addEventListener("click",ev=>{const b=ev.target.closest("button");if(!b)return;cur=b.dataset.v;try{localStorage.setItem("kn-cal-f",cur)}catch(e){}draw()});
+draw();
+const t=document.getElementById("d"+today);if(t)t.scrollIntoView();
+}</script></body></html>

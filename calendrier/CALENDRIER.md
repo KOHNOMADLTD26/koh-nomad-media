@@ -14,10 +14,17 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
+| 09:00 | Pinterest | Épingle : How to test GPT-6.3 Astra: 5 smart steps for solo founders | `pinterest/2026-12-13/pins.json` | 🟢 |
+| 11:00 | Pinterest | Épingle : How to pick the right business bank as a freelancer | `pinterest/2026-12-13/pins.json` | 🟢 |
 | 12:00 | TikTok | Carrousel tour de l'appli | `Metricool` | 🤖 |
 | 12:00 | Instagram (carrousel), Facebook (album), TikTok (photo mode), LinkedIn (document/carrousel, jour ouvré sinon lundi suivant), Threads | Carrousel Pulse 02-ia-vc | `pulse/carrousels-pulse-dec13/planning.json` | 🟢 |
+| 13:00 | Pinterest | Épingle : 5 security habits every small business needs | `pinterest/2026-12-13/pins.json` | 🟢 |
 | 15:00 | Instagram post, Facebook page | Muse post #2 (pulse) | `muse-posts/queue.json` | 🟢 |
+| 15:00 | Pinterest | Épingle : What a strong dollar means for digital nomads | `pinterest/2026-12-13/pins.json` | 🟢 |
+| 18:00 | Pinterest | Épingle : Israel's new prime minister Gadi Eisenkot, explained | `pinterest/2026-12-13/pins.json` | 🟢 |
 | 20:00 | Groupe Facebook (1 groupe) | Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise) | `règle` | 🟢 |
+| 20:30 | Pinterest | Épingle city guide : Where to work in Kuala Lumpur | `pinterest/city-guides/pins.json` | 🟢 |
+| 21:00 | Pinterest | Épingle : Cheaper flights to Thailand this winter: Winter Blast guide | `pinterest/2026-12-13/pins.json` | 🟢 |
 
 ## lun 14/12/2026
 
@@ -30,6 +37,7 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | 17:00 | Instagram Reel, TikTok, Facebook Reel, YouTube Shorts | Passport · Reel | `passport/posts-muse-dec13/planning.json` | 🟢 |
 | 19:00 | Instagram carrousel, Facebook page (album), TikTok (photo mode), Threads | Founding Nomad (offre de décembre) | `calendrier/campagnes/founding-nomad/campagne.json` | 🟢 |
 | 20:00 | Groupe Facebook (1 groupe) | Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise) | `règle` | 🟢 |
+| 20:30 | Pinterest | Épingle city guide : Where to work in Bangkok | `pinterest/city-guides/pins.json` | 🟢 |
 
 ## mar 15/12/2026
 
@@ -42,6 +50,7 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | 17:00 | Instagram, Facebook, TikTok (photo), LinkedIn, Threads | Passport · Carrousel | `passport/posts-muse-dec13/planning.json` | 🟢 |
 | 19:00 | Instagram Reel, TikTok, Facebook Reel, YouTube Shorts | Founding Nomad (offre de décembre) | `calendrier/campagnes/founding-nomad/campagne.json` | 🟢 |
 | 20:00 | Groupe Facebook (1 groupe) | Founding Nomad (offre de décembre) | `calendrier/campagnes/founding-nomad/campagne.json` | 🟢 |
+| 20:30 | Pinterest | Épingle city guide : Where to work in Koh Samui | `pinterest/city-guides/pins.json` | 🟢 |
 
 ## mer 16/12/2026
 
@@ -55,6 +64,7 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | 15:00 | Instagram post, Facebook page | Muse post #5 (place) | `muse-posts/queue.json` | 🟢 |
 | 19:00 | Instagram carrousel, Facebook page (album), TikTok (photo mode), Threads | City guides « Where to work » | `calendrier/campagnes/city-guides/campagne.json` | ⏳ |
 | 20:00 | Groupe Facebook (1 groupe) | City guides « Where to work » | `calendrier/campagnes/city-guides/campagne.json` | ⏳ |
+| 20:30 | Pinterest | Épingle city guide : Where to work in Siem Reap | `pinterest/city-guides/pins.json` | 🟢 |
 
 ## jeu 17/12/2026
 
@@ -62,7 +72,6 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 |---|---|---|---|---|
 | 01:00 | TikTok | Nomad truths #2 | `Metricool` | 🤖 |
 | 08:30 | LinkedIn | Post suivant de linkedin/queue.json | `linkedin/queue.json` | 🟢 |
-| 09:00 | Pinterest | City guides « Where to work » | `calendrier/campagnes/city-guides/campagne.json` | ⏳ |
 | 09:00 | Pinterest | Founding Nomad (offre de décembre) | `calendrier/campagnes/founding-nomad/campagne.json` | 🟢 |
 | 10:00 | Instagram Story, Facebook Story | Founding Nomad (offre de décembre) | `calendrier/campagnes/founding-nomad/campagne.json` | 🟢 |
 | 12:00 | Instagram (carrousel), Facebook (album), TikTok (photo mode), LinkedIn (document/carrousel, jour ouvré sinon lundi suivant), Threads | Carrousel Pulse 06-solo | `pulse/carrousels-pulse-dec13/planning.json` | 🟢 |
@@ -70,6 +79,7 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | 17:00 | Instagram, Facebook, TikTok (photo), LinkedIn, Threads | Passport · Carrousel | `passport/posts-muse-dec13/planning.json` | 🟢 |
 | 19:00 | Instagram Reel, TikTok, Facebook Reel, YouTube Shorts | City guides « Where to work » | `calendrier/campagnes/city-guides/campagne.json` | ⏳ |
 | 20:00 | Groupe Facebook (1 groupe) | Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise) | `règle` | 🟢 |
+| 20:30 | Pinterest | Épingle city guide : Where to work in Phnom Penh | `pinterest/city-guides/pins.json` | 🟢 |
 
 ## ven 18/12/2026
 
@@ -78,7 +88,6 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | 01:00 | Instagram Reel + TikTok | Add to cart: nomad starter kit | `Metricool` | 🤖 |
 | 08:30 | LinkedIn | Boarding Pass (mini guide d'arrivée) | `calendrier/campagnes/boarding-pass/campagne.json` | ⏳ |
 | 09:00 | Pinterest | Boarding Pass (mini guide d'arrivée) | `calendrier/campagnes/boarding-pass/campagne.json` | ⏳ |
-| 09:00 | Pinterest | City guides « Where to work » | `calendrier/campagnes/city-guides/campagne.json` | ⏳ |
 | 10:00 | Instagram Story, Facebook Story | City guides « Where to work » | `calendrier/campagnes/city-guides/campagne.json` | ⏳ |
 | 12:00 | Instagram (carrousel), Facebook (album), TikTok (photo mode), LinkedIn (document/carrousel, jour ouvré sinon lundi suivant), Threads | Carrousel Pulse 07-vc | `pulse/carrousels-pulse-dec13/planning.json` | 🟢 |
 | 15:00 | Instagram post, Facebook page | Muse post #7 (app) | `muse-posts/queue.json` | 🟢 |
@@ -92,7 +101,6 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 |---|---|---|---|---|
 | 01:00 | TikTok | Me: I haven't done much this year | `Metricool` | 🤖 |
 | 08:30 | LinkedIn | City guides « Where to work » | `calendrier/campagnes/city-guides/campagne.json` | ⏳ |
-| 09:00 | Pinterest | City guides « Where to work » | `calendrier/campagnes/city-guides/campagne.json` | ⏳ |
 | 10:00 | Instagram Story, Facebook Story | City guides « Where to work » | `calendrier/campagnes/city-guides/campagne.json` | ⏳ |
 | 12:00 | Instagram (carrousel), Facebook (album), TikTok (photo mode), LinkedIn (document/carrousel, jour ouvré sinon lundi suivant), Threads | Carrousel Pulse 08-outils | `pulse/carrousels-pulse-dec13/planning.json` | 🟢 |
 | 15:00 | Instagram post, Facebook page | Muse post #8 (place) | `muse-posts/queue.json` | 🟢 |
@@ -104,7 +112,6 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
 | 01:00 | Instagram Reel + TikTok | 4 businesses you can run from a café | `Metricool` | 🤖 |
-| 09:00 | Pinterest | City guides « Where to work » | `calendrier/campagnes/city-guides/campagne.json` | ⏳ |
 | 10:00 | Instagram Stories, Facebook Stories | Passport · Stories (rediffusion) | `passport/posts-muse-dec13/planning.json` | 🟢 |
 | 10:00 | Instagram Story, Facebook Story | Boarding Pass (mini guide d'arrivée) | `calendrier/campagnes/boarding-pass/campagne.json` | ⏳ |
 | 10:00 | Instagram Story, Facebook Story | City guides « Where to work » | `calendrier/campagnes/city-guides/campagne.json` | ⏳ |
@@ -119,7 +126,6 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 |---|---|---|---|---|
 | 01:00 | TikTok | KL underrated workspaces | `Metricool` | 🤖 |
 | 08:30 | LinkedIn | Post suivant de linkedin/queue.json | `linkedin/queue.json` | 🟢 |
-| 09:00 | Pinterest | City guides « Where to work » | `calendrier/campagnes/city-guides/campagne.json` | ⏳ |
 | 10:00 | Instagram Story, Facebook Story | City guides « Where to work » | `calendrier/campagnes/city-guides/campagne.json` | ⏳ |
 | 12:00 | Instagram (carrousel), Facebook (album), TikTok (photo mode), LinkedIn (document/carrousel, jour ouvré sinon lundi suivant), Threads | Carrousel Pulse 10-budget | `pulse/carrousels-pulse-dec13/planning.json` | 🟢 |
 | 15:00 | Instagram post, Facebook page | Muse post #10 (app) | `muse-posts/queue.json` | 🟢 |

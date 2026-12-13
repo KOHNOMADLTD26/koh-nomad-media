@@ -40,6 +40,18 @@ for p in J("muse-posts/queue.json"):
     add(p["date"], "15:00", ["Instagram post", "Facebook page"], f"Muse post #{p['n']} ({p['theme']})",
         "muse-posts/queue.json", "à publier", media=p["media"], texte=p["texte_instagram"])
 
+# 4b. Pinterest : épingles du jour (pinterest/AAAA-MM-JJ/pins.json) + city guides (une par jour dès le 13/12)
+RAW = "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/"
+HP = ["09:00", "11:00", "13:00", "15:00", "18:00", "21:00", "22:00", "23:00"]
+for f in sorted(glob.glob(os.path.join(ROOT, "pinterest", "20*", "pins.json"))):
+    day = os.path.basename(os.path.dirname(f))
+    for i, p in enumerate(json.load(open(f))):
+        add(day, HP[min(i, len(HP) - 1)], ["Pinterest"], f"Épingle : {p['title']}", f"pinterest/{day}/pins.json", p.get("statut", "à publier"),
+            media=[f"{RAW}pinterest/{day}/{p['image']}"], texte=f"{p['title']}\n\n{p['description']}\n\nTableau : {p.get('board')} · Lien : {p['link']}")
+for i, p in enumerate(J("pinterest/city-guides/pins.json")):
+    add(DEBUT + dt.timedelta(days=i), "20:30", ["Pinterest"], f"Épingle city guide : {p['title'].split(':')[0]}", "pinterest/city-guides/pins.json", p.get("statut", "à publier"),
+        media=[f"{RAW}pinterest/city-guides/{p['image']}"], texte=f"{p['title']}\n\n{p['description']}\n\nTableau : {p.get('board')} · Lien : {p['link']}")
+
 # 5. Campagnes produits (la chaîne : chaque nouveau produit = un dossier campagnes/<slug>/)
 attente = []
 for f in sorted(glob.glob(os.path.join(C, "campagnes", "*", "campagne.json"))):

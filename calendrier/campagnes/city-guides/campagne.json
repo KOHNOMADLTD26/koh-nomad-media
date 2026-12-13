@@ -72,66 +72,6 @@
    "texte": "Your office for the next city is already picked ☕💻 Top 10 work spots, free, in 5 cities. Comment GUIDE for the link.\n#digitalnomad #workfromanywhere #coworking #kohnomad"
   },
   {
-   "j": 1,
-   "heure": "09:00",
-   "canaux": [
-    "Pinterest"
-   ],
-   "media": [
-    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/city-guides/where-to-work-in-bangkok.jpg"
-   ],
-   "texte": "Where to work in Bangkok: cafés & coworking for digital nomads",
-   "note": "Titre/description/tableau : pinterest/city-guides/pins.json, lien = {lien}"
-  },
-  {
-   "j": 2,
-   "heure": "09:00",
-   "canaux": [
-    "Pinterest"
-   ],
-   "media": [
-    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/city-guides/where-to-work-in-kuala-lumpur.jpg"
-   ],
-   "texte": "Where to work in Kuala Lumpur: cafés & coworking for digital nomads",
-   "note": "Titre/description/tableau : pinterest/city-guides/pins.json, lien = {lien}"
-  },
-  {
-   "j": 3,
-   "heure": "09:00",
-   "canaux": [
-    "Pinterest"
-   ],
-   "media": [
-    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/city-guides/where-to-work-in-koh-samui.jpg"
-   ],
-   "texte": "Where to work in Koh Samui: cafés & coworking for digital nomads",
-   "note": "Titre/description/tableau : pinterest/city-guides/pins.json, lien = {lien}"
-  },
-  {
-   "j": 4,
-   "heure": "09:00",
-   "canaux": [
-    "Pinterest"
-   ],
-   "media": [
-    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/city-guides/where-to-work-in-siem-reap.jpg"
-   ],
-   "texte": "Where to work in Siem Reap: cafés & coworking for digital nomads",
-   "note": "Titre/description/tableau : pinterest/city-guides/pins.json, lien = {lien}"
-  },
-  {
-   "j": 5,
-   "heure": "09:00",
-   "canaux": [
-    "Pinterest"
-   ],
-   "media": [
-    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/city-guides/where-to-work-in-phnom-penh.jpg"
-   ],
-   "texte": "Where to work in Phnom Penh: cafés & coworking for digital nomads",
-   "note": "Titre/description/tableau : pinterest/city-guides/pins.json, lien = {lien}"
-  },
-  {
    "j": 2,
    "heure": "10:00",
    "canaux": [

@@ -1,0 +1,308 @@
+{
+  "version": 1,
+  "command": "social_saved_sync",
+  "requestedBy": "Founder",
+  "generatedAt": "2026-12-13T01:10:00.000Z",
+  "items": [
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.sandboxco.space/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Sandbox Coworking Sri Petaling",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Sri Petaling",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "22-1 Jalan Radin Bagus 3, Sri Petaling, 57000 Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.sandboxco.space/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.sandboxco.space/",
+        "officialInstagram": null,
+        "email": "info@sandboxco.space",
+        "description": "Neighbourhood coworking in Sri Petaling with hot desks, private offices and meeting rooms.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.arccspaces.com/my-en/locations/kuala-lumpur/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Arcc Spaces Pavilion Tower",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Bukit Bintang",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Pavilion Tower, 75 Jalan Raja Chulan, 50200 Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.arccspaces.com/my-en/locations/kuala-lumpur/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.arccspaces.com/my-en/locations/kuala-lumpur/",
+        "officialInstagram": "arcc_spaces",
+        "email": "sales@arccspaces.com",
+        "description": "Premium coworking in Pavilion Tower, in the heart of KL city centre, connected to shops and cafés.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Phnom Penh",
+        "url": "https://phnompenh.impacthub.net/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Impact Hub Phnom Penh",
+        "aliases": [],
+        "city": "Phnom Penh",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Tuol Tompoung",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "#65 Street 123, Tuol Tompoung 1, Chamkar Mon, Phnom Penh",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://phnompenh.impacthub.net/",
+        "coordinatesSourceUrl": null,
+        "website": "https://phnompenh.impacthub.net/",
+        "officialInstagram": "impacthubpp",
+        "email": null,
+        "description": "Community coworking and start-up hub near the Russian Market, with events and meeting rooms.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://colony.work/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Colony KLCC",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "KLCC",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Vipod Residences, 6 Jalan Kia Peng, 50450 Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://colony.work/",
+        "coordinatesSourceUrl": null,
+        "website": "https://colony.work/",
+        "officialInstagram": "colony.work",
+        "email": null,
+        "description": "Design-led coworking and private offices a short walk from the Petronas Towers.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://colony.work/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Colony The MET Mont Kiara",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Mont Kiara",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Levels 9 and 10, The MET Corporate Towers, 20 Jalan Dutamas 2, 50480 Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://colony.work/",
+        "coordinatesSourceUrl": null,
+        "website": "https://colony.work/",
+        "officialInstagram": "colony.work",
+        "email": null,
+        "description": "Two floors of coworking and offices in Mont Kiara, popular with remote workers living nearby.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.imjerry.la/petaling-street-coworking-space/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Jerry Petaling Street",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Chinatown",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Level 11, Bangunan Pak Peng, 69 Jalan Petaling, City Centre, 50000 Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.imjerry.la/petaling-street-coworking-space/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.imjerry.la/petaling-street-coworking-space/",
+        "officialInstagram": "imjerry.la",
+        "email": null,
+        "description": "Affordable coworking above Petaling Street in Chinatown, with city views.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.imjerry.la/hartamas-coworking-space/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Jerry Sri Hartamas",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Sri Hartamas",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "No. 74 (Level 2), Jalan 27/70A, Desa Sri Hartamas, 50470 Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.imjerry.la/hartamas-coworking-space/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.imjerry.la/hartamas-coworking-space/",
+        "officialInstagram": "imjerry.la",
+        "email": null,
+        "description": "Friendly coworking in Desa Sri Hartamas, surrounded by cafés and restaurants.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://lemon-treehouse.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Lemon Treehouse Bangsar South",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Bangsar South",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Unit 3A-06, Tower A, Vertical Business Suite, Bangsar South City, No. 8 Jalan Kerinchi, 59200 Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://lemon-treehouse.com/",
+        "coordinatesSourceUrl": null,
+        "website": "https://lemon-treehouse.com/",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Small coworking in Bangsar South for freelancers and small teams.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Phnom Penh",
+        "url": "https://www.spacesworks.com/en/kh/phnom-penh/phnom-penh/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Spaces Canadia Tower",
+        "aliases": [],
+        "city": "Phnom Penh",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Daun Penh",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "18/F Canadia Bank Tower, No. 315 Ang Doung St corner Monivong Blvd, Phnom Penh 12202",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.spacesworks.com/en/kh/phnom-penh/phnom-penh/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.spacesworks.com/en/kh/phnom-penh/phnom-penh/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking on the 18th floor of Canadia Tower with views over central Phnom Penh.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Phnom Penh",
+        "url": "https://www.spacesworks.com/en/kh/phnom-penh/phnom-penh/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Spaces Exchange Square",
+        "aliases": [],
+        "city": "Phnom Penh",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Daun Penh",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Building #19&20, Street 106, 14th Floor, Exchange Square, Phnom Penh 12202",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.spacesworks.com/en/kh/phnom-penh/phnom-penh/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.spacesworks.com/en/kh/phnom-penh/phnom-penh/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking in Exchange Square near Wat Phnom, central and easy to reach.",
+        "confidence": "HIGH"
+      }
+    }
+  ]
+}

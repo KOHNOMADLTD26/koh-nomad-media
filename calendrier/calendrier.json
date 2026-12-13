@@ -17,6 +17,19 @@
  },
  {
   "date": "2026-12-13",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "Story : repartager le post de 12:00 + sondage",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2026-12-13 10:00 Story : repartager le post de 12:00 + sondage"
+ },
+ {
+  "date": "2026-12-13",
   "heure": "11:00",
   "canaux": [
    "Pinterest"
@@ -137,6 +150,18 @@
  },
  {
   "date": "2026-12-13",
+  "heure": "18:00",
+  "canaux": [
+   "YouTube Shorts"
+  ],
+  "quoi": "Short : carrousel de 12:00 animé",
+  "source": "règle",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "id": "2026-12-13 18:00 Short : carrousel de 12:00 animé"
+ },
+ {
+  "date": "2026-12-13",
   "heure": "20:00",
   "canaux": [
    "Groupe Facebook (1 groupe)"
@@ -206,6 +231,19 @@
   ],
   "texte": "December only: become a Founding Nomad of KOH NOMAD.\n\n€49 a year, price locked for life. Includes the Economy pass, the e-book “100 Steps to Become a Digital Nomad” and our complete city guides for Bangkok, Koh Samui and Kuala Lumpur.\n\nThe offer closes on 31 December.\n\n👉 https://koh-nomad.app/member/pass\n\n#digitalnomad #remotework #kohnomad",
   "id": "2026-12-14 08:30 Founding Nomad (offre de décembre)"
+ },
+ {
+  "date": "2026-12-14",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "Story : repartager le post de 12:00 + sondage",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2026-12-14 10:00 Story : repartager le post de 12:00 + sondage"
  },
  {
   "date": "2026-12-14",
@@ -338,15 +376,16 @@
  },
  {
   "date": "2026-12-15",
-  "heure": "08:30",
+  "heure": "10:00",
   "canaux": [
-   "LinkedIn"
+   "Instagram Story",
+   "Facebook Story"
   ],
-  "quoi": "Post suivant de linkedin/queue.json",
-  "source": "linkedin/queue.json",
+  "quoi": "Story : repartager le post de 12:00 + sondage",
+  "source": "règle",
   "statut": "à publier",
   "par": "Muse",
-  "id": "2026-12-15 08:30 Post suivant de linkedin/queue.json"
+  "id": "2026-12-15 10:00 Story : repartager le post de 12:00 + sondage"
  },
  {
   "date": "2026-12-15",
@@ -581,6 +620,19 @@
  },
  {
   "date": "2026-12-16",
+  "heure": "18:00",
+  "canaux": [
+   "YouTube Shorts",
+   "Facebook Reel"
+  ],
+  "quoi": "Reposter le réel du jour (Instagram/Metricool) en Short",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2026-12-16 18:00 Reposter le réel du jour (Instagram/Metricool) en Short"
+ },
+ {
+  "date": "2026-12-16",
   "heure": "19:00",
   "canaux": [
    "Instagram carrousel",
@@ -648,18 +700,6 @@
   "statut": "programmé (auto)",
   "par": "Metricool",
   "id": "2026-12-17 01:00 Nomad truths #2"
- },
- {
-  "date": "2026-12-17",
-  "heure": "08:30",
-  "canaux": [
-   "LinkedIn"
-  ],
-  "quoi": "Post suivant de linkedin/queue.json",
-  "source": "linkedin/queue.json",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2026-12-17 08:30 Post suivant de linkedin/queue.json"
  },
  {
   "date": "2026-12-17",
@@ -1008,6 +1048,18 @@
  },
  {
   "date": "2026-12-19",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : couverture du carrousel du jour (lien Pulse)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2026-12-19 09:00 Épingle : couverture du carrousel du jour (lien Pulse)"
+ },
+ {
+  "date": "2026-12-19",
   "heure": "10:00",
   "canaux": [
    "Instagram Story",
@@ -1111,6 +1163,18 @@
   "statut": "programmé (auto)",
   "par": "Metricool",
   "id": "2026-12-20 01:00 4 businesses you can run from a café"
+ },
+ {
+  "date": "2026-12-20",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : couverture du carrousel du jour (lien Pulse)",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2026-12-20 09:00 Épingle : couverture du carrousel du jour (lien Pulse)"
  },
  {
   "date": "2026-12-20",
@@ -1223,6 +1287,19 @@
  },
  {
   "date": "2026-12-20",
+  "heure": "18:00",
+  "canaux": [
+   "YouTube Shorts",
+   "Facebook Reel"
+  ],
+  "quoi": "Reposter le réel du jour (Instagram/Metricool) en Short",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2026-12-20 18:00 Reposter le réel du jour (Instagram/Metricool) en Short"
+ },
+ {
+  "date": "2026-12-20",
   "heure": "20:00",
   "canaux": [
    "Groupe Facebook (1 groupe)"
@@ -1247,15 +1324,15 @@
  },
  {
   "date": "2026-12-21",
-  "heure": "08:30",
+  "heure": "09:00",
   "canaux": [
-   "LinkedIn"
+   "Pinterest"
   ],
-  "quoi": "Post suivant de linkedin/queue.json",
-  "source": "linkedin/queue.json",
+  "quoi": "Épingle : couverture du carrousel du jour (lien Pulse)",
+  "source": "règle",
   "statut": "à publier",
   "par": "Muse",
-  "id": "2026-12-21 08:30 Post suivant de linkedin/queue.json"
+  "id": "2026-12-21 09:00 Épingle : couverture du carrousel du jour (lien Pulse)"
  },
  {
   "date": "2026-12-21",
@@ -1317,6 +1394,18 @@
   ],
   "texte": "62 places. Zero account needed.\n\nBrowse where to work and live on the KOH NOMAD map, freely. Create an account only when you want to save, book or get your Passport.\n\n👉 Link in bio\n\n#remotework #coworking #travelmap #kohnomad #workfromanywhere #nomadapp #worklife #solopreneur #remotelife",
   "id": "2026-12-21 15:00 Muse post #10 (app)"
+ },
+ {
+  "date": "2026-12-21",
+  "heure": "18:00",
+  "canaux": [
+   "YouTube Shorts"
+  ],
+  "quoi": "Short : carrousel de 12:00 animé",
+  "source": "règle",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "id": "2026-12-21 18:00 Short : carrousel de 12:00 animé"
  },
  {
   "date": "2026-12-21",
@@ -1419,6 +1508,19 @@
  },
  {
   "date": "2026-12-22",
+  "heure": "18:00",
+  "canaux": [
+   "YouTube Shorts",
+   "Facebook Reel"
+  ],
+  "quoi": "Reposter le réel du jour (Instagram/Metricool) en Short",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2026-12-22 18:00 Reposter le réel du jour (Instagram/Metricool) en Short"
+ },
+ {
+  "date": "2026-12-22",
   "heure": "20:00",
   "canaux": [
    "Groupe Facebook (1 groupe)"
@@ -1456,6 +1558,19 @@
  },
  {
   "date": "2026-12-23",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "Story : repartager le post de 12:00 + sondage",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2026-12-23 10:00 Story : repartager le post de 12:00 + sondage"
+ },
+ {
+  "date": "2026-12-23",
   "heure": "12:00",
   "canaux": [
    "Instagram carrousel",
@@ -1486,6 +1601,18 @@
   ],
   "texte": "Your nomad city, live 🌍\n\nKOH NOMAD WORLD: find where to work, meet nomads around you and open your own member shop. Follow what you need, not accounts.\n\n👉 Link in bio\n\n#digitalnomad #community #nomadlife #kohnomad #workfromanywhere #nomadapp #worklife #solopreneur #remotelife",
   "id": "2026-12-23 15:00 Muse post #12 (app)"
+ },
+ {
+  "date": "2026-12-23",
+  "heure": "18:00",
+  "canaux": [
+   "YouTube Shorts"
+  ],
+  "quoi": "Short : carrousel de 12:00 animé",
+  "source": "règle",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "id": "2026-12-23 18:00 Short : carrousel de 12:00 animé"
  },
  {
   "date": "2026-12-23",
@@ -1641,6 +1768,19 @@
  },
  {
   "date": "2026-12-25",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "Story : repartager le post de 12:00 + sondage",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2026-12-25 10:00 Story : repartager le post de 12:00 + sondage"
+ },
+ {
+  "date": "2026-12-25",
   "heure": "12:00",
   "canaux": [
    "Instagram carrousel",
@@ -1671,6 +1811,18 @@
   ],
   "texte": "Work spot of the day · Koh Samui 🌊\n\nChill Inn CoWorking, Chaweng Noi: desks, fast internet, café and bar, meeting rooms and showers.\n\n👉 Link in bio\n\n#kohsamui #coworking #nomadlife #kohnomad #workfromanywhere #cafeswithwifi #coworkingspace #solopreneur #remotelife",
   "id": "2026-12-25 15:00 Muse post #14 (place)"
+ },
+ {
+  "date": "2026-12-25",
+  "heure": "18:00",
+  "canaux": [
+   "YouTube Shorts"
+  ],
+  "quoi": "Short : carrousel de 12:00 animé",
+  "source": "règle",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "id": "2026-12-25 18:00 Short : carrousel de 12:00 animé"
  },
  {
   "date": "2026-12-25",
@@ -1708,6 +1860,31 @@
   "par": "Claude → Muse",
   "texte": "Couverture du carrousel du jour, lien Pulse ou produit.",
   "id": "2026-12-26 09:00 Épingle : Koh Nomad 2026 en chiffres"
+ },
+ {
+  "date": "2026-12-26",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "Story : repartager le post de 12:00 + sondage",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2026-12-26 10:00 Story : repartager le post de 12:00 + sondage"
+ },
+ {
+  "date": "2026-12-26",
+  "heure": "10:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2026-12-26 10:30 Post suivant de linkedin/queue.json"
  },
  {
   "date": "2026-12-26",
@@ -1768,6 +1945,31 @@
  },
  {
   "date": "2026-12-27",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "Story : repartager le post de 12:00 + sondage",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2026-12-27 10:00 Story : repartager le post de 12:00 + sondage"
+ },
+ {
+  "date": "2026-12-27",
+  "heure": "10:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2026-12-27 10:30 Post suivant de linkedin/queue.json"
+ },
+ {
+  "date": "2026-12-27",
   "heure": "12:00",
   "canaux": [
    "Instagram carrousel",
@@ -1781,6 +1983,18 @@
   "par": "Claude → Muse",
   "texte": "Santé mentale des entrepreneurs, CTA 100 Days to Change Your Life.",
   "id": "2026-12-27 12:00 Mind & money : se reposer sans culpabiliser"
+ },
+ {
+  "date": "2026-12-27",
+  "heure": "18:00",
+  "canaux": [
+   "YouTube Shorts"
+  ],
+  "quoi": "Short : carrousel de 12:00 animé",
+  "source": "règle",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "id": "2026-12-27 18:00 Short : carrousel de 12:00 animé"
  },
  {
   "date": "2026-12-27",
@@ -1830,6 +2044,19 @@
   "par": "Claude → Muse",
   "texte": "Couverture du carrousel du jour, lien Pulse ou produit.",
   "id": "2026-12-28 09:00 Épingle : Plan 2027 en 5 étapes"
+ },
+ {
+  "date": "2026-12-28",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "Story : repartager le post de 12:00 + sondage",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2026-12-28 10:00 Story : repartager le post de 12:00 + sondage"
  },
  {
   "date": "2026-12-28",
@@ -1902,6 +2129,19 @@
  },
  {
   "date": "2026-12-29",
+  "heure": "10:00",
+  "canaux": [
+   "Instagram Story",
+   "Facebook Story"
+  ],
+  "quoi": "Story : repartager le post de 12:00 + sondage",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2026-12-29 10:00 Story : repartager le post de 12:00 + sondage"
+ },
+ {
+  "date": "2026-12-29",
   "heure": "12:00",
   "canaux": [
    "Instagram carrousel",
@@ -1915,6 +2155,18 @@
   "par": "Claude → Muse",
   "texte": "3 lieux du top 10 Bangkok (vrais lieux de la plateforme), CTA top 10 gratuit.",
   "id": "2026-12-29 12:00 Where to work in Bangkok : top 3"
+ },
+ {
+  "date": "2026-12-29",
+  "heure": "18:00",
+  "canaux": [
+   "YouTube Shorts"
+  ],
+  "quoi": "Short : carrousel de 12:00 animé",
+  "source": "règle",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "id": "2026-12-29 18:00 Short : carrousel de 12:00 animé"
  },
  {
   "date": "2026-12-29",
@@ -1983,6 +2235,19 @@
  },
  {
   "date": "2026-12-30",
+  "heure": "18:00",
+  "canaux": [
+   "YouTube Shorts",
+   "Facebook Reel"
+  ],
+  "quoi": "Reposter le réel du jour (Instagram/Metricool) en Short",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2026-12-30 18:00 Reposter le réel du jour (Instagram/Metricool) en Short"
+ },
+ {
+  "date": "2026-12-30",
   "heure": "19:00",
   "canaux": [
    "Instagram Story",
@@ -2010,18 +2275,6 @@
   "statut": "à publier",
   "par": "Muse",
   "id": "2026-12-30 20:00 Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)"
- },
- {
-  "date": "2026-12-31",
-  "heure": "08:30",
-  "canaux": [
-   "LinkedIn"
-  ],
-  "quoi": "Post suivant de linkedin/queue.json",
-  "source": "linkedin/queue.json",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2026-12-31 08:30 Post suivant de linkedin/queue.json"
  },
  {
   "date": "2026-12-31",
@@ -2234,6 +2487,18 @@
  },
  {
   "date": "2027-01-02",
+  "heure": "10:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-02 10:30 Post suivant de linkedin/queue.json"
+ },
+ {
+  "date": "2027-01-02",
   "heure": "12:00",
   "canaux": [
    "Instagram carrousel",
@@ -2247,6 +2512,19 @@
   "par": "Claude → Muse",
   "texte": "Santé mentale / santé financière des entrepreneurs, CTA e-book lié.",
   "id": "2027-01-02 12:00 Mind & money"
+ },
+ {
+  "date": "2027-01-02",
+  "heure": "18:00",
+  "canaux": [
+   "YouTube Shorts",
+   "Facebook Reel"
+  ],
+  "quoi": "Reposter le réel du jour (Instagram/Metricool) en Short",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-02 18:00 Reposter le réel du jour (Instagram/Metricool) en Short"
  },
  {
   "date": "2027-01-02",
@@ -2301,6 +2579,18 @@
  },
  {
   "date": "2027-01-03",
+  "heure": "10:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-03 10:30 Post suivant de linkedin/queue.json"
+ },
+ {
+  "date": "2027-01-03",
   "heure": "12:00",
   "canaux": [
    "Instagram carrousel",
@@ -2314,6 +2604,19 @@
   "par": "Claude → Muse",
   "texte": "Question à 2 camps tirée de src/lib/pulse-debates.ts, CTA voter sur Pulse.",
   "id": "2027-01-03 12:00 Pulse Debate"
+ },
+ {
+  "date": "2027-01-03",
+  "heure": "18:00",
+  "canaux": [
+   "YouTube Shorts",
+   "Facebook Reel"
+  ],
+  "quoi": "Reposter le réel du jour (Instagram/Metricool) en Short",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-03 18:00 Reposter le réel du jour (Instagram/Metricool) en Short"
  },
  {
   "date": "2027-01-03",
@@ -2479,6 +2782,18 @@
  },
  {
   "date": "2027-01-05",
+  "heure": "18:00",
+  "canaux": [
+   "YouTube Shorts"
+  ],
+  "quoi": "Short : carrousel de 12:00 animé",
+  "source": "règle",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "id": "2027-01-05 18:00 Short : carrousel de 12:00 animé"
+ },
+ {
+  "date": "2027-01-05",
   "heure": "20:00",
   "canaux": [
    "Groupe Facebook (1 groupe)"
@@ -2641,6 +2956,18 @@
  },
  {
   "date": "2027-01-07",
+  "heure": "18:00",
+  "canaux": [
+   "YouTube Shorts"
+  ],
+  "quoi": "Short : carrousel de 12:00 animé",
+  "source": "règle",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "id": "2027-01-07 18:00 Short : carrousel de 12:00 animé"
+ },
+ {
+  "date": "2027-01-07",
   "heure": "20:00",
   "canaux": [
    "Groupe Facebook (1 groupe)"
@@ -2775,6 +3102,18 @@
  },
  {
   "date": "2027-01-09",
+  "heure": "10:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-09 10:30 Post suivant de linkedin/queue.json"
+ },
+ {
+  "date": "2027-01-09",
   "heure": "12:00",
   "canaux": [
    "Instagram carrousel",
@@ -2788,6 +3127,18 @@
   "par": "Claude → Muse",
   "texte": "Santé mentale / santé financière des entrepreneurs, CTA e-book lié.",
   "id": "2027-01-09 12:00 Mind & money"
+ },
+ {
+  "date": "2027-01-09",
+  "heure": "18:00",
+  "canaux": [
+   "YouTube Shorts"
+  ],
+  "quoi": "Short : carrousel de 12:00 animé",
+  "source": "règle",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "id": "2027-01-09 18:00 Short : carrousel de 12:00 animé"
  },
  {
   "date": "2027-01-09",
@@ -2842,6 +3193,18 @@
  },
  {
   "date": "2027-01-10",
+  "heure": "10:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-10 10:30 Post suivant de linkedin/queue.json"
+ },
+ {
+  "date": "2027-01-10",
   "heure": "12:00",
   "canaux": [
    "Instagram carrousel",
@@ -2855,6 +3218,19 @@
   "par": "Claude → Muse",
   "texte": "Question à 2 camps tirée de src/lib/pulse-debates.ts, CTA voter sur Pulse.",
   "id": "2027-01-10 12:00 Pulse Debate"
+ },
+ {
+  "date": "2027-01-10",
+  "heure": "18:00",
+  "canaux": [
+   "YouTube Shorts",
+   "Facebook Reel"
+  ],
+  "quoi": "Reposter le réel du jour (Instagram/Metricool) en Short",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-10 18:00 Reposter le réel du jour (Instagram/Metricool) en Short"
  },
  {
   "date": "2027-01-10",
@@ -3020,6 +3396,19 @@
  },
  {
   "date": "2027-01-12",
+  "heure": "18:00",
+  "canaux": [
+   "YouTube Shorts",
+   "Facebook Reel"
+  ],
+  "quoi": "Reposter le réel du jour (Instagram/Metricool) en Short",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-12 18:00 Reposter le réel du jour (Instagram/Metricool) en Short"
+ },
+ {
+  "date": "2027-01-12",
   "heure": "20:00",
   "canaux": [
    "Groupe Facebook (1 groupe)"
@@ -3182,6 +3571,18 @@
  },
  {
   "date": "2027-01-14",
+  "heure": "18:00",
+  "canaux": [
+   "YouTube Shorts"
+  ],
+  "quoi": "Short : carrousel de 12:00 animé",
+  "source": "règle",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "id": "2027-01-14 18:00 Short : carrousel de 12:00 animé"
+ },
+ {
+  "date": "2027-01-14",
   "heure": "20:00",
   "canaux": [
    "Groupe Facebook (1 groupe)"
@@ -3316,6 +3717,18 @@
  },
  {
   "date": "2027-01-16",
+  "heure": "10:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-16 10:30 Post suivant de linkedin/queue.json"
+ },
+ {
+  "date": "2027-01-16",
   "heure": "12:00",
   "canaux": [
    "Instagram carrousel",
@@ -3329,6 +3742,18 @@
   "par": "Claude → Muse",
   "texte": "Santé mentale / santé financière des entrepreneurs, CTA e-book lié.",
   "id": "2027-01-16 12:00 Mind & money"
+ },
+ {
+  "date": "2027-01-16",
+  "heure": "18:00",
+  "canaux": [
+   "YouTube Shorts"
+  ],
+  "quoi": "Short : carrousel de 12:00 animé",
+  "source": "règle",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "id": "2027-01-16 18:00 Short : carrousel de 12:00 animé"
  },
  {
   "date": "2027-01-16",
@@ -3383,6 +3808,18 @@
  },
  {
   "date": "2027-01-17",
+  "heure": "10:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-17 10:30 Post suivant de linkedin/queue.json"
+ },
+ {
+  "date": "2027-01-17",
   "heure": "12:00",
   "canaux": [
    "Instagram carrousel",
@@ -3396,6 +3833,19 @@
   "par": "Claude → Muse",
   "texte": "Question à 2 camps tirée de src/lib/pulse-debates.ts, CTA voter sur Pulse.",
   "id": "2027-01-17 12:00 Pulse Debate"
+ },
+ {
+  "date": "2027-01-17",
+  "heure": "18:00",
+  "canaux": [
+   "YouTube Shorts",
+   "Facebook Reel"
+  ],
+  "quoi": "Reposter le réel du jour (Instagram/Metricool) en Short",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-17 18:00 Reposter le réel du jour (Instagram/Metricool) en Short"
  },
  {
   "date": "2027-01-17",
@@ -3561,6 +4011,18 @@
  },
  {
   "date": "2027-01-19",
+  "heure": "18:00",
+  "canaux": [
+   "YouTube Shorts"
+  ],
+  "quoi": "Short : carrousel de 12:00 animé",
+  "source": "règle",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "id": "2027-01-19 18:00 Short : carrousel de 12:00 animé"
+ },
+ {
+  "date": "2027-01-19",
   "heure": "20:00",
   "canaux": [
    "Groupe Facebook (1 groupe)"
@@ -3723,6 +4185,18 @@
  },
  {
   "date": "2027-01-21",
+  "heure": "18:00",
+  "canaux": [
+   "YouTube Shorts"
+  ],
+  "quoi": "Short : carrousel de 12:00 animé",
+  "source": "règle",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "id": "2027-01-21 18:00 Short : carrousel de 12:00 animé"
+ },
+ {
+  "date": "2027-01-21",
   "heure": "20:00",
   "canaux": [
    "Groupe Facebook (1 groupe)"
@@ -3857,6 +4331,18 @@
  },
  {
   "date": "2027-01-23",
+  "heure": "10:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-23 10:30 Post suivant de linkedin/queue.json"
+ },
+ {
+  "date": "2027-01-23",
   "heure": "12:00",
   "canaux": [
    "Instagram carrousel",
@@ -3870,6 +4356,18 @@
   "par": "Claude → Muse",
   "texte": "Santé mentale / santé financière des entrepreneurs, CTA e-book lié.",
   "id": "2027-01-23 12:00 Mind & money"
+ },
+ {
+  "date": "2027-01-23",
+  "heure": "18:00",
+  "canaux": [
+   "YouTube Shorts"
+  ],
+  "quoi": "Short : carrousel de 12:00 animé",
+  "source": "règle",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "id": "2027-01-23 18:00 Short : carrousel de 12:00 animé"
  },
  {
   "date": "2027-01-23",
@@ -3924,6 +4422,18 @@
  },
  {
   "date": "2027-01-24",
+  "heure": "10:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-24 10:30 Post suivant de linkedin/queue.json"
+ },
+ {
+  "date": "2027-01-24",
   "heure": "12:00",
   "canaux": [
    "Instagram carrousel",
@@ -3937,6 +4447,19 @@
   "par": "Claude → Muse",
   "texte": "Question à 2 camps tirée de src/lib/pulse-debates.ts, CTA voter sur Pulse.",
   "id": "2027-01-24 12:00 Pulse Debate"
+ },
+ {
+  "date": "2027-01-24",
+  "heure": "18:00",
+  "canaux": [
+   "YouTube Shorts",
+   "Facebook Reel"
+  ],
+  "quoi": "Reposter le réel du jour (Instagram/Metricool) en Short",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-24 18:00 Reposter le réel du jour (Instagram/Metricool) en Short"
  },
  {
   "date": "2027-01-24",
@@ -4102,6 +4625,19 @@
  },
  {
   "date": "2027-01-26",
+  "heure": "18:00",
+  "canaux": [
+   "YouTube Shorts",
+   "Facebook Reel"
+  ],
+  "quoi": "Reposter le réel du jour (Instagram/Metricool) en Short",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-26 18:00 Reposter le réel du jour (Instagram/Metricool) en Short"
+ },
+ {
+  "date": "2027-01-26",
   "heure": "20:00",
   "canaux": [
    "Groupe Facebook (1 groupe)"
@@ -4264,6 +4800,18 @@
  },
  {
   "date": "2027-01-28",
+  "heure": "18:00",
+  "canaux": [
+   "YouTube Shorts"
+  ],
+  "quoi": "Short : carrousel de 12:00 animé",
+  "source": "règle",
+  "statut": "à produire (Claude)",
+  "par": "Claude → Muse",
+  "id": "2027-01-28 18:00 Short : carrousel de 12:00 animé"
+ },
+ {
+  "date": "2027-01-28",
   "heure": "20:00",
   "canaux": [
    "Groupe Facebook (1 groupe)"
@@ -4410,6 +4958,18 @@
  },
  {
   "date": "2027-01-30",
+  "heure": "10:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-30 10:30 Post suivant de linkedin/queue.json"
+ },
+ {
+  "date": "2027-01-30",
   "heure": "12:00",
   "canaux": [
    "Instagram carrousel",
@@ -4423,6 +4983,19 @@
   "par": "Claude → Muse",
   "texte": "Santé mentale / santé financière des entrepreneurs, CTA e-book lié.",
   "id": "2027-01-30 12:00 Mind & money"
+ },
+ {
+  "date": "2027-01-30",
+  "heure": "18:00",
+  "canaux": [
+   "YouTube Shorts",
+   "Facebook Reel"
+  ],
+  "quoi": "Reposter le réel du jour (Instagram/Metricool) en Short",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-30 18:00 Reposter le réel du jour (Instagram/Metricool) en Short"
  },
  {
   "date": "2027-01-30",
@@ -4477,6 +5050,18 @@
  },
  {
   "date": "2027-01-31",
+  "heure": "10:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-31 10:30 Post suivant de linkedin/queue.json"
+ },
+ {
+  "date": "2027-01-31",
   "heure": "12:00",
   "canaux": [
    "Instagram carrousel",
@@ -4490,6 +5075,19 @@
   "par": "Claude → Muse",
   "texte": "Question à 2 camps tirée de src/lib/pulse-debates.ts, CTA voter sur Pulse.",
   "id": "2027-01-31 12:00 Pulse Debate"
+ },
+ {
+  "date": "2027-01-31",
+  "heure": "18:00",
+  "canaux": [
+   "YouTube Shorts",
+   "Facebook Reel"
+  ],
+  "quoi": "Reposter le réel du jour (Instagram/Metricool) en Short",
+  "source": "règle",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-31 18:00 Reposter le réel du jour (Instagram/Metricool) en Short"
  },
  {
   "date": "2027-01-31",

@@ -11,14 +11,18 @@
 | Heure | Quoi | Qui |
 |---|---|---|
 | 01:00 | Réel Instagram + TikTok | Metricool (auto, ne rien faire) |
-| 08:30 | LinkedIn (lun-ven) | Muse |
+| 08:30 | LinkedIn (10:30 le week-end) | Muse |
 | 09:00 | Pinterest | Muse |
 | 10:00 | Stories Instagram + Facebook | Muse |
 | 12:00 | Carrousel Pulse (IG, FB, TikTok photo, Threads) | Muse |
+| 12:30 | Threads (si pas déjà avec le carrousel) | Muse |
 | 15:00 | Post appli / lieux (IG + page FB) | Muse |
 | 17:00 | Réel (IG, TikTok, FB, YouTube Shorts) | Muse |
+| 18:00 | YouTube Shorts (+ Reel Facebook) : réel du jour reposté | Muse |
 | 19:00 | **Produit** (lancements, offres) | Muse |
 | 20:00 | 1 groupe Facebook | Muse |
+
+Règle : **chaque canal a au moins un post chaque jour** (filet de sécurité dans build.py).
 
 ## Routine Muse
 

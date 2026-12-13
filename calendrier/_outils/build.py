@@ -68,8 +68,8 @@ for f in sorted(glob.glob(os.path.join(C, "campagnes", "*", "campagne.json"))):
 # 6. Créneaux récurrents (remplis chaque jour par Muse depuis les files)
 d = DEBUT
 while d <= FIN:
-    if d.weekday() < 5 and not any(e["date"] == d.isoformat() and "LinkedIn" in e["canaux"] and e["heure"] == "08:30" for e in ev):
-        add(d, "08:30", ["LinkedIn"], "Post suivant de linkedin/queue.json", "linkedin/queue.json", "à publier")
+    if not any(e["date"] == d.isoformat() and "LinkedIn" in " ".join(e["canaux"]) for e in ev):
+        add(d, "08:30" if d.weekday() < 5 else "10:30", ["LinkedIn"], "Post suivant de linkedin/queue.json", "linkedin/queue.json", "à publier")
     if not any(e["date"] == d.isoformat() and e["heure"] == "20:00" for e in ev):
         add(d, "20:00", ["Groupe Facebook (1 groupe)"], "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)", "règle", "à publier")
     d += dt.timedelta(days=1)
@@ -78,6 +78,25 @@ while d <= FIN:
 for p in J("calendrier/plan-a-produire.json"):
     add(p["date"], p["heure"], p["canaux"], p["quoi"], "calendrier/plan-a-produire.json", p.get("statut", "à produire (Claude)"), par="Claude → Muse",
         texte=p.get("brief"))
+
+# 8. Filet de sécurité : chaque canal a au moins un post chaque jour
+d = DEBUT
+while d <= FIN:
+    day = [e for e in ev if e["date"] == d.isoformat()]
+    has = lambda w: any(w in " ".join(e["canaux"]) for e in day)
+    reel = any("Reel" in " ".join(e["canaux"]) for e in day)
+    if not has("YouTube"):
+        if reel:
+            add(d, "18:00", ["YouTube Shorts", "Facebook Reel"], "Reposter le réel du jour (Instagram/Metricool) en Short", "règle", "à publier")
+        else:
+            add(d, "18:00", ["YouTube Shorts"], "Short : carrousel de 12:00 animé", "règle", "à produire (Claude)", par="Claude → Muse")
+    if not has("Story"):
+        add(d, "10:00", ["Instagram Story", "Facebook Story"], "Story : repartager le post de 12:00 + sondage", "règle", "à publier")
+    if not has("Pinterest"):
+        add(d, "09:00", ["Pinterest"], "Épingle : couverture du carrousel du jour (lien Pulse)", "règle", "à publier")
+    if not has("Threads"):
+        add(d, "12:30", ["Threads"], "Reposter le post Instagram de 12:00", "règle", "à publier")
+    d += dt.timedelta(days=1)
 
 # Suivi : Muse écrit {"AAAA-MM-JJ HH:MM quoi": "publié"} dans suivi.json
 suivi = json.load(open(os.path.join(C, "suivi.json"))) if os.path.exists(os.path.join(C, "suivi.json")) else {}

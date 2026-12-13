@@ -1,0 +1,101 @@
+"""Construit le calendrier éditorial unique (heure de Bangkok).
+Lit toutes les files existantes + campagnes produits + plan de janvier, écrit :
+  calendrier/calendrier.json  (liste à plat, triée)
+  calendrier/CALENDRIER.md    (jour par jour, heure par heure, pour Muse)
+Lancer depuis la racine du dépôt :  python3 calendrier/_outils/build.py
+"""
+import json, glob, os, datetime as dt
+D = dt.date
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+C = os.path.join(ROOT, "calendrier")
+DEBUT, FIN = D(2026, 12, 13), D(2027, 1, 31)
+J = lambda p: json.load(open(os.path.join(ROOT, p)))
+ev = []
+
+def add(date, heure, canaux, quoi, source, statut, par="Muse", media=None, texte=None, extra=None):
+    if isinstance(date, str): date = D.fromisoformat(date)
+    if not (DEBUT <= date <= FIN): return
+    e = dict(date=date.isoformat(), heure=heure, canaux=canaux, quoi=quoi, source=source, statut=statut, par=par)
+    if media: e["media"] = media
+    if texte: e["texte"] = texte
+    if extra: e.update(extra)
+    ev.append(e)
+
+# 1. Metricool (publie seul, ne rien faire)
+for m in J("calendrier/sources/metricool.json"):
+    add(m["date"], m["heure"], [m["canal"]], m["titre"], "Metricool", "programmé (auto)", par="Metricool")
+
+# 2. Carrousels Pulse validés
+for p in J("pulse/carrousels-pulse-dec13/planning.json"):
+    add(p["date"], p["heure_bangkok"], p["reseaux"], f"Carrousel Pulse {p['slug']}", "pulse/carrousels-pulse-dec13/planning.json", p.get("statut", "à publier"),
+        media=p["images"], texte=p["legende"], extra={"mot_cle_dm": p.get("mot_cle_dm")})
+
+# 3. Passport
+for p in J("passport/posts-muse-dec13/planning.json"):
+    add(p["date"], p["heure_bangkok"], p["reseaux"], f"Passport · {p['type']}", "passport/posts-muse-dec13/planning.json", p.get("statut", "à publier"),
+        media=p.get("fichiers"), texte=p.get("legende"))
+
+# 4. Posts Muse appli / lieux (déplacés à 15:00 pour ne pas doubler le carrousel Pulse de 12:00)
+for p in J("muse-posts/queue.json"):
+    add(p["date"], "15:00", ["Instagram post", "Facebook page"], f"Muse post #{p['n']} ({p['theme']})",
+        "muse-posts/queue.json", "à publier", media=p["media"], texte=p["texte_instagram"])
+
+# 5. Campagnes produits (la chaîne : chaque nouveau produit = un dossier campagnes/<slug>/)
+attente = []
+for f in sorted(glob.glob(os.path.join(C, "campagnes", "*", "campagne.json"))):
+    c = json.load(open(f)); slug = os.path.basename(os.path.dirname(f))
+    base = c.get("lancement") or c.get("lancement_prevu")
+    statut = "à publier" if c.get("lancement") else "attend lancement (vérifier la condition)"
+    lien = (c.get("liens") or {}).get("lien") or "⟨lien à confirmer⟩"
+    if not c.get("lancement"): attente.append((c["produit"], c.get("lancement_prevu"), (c.get("condition") or "").replace("{lien}", "le lien")))
+    for p in c["posts"]:
+        d = D.fromisoformat(base) + dt.timedelta(days=p["j"])
+        add(d, p["heure"], p["canaux"], f"{c['produit']}", f"calendrier/campagnes/{slug}/campagne.json", statut,
+            media=p.get("media"), texte=p["texte"].replace("{lien}", lien), extra={k: p[k] for k in ("mot_cle_dm", "musique") if k in p})
+
+# 6. Créneaux récurrents (remplis chaque jour par Muse depuis les files)
+d = DEBUT
+while d <= FIN:
+    if d.weekday() < 5 and not any(e["date"] == d.isoformat() and "LinkedIn" in e["canaux"] and e["heure"] == "08:30" for e in ev):
+        add(d, "08:30", ["LinkedIn"], "Post suivant de linkedin/queue.json", "linkedin/queue.json", "à publier")
+    if not any(e["date"] == d.isoformat() and e["heure"] == "20:00" for e in ev):
+        add(d, "20:00", ["Groupe Facebook (1 groupe)"], "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)", "règle", "à publier")
+    d += dt.timedelta(days=1)
+
+# 7. Plan à produire (Claude) : fin décembre + janvier
+for p in J("calendrier/plan-a-produire.json"):
+    add(p["date"], p["heure"], p["canaux"], p["quoi"], "calendrier/plan-a-produire.json", p.get("statut", "à produire (Claude)"), par="Claude → Muse",
+        texte=p.get("brief"))
+
+# Suivi : Muse écrit {"AAAA-MM-JJ HH:MM quoi": "publié"} dans suivi.json
+suivi = json.load(open(os.path.join(C, "suivi.json"))) if os.path.exists(os.path.join(C, "suivi.json")) else {}
+for e in ev:
+    k = f"{e['date']} {e['heure']} {e['quoi']}"
+    e["id"] = k
+    if k in suivi: e["statut"] = suivi[k]
+
+ev.sort(key=lambda e: (e["date"], e["heure"]))
+json.dump(ev, open(os.path.join(C, "calendrier.json"), "w"), ensure_ascii=False, indent=1)
+
+JOURS = ["lun", "mar", "mer", "jeu", "ven", "sam", "dim"]
+ICON = {"programmé (auto)": "🤖", "à publier": "🟢", "à produire (Claude)": "🛠️"}
+out = ["# Calendrier éditorial Koh Nomad (heure de Bangkok)", "",
+       "Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifier les files sources puis relancer.", "",
+       "🤖 Metricool publie seul · 🟢 Muse publie · ⏳ attend le lancement du produit · 🛠️ Claude doit produire le visuel", ""]
+if attente:
+    out += ["## Produits en attente de lancement", ""] + [f"- **{p}** (prévu {d}) : {c}" for p, d, c in attente] + [""]
+cur = None
+for e in ev:
+    if e["date"] != cur:
+        cur = e["date"]; dd = D.fromisoformat(cur)
+        out += ["", f"## {JOURS[dd.weekday()]} {dd.strftime('%d/%m/%Y')}", "", "| Heure | Canaux | Quoi | Source | |", "|---|---|---|---|---|"]
+    ic = ICON.get(e["statut"], "⏳" if "attend" in e["statut"] else ("✅" if e["statut"] == "publié" else "🟢"))
+    out.append(f"| {e['heure']} | {', '.join(e['canaux'])} | {e['quoi']} | `{e['source']}` | {ic} |")
+open(os.path.join(C, "CALENDRIER.md"), "w").write("\n".join(out) + "\n")
+print(len(ev), "entrées")
+
+# Vue téléphone (index.html) : publiée en page privée pour Tania
+import html as H
+data = json.dumps([{k: e[k] for k in ("date", "heure", "canaux", "quoi", "statut", "par")} for e in ev], ensure_ascii=False).replace("</", "<\\/")
+page = open(os.path.join(C, "_outils", "vue.html")).read().replace("/*DATA*/[]", data)
+open(os.path.join(C, "index.html"), "w").write(page)

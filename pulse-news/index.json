@@ -1,6 +1,431 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-14T05:45:28Z",
   "articles": [
+    {
+      "slug": "news-2026-12-14-gemini-transcribe-1-google",
+      "published": "2026-12-14",
+      "reviewed": "14 December 2026",
+      "title": "Google launches Gemini Transcribe 1: hours of audio to text for about $0.19 an hour",
+      "description": "Google's new speech-to-text models handle up to eight hours of audio in 93 languages. Here is how founders and freelancers can use them.",
+      "intro": "On 10 December Google released two new speech models under a new Gemini Audio name: Gemini Transcribe 1 for recorded audio and Gemini Transcribe Live 1 for real-time streams. Developers can use both today in Google AI Studio and the Gemini API, with a free tier.",
+      "image": "https://images.pexels.com/photos/31213674/pexels-photo-31213674.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "What Google shipped",
+          "paragraphs": [
+            "Transcribe 1 turns recorded audio into text in 93 languages and accepts up to eight hours in a single request. Google estimates the paid price at roughly $0.19 per hour of audio. Speaker separation, for up to eight voices, only works on clips shorter than 15 minutes.",
+            "Live 1 streams captions in 88 languages for about $0.38 per hour and is tuned for phone lines, noisy rooms and voice agents. Both models add word-level timestamps and accept a custom list of up to 1,000 terms, such as brand or product names. Google already uses them for YouTube captions and in the Gemini app."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "If you record client calls, interviews, podcasts or video content, transcription is now cheap enough to run on everything. A two-hour workshop costs well under a dollar to transcribe, which makes searchable notes, subtitles and blog posts from your recordings realistic for a solo business.",
+            "Google itself warns that the models can still invent words and are less accurate in low-resource dialects, so keep a human check on anything you publish or send to a client."
+          ],
+          "links": [
+            {
+              "label": "Free course: build your online business",
+              "href": "/free-course"
+            }
+          ]
+        }
+      ],
+      "checklist": [
+        "Test the free tier on one real recording before paying for any transcription tool.",
+        "Add your brand, client and product names to the custom vocabulary list.",
+        "Always proofread transcripts before publishing them or sharing them with clients."
+      ],
+      "sources": [
+        {
+          "label": "eWeek – Google launches Gemini Transcribe 1 and Transcribe Live 1",
+          "href": "https://www.eweek.com/news/google-gemini-transcribe-1-live-1/"
+        },
+        {
+          "label": "Android Headlines – Google Gemini Transcribe 1 and Live AI models",
+          "href": "https://www.androidheadlines.com/2026/12/google-gemini-transcribe-1-live-ai-models.html"
+        }
+      ]
+    },
+    {
+      "slug": "news-2026-12-14-karman-320m-data-center-cooling",
+      "published": "2026-12-14",
+      "reviewed": "14 December 2026",
+      "title": "Karman Industries raises $320M to cool AI data centers at a $1.6B valuation",
+      "description": "A heat pump startup that pivoted to data center cooling just closed a $320 million Series B backed by Google, Microsoft and Jane Street.",
+      "intro": "Karman Industries announced a $320 million Series B on 11 December at a $1.6 billion post-money valuation. The round was led by Interlagos and Riot Ventures, with Google, Microsoft and Jane Street among the participants.",
+      "image": "https://images.pexels.com/photos/5480781/pexels-photo-5480781.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "The pivot that paid off",
+          "paragraphs": [
+            "Karman started with a $4 million pre-seed to replace natural gas in industrial heat. As AI pushed data center demand up, the team turned its turbomachinery toward cooling instead.",
+            "Its heat processing unit uses carbon dioxide rather than water. Karman says one unit moves 10 megawatts of heat, can replace five conventional chillers, uses 10% less power and takes 80% less space. The money will fund a factory near Los Angeles, with first commercial units expected in summer 2027."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "The AI boom is creating big businesses far from chatbots: power, cooling, chips and buildings. For founders, the lesson is that a pivot toward a clear, urgent customer pain can change the size of a company fast.",
+            "Karman says customers already want more than 3 gigawatts of units. Demand stated before a factory exists is a strong signal investors look for."
+          ]
+        }
+      ],
+      "checklist": [
+        "Ask where your product sits in the AI supply chain, even if you are not an AI company.",
+        "Write down the most urgent pain your best customers describe, and test a pivot toward it.",
+        "Collect proof of demand (pre-orders, letters of intent) before you raise."
+      ],
+      "sources": [
+        {
+          "label": "TechCrunch – SpaceX-inspired heat pump startup raises $320M to cool data centers",
+          "href": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+        }
+      ]
+    },
+    {
+      "slug": "news-2026-12-14-bank-of-japan-rate-hike-1-5",
+      "published": "2026-12-14",
+      "reviewed": "14 December 2026",
+      "title": "Bank of Japan expected to lift rates to 1.5% this week: why it matters for markets and crypto",
+      "description": "Japan's central bank meets on 17-18 December and is widely expected to make its third hike of 2026. What it could mean for the yen, stocks and bitcoin.",
+      "intro": "The Bank of Japan holds its policy meeting on 17 and 18 December. Jiji Press reports that most board members are expected to back a quarter-point rise from 1.25% to 1.5%, which would be the third hike this year and the highest rate in about 31 years. Kyodo News reported on 6 December that the bank had briefed the government on its plans. This is news and context, not financial advice.",
+      "image": "https://images.pexels.com/photos/29916107/pexels-photo-29916107.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "Why a small move gets big attention",
+          "paragraphs": [
+            "For years, cheap yen borrowing funded bets on assets around the world, a strategy known as the carry trade. When Japanese rates rise, some of those positions can be unwound, which can add volatility to stocks and crypto.",
+            "Policymakers also want to stop the yen from weakening further. A hike that is already expected may have less impact than a surprise, so watch the bank's guidance on future moves as much as the decision itself."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "If you earn in dollars or euros and travel or spend in Japan, a stronger yen would make trips there a little more expensive. If you hold stocks or crypto, expect possible swings around the announcement and avoid reacting to the first headline. This is news and context, not financial advice."
+          ]
+        }
+      ],
+      "checklist": [
+        "Note 18 December in your calendar if you hold stocks, crypto or yen.",
+        "Avoid big trades in the hours around the decision.",
+        "If a Japan trip is planned, compare exchange rates before and after the meeting."
+      ],
+      "sources": [
+        {
+          "label": "Nation Thailand (Jiji Press) – Bank of Japan expected to raise policy rate to 1.5% in December",
+          "href": "https://www.nationthailand.com/news/world/40074498"
+        },
+        {
+          "label": "FXStreet – BoJ tells Japan government it plans to raise rate to 1.5%: Kyodo News",
+          "href": "https://www.fxstreet.com/news/boj-tells-japan-government-it-plans-to-raise-rate-to-15-next-week-kyodo-news-202612062357"
+        }
+      ]
+    },
+    {
+      "slug": "news-2026-12-14-ryanair-apexx-breach-500000",
+      "published": "2026-12-14",
+      "reviewed": "14 December 2026",
+      "title": "Ryanair breach: 500,000 passengers' details exposed through payment firm Apexx",
+      "description": "Names, contact details and booking references were taken in a hack at Ryanair's payment provider. How to spot the phishing that usually follows.",
+      "intro": "Ryanair says about 500,000 passengers were affected after an unauthorised party accessed the database of its payment provider Apexx on or around 3 December. Names, contact information and flight booking references were exposed. Ryanair says no payment information was compromised and that its own systems were not affected.",
+      "image": "https://images.pexels.com/photos/38482458/pexels-photo-38482458.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "What happened",
+          "paragraphs": [
+            "Ryanair has suspended payment processing through Apexx until the incident is resolved and reported it to Ireland's Data Protection Commission. Apexx says the incident is contained and its investigation continues.",
+            "For now, passengers cannot change names, dates, times or routes online and must contact customer service. Adding bags and choosing seats still work online. Other airlines have flagged a third-party breach too, according to Bloomberg."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "A booking reference plus your name and email is exactly what scammers need to send a convincing 'flight change' or 'refund' message. Expect fake emails, texts and WhatsApp messages that look like the airline.",
+            "Ryanair says it will never ask for your full card number or security code by email, text or phone. When in doubt, open the airline app yourself instead of clicking a link."
+          ],
+          "links": [
+            {
+              "label": "Cybersecurity for digital nomads",
+              "href": "/guides/cybersecurity-for-digital-nomads"
+            }
+          ]
+        }
+      ],
+      "checklist": [
+        "Never click links in unexpected booking or refund messages; open the airline app directly.",
+        "Never share your full card number or security code by email, text or phone.",
+        "Turn on card alerts and check recent transactions after any airline breach."
+      ],
+      "sources": [
+        {
+          "label": "BleepingComputer – Ryanair data breach at payment provider impacts 500,000 passengers",
+          "href": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
+        },
+        {
+          "label": "Bloomberg – Jet2 joins Ryanair flagging third-party breach of passenger data",
+          "href": "https://www.bloomberg.com/news/articles/2026-12-12/jet2-joins-ryanair-flagging-third-party-breach-of-passenger-data"
+        }
+      ]
+    },
+    {
+      "slug": "news-2026-12-14-delta-ai-fares-lawsuit",
+      "published": "2026-12-14",
+      "reviewed": "14 December 2026",
+      "title": "Is your airfare personal? Delta sued over claims AI sets individual prices",
+      "description": "A class action says Delta uses customer profiles and AI pricing tools to set individual fares. Delta denies it. What travelers can do now.",
+      "intro": "A class action filed on 1 December in federal court in Georgia accuses Delta Air Lines of building customer profiles that feed AI pricing models from Fetcherr and Sabre to set fares for each person. Delta denies using personal data to set individual fares. The claims are unproven.",
+      "image": "https://images.pexels.com/photos/3374249/pexels-photo-3374249.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "What the lawsuit says",
+          "paragraphs": [
+            "The plaintiffs argue that profiles built from website and app visits, plus third-party trackers, break Delta's contract of carriage and privacy policy. Skift notes the complaint does not show evidence that the pricing firms accessed those profiles.",
+            "Delta is not alone under scrutiny: JetBlue faces a separate class action over tracker-based pricing, and the US Federal Trade Commission is studying how Delta, United and JetBlue set prices."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Whatever the court decides, 'surveillance pricing' is becoming a real debate in travel. Nomads who book many flights a year have the most to gain from comparing prices in a clean setup.",
+            "Simple habits help: compare fares on more than one device or browser, check the price logged out, and set alerts rather than refreshing the same search again and again."
+          ],
+          "links": [
+            {
+              "label": "Explore work-friendly places",
+              "href": "/explore"
+            }
+          ]
+        }
+      ],
+      "checklist": [
+        "Compare the same flight logged in and logged out, or in a private window.",
+        "Use fare alerts instead of repeating the same search for days.",
+        "Review the tracking and cookie settings in your airline apps."
+      ],
+      "sources": [
+        {
+          "label": "Skift – Delta sued over claims it uses customer profiles to set individual fares",
+          "href": "https://skift.com/2026/12/11/delta-sued-over-claims-it-uses-customer-profiles-to-set-individual-fares/"
+        },
+        {
+          "label": "Atlanta News First – Class action lawsuit claims Delta uses AI to price customers' tickets differently",
+          "href": "https://www.atlantanewsfirst.com/2026/12/08/class-action-lawsuit-claims-delta-uses-ai-price-customers-tickets-differently/"
+        }
+      ]
+    },
+    {
+      "slug": "news-2026-12-14-bangkok-pm25-work-from-home",
+      "published": "2026-12-14",
+      "reviewed": "14 December 2026",
+      "title": "Bangkok asks offices to work from home on 14-15 December as PM2.5 dust rises",
+      "description": "City Hall wants offices and schools to go remote ahead of a dust surge expected on 16 December. What nomads in Bangkok should do this week.",
+      "intro": "The Bangkok Metropolitan Administration has asked public and private organisations, and schools, to let people work or study from home on 14 and 15 December. The goal is to cut traffic and limit PM2.5 dust before a surge expected on 16 December, according to the Malaysian national news agency Bernama.",
+      "image": "https://images.pexels.com/photos/30540817/pexels-photo-30540817.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "Why Bangkok does this",
+          "paragraphs": [
+            "Fine PM2.5 dust builds up in Bangkok during the cool, dry season, when still air traps traffic and burning emissions over the city. Fewer commuters on the road is one of the few quick levers the city has.",
+            "Thailand uses 37.5 micrograms per cubic metre as its PM2.5 safety threshold, and City Hall publishes district readings every day."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "If you are working from Bangkok this week, the city is effectively asking you to stay in. It is a good moment to choose a café or coworking space close to where you sleep, or work from your room with the windows shut.",
+            "Wear a proper PM2.5 mask outside, keep runs and long walks for cleaner days, and check the air quality map each morning before you plan your day."
+          ],
+          "links": [
+            {
+              "label": "Find work-friendly cafés in Bangkok",
+              "href": "/explore"
+            }
+          ]
+        }
+      ],
+      "checklist": [
+        "Check Bangkok's PM2.5 readings every morning this week.",
+        "Wear an N95 or KN95 mask outdoors and skip outdoor workouts on orange or red days.",
+        "Pick a café or coworking within walking distance to avoid long rides."
+      ],
+      "sources": [
+        {
+          "label": "Bernama – Top news headlines in Thailand and Southeast Asia, 13 December 2026",
+          "href": "https://www.bernama.com/en/world/news.php?id=2647441"
+        }
+      ]
+    },
+    {
+      "slug": "news-2026-12-14-us-stopgap-avoids-shutdown",
+      "published": "2026-12-14",
+      "reviewed": "14 December 2026",
+      "title": "US avoids a government shutdown: funding now runs to 19 March",
+      "description": "The Senate passed a stopgap bill 82-14, sending it to President Trump. Why it matters for holiday travel, markets and anyone dealing with US agencies.",
+      "intro": "The US Senate passed a stopgap funding bill on 11 December by 82 votes to 14, after the House approved its version earlier in the week. The bill keeps most federal programs funded at current levels until 19 March and now goes to President Trump to sign.",
+      "image": "https://images.pexels.com/photos/20417783/pexels-photo-20417783.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "What is in the bill",
+          "paragraphs": [
+            "Most of the government is funded only until 19 March, so the shutdown debate will return in spring. Full-year bills for veterans' affairs, military construction and Congress itself run to September.",
+            "Lawmakers still have to vote on the annual defense bill, a five-year farm bill and the renewal of the FISA surveillance law."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "A shutdown during the holidays would have put pressure on airport security staff, air traffic control and visa and passport services. That risk is off the table for now, which is good news for anyone flying to, from or through the US over Christmas.",
+            "If you need a US visa, passport renewal or other federal service, try to finish it before mid-March in case the fight returns."
+          ]
+        }
+      ],
+      "checklist": [
+        "Book US-related paperwork (visas, passports) well before 19 March.",
+        "Keep normal buffers at US airports over the holidays.",
+        "Note 19 March as the next funding deadline."
+      ],
+      "sources": [
+        {
+          "label": "Government Executive – Stopgap funding bill to avert government shutdown clears Senate",
+          "href": "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/"
+        }
+      ]
+    },
+    {
+      "slug": "news-2026-12-14-the-brief",
+      "published": "2026-12-14",
+      "reviewed": "14 December 2026",
+      "title": "The Brief, 14 December",
+      "description": "Google's cheap transcription, a $320M cooling bet, the Bank of Japan, a Ryanair breach, AI airfares, Bangkok's dust and a US shutdown avoided.",
+      "intro": "Seven stories that matter this Monday, one per theme, each explained for founders, freelancers and nomads.",
+      "image": "https://images.pexels.com/photos/31236103/pexels-photo-31236103.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "WORK · AI & tech",
+          "paragraphs": [
+            "Google's new speech-to-text models handle up to eight hours of audio in 93 languages. Here is how founders and freelancers can use them."
+          ],
+          "links": [
+            {
+              "label": "Google launches Gemini Transcribe 1: hours of audio to text for about $0.19 an hour",
+              "href": "/guides/news-2026-12-14-gemini-transcribe-1-google"
+            }
+          ]
+        },
+        {
+          "heading": "WORK · Business",
+          "paragraphs": [
+            "A heat pump startup that pivoted to data center cooling just closed a $320 million Series B backed by Google, Microsoft and Jane Street."
+          ],
+          "links": [
+            {
+              "label": "Karman Industries raises $320M to cool AI data centers at a $1.6B valuation",
+              "href": "/guides/news-2026-12-14-karman-320m-data-center-cooling"
+            }
+          ]
+        },
+        {
+          "heading": "GROW · Money",
+          "paragraphs": [
+            "Japan's central bank meets on 17-18 December and is widely expected to make its third hike of 2026. What it could mean for the yen, stocks and bitcoin."
+          ],
+          "links": [
+            {
+              "label": "Bank of Japan expected to lift rates to 1.5% this week: why it matters for markets and crypto",
+              "href": "/guides/news-2026-12-14-bank-of-japan-rate-hike-1-5"
+            }
+          ]
+        },
+        {
+          "heading": "WORK · Cybersecurity",
+          "paragraphs": [
+            "Names, contact details and booking references were taken in a hack at Ryanair's payment provider. How to spot the phishing that usually follows."
+          ],
+          "links": [
+            {
+              "label": "Ryanair breach: 500,000 passengers' details exposed through payment firm Apexx",
+              "href": "/guides/news-2026-12-14-ryanair-apexx-breach-500000"
+            }
+          ]
+        },
+        {
+          "heading": "LIVE · Travel",
+          "paragraphs": [
+            "A class action says Delta uses customer profiles and AI pricing tools to set individual fares. Delta denies it. What travelers can do now."
+          ],
+          "links": [
+            {
+              "label": "Is your airfare personal? Delta sued over claims AI sets individual prices",
+              "href": "/guides/news-2026-12-14-delta-ai-fares-lawsuit"
+            }
+          ]
+        },
+        {
+          "heading": "LIVE · Southeast Asia",
+          "paragraphs": [
+            "City Hall wants offices and schools to go remote ahead of a dust surge expected on 16 December. What nomads in Bangkok should do this week."
+          ],
+          "links": [
+            {
+              "label": "Bangkok asks offices to work from home on 14-15 December as PM2.5 dust rises",
+              "href": "/guides/news-2026-12-14-bangkok-pm25-work-from-home"
+            }
+          ]
+        },
+        {
+          "heading": "World",
+          "paragraphs": [
+            "The Senate passed a stopgap bill 82-14, sending it to President Trump. Why it matters for holiday travel, markets and anyone dealing with US agencies."
+          ],
+          "links": [
+            {
+              "label": "US avoids a government shutdown: funding now runs to 19 March",
+              "href": "/guides/news-2026-12-14-us-stopgap-avoids-shutdown"
+            }
+          ]
+        }
+      ],
+      "checklist": [
+        "Read the Ryanair breach tips before your next flight booking.",
+        "Check Bangkok's air quality if you are in Thailand this week.",
+        "Mark 18 December (Bank of Japan) in your calendar."
+      ],
+      "sources": [
+        {
+          "label": "eWeek – Google launches Gemini Transcribe 1 and Transcribe Live 1",
+          "href": "https://www.eweek.com/news/google-gemini-transcribe-1-live-1/"
+        },
+        {
+          "label": "Android Headlines – Google Gemini Transcribe 1 and Live AI models",
+          "href": "https://www.androidheadlines.com/2026/12/google-gemini-transcribe-1-live-ai-models.html"
+        },
+        {
+          "label": "TechCrunch – SpaceX-inspired heat pump startup raises $320M to cool data centers",
+          "href": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+        },
+        {
+          "label": "Nation Thailand (Jiji Press) – Bank of Japan expected to raise policy rate to 1.5% in December",
+          "href": "https://www.nationthailand.com/news/world/40074498"
+        },
+        {
+          "label": "FXStreet – BoJ tells Japan government it plans to raise rate to 1.5%: Kyodo News",
+          "href": "https://www.fxstreet.com/news/boj-tells-japan-government-it-plans-to-raise-rate-to-15-next-week-kyodo-news-202612062357"
+        },
+        {
+          "label": "BleepingComputer – Ryanair data breach at payment provider impacts 500,000 passengers",
+          "href": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
+        },
+        {
+          "label": "Bloomberg – Jet2 joins Ryanair flagging third-party breach of passenger data",
+          "href": "https://www.bloomberg.com/news/articles/2026-12-12/jet2-joins-ryanair-flagging-third-party-breach-of-passenger-data"
+        },
+        {
+          "label": "Skift – Delta sued over claims it uses customer profiles to set individual fares",
+          "href": "https://skift.com/2026/12/11/delta-sued-over-claims-it-uses-customer-profiles-to-set-individual-fares/"
+        }
+      ]
+    },
     {
       "slug": "news-2026-12-14-meta-service-disruption",
       "published": "2026-12-14",

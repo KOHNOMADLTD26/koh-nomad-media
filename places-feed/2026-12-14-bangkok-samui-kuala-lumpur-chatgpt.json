@@ -1,0 +1,3008 @@
+{
+  "version": 1,
+  "command": "social_saved_sync",
+  "requestedBy": "Tatiana (ChatGPT)",
+  "generatedAt": "2026-12-14T03:51:04.510Z",
+  "items": [
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Anytime - Brunch, Focaccia, Coffee",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "215 ซอย สุขุมวิท 21 แขวงคลองเตยเหนือ เขตวัฒนา กรุงเทพมหานคร 10110 ประเทศไทย",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "officialInstagram": null,
+        "email": null,
+        "description": "Café listed as suitable for laptop work by a published guide. Check current house rules before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Aribica",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "4, 1 ซอย อารีย์ 1 แขวงพญาไท เขตพญาไท กรุงเทพมหานคร 10400 ประเทศไทย",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "officialInstagram": null,
+        "email": null,
+        "description": "Café listed as suitable for laptop work by a published guide. Check current house rules before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "BARTELS Sukhumvit",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "760/1 Sukhumvit Rd, 10110, Bangkok",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "officialInstagram": null,
+        "email": null,
+        "description": "Café listed as suitable for laptop work by a published guide. Check current house rules before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Better Moon cafe x Refill Station",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Better Moon Cafe, 2031 Soi Sukhumvit 77/1, 10260, Bangkok",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "officialInstagram": null,
+        "email": null,
+        "description": "Café listed as suitable for laptop work by a published guide. Check current house rules before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Biggie & Tiny",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "873 Thanon Sukhumvit 101/1, 10260, Bangkok",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "officialInstagram": null,
+        "email": null,
+        "description": "Café listed as suitable for laptop work by a published guide. Check current house rules before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Bottomless S33",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "7/8 Soi Sukhumvit 33, 10110, Bangkok",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "officialInstagram": null,
+        "email": null,
+        "description": "Café listed as suitable for laptop work by a published guide. Check current house rules before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/fast-wifi",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Breve BKK",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "แยก, 549 Soi Sukhumvit 50, 10260, Bangkok",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/fast-wifi",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "officialInstagram": null,
+        "email": null,
+        "description": "Café listed as suitable for laptop work by a published guide. Check current house rules before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/quiet",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Brewlab Cafe Ari",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "959/3 ถ. พหลโยธิน แขวงพญาไท เขตพญาไท กรุงเทพมหานคร 10400 ประเทศไทย",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/quiet",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "officialInstagram": null,
+        "email": null,
+        "description": "Café listed as suitable for laptop work by a published guide. Check current house rules before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/quiet",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Calm Kraam",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "47 Sukhumvit 27 Rd, แขวงคลองตันเหนือ เขตวัฒนา กรุงเทพมหานคร 10110 ประเทศไทย",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/quiet",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "officialInstagram": null,
+        "email": null,
+        "description": "Café listed as suitable for laptop work by a published guide. Check current house rules before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/quiet",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Carwen Cafe",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "396, 398 ถ. พระรามที่ 1 แขวงปทุมวัน เขตปทุมวัน กรุงเทพมหานคร 10330 ประเทศไทย",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/quiet",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "officialInstagram": null,
+        "email": null,
+        "description": "Café listed as suitable for laptop work by a published guide. Check current house rules before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/quiet",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Cloud Phranakhon",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "ถ. หน้าพระธาตุ แขวงพระบรมมหาราชวัง เขตพระนคร กรุงเทพมหานคร 10200 ประเทศไทย",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/quiet",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "officialInstagram": null,
+        "email": null,
+        "description": "Café listed as suitable for laptop work by a published guide. Check current house rules before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/fast-wifi",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Collector Cafe, Silom",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "733 Si Lom Rd, 10500, Bangkok",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/fast-wifi",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "officialInstagram": null,
+        "email": null,
+        "description": "Café listed as suitable for laptop work by a published guide. Check current house rules before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/open-late",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Everyday and Friends Siam Square Soi 3",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "258/5-6 ยูนิต 16 สยามสแควร์ ซอย 3 แขวงปทุมวัน เขตปทุมวัน กรุงเทพมหานคร 10330 ประเทศไทย",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/open-late",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "officialInstagram": null,
+        "email": null,
+        "description": "Café listed as suitable for laptop work by a published guide. Check current house rules before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/fast-wifi",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Flâneur Tea",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Thanon Pan, Silom, Bang Rak, Bangkok 10500",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/fast-wifi",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "officialInstagram": null,
+        "email": null,
+        "description": "Café listed as suitable for laptop work by a published guide. Check current house rules before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/open-late",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "gentia cafe",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "430, 430/1 ล็อก 10 หมอน 1-3 ซอย10 แขวงปทุมวัน เขตปทุมวัน กรุงเทพมหานคร 10330 ประเทศไทย",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/open-late",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "officialInstagram": null,
+        "email": null,
+        "description": "Café listed as suitable for laptop work by a published guide. Check current house rules before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.regus.com/en/th/bangkok/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "HQ 110 PSK Building",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "110 PSK Building, Soi Inthamara 18, Bangkok 10400",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/th/bangkok/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/th/bangkok/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.regus.com/en/th/bangkok/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "HQ Bangkok Thai Tower",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "108 Rangnam Rd., Bangkok 10400",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/th/bangkok/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/th/bangkok/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.regus.com/en/th/bangkok/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "HQ Blue Chips Building",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "No. 139, Soi Sukhumvit 63 Thong Lor 10, Sukhumvit Road, Khlong Tan Nuea, Wattana, Bangkok 10110",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/th/bangkok/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/th/bangkok/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.regus.com/en/th/bangkok/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "HQ Live Work Asia",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "31 Sukhumvit Soi 26, Bangkok 10110",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/th/bangkok/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/th/bangkok/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.regus.com/en/th/bangkok/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "HQ Phatra Complex Building",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "252 Ratchadaphisek Road, Bangkok 10310",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/th/bangkok/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/th/bangkok/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.regus.com/en/th/bangkok/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "HQ Ratchada One Office Building",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "546 Ratchadaphisek Rd, Bangkok 10900",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/th/bangkok/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/th/bangkok/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.regus.com/en/th/bangkok/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "HQ S.P Building",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "No 388 Phahonyothin Rd, Samsen Nai, Phaya Thai, Bangkok 10400",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/th/bangkok/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/th/bangkok/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.regus.com/en/th/bangkok/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "HQ Sathorn Nakhon Tower",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "No. 100 N Sathon Rd, Bangkok 10500",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/th/bangkok/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/th/bangkok/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.regus.com/en/th/bangkok/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "HQ Serm-Mit Tower",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "159/38, Serm-Mit Tower, Bangkok 10110",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/th/bangkok/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/th/bangkok/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.regus.com/en/th/bangkok/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "HQ SO24",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "51 Sukhumvit 24 Alley, Bangkok 10110",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/th/bangkok/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/th/bangkok/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.regus.com/en/th/bangkok/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "HQ Sukhumvit Hills",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "No.1840, Sukhumvit Hills Building, Bangkok 10260",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/th/bangkok/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/th/bangkok/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.regus.com/en/th/bangkok/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "HQ SV City Tower",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "S.V. City Tower 2, Rama III Rd, Bangkok 10120",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/th/bangkok/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/th/bangkok/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.regus.com/en/th/bangkok/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "HQ Teo Hong Silom Building",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "723 Si Lom, Khwaeng Silom, Bangkok 10500",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/th/bangkok/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/th/bangkok/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.justcoglobal.com/en-th/locations/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "JustCo Capital Tower (All Seasons Place)",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "9th–11th Floors, 87/1 Wireless Road, Pathumwan, Bangkok 10330",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.justcoglobal.com/en-th/locations/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.justcoglobal.com/en-th/locations/",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.justcoglobal.com/en-th/locations/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "JustCo Gaysorn Amarin",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "No. 496-502 Ploenchit Road, Unit A, 5th Floor, Gaysorn Amarin, Lumpini, Pathumwan, Bangkok 10330",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.justcoglobal.com/en-th/locations/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.justcoglobal.com/en-th/locations/",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.justcoglobal.com/en-th/locations/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "JustCo Jubilee Prestige Tower",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "No.202 Jubilee Prestige Tower, 24th floor, Ratchadaphisek Rd, Khwaeng Huai Khwang, Huai Khwang, Bangkok 10310",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.justcoglobal.com/en-th/locations/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.justcoglobal.com/en-th/locations/",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/open-late",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "KASHIYA",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Kashiya PHM9+8JG M Towers : เอ็ม ทาวเวอร์ Soi Sukhumvit 35, 10110, Bangkok",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/open-late",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "officialInstagram": null,
+        "email": null,
+        "description": "Café listed as suitable for laptop work by a published guide. Check current house rules before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.regus.com/en/th/bangkok/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Regus 11/95 Soi Sukhumvit 33",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "11/95 Soi Sukhumvit 33 (Daeng Udom), Bangkok 10110",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/th/bangkok/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/th/bangkok/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.regus.com/en/th/bangkok/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Regus 66 Tower",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "No.2556, Sukhumvit Road, Bangkok 10260",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/th/bangkok/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/th/bangkok/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.regus.com/en/th/bangkok/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Regus AIA Capital Centre",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "89 AIA Capital Center 20/F, Room 2005-2007, Bangkok 10400",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/th/bangkok/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/th/bangkok/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.regus.com/en/th/bangkok/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Regus Central Tower",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "No. 4, 4/5 Central Tower, Rajdamri Road, Bangkok 10330",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/th/bangkok/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/th/bangkok/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.regus.com/en/th/bangkok/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Regus Chartered Square",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "30th Floor, Chartered Square Building, Bangkok 10500",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/th/bangkok/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/th/bangkok/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.regus.com/en/th/bangkok/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Regus Exchange Tower",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "No. 388, Exchange Tower, 42nd Floor, Unit No. 4201-4204, Bangkok 10110",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/th/bangkok/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/th/bangkok/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.regus.com/en/th/bangkok/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Regus Interchange 21",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Level 32 & 33, Interchange 21, Bangkok 10110",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/th/bangkok/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/th/bangkok/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.regus.com/en/th/bangkok/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Regus KPN Tower",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "719, Rama 9 Road, Bangkapi, Huaykwang, Bangkok 10310",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/th/bangkok/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/th/bangkok/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.regus.com/en/th/bangkok/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Regus M Thai Tower All Seasons Place",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "23/F, M. Thai Tower, All Seasons Place, Bangkok 10330",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/th/bangkok/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/th/bangkok/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.regus.com/en/th/bangkok/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Regus Pearl Bangkok",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "1177, Pearl Bangkok Building, Bangkok 10400",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/th/bangkok/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/th/bangkok/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.regus.com/en/th/bangkok/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Regus Rasa One",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "555 Phahonyothin Road, Bangkok 10900",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/th/bangkok/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/th/bangkok/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.regus.com/en/th/bangkok/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Regus Shinawatra Tower 3",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "No. 1010, Shinawatra Tower III, 32nd Floor, Bangkok 10900",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/th/bangkok/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/th/bangkok/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.regus.com/en/th/bangkok/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Regus Silom Complex",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "191 Silom Complex Building, Silom Road, Bangrak, Bangkok 10500",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/th/bangkok/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/th/bangkok/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.regus.com/en/th/bangkok/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Regus Singha Complex",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "1788 New Petchaburi Road, Bangkok 10310",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/th/bangkok/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/th/bangkok/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.regus.com/en/th/bangkok/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Regus SJ Infinite One Tower",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "20F, SJ Infinite I Business Complex, Bangkok 10900",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/th/bangkok/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/th/bangkok/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.regus.com/en/th/bangkok/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Regus Somerset Thonglor",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Sukhumvit 55, Klongton Nua, Bangkok 10110",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/th/bangkok/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/th/bangkok/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.regus.com/en/th/bangkok/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Regus Supalai Icon Sathorn",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "No 63 South Sathon Road, Thung Maha Mek, Sathon, Bangkok 10120",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/th/bangkok/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/th/bangkok/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.regus.com/en/th/bangkok/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Regus The Ninth Tower",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "35th floor, 33/4, Tower A Rama 9 Road, Bangkok 10310",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/th/bangkok/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/th/bangkok/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.regus.com/en/th/bangkok/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Regus The Rice Tower",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "1467/8, Phahonyothin Road, The Rice Tower, Bangkok 10400",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/th/bangkok/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/th/bangkok/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.regus.com/en/th/bangkok/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Regus W-District",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "1599, Sukhumvit Road, Phrakhanong, Watthana, Bangkok 10110",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/th/bangkok/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/th/bangkok/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.regus.com/en/th/bangkok/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Spaces Empire Tower",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "M & 27F, 1 Empire Tower, Bangkok 10120",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/th/bangkok/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/th/bangkok/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.regus.com/en/th/bangkok/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Spaces Kingbridge Tower",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "No. 989, Rama 3 Road, Bangpongpang, Yannawa, Bangkok 10120",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/th/bangkok/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/th/bangkok/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.regus.com/en/th/bangkok/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Spaces Phahon 19",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "No. 1687/1 Phahonyothin Road, Bangkok 10900",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/th/bangkok/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/th/bangkok/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.regus.com/en/th/bangkok/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Spaces Suthi Building",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "No.1624, New Petchaburi Road, Makkasan, Ratchathewi, Bangkok 10400",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/th/bangkok/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/th/bangkok/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.regus.com/en/th/bangkok/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Spaces Vanit Place Aree",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "No.304, Phaholyothin Road, Samsen Nai, Phayathai, Bangkok 10400",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/th/bangkok/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/th/bangkok/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.wework.com/buildings/t-one-building--bangkok",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "WeWork T-One Building",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "8 Soi Sukhumvit 40, T-One Building, Bangkok 10110",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.wework.com/buildings/t-one-building--bangkok",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.wework.com/buildings/t-one-building--bangkok",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.wework.com/buildings/the-parq--bangkok",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "WeWork The Parq",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "88 Ratchadaphisek Road, The Parq, Floors 7–8, Khlong Toei, Bangkok 10110",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.wework.com/buildings/the-parq--bangkok",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.wework.com/buildings/the-parq--bangkok",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://thirddesk.co/thailand/koh-samui/coffee-farm",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Coffee Farm",
+        "aliases": [],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "9/38, Bo Phut, Koh Samui 84320",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/koh-samui/coffee-farm",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "officialInstagram": null,
+        "email": null,
+        "description": "Café listed as suitable for laptop work by a published guide. Check current house rules before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://thirddesk.co/thailand/koh-samui/flo-coffee-roaster-bangrak",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Flo Coffee Roaster Bangrak",
+        "aliases": [],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "55/7 Moo 4, Bangrak, Bo Phut, Koh Samui 84320",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/koh-samui/flo-coffee-roaster-bangrak",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "officialInstagram": null,
+        "email": null,
+        "description": "Café listed as suitable for laptop work by a published guide. Check current house rules before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://thirddesk.co/thailand/koh-samui/king-of-bread-bophut",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "King of Bread Bophut",
+        "aliases": [],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "122/11, Bo Phut, Koh Samui 84320",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/koh-samui/king-of-bread-bophut",
+        "coordinatesSourceUrl": null,
+        "website": "https://kingofbread.co/",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Café listed as suitable for laptop work by a published guide. Check current house rules before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://thirddesk.co/thailand/koh-samui/local-coffee-samui",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "LOCAL Coffee Samui",
+        "aliases": [],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "58/22, Koh Samui 84320",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/koh-samui/local-coffee-samui",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "officialInstagram": null,
+        "email": null,
+        "description": "Café listed as suitable for laptop work by a published guide. Check current house rules before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://thirddesk.co/thailand/koh-samui/aelndrin-khaef-aeond-okh-ewirkhkingseps",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "London Café | Workspace & Social Hub",
+        "aliases": [],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "2/1, Bo Phut, Koh Samui 84320",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/koh-samui/aelndrin-khaef-aeond-okh-ewirkhkingseps",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://thirddesk.co/thailand/koh-samui/sol-bake-brew-bites",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "SOL Bake.Brew.Bites",
+        "aliases": [],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "24/75, Choeng Mon, Bo Phut, Koh Samui 84320",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/koh-samui/sol-bake-brew-bites",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "officialInstagram": null,
+        "email": null,
+        "description": "Café listed as suitable for laptop work by a published guide. Check current house rules before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://thirddesk.co/thailand/koh-samui/the-coffee-club-central-festival-samui",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Coffee Club Central Festival Samui",
+        "aliases": [],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Room 129–130, Floor 1, Central Festival Samui, 209 Moo 2, Bo Phut, Koh Samui 84320",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/koh-samui/the-coffee-club-central-festival-samui",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.thecoffeeclub.co.th/",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Café listed as suitable for laptop work by a published guide. Check current house rules before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://thirddesk.co/thailand/koh-samui/the-coffee-club-fisherman-village-samui",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Coffee Club Fisherman Village Samui",
+        "aliases": [],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Room D2, Fisherman Village, Bo Phut, Koh Samui 84320",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/koh-samui/the-coffee-club-fisherman-village-samui",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.thecoffeeclub.co.th/",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Café listed as suitable for laptop work by a published guide. Check current house rules before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://thirddesk.co/malaysia/kuala-lumpur",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Arcc Spaces Gardens North Tower",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "30F, The Gardens North Tower, Lingkaran Syed Putra, Mid Valley City, 59200 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/malaysia/kuala-lumpur",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://thirddesk.co/malaysia/kuala-lumpur",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Bayang Coffee TTDI",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": null,
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "52, Jalan Datuk Sulaiman, Taman Tun Dr Ismail, 60000 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/malaysia/kuala-lumpur",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "officialInstagram": null,
+        "email": null,
+        "description": "Café listed as suitable for laptop work by a published guide. Check current house rules before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://thirddesk.co/malaysia/kuala-lumpur",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Bean Brothers at The Linc KL",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": null,
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "G-1, THE LINC No, 360, Jln Tun Razak, Taman U Thant, 50400 Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/malaysia/kuala-lumpur",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "officialInstagram": null,
+        "email": null,
+        "description": "Café listed as suitable for laptop work by a published guide. Check current house rules before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://thirddesk.co/malaysia/kuala-lumpur",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Big Black Coffee",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": null,
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "3A(First Floor, Lorong Datuk Sulaiman 7, Taman Tun Dr Ismail, 60000 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/malaysia/kuala-lumpur",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "officialInstagram": null,
+        "email": null,
+        "description": "Café listed as suitable for laptop work by a published guide. Check current house rules before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://thirddesk.co/malaysia/kuala-lumpur/quiet",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Engi Patisserie Mont Kiaraえんぎ",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": null,
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Lot E/01/03 Block E, Plaza Mont Kiara, 2, Jalan Kiara, Mont Kiara, 50480 Wilayah Persekutuan, Wilayah Persekutuan Kuala Lumpur, Malaysia",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/malaysia/kuala-lumpur/quiet",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "officialInstagram": null,
+        "email": null,
+        "description": "Café listed as suitable for laptop work by a published guide. Check current house rules before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://thirddesk.co/malaysia/kuala-lumpur/quiet",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "F CAFE",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": null,
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "16, Jalan Liku, 1st Floor, Off, Jalan Riong, Bangsar, 59100 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/malaysia/kuala-lumpur/quiet",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "officialInstagram": null,
+        "email": null,
+        "description": "Café listed as suitable for laptop work by a published guide. Check current house rules before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://thirddesk.co/malaysia/kuala-lumpur/quiet",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Fito Bakery Cafe",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": null,
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "27-1, Jalan Ara SD 7/3b, 52200, Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/malaysia/kuala-lumpur/quiet",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "officialInstagram": null,
+        "email": null,
+        "description": "Café listed as suitable for laptop work by a published guide. Check current house rules before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "HQ Megan Salak Park",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Jalan 2/125E, Taman Desa Petaling, Megan Salak Park, Kuala Lumpur 57100",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "HQ Menara AmBank",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "No. 8, Jalan Yap Kwan Seng, Menara AmBank, Kuala Lumpur 50450",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "HQ Menara Rohas Tecnic",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "No.9, Jalan P. Ramlee, Menara Rohas Tecnic, Kuala Lumpur 50450",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Regus Aurora Place Bukit Jalil",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Unit 3-03-01, Plaza Bukit Jalil (Aurora Place), Aurora Place Bukit Jalil, Kuala Lumpur 57000",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Regus D28 Damansara",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "No. 28, Jalan Damansara, Damansara Heights, D28 Damansara, Kuala Lumpur 50490",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Regus Kuala Lumpur Sentral",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Jalan Stesen Sentral 5, Kuala Lumpur Sentral, Kuala Lumpur 50470",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Regus Menara Binjai",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Suite 8.01, Level 8, Menara Binjai, Menara Binjai, Kuala Lumpur 50450",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Regus Menara Dungun",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Menara Dungun, No. 46 Jalan Dungun, Menara Dungun, Kuala Lumpur 50490",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Regus Menara IGB",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Mid Valley City, Menara IGB, Kuala Lumpur 59200",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Regus Menara Public Gold",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "No. 249, Jalan Tun Razak, Imbi, Menara Public Gold, Kuala Lumpur 50400",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Regus Plaza Mont Kiara",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "No.2, Jalan Kiara, Mont Kiara, Plaza Mont Kiara, Kuala Lumpur 50480",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Regus Regal House",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "No.1, Jalan U Thant, Regal House, Kuala Lumpur 55000",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Regus Solaris Mont Kiara Block L",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "2, Jalan Solaris Mont Kiara, Solaris Mont Kiara Block L, Kuala Lumpur 50480",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Regus The Gardens South Tower",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Mid Valley City, The Gardens South Tower, Kuala Lumpur 59200",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Regus The Horizon",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "8, Jalan Kerinchi, The Horizon, Kuala Lumpur 59200",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Regus Tribeca",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "No 215, Jalan Imbi, Tribeca, Kuala Lumpur 55100",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Regus Visio Tower",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Sunway Visio Tower Lingkaran SV, Sunway Velocity, Visio Tower, Kuala Lumpur 55100",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Regus Wisma Hamzah Kwong Hing",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "No.1, Lebuh Ampang, Wisma Hamzah Kwong Hing, Kuala Lumpur 50100",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Signature Menara Merdeka 118",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Signature Menara Merdeka 118, Menara Merdeka 118, Kuala Lumpur 50118",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Spaces Menara Prestige",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "No. 1, Jalan Pinang, Menara Prestige, Kuala Lumpur 50450",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Spaces Platinum Sentral",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Lot G02-G07, Level 3, Jalan Stesen Sentral 2, Platinum Sentral, Kuala Lumpur 50470",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Spaces Republik TTDI",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Jalan Tun Mohd Fuad 3, Taman Tun Dr Ismail, Republik TTDI, Kuala Lumpur 60000",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://worq.space/location/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "WORQ KLCC",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Level 6, Wisma UOA 2, 21 Jalan Pinang, Kuala Lumpur 50450",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://worq.space/location/",
+        "coordinatesSourceUrl": null,
+        "website": "https://worq.space/location/",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://worq.space/location/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "WORQ Menara Shell @ KL Sentral",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Level 10, Menara Shell, 211 Jalan Tun Sambanthan, Kuala Lumpur 50470",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://worq.space/location/",
+        "coordinatesSourceUrl": null,
+        "website": "https://worq.space/location/",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://worq.space/location/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "WORQ TTDI",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Lot 3A-01A, Level 3A, Glo Damansara Shopping Mall, 699 Jalan Damansara, Kuala Lumpur 60000",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://worq.space/location/",
+        "coordinatesSourceUrl": null,
+        "website": "https://worq.space/location/",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://worq.space/location/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "WORQ Well KL Eco City",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Level 2, Mercu Aspire Corporate Tower, KL Eco City, Kuala Lumpur 59200",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://worq.space/location/",
+        "coordinatesSourceUrl": null,
+        "website": "https://worq.space/location/",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    }
+  ]
+}

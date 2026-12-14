@@ -1,6 +1,59 @@
 {
-  "updated": "2026-12-13T05:45:32Z",
+  "updated": "2026-12-14",
   "articles": [
+    {
+      "slug": "news-2026-12-14-meta-service-disruption",
+      "published": "2026-12-14",
+      "reviewed": "14 December 2026, 13:01 MYT / SGT",
+      "title": "LIVE: Instagram, WhatsApp and Facebook face widespread disruption",
+      "description": "Users report trouble accessing Meta platforms across several regions. Muse is also reportedly affected. What remote workers need to know.",
+      "intro": "If your internet connection works but your social apps do not, you may not be alone. On 14 December, users across multiple regions reported difficulties with Instagram, WhatsApp and Facebook. The precise scale of the incident and its technical cause remain unconfirmed.",
+      "sections": [
+        {
+          "heading": "What we know so far",
+          "paragraphs": [
+            "The Straits Times reported a surge in service complaints in Singapore around midday. It also reported issues with Muse. A shared technical cause has not been established.",
+            "NDTV Profit separately reported problems with messaging, signing in and loading feeds. At the time of its report, Meta had not provided an explanation for the disruption."
+          ]
+        },
+        {
+          "heading": "What remote workers can do",
+          "paragraphs": [
+            "Use an alternative communication channel for urgent client messages, and save your work locally. Check whether a scheduled post or AI task has already been submitted before retrying.",
+            "This is a developing story. The recovery timeline is not confirmed. Check the official service status and recent reports before resuming time-sensitive work."
+          ],
+          "links": [
+            {
+              "label": "Meta service status",
+              "href": "https://metastatus.com/"
+            },
+            {
+              "label": "Instagram reports in Malaysia",
+              "href": "https://downdetector.my/en/status/instagram/"
+            }
+          ]
+        }
+      ],
+      "checklist": [
+        "Use an alternative channel for urgent messages.",
+        "Check scheduled tasks before retrying.",
+        "Verify service recovery before resuming time-sensitive work."
+      ],
+      "sources": [
+        {
+          "label": "The Straits Times, updated 14 December at 13:01 SGT",
+          "href": "https://www.straitstimes.com/singapore/whatsapp-users-report-service-outage-facebook-instagram-muse-reportedly-affected-too"
+        },
+        {
+          "label": "NDTV Profit, 14 December 2026",
+          "href": "https://www.ndtvprofit.com/technology/whatsapp-instagram-facebook-down-users-flags-issue-with-messaging-app-feeds-on-downdetector-12460171"
+        },
+        {
+          "label": "Downdetector Malaysia – Instagram",
+          "href": "https://downdetector.my/en/status/instagram/"
+        }
+      ]
+    },
     {
       "slug": "news-2026-12-13-the-brief",
       "title": "The Brief, 13 December",

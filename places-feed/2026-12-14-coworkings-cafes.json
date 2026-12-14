@@ -1,0 +1,760 @@
+{
+  "version": 1,
+  "command": "social_saved_sync",
+  "requestedBy": "Founder",
+  "generatedAt": "2026-12-14T01:30:00.000Z",
+  "items": [
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Siem Reap",
+        "url": "https://www.coworker.com/cambodia/siem-reap/level-up-social-hub",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Level Up: Social Hub",
+        "aliases": [],
+        "city": "Siem Reap",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Slor Kram",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Plus code 9V24+55X, Krong Siem Reap",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.coworker.com/cambodia/siem-reap/level-up-social-hub",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking, events and gaming social hub with membership perks, drinks and food.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Siem Reap",
+        "url": "https://www.madmonkeyhostels.com/post/best-cafes-siem-reap-cambodia/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Bang Bang Bakery",
+        "aliases": [],
+        "city": "Siem Reap",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Taphul Road",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Taphul Road, Siem Reap",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.madmonkeyhostels.com/post/best-cafes-siem-reap-cambodia/",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "officialInstagram": null,
+        "email": null,
+        "description": "Bakery café on Taphul Road, a relaxed stop for coffee and a laptop session.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Siem Reap",
+        "url": "https://www.madmonkeyhostels.com/post/best-cafes-siem-reap-cambodia/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Source Cafe",
+        "aliases": [],
+        "city": "Siem Reap",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Taphul Road",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Taphul Road, Siem Reap 17252",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.madmonkeyhostels.com/post/best-cafes-siem-reap-cambodia/",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coffee shop on Taphul Road recommended for slow work mornings.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Phnom Penh",
+        "url": "https://www.browncoffee.com.kh/page/Location",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "BROWN Jumnom Park",
+        "aliases": [],
+        "city": "Phnom Penh",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Chroy Changvar",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Jumnom Park, Sangkat Chrouy Changvar, Khan Chroy Changva, Phnom Penh",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.browncoffee.com.kh/page/Location",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.browncoffee.com.kh/page/Location",
+        "officialInstagram": "https://instagram.com/browncoffeeandbakery",
+        "email": "info@browncoffee.com.kh",
+        "description": "Brown Coffee's park-side outlet on the Chroy Changvar peninsula, roomy and wifi-friendly.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Phnom Penh",
+        "url": "https://laptopfriendlycafe.com/best-cafes-to-work-from-in-phnom-penh",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "BROWN Roastery BKK1",
+        "aliases": [],
+        "city": "Phnom Penh",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "BKK1",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "BKK1, Phnom Penh",
+        "latitude": 11.553287,
+        "longitude": 104.924836,
+        "verificationUrl": "https://laptopfriendlycafe.com/best-cafes-to-work-from-in-phnom-penh",
+        "coordinatesSourceUrl": "https://laptopfriendlycafe.com/best-cafes-to-work-from-in-phnom-penh",
+        "website": null,
+        "officialInstagram": "https://instagram.com/browncoffeeandbakery",
+        "email": null,
+        "description": "Brown's roastery café in BKK1, a classic laptop spot with strong wifi.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Phnom Penh",
+        "url": "https://laptopfriendlycafe.com/best-cafes-to-work-from-in-phnom-penh",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Selapak Coffee and Eatery",
+        "aliases": [],
+        "city": "Phnom Penh",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Toul Tom Poung",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Toul Tom Poung, Phnom Penh",
+        "latitude": 11.538006,
+        "longitude": 104.915471,
+        "verificationUrl": "https://laptopfriendlycafe.com/best-cafes-to-work-from-in-phnom-penh",
+        "coordinatesSourceUrl": "https://laptopfriendlycafe.com/best-cafes-to-work-from-in-phnom-penh",
+        "website": null,
+        "officialInstagram": null,
+        "email": null,
+        "description": "Neighbourhood coffee and eatery near the Russian Market, listed as a top café to work from.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Phnom Penh",
+        "url": "https://smart.com.kh/smart-startup-space",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Smart Startup Space",
+        "aliases": [],
+        "city": "Phnom Penh",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Koh Pich",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "1st floor, Connexion Building, Koh Pich, Phnom Penh",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://smart.com.kh/smart-startup-space",
+        "coordinatesSourceUrl": null,
+        "website": "https://smart.com.kh/smart-startup-space",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Smart Axiata's workspace and community for startups and small businesses on Koh Pich.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Phnom Penh",
+        "url": "https://citynomads.com/best-cafes-for-remote-work-in-phnom-penh-cambodia/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Hummus House",
+        "aliases": [],
+        "city": "Phnom Penh",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Riverside",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Preah Sisowath Quay, Phnom Penh",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://citynomads.com/best-cafes-for-remote-work-in-phnom-penh-cambodia/",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "officialInstagram": null,
+        "email": null,
+        "description": "Riverside café listed among the best spots for remote work in Phnom Penh.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Phnom Penh",
+        "url": "https://www.regus.com/en-us/cambodia/phnom-penh/exchange-square-5043",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Regus Exchange Square",
+        "aliases": [],
+        "city": "Phnom Penh",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Daun Penh",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "14th Floor, Building #19&20, Street 106, Exchange Square, Phnom Penh 12202",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en-us/cambodia/phnom-penh/exchange-square-5043",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en-us/cambodia/phnom-penh/exchange-square-5043",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Business centre with coworking desks and meeting rooms in Exchange Square.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://unionspace.co.th/contactUS/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "UnionSPACE Ekkamai 61",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Ekkamai",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "30 Sukhumvit Soi 61, Bangkok",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://unionspace.co.th/contactUS/",
+        "coordinatesSourceUrl": null,
+        "website": "https://unionspace.co.th/contactUS/",
+        "officialInstagram": "https://instagram.com/unionspace.th",
+        "email": "sales@unionspace.co.th",
+        "description": "Coworking and hot desks in Ekkamai, one of UnionSPACE's Bangkok centres.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://unionspace.co.th/workpod/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "UnionSPACE Thong Lo",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Thonglor",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "808/2-3 Thong Lo, Khlong Tan Nuea, Watthana, Bangkok 10110",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://unionspace.co.th/workpod/",
+        "coordinatesSourceUrl": null,
+        "website": "https://unionspace.co.th/workpod/",
+        "officialInstagram": "https://instagram.com/unionspace.th",
+        "email": null,
+        "description": "UnionSPACE WorkPod coworking on Thong Lo.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://unionspace.co.th/workpod/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "UnionSPACE Silom",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Silom",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Charn Issara Tower 1, Ground Floor, Unit 47, 942 Rama IV Rd, Bang Rak, Bangkok 10500",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://unionspace.co.th/workpod/",
+        "coordinatesSourceUrl": null,
+        "website": "https://unionspace.co.th/workpod/",
+        "officialInstagram": "https://instagram.com/unionspace.th",
+        "email": null,
+        "description": "UnionSPACE WorkPod coworking at Charn Issara Tower on Rama IV.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thegreatroom.co/coworking-spaces-bangkok",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Great Room Gaysorn Tower",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Chit Lom",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "Level 25 & 26, 127 Ratchadamri Road, Lumpini, Pathumwan, Bangkok 10330",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thegreatroom.co/coworking-spaces-bangkok",
+        "coordinatesSourceUrl": null,
+        "website": "https://thegreatroom.co/coworking-spaces-bangkok",
+        "officialInstagram": null,
+        "email": "gaysorntower@thegreatroom.co",
+        "description": "Design-led hotel-style coworking on the top floors of Gaysorn Tower.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.launchpad.co.th/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Launchpad Silom",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Silom",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "139 Pan Road, Silom, Bang Rak, Bangkok 10500",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.launchpad.co.th/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.launchpad.co.th/",
+        "officialInstagram": "https://www.instagram.com/launchpad139_official/",
+        "email": null,
+        "description": "Coworking and serviced offices in Silom, day passes from about THB 350.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://philscoffeecompany.com",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Phil Kaffe Rama IX",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Suan Luang",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "23 Soi Seri 7 Yeak 6, Phatthanakan, Suan Luang, Bangkok 10250",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://philscoffeecompany.com",
+        "coordinatesSourceUrl": null,
+        "website": "https://philscoffeecompany.com",
+        "officialInstagram": "https://www.instagram.com/phil_kaffe",
+        "email": "info@philscoffeecompany.com",
+        "description": "Phil Coffee Company's Rama IX café, a calm spot to work with specialty coffee.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://kaizencoffee.com/locations",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Kaizen Coffee Ekamai",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Ekkamai",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Shop 6-7, 888 C Condo Ekamai, Sukhumvit 63, Khlong Tan Nuea, Watthana, Bangkok 10110",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://kaizencoffee.com/locations",
+        "coordinatesSourceUrl": null,
+        "website": "https://kaizencoffee.com/locations",
+        "officialInstagram": null,
+        "email": "ekamai@kaizencoffee.com",
+        "description": "Bangkok specialty coffee and brunch since 2015, a favourite Ekkamai work café.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://kaizencoffee.com/locations",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Kaizen Coffee Thonglor",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Thonglor",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "55/1 Sukhumvit 49, Khlong Tan Nuea, Watthana, Bangkok 10110",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://kaizencoffee.com/locations",
+        "coordinatesSourceUrl": null,
+        "website": "https://kaizencoffee.com/locations",
+        "officialInstagram": null,
+        "email": "thonglor@kaizencoffee.com",
+        "description": "Kaizen's Sukhumvit 49 café, specialty coffee and brunch.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://roadbook.com/bangkok/city-guide/best-co-working-spaces-bangkok-thailand/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Ink & Lion Cafe",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Ekkamai",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "1, 7 Ekkamai 2 Alley, Phra Khanong Nuea, Watthana, Bangkok 10110",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://roadbook.com/bangkok/city-guide/best-co-working-spaces-bangkok-thailand/",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "officialInstagram": "https://instagram.com/inkandlioncafe",
+        "email": null,
+        "description": "Small Ekkamai coffee bar recommended for working.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://roadbook.com/bangkok/city-guide/best-co-working-spaces-bangkok-thailand/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Draftboard",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Chit Lom",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "26 Chitlom Alley, Chitlom, Bangkok 10330",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://roadbook.com/bangkok/city-guide/best-co-working-spaces-bangkok-thailand/",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "officialInstagram": null,
+        "email": null,
+        "description": "Coworking space in Chit Lom.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://infinity8.com.my/locations/reserve-trx",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "INFINITY8 Reserve TRX",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Tun Razak Exchange",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "Level 23, Menara Exchange 106, Lingkaran TRX, Tun Razak Exchange, 55188 Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://infinity8.com.my/locations/reserve-trx",
+        "coordinatesSourceUrl": null,
+        "website": "https://infinity8.com.my/locations/reserve-trx",
+        "officialInstagram": null,
+        "email": "infosales@infinity8.com.my",
+        "description": "Premium coworking on level 23 of Exchange 106 with city views.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://freakingnomads.com/workspace/be-productive",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Be Productive Lamai",
+        "aliases": [],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Lamai",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "145/1 Maret, Ko Samui, Surat Thani 84310",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://freakingnomads.com/workspace/be-productive",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "officialInstagram": null,
+        "email": null,
+        "description": "Quiet 24/7 coworking in Lamai with focus room, call booths and free coffee.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://freakingnomads.com/workspace/organic-coworking-club-amy-village",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Organic Coworking Club Amy Village",
+        "aliases": [],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Lamai",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "99/13 Moo 6, Hat Lamai Road, Maret, Ko Samui, Surat Thani 84310",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://freakingnomads.com/workspace/organic-coworking-club-amy-village",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "officialInstagram": null,
+        "email": null,
+        "description": "Jungle-style coworking and coliving around a pool and garden, near Lamai beach.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "instagram",
+        "collection": "Phnom Penh",
+        "url": "https://www.instagram.com/mekong.space/",
+        "creator": "mekong.space",
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Mekong Space",
+        "aliases": [],
+        "city": "Phnom Penh",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Chroy Changvar",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "191 Tonle Sap Road, Phnom Penh, Cambodia",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.mekong-space.com/coworking-space",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.mekong-space.com/coworking-space",
+        "officialInstagram": "https://www.instagram.com/mekong.space/",
+        "description": "Riverside coworking on the Chroy Changvar peninsula with Mekong views.",
+        "confidence": "HIGH",
+        "email": "yellow.tower.co@gmail.com"
+      }
+    },
+    {
+      "source": {
+        "platform": "instagram",
+        "collection": "Phnom Penh",
+        "url": "https://www.instagram.com/ws_by_factory/",
+        "creator": "ws_by_factory",
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Workspace by Factory",
+        "aliases": [
+          "Workspace 1"
+        ],
+        "city": "Phnom Penh",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Mean Chey",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "1159 National Road 2, Phnom Penh, Cambodia",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://citynomads.com/best-cafes-for-remote-work-in-phnom-penh-cambodia/",
+        "coordinatesSourceUrl": null,
+        "website": "https://factoryphnompenh.com/workspace-1/",
+        "officialInstagram": "https://www.instagram.com/ws_by_factory/",
+        "description": "Coworking at Factory Phnom Penh: fast internet, call booths, Fulcrum café next door.",
+        "confidence": "HIGH",
+        "email": "work@factoryphnompenh.com"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Siem Reap",
+        "url": "https://thelittleredfoxespresso.com/contact-us",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Little Red Fox Espresso",
+        "aliases": [],
+        "city": "Siem Reap",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Kandal Village",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "593 Hap Guan Street, Kandal Village, Siem Reap, Cambodia",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thelittleredfoxespresso.com/contact-us",
+        "coordinatesSourceUrl": null,
+        "website": "https://thelittleredfoxespresso.com/",
+        "officialInstagram": null,
+        "description": "Independent espresso bar with an upstairs work room.",
+        "confidence": "HIGH",
+        "email": "admin@thelittleredfoxespresso.com"
+      }
+    }
+  ]
+}

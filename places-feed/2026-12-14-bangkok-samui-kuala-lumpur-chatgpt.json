@@ -8,6 +8,36 @@
       "source": {
         "platform": "other",
         "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/34eight",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "34EIGHT",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "3/92 Phahonyothin 5 Road, Phaya Thai, Bangkok 10400",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/34eight",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "officialInstagram": null,
+        "email": null,
+        "description": "Café identified in a laptop-work guide. Confirm current house rules before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
         "url": "https://thirddesk.co/thailand/bangkok",
         "creator": null,
         "postKind": "OTHER"
@@ -73,66 +103,6 @@
         "postKind": "OTHER"
       },
       "candidate": {
-        "name": "BARTELS Sukhumvit",
-        "aliases": [],
-        "city": "Bangkok",
-        "country": "Thailand",
-        "timezone": "Asia/Bangkok",
-        "area": null,
-        "category": "cafe",
-        "mode": "WORK",
-        "track": "discovery",
-        "address": "760/1 Sukhumvit Rd, 10110, Bangkok",
-        "latitude": null,
-        "longitude": null,
-        "verificationUrl": "https://thirddesk.co/thailand/bangkok",
-        "coordinatesSourceUrl": null,
-        "website": null,
-        "officialInstagram": null,
-        "email": null,
-        "description": "Café listed as suitable for laptop work by a published guide. Check current house rules before visiting.",
-        "confidence": "HIGH"
-      }
-    },
-    {
-      "source": {
-        "platform": "other",
-        "collection": "Bangkok",
-        "url": "https://thirddesk.co/thailand/bangkok",
-        "creator": null,
-        "postKind": "OTHER"
-      },
-      "candidate": {
-        "name": "Better Moon cafe x Refill Station",
-        "aliases": [],
-        "city": "Bangkok",
-        "country": "Thailand",
-        "timezone": "Asia/Bangkok",
-        "area": null,
-        "category": "cafe",
-        "mode": "WORK",
-        "track": "discovery",
-        "address": "Better Moon Cafe, 2031 Soi Sukhumvit 77/1, 10260, Bangkok",
-        "latitude": null,
-        "longitude": null,
-        "verificationUrl": "https://thirddesk.co/thailand/bangkok",
-        "coordinatesSourceUrl": null,
-        "website": null,
-        "officialInstagram": null,
-        "email": null,
-        "description": "Café listed as suitable for laptop work by a published guide. Check current house rules before visiting.",
-        "confidence": "HIGH"
-      }
-    },
-    {
-      "source": {
-        "platform": "other",
-        "collection": "Bangkok",
-        "url": "https://thirddesk.co/thailand/bangkok",
-        "creator": null,
-        "postKind": "OTHER"
-      },
-      "candidate": {
         "name": "Biggie & Tiny",
         "aliases": [],
         "city": "Bangkok",
@@ -177,7 +147,7 @@
         "longitude": null,
         "verificationUrl": "https://thirddesk.co/thailand/bangkok",
         "coordinatesSourceUrl": null,
-        "website": null,
+        "website": "https://linktr.ee/bottomlesss33",
         "officialInstagram": null,
         "email": null,
         "description": "Café listed as suitable for laptop work by a published guide. Check current house rules before visiting.",
@@ -207,7 +177,7 @@
         "longitude": null,
         "verificationUrl": "https://thirddesk.co/thailand/bangkok/fast-wifi",
         "coordinatesSourceUrl": null,
-        "website": null,
+        "website": "https://www.brevebkk.com/contact-home",
         "officialInstagram": null,
         "email": null,
         "description": "Café listed as suitable for laptop work by a published guide. Check current house rules before visiting.",
@@ -327,8 +297,8 @@
         "longitude": null,
         "verificationUrl": "https://thirddesk.co/thailand/bangkok/quiet",
         "coordinatesSourceUrl": null,
-        "website": null,
-        "officialInstagram": null,
+        "website": "https://linktr.ee/cloudphranakhon",
+        "officialInstagram": "https://www.instagram.com/cloudphranakhon/",
         "email": null,
         "description": "Café listed as suitable for laptop work by a published guide. Check current house rules before visiting.",
         "confidence": "HIGH"
@@ -368,6 +338,36 @@
       "source": {
         "platform": "other",
         "collection": "Bangkok",
+        "url": "https://www.commonground.work/thailand/central-world/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Common Ground CentralWorld",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Unit G101, Ground Floor, The Offices at CentralWorld, 999/9 Rama I Road, Pathum Wan, Bangkok 10330",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.commonground.work/thailand/central-world/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.commonground.work/thailand/central-world/",
+        "officialInstagram": null,
+        "email": "centralworld@commonground.work",
+        "description": "Coworking centre with flexible desks. Confirm access with the operator.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
         "url": "https://thirddesk.co/thailand/bangkok/open-late",
         "creator": null,
         "postKind": "OTHER"
@@ -387,7 +387,7 @@
         "longitude": null,
         "verificationUrl": "https://thirddesk.co/thailand/bangkok/open-late",
         "coordinatesSourceUrl": null,
-        "website": null,
+        "website": "https://karmakamet.co.th/en/project/everydaykmkm-at-siam-square-soi-3-flagship-stores/",
         "officialInstagram": null,
         "email": null,
         "description": "Café listed as suitable for laptop work by a published guide. Check current house rules before visiting.",
@@ -1778,36 +1778,6 @@
       "source": {
         "platform": "other",
         "collection": "Koh Samui",
-        "url": "https://thirddesk.co/thailand/koh-samui/coffee-farm",
-        "creator": null,
-        "postKind": "OTHER"
-      },
-      "candidate": {
-        "name": "Coffee Farm",
-        "aliases": [],
-        "city": "Koh Samui",
-        "country": "Thailand",
-        "timezone": "Asia/Bangkok",
-        "area": null,
-        "category": "cafe",
-        "mode": "WORK",
-        "track": "discovery",
-        "address": "9/38, Bo Phut, Koh Samui 84320",
-        "latitude": null,
-        "longitude": null,
-        "verificationUrl": "https://thirddesk.co/thailand/koh-samui/coffee-farm",
-        "coordinatesSourceUrl": null,
-        "website": null,
-        "officialInstagram": null,
-        "email": null,
-        "description": "Café listed as suitable for laptop work by a published guide. Check current house rules before visiting.",
-        "confidence": "HIGH"
-      }
-    },
-    {
-      "source": {
-        "platform": "other",
-        "collection": "Koh Samui",
         "url": "https://thirddesk.co/thailand/koh-samui/flo-coffee-roaster-bangrak",
         "creator": null,
         "postKind": "OTHER"
@@ -1827,7 +1797,7 @@
         "longitude": null,
         "verificationUrl": "https://thirddesk.co/thailand/koh-samui/flo-coffee-roaster-bangrak",
         "coordinatesSourceUrl": null,
-        "website": null,
+        "website": "https://linktr.ee/flocoffeesamui",
         "officialInstagram": null,
         "email": null,
         "description": "Café listed as suitable for laptop work by a published guide. Check current house rules before visiting.",
@@ -1857,7 +1827,7 @@
         "longitude": null,
         "verificationUrl": "https://thirddesk.co/thailand/koh-samui/king-of-bread-bophut",
         "coordinatesSourceUrl": null,
-        "website": "https://kingofbread.co/",
+        "website": "https://kingofbread.co/contact/",
         "officialInstagram": null,
         "email": null,
         "description": "Café listed as suitable for laptop work by a published guide. Check current house rules before visiting.",
@@ -1921,6 +1891,36 @@
         "officialInstagram": null,
         "email": null,
         "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://twork-app.com/thailand/ko-samui/paupau-cafe-bo-put-ko-samui-district",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "PauPau Cafe & Roastery",
+        "aliases": [],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "162/88 Moo 2, Chaweng Beach Road, Bo Phut, Koh Samui 84320",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://paupaucafe.com/",
+        "coordinatesSourceUrl": null,
+        "website": "https://paupaucafe.com/",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Café identified in a laptop-work guide. Confirm current house rules before visiting.",
         "confidence": "HIGH"
       }
     },
@@ -2037,7 +2037,7 @@
         "longitude": null,
         "verificationUrl": "https://thirddesk.co/malaysia/kuala-lumpur",
         "coordinatesSourceUrl": null,
-        "website": null,
+        "website": "https://www.arccspaces.com/centres/gardens-north-tower/",
         "officialInstagram": null,
         "email": null,
         "description": "Coworking listing. Check access with the operator before visiting.",
@@ -2097,7 +2097,7 @@
         "longitude": null,
         "verificationUrl": "https://thirddesk.co/malaysia/kuala-lumpur",
         "coordinatesSourceUrl": null,
-        "website": null,
+        "website": "https://beanbrothers.my/pages/locations",
         "officialInstagram": null,
         "email": null,
         "description": "Café listed as suitable for laptop work by a published guide. Check current house rules before visiting.",
@@ -2157,9 +2157,9 @@
         "longitude": null,
         "verificationUrl": "https://thirddesk.co/malaysia/kuala-lumpur/quiet",
         "coordinatesSourceUrl": null,
-        "website": null,
+        "website": "https://www.engipatisserie.com/store-locator",
         "officialInstagram": null,
-        "email": null,
+        "email": "engipatisserie2@gmail.com",
         "description": "Café listed as suitable for laptop work by a published guide. Check current house rules before visiting.",
         "confidence": "HIGH"
       }

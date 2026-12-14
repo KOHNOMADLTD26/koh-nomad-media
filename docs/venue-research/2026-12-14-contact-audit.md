@@ -24,3 +24,12 @@ Recherche uniquement. Pas d’envoi, pas de validation Radar, pas de publication
 - [BARTELS Sukhumvit](https://www.bartelsinternational.com/) est marqué temporairement fermé par l’enseigne ; retiré sans confondre avec Thonglor.
 - [Coffee Farm](https://www.andabout.com/place/coffee-farm-4206) est signalé fermé dans une source qui contredit le guide de travail ; retiré par précaution, sans conclure à une fermeture définitive.
 - Remplacés dans le lot par Common Ground CentralWorld, 34EIGHT et PauPau Cafe & Roastery. Toujours 100 lieux : 59 Bangkok, 8 Koh Samui et 33 Kuala Lumpur.
+
+## Deuxième contrôle des contacts et des liens
+
+- Les quatre nouvelles antennes WORQ ont maintenant leur page de branche dans le JSON : [KLCC](https://worq.space/location/klcc/), [Menara Shell](https://worq.space/location/menara-shell-kl-sentral/), [TTDI](https://worq.space/location/ttdi/) et [KL Eco City](https://worq.space/location/kl-eco-city/). Pour la prospection, privilégier le formulaire de partenariat de groupe déjà noté, pas les boîtes de support. L’adresse TTDI d’un article de 2021 n’a pas été retenue comme actuelle.
+- [SOL Choeng Mon](https://linktr.ee/solandco) : lien officiel et [Instagram de l’enseigne](https://www.instagram.com/sol_bites/). Attention : plusieurs antennes et un seul compte, n’envoyer qu’une fois au groupe si un envoi est approuvé.
+- [Brewlab Ari](https://bangkokgotme.com/venues/brewlab-cafe-ari) : branche identifiée ; [compte de l’enseigne](https://www.instagram.com/brewlabcafebkk/) référencé par l’organisateur du [salon HORECA](https://thaifex-horec.asia/wp-content/uploads/2025/10/THAIFEX-HOREC-Asia-2025-Exhibitor-List.pdf#page=1). Pas d’e-mail direct confirmé.
+- [King of Bread Bophut](https://kingofbread.co/find-us/bophut-village/) : lien spécifique confirmé. Une adresse de groupe est indiquée par un annuaire, mais non confirmée en clair par l’opérateur ; elle ne part pas dans le flux.
+- [Aribica Ari](https://www.tripadvisor.com.sg/Restaurant_Review-g293916-d17396084-Reviews-Aribica_Cafe-Bangkok.html) : `aribicacafe@gmail.com` est affiché sur une fiche revendiquée ; aucun recoupement sur le site du café. Piste, pas de statut « prêt à envoyer ».
+- [PauPau Cafe & Roastery](https://paupaucafe.com/) : coordonnées reprises de la carte intégrée au site officiel. C’est le repère de ce café, pas une confirmation que le marqueur a déjà été publié dans Koh Nomad.

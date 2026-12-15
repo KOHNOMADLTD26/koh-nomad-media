@@ -1,0 +1,338 @@
+{
+  "version": 1,
+  "command": "social_saved_sync",
+  "requestedBy": "Founder",
+  "generatedAt": "2026-12-15T00:55:00.000Z",
+  "items": [
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Da Nang",
+        "url": "https://coworkingspacedanang.com",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Green Co-Working",
+        "aliases": [],
+        "city": "Da Nang",
+        "country": "Vietnam",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "area": "An Hai Bac",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "228 Tran Duy Chien Street, An Hai Bac Ward, Son Tra District, Da Nang",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://coworkingspacedanang.com",
+        "coordinatesSourceUrl": null,
+        "website": "https://coworkingspacedanang.com",
+        "officialInstagram": "https://www.instagram.com/book_and_bean_club/",
+        "email": "info@coworkingspacedanang.com",
+        "description": "Coworking and co-living space with a book & bean café in Son Tra, open weekdays 9am-10pm.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Da Nang",
+        "url": "https://circo.co/en/locations/circo-da-nang-city-centre",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "cirCO Da Nang City Centre",
+        "aliases": [],
+        "city": "Da Nang",
+        "country": "Vietnam",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "area": "Hai Chau",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "30th floor, Crowne Plaza, 17 Quang Trung, Hai Chau, Da Nang",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://circo.co/en/locations/circo-da-nang-city-centre",
+        "coordinatesSourceUrl": null,
+        "website": "https://circo.co/en/locations/circo-da-nang-city-centre",
+        "officialInstagram": "https://www.instagram.com/circo.co/",
+        "email": "info@circo.co",
+        "description": "Premium coworking on the 30th floor with city and river views in central Da Nang.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Da Nang",
+        "url": "https://tiktak.com.vn",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Tiktak 4 Coworking",
+        "aliases": [],
+        "city": "Da Nang",
+        "country": "Vietnam",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "area": "Hai Chau",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "3rd floor, Diamond Time building, 35 Thai Phien, Hai Chau, Da Nang",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://tiktak.com.vn",
+        "coordinatesSourceUrl": null,
+        "website": "https://tiktak.com.vn",
+        "officialInstagram": null,
+        "email": "booking@tiktak.com.vn",
+        "description": "Central Hai Chau coworking and meeting rooms by the Tiktak network.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Da Nang",
+        "url": "https://tiktak.com.vn",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Tiktak 6 Coworking",
+        "aliases": [],
+        "city": "Da Nang",
+        "country": "Vietnam",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "area": "Hai Chau",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "21/4 Le Hong Phong, Hai Chau, Da Nang",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://tiktak.com.vn",
+        "coordinatesSourceUrl": null,
+        "website": "https://tiktak.com.vn",
+        "officialInstagram": null,
+        "email": "booking@tiktak.com.vn",
+        "description": "Small Tiktak coworking space in central Hai Chau.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Da Nang",
+        "url": "https://seaviewcoworkingdanang.com",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Seaview Coworking",
+        "aliases": [],
+        "city": "Da Nang",
+        "country": "Vietnam",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "area": "Phuoc My",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "32 Ha Chuong, Phuoc My, Son Tra, Da Nang",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://seaviewcoworkingdanang.com",
+        "coordinatesSourceUrl": null,
+        "website": "https://seaviewcoworkingdanang.com",
+        "officialInstagram": "https://www.instagram.com/seaview.coworking.danang/",
+        "email": null,
+        "description": "24/7 coworking near My Khe beach, day pass around 135,000 VND.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Da Nang",
+        "url": "https://coworkingdanang.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Coworking Danang",
+        "aliases": [],
+        "city": "Da Nang",
+        "country": "Vietnam",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "area": "Khue My",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "28 Tran Van Thanh, Khue My, Ngu Hanh Son, Da Nang",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://coworkingdanang.com/",
+        "coordinatesSourceUrl": null,
+        "website": "https://coworkingdanang.com/",
+        "officialInstagram": "https://www.instagram.com/coworkingdanang/",
+        "email": null,
+        "description": "Coworking in a house with a garden near My Khe beach, phone booths, day/week/month passes.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Da Nang",
+        "url": "https://hanacoworkingdanang.com",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Hana's Coworking",
+        "aliases": [],
+        "city": "Da Nang",
+        "country": "Vietnam",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "area": "Khue My",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "69 Bui Ta Han, Khue My, Ngu Hanh Son, Da Nang",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://hanacoworkingdanang.com",
+        "coordinatesSourceUrl": null,
+        "website": "https://hanacoworkingdanang.com",
+        "officialInstagram": "https://www.instagram.com/hana.coworking.danang/",
+        "email": null,
+        "description": "Coworking open daily 6am-10pm, full-day pass around 130,000 VND.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Da Nang",
+        "url": "https://acecoworking.vn",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "ACE Coworking",
+        "aliases": [],
+        "city": "Da Nang",
+        "country": "Vietnam",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "area": "Bac My An",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "12 Tran Van Du, Bac My An, Ngu Hanh Son, Da Nang",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://acecoworking.vn",
+        "coordinatesSourceUrl": null,
+        "website": "https://acecoworking.vn",
+        "officialInstagram": "https://www.instagram.com/ace_coworking",
+        "email": null,
+        "description": "Coworking near the beach with a weekday 4pm tea break for members.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Da Nang",
+        "url": "https://freakingnomads.com/workspace/the-embassy-coworking-space",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Embassy Coworking Space",
+        "aliases": [],
+        "city": "Da Nang",
+        "country": "Vietnam",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "area": "Hai Chau",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "83 Tran Phu, Hai Chau, Da Nang",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://freakingnomads.com/workspace/the-embassy-coworking-space",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "officialInstagram": "https://www.instagram.com/theembassydanang/",
+        "email": null,
+        "description": "Central coworking with standing desks, phone booth, terrace and event space.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Da Nang",
+        "url": "https://enostaspace.com/co-working/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Enosta Space",
+        "aliases": [],
+        "city": "Da Nang",
+        "country": "Vietnam",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "area": "Son Tra",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "16-18 An Nhon 3, Son Tra, Da Nang",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://enostaspace.com/co-working/",
+        "coordinatesSourceUrl": null,
+        "website": "https://enostaspace.com/co-working/",
+        "officialInstagram": "https://www.instagram.com/enosta.space/",
+        "email": null,
+        "description": "Coworking, offices, café and event space (formerly Enouvo Space), Mon-Sat.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Da Nang",
+        "url": "https://hivecontact.carrd.co",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "HIVE Da Nang",
+        "aliases": [],
+        "city": "Da Nang",
+        "country": "Vietnam",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "area": "Bac My An",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "48 An Thuong 5, Bac My An, Ngu Hanh Son, Da Nang",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://hivecontact.carrd.co",
+        "coordinatesSourceUrl": null,
+        "website": "https://hivedanang.carrd.co",
+        "officialInstagram": null,
+        "email": null,
+        "description": "Café, coworking, rooftop chill zone, sauna and cold plunge in the An Thuong expat area.",
+        "confidence": "HIGH"
+      }
+    }
+  ]
+}

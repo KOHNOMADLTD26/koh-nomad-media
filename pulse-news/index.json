@@ -1,6 +1,449 @@
 {
-  "updated": "2026-12-14T05:45:28Z",
+  "updated": "2026-12-15T05:46:18Z",
   "articles": [
+    {
+      "slug": "news-2026-12-15-anthropic-survey-490000-users",
+      "published": "2026-12-15",
+      "reviewed": "15 December 2026",
+      "title": "Anthropic asked 490,074 Claude users what they want from AI. Safety came first",
+      "description": "The biggest qualitative AI survey so far: 32% want safer AI, 27% want better access, and creative freelancers feel the most pressure.",
+      "intro": "Anthropic published the results of interviews with 490,074 Claude and Claude Code users in 180 countries, which it calls the largest qualitative study ever run. Each person opted in to a 15-minute interview about how AI has changed their life and what they want next.",
+      "image": "https://images.pexels.com/photos/4604607/pexels-photo-4604607.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "What users said",
+          "paragraphs": [
+            "Asked what Anthropic should do, 32% said develop AI more safely and 27% said improve access to it. People in wealthier countries leaned towards safety, while people in poorer countries more often said AI is still too expensive.",
+            "Most respondents felt AI had helped their own finances, yet when they talked about other people, they described the impact as negative more than 80% of the time. Anthropic itself warns the sample is self-selected: these are existing users, not the general public."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "The split by job is the part to read. Manual and service workers were far more likely to say they had benefited than been hurt, while self-employed media, design and arts workers reported 39% more negative than positive answers. Self-employed software and IT people were also slightly net negative.",
+            "If you sell creative or technical services alone, AI is now a pricing question, not a future one. Clients can do more themselves, so the value you sell has to move towards judgement, taste, strategy and speed."
+          ],
+          "links": [
+            {
+              "label": "Free course: build your online business",
+              "href": "/free-course"
+            }
+          ]
+        }
+      ],
+      "checklist": [
+        "List the three tasks clients pay you for that AI cannot do well yet, and lead with them on your offer page.",
+        "Use AI for drafts and admin, but keep a human check on anything you send to a client.",
+        "Watch for over-reliance: many respondents said they had seen it in themselves or people around them."
+      ],
+      "sources": [
+        {
+          "label": "TechCrunch – Claude users' biggest request is AI safety",
+          "href": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+        },
+        {
+          "label": "Anthropic Institute – Your thoughts on AI: analysis",
+          "href": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/"
+        }
+      ]
+    },
+    {
+      "slug": "news-2026-12-15-tapstitch-42m-fashion-on-demand",
+      "published": "2026-12-15",
+      "reviewed": "15 December 2026",
+      "title": "Tapstitch raises $42M to let brands sell clothes without holding stock",
+      "description": "The on-demand fashion platform works with 50,000+ brands and reports a $150M revenue run rate. Here is why it matters for online sellers.",
+      "intro": "Tapstitch, a fashion-on-demand platform founded in 2024, announced a $42 million Series A on 9 December. Backers include Forerunner, HighPost Capital, Alpaca Ventures, Creator Ventures, River Park Ventures, XVC and irrvrntVC, with General Catalyst's CVF taking part through Skalar.",
+      "image": "https://images.pexels.com/photos/14534753/pexels-photo-14534753.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "How it works",
+          "paragraphs": [
+            "Tapstitch uses AI and data to connect garment factories to real demand, so a brand only produces what it sells. It plugs into Shopify, Etsy, TikTok Shop, WooCommerce, Squarespace, Wix and BigCommerce, and offers an API for larger companies. Production and shipping can happen in the US or China.",
+            "The company says it works with more than 50,000 brands, has produced over 6 million garments and now offers more than 1,000 styles. It reports over $150 million in annualised revenue, which is a run rate, not a full-year result."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Investors are betting that the next wave of clothing brands will start small and online, with no warehouse. For a solo founder, that means a merch line or a niche apparel brand can be tested for the cost of designs and ads, not a pallet of stock.",
+            "The flip side: if launching is easy for you, it is easy for everyone. Your audience, your story and your design are what will make people buy."
+          ],
+          "links": [
+            {
+              "label": "Explore work-ready places to build from",
+              "href": "/explore"
+            }
+          ]
+        }
+      ],
+      "checklist": [
+        "Validate one design with pre-orders or a small ad test before adding a full range.",
+        "Compare production times and shipping costs to your main market before choosing a supplier.",
+        "Order a sample yourself so you know the quality your customers will receive."
+      ],
+      "sources": [
+        {
+          "label": "Ventureburn – Tapstitch raises $42M for fashion on demand",
+          "href": "https://ventureburn.com/tapstitch-raises-42m-fashion-on-demand/"
+        }
+      ]
+    },
+    {
+      "slug": "news-2026-12-15-stocks-correction-bitcoin-46000",
+      "published": "2026-12-15",
+      "reviewed": "15 December 2026",
+      "title": "Stocks stay in correction and bitcoin slips to about $46,000 before a big central bank week",
+      "description": "The S&P 500 fell 1.2% on Monday and bitcoin dropped 3.4%. Inflation data and rate decisions in London, Frankfurt and Tokyo come next.",
+      "intro": "US stocks fell again on Monday 14 December. The S&P 500 lost 1.2% and the Nasdaq 100 1.4%, leaving both in correction territory, which means more than 10% below their recent peak. Bitcoin fell 3.4% to about $46,267 and ether dropped 4%.",
+      "image": "https://images.pexels.com/photos/10653885/pexels-photo-10653885.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "What moved",
+          "paragraphs": [
+            "Bond yields fell as investors looked for safety: the 10-year US Treasury yield dropped to 4.85%. Gold fell 1.9% and the dollar firmed, with the yen near 162 per dollar. Oracle reported cloud growth above expectations after the close and its shares rose in late trading.",
+            "This week brings more US inflation data on Tuesday, Micron's results on Thursday and expected rate increases in London, Frankfurt and Tokyo, after the US Federal Reserve raised rates by a quarter point last week."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Rising rates make borrowing, business loans and card debt more expensive, and they tend to weigh on risky assets like tech stocks and crypto. If you are paid in one currency and spend in another, a strong dollar and weak yen also change your real budget.",
+            "This is news and context, not financial advice."
+          ],
+          "links": [
+            {
+              "label": "Free course: build your online business",
+              "href": "/free-course"
+            }
+          ]
+        }
+      ],
+      "checklist": [
+        "Check whether any of your debts have a variable rate that could rise again.",
+        "Keep three to six months of expenses in cash before taking market risk.",
+        "Avoid panic decisions on a red day: write down your plan first."
+      ],
+      "sources": [
+        {
+          "label": "Bloomberg via SWI swissinfo.ch – Markets wrap, 14 December 2026",
+          "href": "https://www.swissinfo.ch/eng/asian-stocks-rise-on-tech-rebound,-treasuries-slip:-markets-wrap/92535621"
+        },
+        {
+          "label": "Bloomberg via SWI swissinfo.ch – Stocks fall as Fed hikes and signals more to come",
+          "href": "https://www.swissinfo.ch/eng/stocks-fall-as-fed-hikes-and-signals-more-to-come:-markets-wrap/92509541"
+        }
+      ]
+    },
+    {
+      "slug": "news-2026-12-15-border-systems-passport-data-exposed",
+      "published": "2026-12-15",
+      "reviewed": "15 December 2026",
+      "title": "Flaws in six countries' border systems exposed millions of passport and visa records",
+      "description": "A researcher showed at Black Hat Europe how visa and immigration portals leaked traveller data. The flaws are fixed, but the lesson for travellers stays.",
+      "intro": "Security researcher Eaton Zveare presented at Black Hat Europe on 10 December how he found serious flaws in immigration and visa systems in Nigeria, Ethiopia, Fiji, Sri Lanka, Zambia and Ghana. He says every flaw has now been fixed and there is no active threat.",
+      "image": "https://images.pexels.com/photos/30782813/pexels-photo-30782813.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "What was exposed",
+          "paragraphs": [
+            "Several portals checked logins only inside the browser or left their data services open with no password at all. That gave access to passport applications, e-visa files, photos and travel details. Ghana's visa system alone held about 1.5 million applications, and Ethiopia's e-visa portal about 1.3 million.",
+            "In some cases the researcher could have approved or revoked visas or changed fees. He found signs that someone else had already pulled e-visa data from one Nigerian system. Fixes took from two days to about eight months, and several national cyber teams never replied."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "When you apply for an e-visa, your passport scan and photo end up in a government system you cannot check. That data can later be used for identity fraud or very convincing phishing, like a fake visa office asking you to pay again.",
+            "You cannot secure their servers, but you can reduce what a leak does to you."
+          ],
+          "links": [
+            {
+              "label": "Cybersecurity for digital nomads",
+              "href": "/guides/cybersecurity-for-digital-nomads"
+            }
+          ]
+        }
+      ],
+      "checklist": [
+        "Apply only on the official government visa site, never through a look-alike agent page.",
+        "Be suspicious of any email or message asking you to pay a visa fee again or re-upload your passport.",
+        "Turn on fraud alerts with your bank and check your accounts after each visa application."
+      ],
+      "sources": [
+        {
+          "label": "Eaton-Works – God mode at the border (Black Hat Europe write-up)",
+          "href": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/"
+        },
+        {
+          "label": "Wired – Passport data for world leaders exposed by flaws in 6 countries' border systems",
+          "href": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/"
+        }
+      ]
+    },
+    {
+      "slug": "news-2026-12-15-faa-a220-freezing-fog-rule",
+      "published": "2026-12-15",
+      "reviewed": "15 December 2026",
+      "title": "New FAA rule grounds Airbus A220 takeoffs in freezing fog from 14 December",
+      "description": "Delta, JetBlue and Breeze fly the A220 in the US. Here is what the winter rule means if you have a flight through a fog-prone airport.",
+      "intro": "A US Federal Aviation Administration airworthiness directive took effect on 14 December. It bans Airbus A220 takeoffs in freezing fog when visibility is under 500 feet, because of a risk of engine stalls on Pratt & Whitney geared turbofan engines during takeoff.",
+      "image": "https://images.pexels.com/photos/2958530/pexels-photo-2958530.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "Who is affected",
+          "paragraphs": [
+            "Delta, JetBlue and Breeze are the only US airlines flying the A220. Delta is the biggest user: it carried about 2 million passengers on the jet last winter and has planned 38% more A220 flights this winter, according to an analysis by TheTravel.",
+            "Airports with frequent freezing fog, such as Salt Lake City, Spokane and Missoula, are the most exposed, especially for early morning departures. Canada brought in a similar ban on 4 November, and 49 flights were cancelled in Edmonton during a fog episode soon after."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "If you fly in the US this winter, check the aircraft type on your booking. A morning A220 departure from a foggy airport has a higher chance of delay or cancellation, and the next connection can be missed.",
+            "Leave more time for connections and know your rebooking options before you travel."
+          ],
+          "links": [
+            {
+              "label": "Explore work-ready places near your next stop",
+              "href": "/explore"
+            }
+          ]
+        }
+      ],
+      "checklist": [
+        "Check the aircraft type in your booking or airline app.",
+        "Prefer later departures or longer connections from fog-prone airports in winter.",
+        "Install the airline app and turn on alerts so you can rebook fast."
+      ],
+      "sources": [
+        {
+          "label": "TheTravel – FAA's new rule threatens over 2 million Delta passengers with cancellations starting December 14",
+          "href": "https://www.thetravel.com/faa-new-rule-threatens-flight-cancellations-for-2-million-delta-air-lines-passengers-starting-december-14/"
+        }
+      ]
+    },
+    {
+      "slug": "news-2026-12-15-bangkok-ferry-iconsiam-crash",
+      "published": "2026-12-15",
+      "reviewed": "15 December 2026",
+      "title": "Bangkok river ferry hits ICONSIAM pier, injuring 24 people including 19 tourists",
+      "description": "A Chao Phraya passenger ferry crashed into a pier after a gearbox failure. What happened and how to ride Bangkok's river boats more safely.",
+      "intro": "On 13 December the passenger ferry Riva 1 crashed into Pier No. 4 at ICONSIAM on Bangkok's Chao Phraya River after a gearbox malfunction. Twenty-four people were injured, 19 of them foreign tourists, including two Malaysians.",
+      "image": "https://images.pexels.com/photos/36798984/pexels-photo-36798984.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "What happened next",
+          "paragraphs": [
+            "Thailand's Marine Department opened an investigation and ordered repairs and safety checks before the boat can carry passengers again. The crash came during a difficult weekend in Bangkok, with the city asking people to work from home on 14 and 15 December because of PM2.5 pollution.",
+            "River boats remain one of the fastest ways to cross central Bangkok and reach riverside areas like ICONSIAM, the Grand Palace or Sathorn, and they are used by thousands of people each day."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "You do not need to avoid the river, but treat boarding and landing as the risky moments: that is when crowds push and boats hit piers. Standing near the edge with your phone out is the most common way to get hurt or lose belongings.",
+            "Travel insurance that covers medical costs matters even for short city trips."
+          ],
+          "links": [
+            {
+              "label": "Find work-ready cafés in Bangkok",
+              "href": "/explore"
+            }
+          ]
+        }
+      ],
+      "checklist": [
+        "Wait until the boat is fully tied up before stepping on or off.",
+        "Stand away from the front and the edges, and hold a rail.",
+        "Keep your phone and passport copy in a zipped pocket on the water."
+      ],
+      "sources": [
+        {
+          "label": "Thai Enquirer – News summary, 14 December 2026",
+          "href": "https://www.thaienquirer.com/76940/thai-enquirer-news-summary-december-14-2026/"
+        },
+        {
+          "label": "The Star – Asean news headlines, 14 December 2026",
+          "href": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/14/asean-news-headlines-at-10pm-on-monday-dec-14-2026"
+        }
+      ]
+    },
+    {
+      "slug": "news-apps-2026-12-15-n26-aura-travel-plan",
+      "published": "2026-12-15",
+      "reviewed": "15 December 2026",
+      "title": "N26 Aura: a €55 bank plan with lounges, eSIM data and travel insurance",
+      "description": "N26's new top plan bundles 1,400+ airport lounges, 20GB of eSIM data a year and Allianz insurance. Worth it for nomads? Here is the maths.",
+      "intro": "German online bank N26 has launched Aura, its new top plan, at €55 a month, more than three times its €16.90 Metal plan. It is available first in Germany for personal and business customers. We have not tested it: this is an editorial look, not a paid placement.",
+      "image": "https://images.pexels.com/photos/17697869/pexels-photo-17697869.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "What you get",
+          "paragraphs": [
+            "Aura includes unlimited access to more than 1,400 airport lounges through DragonPass, 20GB of travel eSIM data a year in over 100 countries (four 5GB packs from 1GLOBAL), and Allianz travel, medical and car rental excess cover.",
+            "It also adds fee-free ATM withdrawals worldwide from N26's side, 3% cashback on personal accounts capped at €20 a month, and subscriptions such as Amazon Prime, Google AI Pro and NordVPN. Revolut's comparable Ultra plan costs €65 a month for new customers."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "At €660 a year, Aura only pays off if you would already pay for lounges, insurance and data. A frequent flyer with several lounge visits a month may come out ahead. Someone who flies a few times a year will usually save more with a free account, a pay-as-you-go eSIM and separate nomad insurance.",
+            "Check the insurance terms carefully: long stays abroad and remote work are often where bank cover has limits."
+          ],
+          "links": [
+            {
+              "label": "Cybersecurity for digital nomads",
+              "href": "/guides/cybersecurity-for-digital-nomads"
+            }
+          ]
+        }
+      ],
+      "checklist": [
+        "Add up what you paid last year for lounges, eSIM data and travel insurance before upgrading.",
+        "Read the insurance policy limits for long trips and countries you plan to stay in.",
+        "Check the plan is available in your country of residence before switching."
+      ],
+      "sources": [
+        {
+          "label": "Finance Magnates via TradingView – N26 launches €55-a-month premium account",
+          "href": "https://www.tradingview.com/news/financemagnates:8aa5d76bc094b:0-n26-launches-55-a-month-premium-account-more-than-triple-its-metal-plan/"
+        },
+        {
+          "label": "Alertify – N26 Aura takes on Revolut with 20GB of travel eSIM data",
+          "href": "https://alertify.eu/n26-aura-esim/"
+        }
+      ]
+    },
+    {
+      "slug": "news-2026-12-15-the-brief",
+      "published": "2026-12-15",
+      "reviewed": "15 December 2026",
+      "title": "The Brief, 15 December",
+      "description": "What 490,000 Claude users want, Tapstitch's $42M, stocks in correction, leaky border systems, a fog rule for the A220, a Bangkok ferry crash and N26 Aura.",
+      "intro": "Seven stories that matter this Tuesday, one per theme, each explained for founders, freelancers and nomads.",
+      "image": "https://images.pexels.com/photos/9305286/pexels-photo-9305286.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "WORK · AI & tech",
+          "paragraphs": [
+            "The biggest qualitative AI survey so far: 32% want safer AI, 27% want better access, and creative freelancers feel the most pressure."
+          ],
+          "links": [
+            {
+              "label": "Anthropic asked 490,074 Claude users what they want from AI. Safety came first",
+              "href": "/guides/news-2026-12-15-anthropic-survey-490000-users"
+            }
+          ]
+        },
+        {
+          "heading": "WORK · Business",
+          "paragraphs": [
+            "The on-demand fashion platform works with 50,000+ brands and reports a $150M revenue run rate. Here is why it matters for online sellers."
+          ],
+          "links": [
+            {
+              "label": "Tapstitch raises $42M to let brands sell clothes without holding stock",
+              "href": "/guides/news-2026-12-15-tapstitch-42m-fashion-on-demand"
+            }
+          ]
+        },
+        {
+          "heading": "GROW · Money",
+          "paragraphs": [
+            "The S&P 500 fell 1.2% on Monday and bitcoin dropped 3.4%. Inflation data and rate decisions in London, Frankfurt and Tokyo come next."
+          ],
+          "links": [
+            {
+              "label": "Stocks stay in correction and bitcoin slips to about $46,000 before a big central bank week",
+              "href": "/guides/news-2026-12-15-stocks-correction-bitcoin-46000"
+            }
+          ]
+        },
+        {
+          "heading": "WORK · Cybersecurity",
+          "paragraphs": [
+            "A researcher showed at Black Hat Europe how visa and immigration portals leaked traveller data. The flaws are fixed, but the lesson for travellers stays."
+          ],
+          "links": [
+            {
+              "label": "Flaws in six countries' border systems exposed millions of passport and visa records",
+              "href": "/guides/news-2026-12-15-border-systems-passport-data-exposed"
+            }
+          ]
+        },
+        {
+          "heading": "LIVE · Travel",
+          "paragraphs": [
+            "Delta, JetBlue and Breeze fly the A220 in the US. Here is what the winter rule means if you have a flight through a fog-prone airport."
+          ],
+          "links": [
+            {
+              "label": "New FAA rule grounds Airbus A220 takeoffs in freezing fog from 14 December",
+              "href": "/guides/news-2026-12-15-faa-a220-freezing-fog-rule"
+            }
+          ]
+        },
+        {
+          "heading": "LIVE · Southeast Asia",
+          "paragraphs": [
+            "A Chao Phraya passenger ferry crashed into a pier after a gearbox failure. What happened and how to ride Bangkok's river boats more safely."
+          ],
+          "links": [
+            {
+              "label": "Bangkok river ferry hits ICONSIAM pier, injuring 24 people including 19 tourists",
+              "href": "/guides/news-2026-12-15-bangkok-ferry-iconsiam-crash"
+            }
+          ]
+        },
+        {
+          "heading": "Nomad apps",
+          "paragraphs": [
+            "N26's new top plan bundles 1,400+ airport lounges, 20GB of eSIM data a year and Allianz insurance. Worth it for nomads? Here is the maths."
+          ],
+          "links": [
+            {
+              "label": "N26 Aura: a €55 bank plan with lounges, eSIM data and travel insurance",
+              "href": "/guides/news-apps-2026-12-15-n26-aura-travel-plan"
+            }
+          ]
+        }
+      ],
+      "checklist": [
+        "Pick one story and act on its checklist today.",
+        "Share the Brief with a friend who travels or runs a business."
+      ],
+      "sources": [
+        {
+          "label": "TechCrunch – Claude users' biggest request is AI safety",
+          "href": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+        },
+        {
+          "label": "Ventureburn – Tapstitch raises $42M for fashion on demand",
+          "href": "https://ventureburn.com/tapstitch-raises-42m-fashion-on-demand/"
+        },
+        {
+          "label": "Bloomberg via SWI swissinfo.ch – Markets wrap, 14 December 2026",
+          "href": "https://www.swissinfo.ch/eng/asian-stocks-rise-on-tech-rebound,-treasuries-slip:-markets-wrap/92535621"
+        },
+        {
+          "label": "Eaton-Works – God mode at the border (Black Hat Europe write-up)",
+          "href": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/"
+        },
+        {
+          "label": "TheTravel – FAA's new rule threatens over 2 million Delta passengers with cancellations starting December 14",
+          "href": "https://www.thetravel.com/faa-new-rule-threatens-flight-cancellations-for-2-million-delta-air-lines-passengers-starting-december-14/"
+        },
+        {
+          "label": "Thai Enquirer – News summary, 14 December 2026",
+          "href": "https://www.thaienquirer.com/76940/thai-enquirer-news-summary-december-14-2026/"
+        },
+        {
+          "label": "Finance Magnates via TradingView – N26 launches €55-a-month premium account",
+          "href": "https://www.tradingview.com/news/financemagnates:8aa5d76bc094b:0-n26-launches-55-a-month-premium-account-more-than-triple-its-metal-plan/"
+        }
+      ]
+    },
     {
       "slug": "news-2026-12-14-gemini-transcribe-1-google",
       "published": "2026-12-14",

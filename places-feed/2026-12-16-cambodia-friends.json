@@ -1,0 +1,398 @@
+{
+ "version": 1,
+ "command": "social_saved_sync",
+ "requestedBy": "Founder",
+ "generatedAt": "2026-12-16T01:20:00.000Z",
+ "items": [
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://de.friends-international.org/?p=25054",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Friends the Restaurant",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Riverside",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "#215 Street 13, Phnom Penh",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://de.friends-international.org/?p=25054",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "email": "contact@friends-restaurant.org",
+    "description": "Award-winning social-enterprise restaurant by Friends International, tapas-style Khmer dishes near the riverside.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://de.friends-international.org/?p=25054",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Romdeng",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Daun Penh",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "#74 Street 174, Phnom Penh",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://de.friends-international.org/?p=25054",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "email": "contact@romdeng-restaurant.org",
+    "description": "Training restaurant in a colonial villa with garden and pool, Cambodian provincial cuisine.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://de.friends-international.org/?p=25054",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Marum",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Slor Kram",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "#8A,B Phum Slokram, between Wat Polanka and the Catholic Church, Siem Reap",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://de.friends-international.org/?p=25054",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "email": "contact@marum-restaurant.org",
+    "description": "Garden training restaurant by Friends International in a wooden house, calm lunch spot.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.havencambodia.com/en/welcome/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "HAVEN",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Wat Damnak",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Chocolate Road, Sangkat Sala Kamreuk, Siem Reap",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.havencambodia.com/en/welcome/",
+    "coordinatesSourceUrl": null,
+    "website": "https://www.havencambodia.com/en/welcome/",
+    "officialInstagram": "https://www.instagram.com/havencambodia/",
+    "email": "eat@havencambodia.com",
+    "description": "Training restaurant for young adults, Khmer and international menu, open Tue-Sun 10am-10pm.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.bestpricetravel.com/travel-guide/daughters-of-cambodia-visitor-center.html",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Daughters of Cambodia Cafe",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Riverside",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "321 Preah Sisowath Quay, Phnom Penh",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.bestpricetravel.com/travel-guide/daughters-of-cambodia-visitor-center.html",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Social-enterprise café inside the Daughters of Cambodia visitor centre on the riverside, Mon-Sat 9am-5:30pm.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://laptopfriendlycafe.com/cafes/siem-reap/the-village-bakery-cafe",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "The Village Bakery Cafe",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Old Market",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "575 Hap Guan Street, Siem Reap",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://laptopfriendlycafe.com/cafes/siem-reap/the-village-bakery-cafe",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Air-conditioned bakery café with fast free wifi and power outlets, daily 7am-5pm.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://laptopfriendlycafe.com/cafes/siem-reap/fame-cafe-wat-bo",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Fame Cafe Wat Bo",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Wat Bo",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Wat Bo Street, Siem Reap",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://laptopfriendlycafe.com/cafes/siem-reap/fame-cafe-wat-bo",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Laptop-friendly café on Wat Bo Street, fast wifi and outlets, daily 6:30am-7pm.",
+    "confidence": "MEDIUM"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://laptopfriendlycafe.com/cafes/siem-reap/cafista-siem-reap",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Cafista Siem Reap",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Wat Bo",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Wat Bo Road, Siem Reap",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://laptopfriendlycafe.com/cafes/siem-reap/cafista-siem-reap",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Coffee shop on Wat Bo Road with reliable high-speed wifi, daily 7am-7pm.",
+    "confidence": "MEDIUM"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://laptopfriendlycafe.com/cafes/siem-reap/1961-coffee-and-art-space",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "1961 Coffee and Art Space",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Kandal",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "9VC7+6FW, Siem Reap",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://laptopfriendlycafe.com/cafes/siem-reap/1961-coffee-and-art-space",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café inside an art space and gallery, fast wifi, daily 8am-5pm.",
+    "confidence": "MEDIUM"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://laptopfriendlycafe.com/cafes/siem-reap/jumrok-cafe-jmrk-kaahve",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Jumrok Cafe",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Wat Bo",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Street 27, Siem Reap",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://laptopfriendlycafe.com/cafes/siem-reap/jumrok-cafe-jmrk-kaahve",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Garden café on Street 27 with free high-speed wifi and many outlets.",
+    "confidence": "MEDIUM"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Da Nang",
+    "url": "https://www.csdn.coffee/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Coworking Space Da Nang Airport",
+    "aliases": [],
+    "city": "Da Nang",
+    "country": "Vietnam",
+    "timezone": "Asia/Ho_Chi_Minh",
+    "area": "Thanh Khe",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "208 Nguyen Tri Phuong, Thac Gian, Thanh Khe, Da Nang",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.csdn.coffee/",
+    "coordinatesSourceUrl": null,
+    "website": "https://www.csdn.coffee/",
+    "officialInstagram": "https://www.instagram.com/coworkingspace_danang_airport/",
+    "email": null,
+    "description": "24/7 coworking café a short walk from Da Nang airport, for layovers and early arrivals.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Da Nang",
+    "url": "https://www.thedigitalnomad.asia/coworking-spaces/vietnam/coworking-space-danang/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Nomads Coworking Da Nang",
+    "aliases": [],
+    "city": "Da Nang",
+    "country": "Vietnam",
+    "timezone": "Asia/Ho_Chi_Minh",
+    "area": "Hai Chau",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "57A Le Loi, Thach Thang, Hai Chau, Da Nang",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.thedigitalnomad.asia/coworking-spaces/vietnam/coworking-space-danang/",
+    "coordinatesSourceUrl": null,
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Central coworking space in Hai Chau, Facebook: facebook.com/nomadscoworkingvn.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.justcoglobal.com/districts/samyan/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "JustCo Samyan Mitrtown",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Samyan",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "944 Rama 4 Road, Floor 24-27, Mitrtown Office Tower, Wangmai, Pathumwan, Bangkok 10330",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.justcoglobal.com/districts/samyan/",
+    "coordinatesSourceUrl": null,
+    "website": "https://www.justcoglobal.com/districts/samyan/",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Four floors of coworking above Samyan Mitrtown, MRT Sam Yan, city views.",
+    "confidence": "HIGH"
+   }
+  }
+ ]
+}

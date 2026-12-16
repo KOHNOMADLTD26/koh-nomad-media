@@ -485,6 +485,7 @@ for p in posts:
                                                          "caption": p["title"], "post": p["id"]})
 ORDER = ["Koh Nomad news", "Bangkok", "Kuala Lumpur", "Koh Samui", "Siem Reap", "Phnom Penh", "Spot of the day",
          "Tips", "Quotes", "The app", "Shop", "Ask us", "Mood", "Behind the scenes", "Stories"]
+SHORT = {"Koh Nomad news": "Our news", "Kuala Lumpur": "KL", "Spot of the day": "Spots", "Behind the scenes": "Behind", "Phnom Penh": "Phnom Penh"}
 highlights = []
 for name in sorted(groups, key=lambda g: ORDER.index(g) if g in ORDER else 99):
     items = sorted(groups[name], key=lambda s: s["date"], reverse=True)[:60]
@@ -499,7 +500,9 @@ for name in sorted(groups, key=lambda g: ORDER.index(g) if g in ORDER else 99):
         if s.get("post"):
             it["post"] = s["post"]
         clean.append(it)
-    highlights.append({"id": hid, "title": name, "items": clean})
+    # couverture : une vraie story (format vertical) plutôt qu'une couverture de carrousel
+    cover = next((c for c in clean if "post" not in c), clean[0])
+    highlights.append({"id": hid, "title": SHORT.get(name, name), "cover": cover.get("poster") or cover["media"], "items": clean})
 
 out = {
     "version": 1,

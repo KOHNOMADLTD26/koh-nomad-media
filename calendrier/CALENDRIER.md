@@ -8,6 +8,7 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 
 - **Boarding Pass (mini guide d'arrivée)** (prévu 2026-12-18) : Poster seulement quand le prix affiché sur le site est 0,99 € (aujourd'hui 1,99 USD) et que le lien ouvre la page d'achat.
 - **City guides « Where to work »** (prévu 2026-12-16) : Poster seulement si le lien ouvre bien la page du city guide. Sinon décaler toute la campagne.
+- **Teaser Next destination ??? (Passport)** (prévu 2026-12-18) : Poster seulement quand https://koh-nomad.app/next-destination affiche le hublot (PR koh-nomad 621 fusionnée + Publish Lovable). Ne JAMAIS écrire le nom de la ville avant le 1er février 2027.
 
 
 ## dim 13/12/2026
@@ -69,9 +70,14 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 |---|---|---|---|---|
 | 01:00 | TikTok, YouTube Shorts | (ex-Instagram) Founding Nomad €49/year | `Metricool` | 🟢 |
 | 08:30 | LinkedIn | City guides « Where to work » | `calendrier/campagnes/city-guides/campagne.json` | ⏳ |
+| 09:00 | Pinterest | Épingle : 5 rules before you let an AI agent use your Mac (ChatGPT Skydive) | `pinterest/2026-12-16/pins.json` | 🟢 |
 | 10:00 | TikTok (photo mode), LinkedIn, Pinterest | Passport · Stories (3) | `passport/posts-muse-dec13/planning.json` | 🟢 |
+| 11:00 | Pinterest | Épingle : Why AI agents need CPUs, not just GPUs: Cloudflare's $8.6B deal | `pinterest/2026-12-16/pins.json` | 🟢 |
 | 12:00 | TikTok (photo mode), LinkedIn (document/carrousel, jour ouvré sinon lundi suivant) | Carrousel Pulse 05-kl | `pulse/carrousels-pulse-dec13/planning.json` | 🟢 |
+| 13:00 | Pinterest | Épingle : 5 laptop security habits for remote workers and digital nomads | `pinterest/2026-12-16/pins.json` | 🟢 |
 | 15:00 | TikTok (photo mode), LinkedIn, Pinterest | Muse post #5 (place) | `muse-posts/queue.json` | 🟢 |
+| 15:00 | Pinterest | Épingle : Phnom Penh for digital nomads: 5 things to know before 2027 | `pinterest/2026-12-16/pins.json` | 🟢 |
+| 18:00 | Pinterest | Épingle : How world events shape your Europe to Asia flights | `pinterest/2026-12-16/pins.json` | 🟢 |
 | 19:00 | TikTok (photo mode) | City guides « Where to work » | `calendrier/campagnes/city-guides/campagne.json` | ⏳ |
 | 20:30 | Pinterest | Épingle city guide : Where to work in Siem Reap | `pinterest/city-guides/pins.json` | 🟢 |
 
@@ -93,10 +99,13 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 |---|---|---|---|---|
 | 01:00 | TikTok, YouTube Shorts | (ex-Instagram) Add to cart: nomad starter kit | `Metricool` | 🟢 |
 | 08:30 | LinkedIn | Boarding Pass (mini guide d'arrivée) | `calendrier/campagnes/boarding-pass/campagne.json` | ⏳ |
+| 08:30 | LinkedIn | Teaser Next destination ??? (Passport) | `calendrier/campagnes/next-destination/campagne.json` | ⏳ |
 | 09:00 | Pinterest | Boarding Pass (mini guide d'arrivée) | `calendrier/campagnes/boarding-pass/campagne.json` | ⏳ |
+| 09:00 | Pinterest | Teaser Next destination ??? (Passport) | `calendrier/campagnes/next-destination/campagne.json` | ⏳ |
 | 12:00 | TikTok (photo mode), LinkedIn (document/carrousel, jour ouvré sinon lundi suivant) | Carrousel Pulse 07-vc | `pulse/carrousels-pulse-dec13/planning.json` | 🟢 |
 | 15:00 | TikTok (photo mode), LinkedIn, Pinterest | Muse post #7 (app) | `muse-posts/queue.json` | 🟢 |
 | 17:00 | TikTok, YouTube Shorts | Passport · Reel | `passport/posts-muse-dec13/planning.json` | 🟢 |
+| 17:00 | TikTok, YouTube Shorts | Teaser Next destination ??? (Passport) | `calendrier/campagnes/next-destination/campagne.json` | ⏳ |
 | 19:00 | TikTok (photo mode) | Boarding Pass (mini guide d'arrivée) | `calendrier/campagnes/boarding-pass/campagne.json` | ⏳ |
 
 ## sam 19/12/2026
@@ -117,6 +126,7 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | 10:00 | TikTok (photo mode), LinkedIn, Pinterest | Passport · Stories (rediffusion) | `passport/posts-muse-dec13/planning.json` | 🟢 |
 | 12:00 | TikTok | Carrousel 6 lieux en Asie du Sud-Est | `Metricool` | 🤖 |
 | 12:00 | TikTok (photo mode), LinkedIn (document/carrousel, jour ouvré sinon lundi suivant) | Carrousel Pulse 09-cambodge | `pulse/carrousels-pulse-dec13/planning.json` | 🟢 |
+| 12:00 | TikTok (photo mode), LinkedIn | Teaser Next destination ??? (Passport) | `calendrier/campagnes/next-destination/campagne.json` | ⏳ |
 | 15:00 | TikTok (photo mode), LinkedIn, Pinterest | Muse post #9 (pulse) | `muse-posts/queue.json` | 🟢 |
 
 ## lun 21/12/2026
@@ -124,6 +134,7 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
 | 01:00 | TikTok | KL underrated workspaces | `Metricool` | 🤖 |
+| 09:00 | Pinterest | Teaser Next destination ??? (Passport) | `calendrier/campagnes/next-destination/campagne.json` | ⏳ |
 | 12:00 | TikTok (photo mode), LinkedIn (document/carrousel, jour ouvré sinon lundi suivant) | Carrousel Pulse 10-budget | `pulse/carrousels-pulse-dec13/planning.json` | 🟢 |
 | 15:00 | TikTok (photo mode), LinkedIn, Pinterest | Muse post #10 (app) | `muse-posts/queue.json` | 🟢 |
 | 18:00 | YouTube Shorts | Short : carrousel de 12:00 animé | `règle` | 🛠️ |
@@ -151,6 +162,7 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
 | 01:00 | TikTok, YouTube Shorts | (ex-Instagram) Solo founder Christmas | `Metricool` | 🟢 |
+| 09:00 | Pinterest | Teaser Next destination ??? (Passport) | `calendrier/campagnes/next-destination/campagne.json` | ⏳ |
 | 09:00 | Pinterest | Épingle : Gift guide nomade | `calendrier/plan-a-produire.json` | 🛠️ |
 | 12:00 | TikTok (photo mode) | Gift guide nomade | `calendrier/plan-a-produire.json` | 🛠️ |
 | 15:00 | TikTok (photo mode), LinkedIn, Pinterest | Muse post #13 (place) | `muse-posts/queue.json` | 🟢 |
@@ -163,6 +175,7 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | 09:00 | Pinterest | Épingle : Merry Christmas : tout ce qui est gratuit | `calendrier/plan-a-produire.json` | 🛠️ |
 | 12:00 | TikTok (photo mode) | Merry Christmas : tout ce qui est gratuit | `calendrier/plan-a-produire.json` | 🛠️ |
 | 15:00 | TikTok (photo mode), LinkedIn, Pinterest | Muse post #14 (place) | `muse-posts/queue.json` | 🟢 |
+| 17:00 | TikTok | Teaser Next destination ??? (Passport) | `calendrier/campagnes/next-destination/campagne.json` | ⏳ |
 | 18:00 | YouTube Shorts | Short : carrousel de 12:00 animé | `règle` | 🛠️ |
 
 ## sam 26/12/2026
@@ -228,6 +241,7 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | 01:00 | TikTok (photo mode), LinkedIn, Pinterest | (ex-Instagram) Carrousel: café en 5 minutes | `Metricool` | 🟢 |
 | 09:00 | Pinterest | Épingle : Happy 2027 from Koh Nomad | `calendrier/plan-a-produire.json` | 🛠️ |
 | 12:00 | TikTok (photo mode) | Happy 2027 from Koh Nomad | `calendrier/plan-a-produire.json` | 🛠️ |
+| 17:00 | TikTok | Teaser Next destination ??? (Passport) | `calendrier/campagnes/next-destination/campagne.json` | ⏳ |
 | 17:00 | TikTok, YouTube Shorts | Réel : Happy 2027 from Koh Nomad | `calendrier/plan-a-produire.json` | 🛠️ |
 
 ## sam 02/01/2027
@@ -294,6 +308,7 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | 08:30 | LinkedIn | Post suivant de linkedin/queue.json | `linkedin/queue.json` | 🟢 |
 | 09:00 | Pinterest | Épingle : Passport : fonction de la semaine | `calendrier/plan-a-produire.json` | 🛠️ |
 | 12:00 | TikTok (photo mode) | Passport : fonction de la semaine | `calendrier/plan-a-produire.json` | 🛠️ |
+| 17:00 | TikTok | Teaser Next destination ??? (Passport) | `calendrier/campagnes/next-destination/campagne.json` | ⏳ |
 | 17:00 | TikTok, YouTube Shorts | Réel : Passport : fonction de la semaine | `calendrier/plan-a-produire.json` | 🛠️ |
 
 ## sam 09/01/2027
@@ -359,6 +374,7 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | 08:30 | LinkedIn | Post suivant de linkedin/queue.json | `linkedin/queue.json` | 🟢 |
 | 09:00 | Pinterest | Épingle : Passport : fonction de la semaine | `calendrier/plan-a-produire.json` | 🛠️ |
 | 12:00 | TikTok (photo mode) | Passport : fonction de la semaine | `calendrier/plan-a-produire.json` | 🛠️ |
+| 17:00 | TikTok, YouTube Shorts | Teaser Next destination ??? (Passport) | `calendrier/campagnes/next-destination/campagne.json` | ⏳ |
 | 17:00 | TikTok, YouTube Shorts | Réel : Passport : fonction de la semaine | `calendrier/plan-a-produire.json` | 🛠️ |
 
 ## sam 16/01/2027
@@ -423,6 +439,7 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 |---|---|---|---|---|
 | 01:00 | TikTok, YouTube Shorts | (ex-Instagram) Voice note into a post | `Metricool` | 🟢 |
 | 08:30 | LinkedIn | Post suivant de linkedin/queue.json | `linkedin/queue.json` | 🟢 |
+| 09:00 | Pinterest | Teaser Next destination ??? (Passport) | `calendrier/campagnes/next-destination/campagne.json` | ⏳ |
 | 09:00 | Pinterest | Épingle : Passport : fonction de la semaine | `calendrier/plan-a-produire.json` | 🛠️ |
 | 12:00 | TikTok (photo mode) | Passport : fonction de la semaine | `calendrier/plan-a-produire.json` | 🛠️ |
 | 17:00 | TikTok, YouTube Shorts | Réel : Passport : fonction de la semaine | `calendrier/plan-a-produire.json` | 🛠️ |

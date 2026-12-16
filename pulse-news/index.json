@@ -1,6 +1,321 @@
 {
-  "updated": "2026-12-15T05:46:18Z",
+  "updated": "2026-12-16T05:45:52Z",
   "articles": [
+    {
+      "slug": "news-2026-12-16-openai-skydive-mac-computer-control",
+      "published": "2026-12-16",
+      "reviewed": "16 December 2026",
+      "title": "OpenAI's Skydive lets ChatGPT drive your Mac by voice, and it is over 10x faster",
+      "description": "ChatGPT can now see your screen, click and type across apps on macOS. Here is who gets it, how the limits work and how to use it safely.",
+      "intro": "On 14 December OpenAI launched Skydive, a new interface in the ChatGPT desktop app for Mac. You speak or type an instruction, and ChatGPT watches your screen in real time, clicks, types and moves between apps while you watch. OpenAI says it is more than ten times faster than its earlier computer use.",
+      "image": "https://images.pexels.com/photos/6592698/pexels-photo-6592698.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "What OpenAI announced",
+          "paragraphs": [
+            "On the OSWorld 2.1 benchmark, OpenAI reports similar accuracy to its previous agent but about 2 minutes per task instead of 11. You can interrupt at any time, and moving your own mouse takes control back.",
+            "It is rolling out to ChatGPT Pro users outside the EEA, the UK and Switzerland, and to Business Premium users everywhere. Windows and the excluded regions are promised later. There is no extra price: it uses your plan's usage limits, from about 5 hours a week on Pro 100 to 25 hours on Pro 500."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "For a solo founder this is the first agent fast enough for the boring screen work: filling the same form in five tools, moving data from an email into a spreadsheet, tidying a booking dashboard.",
+            "OpenAI says screen images and audio are not saved, but a transcript and a text summary may be kept if safety checks flag something. Skydive pauses before sending messages or deleting files for good, so read those prompts instead of clicking through."
+          ],
+          "links": [
+            {
+              "label": "Free course: AI made easy",
+              "href": "/free-course"
+            }
+          ]
+        },
+        {
+          "heading": "Before you hand over the mouse",
+          "paragraphs": [
+            "Close banking tabs, password managers and client files you do not need for the task. Start with low-risk jobs you can check in a minute, and keep the Escape key close: pressing it twice stops the agent."
+          ]
+        }
+      ],
+      "checklist": [
+        "Test Skydive on one repetitive task you do every week and time it against doing it yourself.",
+        "Close banking, password and private client windows before you start a session.",
+        "Never approve a send or delete prompt you have not read."
+      ],
+      "sources": [
+        {
+          "label": "OpenAI – Meet Skydive",
+          "href": "https://openai.com/index/meet-skydive/"
+        }
+      ]
+    },
+    {
+      "slug": "news-2026-12-16-cloudflare-8-6b-ai-cpu-deal",
+      "published": "2026-12-16",
+      "reviewed": "16 December 2026",
+      "title": "Cloudflare signs an $8.6B, seven-year deal to supply CPUs to a US AI company",
+      "description": "Cloudflare will dedicate hardware to one unnamed AI customer. The bet: AI agents need ordinary CPUs at massive scale, not just GPUs.",
+      "intro": "Cloudflare announced on 14 December a deal worth more than $8.6 billion over seven years with an unnamed 'leading U.S.-based AI company'. It combines a $7.9 billion contract for CPU compute and more than $750 million of extra cloud services, or over $1.2 billion a year on average.",
+      "image": "https://images.pexels.com/photos/17489160/pexels-photo-17489160.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "The details",
+          "paragraphs": [
+            "Cloudflare plans to deliver about 45% of the capacity by the end of its fiscal Q2 2027 and all of it by the end of fiscal 2027. It expects about $2.3 billion of extra capital spending and says it can pay for it from roughly $5.1 billion in cash and securities.",
+            "Cloudflare's argument is that AI agents, which browse, call tools and run code, create a huge new need for CPUs alongside the GPUs that train models."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "The AI boom is spreading from chips to plain infrastructure. For founders that means agent features get cheaper and more reliable over time, but also that a few AI giants lock up capacity years ahead.",
+            "If your product depends on one AI provider, keep a plan B. Long contracts like this one show how much the big labs plan to grow, and how fast prices and limits can change for small customers."
+          ]
+        }
+      ],
+      "checklist": [
+        "List every AI or cloud service your business depends on and note one alternative for each.",
+        "Check your cloud bills monthly: agent features can quietly multiply compute costs.",
+        "Read our AI news daily on Pulse to spot price and limit changes early."
+      ],
+      "sources": [
+        {
+          "label": "Business Wire via Yahoo Finance – Cloudflare announces $8.6 billion contract",
+          "href": "https://finance.yahoo.com/technology/ai/articles/cloudflare-announces-8-6-billion-211500592.html"
+        },
+        {
+          "label": "SEC – Cloudflare 8-K exhibit 99.1, 14 December 2026",
+          "href": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm"
+        }
+      ]
+    },
+    {
+      "slug": "news-2026-12-16-keytremor-macbook-motion-sensor-typing",
+      "published": "2026-12-16",
+      "reviewed": "16 December 2026",
+      "title": "Researchers show a MacBook's motion sensor can guess what you type",
+      "description": "The open-source keytremor project reads a MacBook Air's accelerometer and gyroscope to rebuild typed text. What it proves, its limits and what to do.",
+      "intro": "A new open-source research project called keytremor shows that the motion sensors inside a MacBook can reveal what you type. Tested on a MacBook Air M5, it recovered up to 91.5% of characters in its best setting, according to an update published on 15 December. It builds on an attack first described in the BRUTUS research paper.",
+      "image": "https://images.pexels.com/photos/7662061/pexels-photo-7662061.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "How it works",
+          "paragraphs": [
+            "Every key press makes the laptop move a tiny bit. keytremor trains a small neural network on the accelerometer and gyroscope signals, then a language model turns the per-key guesses into words. The author says reading the motion sensor needs no root access and no permission prompt on the tested setup.",
+            "The limits matter: the figures come from one typist and about 2,400 characters, and the attack needs labelled typing from the same person on the same laptop to learn. Only one model was tested; M1 to M4 Macs are untested."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "This is not a mass attack in the wild today. It is a warning that any app running on your laptop may learn more than you think, so the real defence is not installing software you do not trust.",
+            "The project ships defensive tools, including a 'whoreads' command that lists which processes have the motion sensor open."
+          ],
+          "links": [
+            {
+              "label": "Cybersecurity for digital nomads",
+              "href": "/guides/cybersecurity-for-digital-nomads"
+            }
+          ]
+        }
+      ],
+      "checklist": [
+        "Install apps only from developers you trust and remove the ones you no longer use.",
+        "Use a password manager with autofill so you type fewer passwords by hand.",
+        "Turn on two-factor authentication everywhere, so a stolen password is not enough."
+      ],
+      "sources": [
+        {
+          "label": "GitHub – ds-kimi/keytremor",
+          "href": "https://github.com/ds-kimi/keytremor"
+        },
+        {
+          "label": "arXiv – BRUTUS paper (2609.21569)",
+          "href": "https://arxiv.org/abs/2609.21569"
+        }
+      ]
+    },
+    {
+      "slug": "news-2026-12-16-cambodia-2026-tourism-reset-phnom-penh",
+      "published": "2026-12-16",
+      "reviewed": "16 December 2026",
+      "title": "Cambodia's 2026 in numbers: tourism down 42.6%, a diplomacy push and a 3.5% growth forecast",
+      "description": "Foreign arrivals fell to 2.7 million in ten months while Phnom Penh hosted its first Francophonie summit. What it means if you go in 2027.",
+      "intro": "Cambodia ends 2026 trying to repair its image, Malaysia's national news agency Bernama reported on 12 December. International tourist arrivals fell 42.6% to 2.7 million in the first ten months of the year, while Prime Minister Hun Manet used Phnom Penh's first Francophonie summit in November to pitch peace as the base for investment.",
+      "image": "https://images.pexels.com/photos/16235777/pexels-photo-16235777.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "The key facts",
+          "paragraphs": [
+            "The land border dispute with Thailand, which turned into a brief armed conflict in July 2025, is still unresolved. Trade reached US$64 billion in ten months and the World Bank forecasts 3.5% growth for 2026.",
+            "Security forces detained nearly 30,000 people over suspected cybercrime in the first nine months, and more than 700 scam hubs were destroyed, according to the report. The garment-sector minimum wage rises from US$210 to US$212 in January 2027."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Fewer tourists usually means easier bookings and more room to negotiate long stays in Phnom Penh and Siem Reap, especially for monthly rentals and coworking passes.",
+            "Check the latest guidance on the Thai-Cambodian border before planning an overland trip, and be wary of too-good-to-be-true online job offers: the scam crackdown shows how big that problem was."
+          ],
+          "links": [
+            {
+              "label": "Explore work spots on the map",
+              "href": "/explore"
+            }
+          ]
+        },
+        {
+          "heading": "Koh Nomad goes live there",
+          "paragraphs": [
+            "KOH NOMAD's next stops are Siem Reap from 4 January 2027, then Phnom Penh until mid-March. Our map is adding cafés and coworkings in both cities now."
+          ]
+        }
+      ],
+      "checklist": [
+        "Ask for a monthly rate when you book a stay in Phnom Penh or Siem Reap.",
+        "Check official border advice before any overland Thailand-Cambodia trip.",
+        "Ignore unsolicited 'remote job' offers that ask you to relocate or pay upfront."
+      ],
+      "sources": [
+        {
+          "label": "Bernama – Cambodia's year of image repair: Hun Manet pushes diplomacy to global level",
+          "href": "https://bernama.com/en/news.php?id=2647115"
+        }
+      ]
+    },
+    {
+      "slug": "news-2026-12-16-paris-missile-defence-coalition-ukraine",
+      "published": "2026-12-16",
+      "reviewed": "16 December 2026",
+      "title": "Europe's ballistic missile defence coalition meets in Paris today",
+      "description": "Macron and Zelenskiy agreed to convene the coalition on 16 December. Why air defence is now central to any path to peace talks.",
+      "intro": "A coalition working on ballistic missile defence for Ukraine meets in Paris on Wednesday 16 December, Reuters reported. French President Emmanuel Macron announced the meeting on X on 10 December after a call with Ukrainian President Volodymyr Zelenskiy, and diplomats said Zelenskiy was expected in Paris.",
+      "image": "https://images.pexels.com/photos/29731407/pexels-photo-29731407.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "Why it matters",
+          "paragraphs": [
+            "Macron argues that helping Ukraine protect itself from missiles will curb Moscow's escalation and allow negotiations to resume. Planned talks between the two leaders set for 10 December had been postponed before the meeting was announced.",
+            "Air defence has become one of the most expensive parts of the war, and decisions taken in Paris can shape European defence spending in 2027."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "For travellers, nothing changes today for Paris or Western Europe. But defence budgets, energy prices and airspace closures near the conflict keep shaping flight routes and fares between Europe and Asia.",
+            "If you fly between Europe and Southeast Asia, keep an eye on route changes and give yourself flexible tickets around big diplomatic weeks."
+          ]
+        }
+      ],
+      "checklist": [
+        "Prefer flexible or changeable fares on long-haul Europe-Asia flights this winter.",
+        "Turn on airline app alerts for route or schedule changes.",
+        "Follow the outcome of the Paris meeting in tomorrow's Brief."
+      ],
+      "sources": [
+        {
+          "label": "Reuters via The Star – Missile defence coalition to meet in Paris on Wednesday, Macron says",
+          "href": "https://www.thestar.com.my/news/world/2026/12/11/missile-defence-coalition-to-meet-in-paris-on-wednesday-macron-says"
+        }
+      ]
+    },
+    {
+      "slug": "news-2026-12-16-the-brief",
+      "published": "2026-12-16",
+      "reviewed": "16 December 2026",
+      "title": "The Brief, 16 December",
+      "description": "ChatGPT drives your Mac, Cloudflare's $8.6B CPU deal, a MacBook sensor that reads typing, Cambodia's year in numbers and a missile defence summit in Paris.",
+      "intro": "Five stories that matter this Wednesday, each explained for founders, freelancers and nomads. No verified money or travel headline in the last 48 hours was strong enough today, so we skipped those rather than fill space.",
+      "image": "https://images.pexels.com/photos/11902345/pexels-photo-11902345.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "WORK · AI & tech",
+          "paragraphs": [
+            "OpenAI's Skydive watches your screen and clicks for you on macOS, with plan-based hours and safety pauses."
+          ],
+          "links": [
+            {
+              "label": "OpenAI's Skydive lets ChatGPT drive your Mac by voice, and it is over 10x faster",
+              "href": "/guides/news-2026-12-16-openai-skydive-mac-computer-control"
+            }
+          ]
+        },
+        {
+          "heading": "WORK · Business",
+          "paragraphs": [
+            "A seven-year contract shows AI agents need CPUs at huge scale, not only GPUs."
+          ],
+          "links": [
+            {
+              "label": "Cloudflare signs an $8.6B, seven-year deal to supply CPUs to a US AI company",
+              "href": "/guides/news-2026-12-16-cloudflare-8-6b-ai-cpu-deal"
+            }
+          ]
+        },
+        {
+          "heading": "WORK · Cybersecurity",
+          "paragraphs": [
+            "An open-source study rebuilt up to 91.5% of typed characters from motion data, with real limits."
+          ],
+          "links": [
+            {
+              "label": "Researchers show a MacBook's motion sensor can guess what you type",
+              "href": "/guides/news-2026-12-16-keytremor-macbook-motion-sensor-typing"
+            }
+          ]
+        },
+        {
+          "heading": "LIVE · Southeast Asia",
+          "paragraphs": [
+            "Arrivals fell 42.6% in ten months as Phnom Penh pushes diplomacy. Good news for long-stay prices."
+          ],
+          "links": [
+            {
+              "label": "Cambodia's 2026 in numbers: tourism down 42.6%, a diplomacy push and a 3.5% growth forecast",
+              "href": "/guides/news-2026-12-16-cambodia-2026-tourism-reset-phnom-penh"
+            }
+          ]
+        },
+        {
+          "heading": "World",
+          "paragraphs": [
+            "Macron and Zelenskiy convene the coalition on 16 December."
+          ],
+          "links": [
+            {
+              "label": "Europe's ballistic missile defence coalition meets in Paris today",
+              "href": "/guides/news-2026-12-16-paris-missile-defence-coalition-ukraine"
+            }
+          ]
+        }
+      ],
+      "checklist": [
+        "Pick one story and apply its checklist today.",
+        "Save Pulse to your home screen for tomorrow's Brief."
+      ],
+      "sources": [
+        {
+          "label": "OpenAI – Meet Skydive",
+          "href": "https://openai.com/index/meet-skydive/"
+        },
+        {
+          "label": "Business Wire via Yahoo Finance – Cloudflare announces $8.6 billion contract",
+          "href": "https://finance.yahoo.com/technology/ai/articles/cloudflare-announces-8-6-billion-211500592.html"
+        },
+        {
+          "label": "GitHub – ds-kimi/keytremor",
+          "href": "https://github.com/ds-kimi/keytremor"
+        },
+        {
+          "label": "Bernama – Cambodia's year of image repair: Hun Manet pushes diplomacy to global level",
+          "href": "https://bernama.com/en/news.php?id=2647115"
+        },
+        {
+          "label": "Reuters via The Star – Missile defence coalition to meet in Paris on Wednesday, Macron says",
+          "href": "https://www.thestar.com.my/news/world/2026/12/11/missile-defence-coalition-to-meet-in-paris-on-wednesday-macron-says"
+        }
+      ]
+    },
     {
       "slug": "news-2026-12-15-anthropic-survey-490000-users",
       "published": "2026-12-15",

@@ -4,23 +4,20 @@
 
 - Lecture rapide : [`CALENDRIER.md`](CALENDRIER.md) (jour par jour, heure par heure).
 - Données : [`calendrier.json`](calendrier.json) (chaque entrée : `date`, `heure`, `canaux`, `quoi`, `source`, `statut`, `media`, `texte`).
-- Canaux : Instagram, TikTok, Facebook (page + groupes), Pinterest, LinkedIn, YouTube Shorts, Threads.
+- Canaux : TikTok, Pinterest, LinkedIn, YouTube Shorts + Pulse. **Plus d'Instagram, de Facebook ni de Threads depuis le 16/12/2026** (comptes perdus) : `build.py` bascule automatiquement chaque créneau Meta (réels → TikTok + YouTube Shorts, posts/carrousels → TikTok photo + LinkedIn + Pinterest ; stories et groupes Facebook supprimés). Les réels Metricool qui visaient Instagram apparaissent en « (ex-Instagram) » à publier sur TikTok + YouTube Shorts.
 
 ## Créneaux fixes (Bangkok)
 
 | Heure | Quoi | Qui |
 |---|---|---|
-| 01:00 | Réel Instagram + TikTok | Metricool (auto, ne rien faire) |
+| 01:00 | Vidéo (ex-réel Instagram) : TikTok + YouTube Shorts | Muse |
 | 08:30 | LinkedIn (10:30 le week-end) | Muse |
 | 09:00 | Pinterest | Muse |
-| 10:00 | Stories Instagram + Facebook | Muse |
-| 12:00 | Carrousel Pulse (IG, FB, TikTok photo, Threads) | Muse |
-| 12:30 | Threads (si pas déjà avec le carrousel) | Muse |
-| 15:00 | Post appli / lieux (IG + page FB) | Muse |
-| 17:00 | Réel (IG, TikTok, FB, YouTube Shorts) | Muse |
-| 18:00 | YouTube Shorts (+ Reel Facebook) : réel du jour reposté | Muse |
+| 12:00 | Carrousel Pulse (TikTok photo, LinkedIn, Pinterest) | Muse |
+| 15:00 | Post appli / lieux (TikTok photo, LinkedIn, Pinterest) | Muse |
+| 17:00 | Vidéo TikTok | Muse |
+| 18:00 | YouTube Shorts : vidéo du jour repostée | Muse |
 | 19:00 | **Produit** (lancements, offres) | Muse |
-| 20:00 | 1 groupe Facebook | Muse |
 
 Règle : **chaque canal a au moins un post chaque jour** (filet de sécurité dans build.py).
 
@@ -31,7 +28,7 @@ Règle : **chaque canal a au moins un post chaque jour** (filet de sécurité da
 3. ⏳ = **ne pas publier** tant que la condition du produit n'est pas remplie (lien qui marche, bon prix). Claude passe le statut en 🟢 au lancement.
 4. 🛠️ = Claude produit le visuel avant la date ; s'il manque le jour J, sauter et le signaler dans l'issue 496.
 5. Après chaque post, ajouter dans `suivi.json` : `"AAAA-MM-JJ HH:MM quoi": "publié"` (l'`id` de l'entrée), et noter dans `docs/equipe-ia/journal-muse.md`.
-6. Règles : rien inventer, identité « Tania », 1 seul groupe Facebook par post, jamais reposter un visuel déjà programmé dans Metricool.
+6. Règles : rien inventer, identité « Tania », jamais reposter un visuel déjà programmé dans Metricool.
 
 ## Chaîne « nouveau produit » (Claude)
 

@@ -12,9 +12,25 @@ DEBUT, FIN = D(2026, 12, 13), D(2027, 1, 31)
 J = lambda p: json.load(open(os.path.join(ROOT, p)))
 ev = []
 
+# 16/12/2026 : plus de compte Instagram ni Facebook (accès Meta perdu). Threads (Meta) aussi.
+# Chaque créneau Meta bascule vers TikTok, Pinterest, LinkedIn, YouTube Shorts ; stories et groupes Facebook disparaissent.
+META = ("Instagram", "Facebook", "Threads", "Messenger")
+def sans_meta(canaux):
+    kept = [c for c in canaux if not any(m in c for m in META)]
+    if kept:
+        return kept
+    joined = " ".join(canaux)
+    if any(w in joined for w in ("Story", "Groupe", "Threads")):
+        return None  # pas d'équivalent : créneau supprimé
+    if any(w in joined for w in ("Reel", "réel", "vidéo", "Video")):
+        return ["TikTok", "YouTube Shorts"]
+    return ["TikTok (photo mode)", "LinkedIn", "Pinterest"]
+
 def add(date, heure, canaux, quoi, source, statut, par="Muse", media=None, texte=None, extra=None):
     if isinstance(date, str): date = D.fromisoformat(date)
     if not (DEBUT <= date <= FIN): return
+    canaux = sans_meta(canaux)
+    if not canaux: return
     e = dict(date=date.isoformat(), heure=heure, canaux=canaux, quoi=quoi, source=source, statut=statut, par=par)
     if media: e["media"] = media
     if texte: e["texte"] = texte
@@ -23,7 +39,10 @@ def add(date, heure, canaux, quoi, source, statut, par="Muse", media=None, texte
 
 # 1. Metricool (publie seul, ne rien faire)
 for m in J("calendrier/sources/metricool.json"):
-    add(m["date"], m["heure"], [m["canal"]], m["titre"], "Metricool", "programmé (auto)", par="Metricool")
+    if any(x in m["canal"] for x in META):  # Metricool ne peut plus publier sur Instagram/Facebook
+        add(m["date"], m["heure"], ["TikTok", "YouTube Shorts"] if "Reel" in m["canal"] or "Instagram" == m["canal"] else [m["canal"]], f"(ex-Instagram) {m['titre']}", "Metricool", "à publier")
+    else:
+        add(m["date"], m["heure"], [m["canal"]], m["titre"], "Metricool", "programmé (auto)", par="Metricool")
 
 # 2. Carrousels Pulse validés
 for p in J("pulse/carrousels-pulse-dec13/planning.json"):
@@ -70,8 +89,6 @@ d = DEBUT
 while d <= FIN:
     if not any(e["date"] == d.isoformat() and "LinkedIn" in " ".join(e["canaux"]) for e in ev):
         add(d, "08:30" if d.weekday() < 5 else "10:30", ["LinkedIn"], "Post suivant de linkedin/queue.json", "linkedin/queue.json", "à publier")
-    if not any(e["date"] == d.isoformat() and e["heure"] == "20:00" for e in ev):
-        add(d, "20:00", ["Groupe Facebook (1 groupe)"], "Repartager le post Instagram du jour dans 1 groupe nomade (autopromo permise)", "règle", "à publier")
     d += dt.timedelta(days=1)
 
 # 7. Plan à produire (Claude) : fin décembre + janvier
@@ -87,15 +104,13 @@ while d <= FIN:
     reel = any("Reel" in " ".join(e["canaux"]) for e in day)
     if not has("YouTube"):
         if reel:
-            add(d, "18:00", ["YouTube Shorts", "Facebook Reel"], "Reposter le réel du jour (Instagram/Metricool) en Short", "règle", "à publier")
+            add(d, "18:00", ["YouTube Shorts"], "Reposter la vidéo TikTok du jour en Short", "règle", "à publier")
         else:
             add(d, "18:00", ["YouTube Shorts"], "Short : carrousel de 12:00 animé", "règle", "à produire (Claude)", par="Claude → Muse")
-    if not has("Story"):
-        add(d, "10:00", ["Instagram Story", "Facebook Story"], "Story : repartager le post de 12:00 + sondage", "règle", "à publier")
+    if not has("TikTok"):
+        add(d, "17:00", ["TikTok"], "Vidéo courte : carrousel de 12:00 animé (lien Pulse en bio)", "règle", "à produire (Claude)", par="Claude → Muse")
     if not has("Pinterest"):
         add(d, "09:00", ["Pinterest"], "Épingle : couverture du carrousel du jour (lien Pulse)", "règle", "à publier")
-    if not has("Threads"):
-        add(d, "12:30", ["Threads"], "Reposter le post Instagram de 12:00", "règle", "à publier")
     d += dt.timedelta(days=1)
 
 # Suivi : Muse écrit {"AAAA-MM-JJ HH:MM quoi": "publié"} dans suivi.json

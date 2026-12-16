@@ -865,6 +865,38 @@
  },
  {
   "date": "2026-12-17",
+  "heure": "08:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "100 Abundance Rituals (e-book + workbook + pack, The 100 Essentials, Book 25)",
+  "source": "calendrier/campagnes/abundance-rituals/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-rituals/slide-01.jpg"
+  ],
+  "texte": "New in The 100 Essentials: 100 Abundance Rituals.\n\nNot a promise that money will appear. A practical way to look after your mental and financial health: gratitude in two minutes, a weekly money date, Stoic reviews, affirmations that are believable and tied to an action, and WOOP to turn a goal into a plan.\n\nE-book, workbook with a 30-day tracker, or both.\n👉 https://koh-nomad.app/the-100/100-abundance-rituals\n\n#mentalhealth #financialwellness #entrepreneurship #kohnomad",
+  "id": "2026-12-17 08:30 100 Abundance Rituals (e-book + workbook + pack, The 100 Essentials, Book 25)"
+ },
+ {
+  "date": "2026-12-17",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "100 Abundance Rituals (e-book + workbook + pack, The 100 Essentials, Book 25)",
+  "source": "calendrier/campagnes/abundance-rituals/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/abundance-rituals/abundance-morning-rituals.jpg"
+  ],
+  "texte": "5 morning rituals for a calm, rich day",
+  "id": "2026-12-17 09:00 100 Abundance Rituals (e-book + workbook + pack, The 100 Essentials, Book 25)"
+ },
+ {
+  "date": "2026-12-17",
   "heure": "09:00",
   "canaux": [
    "Pinterest"
@@ -947,6 +979,29 @@
   "date": "2026-12-17",
   "heure": "19:00",
   "canaux": [
+   "TikTok (photo mode)"
+  ],
+  "quoi": "100 Abundance Rituals (e-book + workbook + pack, The 100 Essentials, Book 25)",
+  "source": "calendrier/campagnes/abundance-rituals/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-rituals/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-rituals/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-rituals/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-rituals/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-rituals/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-rituals/slide-06.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-rituals/slide-07.jpg"
+  ],
+  "texte": "100 abundance rituals, no magic required ✨\nGratitude in 2 minutes, kakeibo money journal, Stoic reviews, affirmations that actually help, manifestation with a plan. E-book + workbook with a 30-day tracker.\nLink in bio 👆\n#abundance #manifestation #gratitude #moneymindset #selfcare #kohnomad",
+  "mot_cle_dm": "RITUALS",
+  "id": "2026-12-17 19:00 100 Abundance Rituals (e-book + workbook + pack, The 100 Essentials, Book 25)"
+ },
+ {
+  "date": "2026-12-17",
+  "heure": "19:00",
+  "canaux": [
    "TikTok",
    "YouTube Shorts"
   ],
@@ -1022,6 +1077,22 @@
   ],
   "texte": "After Bangkok, Koh Samui, Kuala Lumpur and Cambodia, KOH NOMAD flies somewhere new in March 2027.\n\nThe city stays secret until 1 February. Passport holders find out first, and the Passport is free.\n\n👉 https://koh-nomad.app/next-destination?utm_source=linkedin&utm_campaign=next_destination\n\n#digitalnomad #remotework #buildinpublic #kohnomad",
   "id": "2026-12-18 08:30 Teaser Next destination ??? (Passport)"
+ },
+ {
+  "date": "2026-12-18",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "100 Abundance Rituals (e-book + workbook + pack, The 100 Essentials, Book 25)",
+  "source": "calendrier/campagnes/abundance-rituals/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/abundance-rituals/abundance-gratitude-2-minutes.jpg"
+  ],
+  "texte": "Gratitude rituals that take 2 minutes a day",
+  "id": "2026-12-18 09:00 100 Abundance Rituals (e-book + workbook + pack, The 100 Essentials, Book 25)"
  },
  {
   "date": "2026-12-18",
@@ -1118,6 +1189,23 @@
   "date": "2026-12-18",
   "heure": "17:00",
   "canaux": [
+   "TikTok (vidéo)",
+   "YouTube Shorts"
+  ],
+  "quoi": "100 Abundance Rituals (e-book + workbook + pack, The 100 Essentials, Book 25)",
+  "source": "calendrier/campagnes/abundance-rituals/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-rituals/reel.mp4"
+  ],
+  "texte": "Abundance is something you practise 🌅 100 rituals from Japan to Denmark, with their sources and a 30-day tracker. Link in bio.\n#abundance #manifestation #gratitudejournal #kohnomad",
+  "id": "2026-12-18 17:00 100 Abundance Rituals (e-book + workbook + pack, The 100 Essentials, Book 25)"
+ },
+ {
+  "date": "2026-12-18",
+  "heure": "17:00",
+  "canaux": [
    "TikTok",
    "YouTube Shorts"
   ],
@@ -1181,6 +1269,22 @@
   ],
   "texte": "The question I get most from people moving to Asia: “where do you actually work?”\n\nSo we turned the answer into city guides. Top 10 work spots per city, free, kept up to date every month.\n\n👉 ⟨lien à confirmer⟩\n\n#remotework #bangkok #kualalumpur #kohnomad",
   "id": "2026-12-19 08:30 City guides « Where to work »"
+ },
+ {
+  "date": "2026-12-19",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "100 Abundance Rituals (e-book + workbook + pack, The 100 Essentials, Book 25)",
+  "source": "calendrier/campagnes/abundance-rituals/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/abundance-rituals/abundance-manifestation-plan.jpg"
+  ],
+  "texte": "Manifest with a plan: the WOOP method",
+  "id": "2026-12-19 09:00 100 Abundance Rituals (e-book + workbook + pack, The 100 Essentials, Book 25)"
  },
  {
   "date": "2026-12-19",
@@ -1255,6 +1359,22 @@
   "statut": "à publier",
   "par": "Muse",
   "id": "2026-12-20 01:00 (ex-Instagram) 4 businesses you can run from a café"
+ },
+ {
+  "date": "2026-12-20",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "100 Abundance Rituals (e-book + workbook + pack, The 100 Essentials, Book 25)",
+  "source": "calendrier/campagnes/abundance-rituals/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/abundance-rituals/abundance-money-rituals.jpg"
+  ],
+  "texte": "Money rituals for financial calm",
+  "id": "2026-12-20 09:00 100 Abundance Rituals (e-book + workbook + pack, The 100 Essentials, Book 25)"
  },
  {
   "date": "2026-12-20",
@@ -1363,6 +1483,22 @@
   "statut": "programmé (auto)",
   "par": "Metricool",
   "id": "2026-12-21 01:00 KL underrated workspaces"
+ },
+ {
+  "date": "2026-12-21",
+  "heure": "08:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "100 Abundance Rituals (e-book + workbook + pack, The 100 Essentials, Book 25)",
+  "source": "calendrier/campagnes/abundance-rituals/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/abundance-rituals/abundance-manifestation-plan.jpg"
+  ],
+  "texte": "Positive thinking alone can drain motivation. Psychologist Gabriele Oettingen's WOOP adds what is missing: Wish, Outcome, Obstacle, Plan.\n\nWe wrote about manifestation without magic on Pulse:\n👉 https://koh-nomad.app/guides/abundance-manifestation-without-magic\n\n#psychology #goals #kohnomad",
+  "id": "2026-12-21 08:30 100 Abundance Rituals (e-book + workbook + pack, The 100 Essentials, Book 25)"
  },
  {
   "date": "2026-12-21",

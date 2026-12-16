@@ -145,3 +145,7 @@ import html as H
 data = json.dumps([{k: e[k] for k in ("date", "heure", "canaux", "quoi", "statut", "par")} for e in ev], ensure_ascii=False).replace("</", "<\\/")
 page = open(os.path.join(C, "_outils", "vue.html")).read().replace("/*DATA*/[]", data)
 open(os.path.join(C, "index.html"), "w").write(page)
+
+# Inside KOH NOMAD (archive publique dans Pulse) : se met à jour avec le calendrier
+import subprocess as _sp
+_sp.run(["python3", os.path.join(os.path.dirname(C), "inside", "build.py")], check=False)

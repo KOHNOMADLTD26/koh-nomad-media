@@ -1,0 +1,146 @@
+{
+ "produit": "Teaser Next destination ??? (Passport)",
+ "prix": "gratuit (Passport)",
+ "lancement": null,
+ "lancement_prevu": "2026-12-18",
+ "condition": "Poster seulement quand https://koh-nomad.app/next-destination affiche le hublot (PR koh-nomad 621 fusionnée + Publish Lovable). Ne JAMAIS écrire le nom de la ville avant le 1er février 2027.",
+ "liens": {
+  "lien": "https://koh-nomad.app/next-destination?utm_source={canal}&utm_campaign=next_destination"
+ },
+ "revelation": "2027-02-01 09:00 Phnom Penh",
+ "posts": [
+  {
+   "j": 0,
+   "heure": "17:00",
+   "canaux": [
+    "TikTok",
+    "YouTube Shorts"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/next-destination/reel-next-destination.mp4"
+   ],
+   "texte": "We're leaving Cambodia in March. Next destination: ??? ✈️\n3 clues. 1 city. Guess in the comments 👇\nReserve your (free) window seat: link in bio\n#digitalnomad #remotework #southeastasia #travel2027 #kohnomad"
+  },
+  {
+   "j": 0,
+   "heure": "09:00",
+   "canaux": [
+    "Pinterest"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/next-destination/pin-01-next-destination.jpg"
+   ],
+   "texte": "Next destination ??? Where digital nomads fly after Cambodia in 2027",
+   "note": "Tableau Southeast Asia, lien = https://koh-nomad.app/next-destination?utm_source=pinterest&utm_campaign=next_destination"
+  },
+  {
+   "j": 0,
+   "heure": "08:30",
+   "canaux": [
+    "LinkedIn"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/next-destination/pin-01-next-destination.jpg"
+   ],
+   "texte": "After Bangkok, Koh Samui, Kuala Lumpur and Cambodia, KOH NOMAD flies somewhere new in March 2027.\n\nThe city stays secret until 1 February. Passport holders find out first, and the Passport is free.\n\n👉 https://koh-nomad.app/next-destination?utm_source=linkedin&utm_campaign=next_destination\n\n#digitalnomad #remotework #buildinpublic #kohnomad"
+  },
+  {
+   "j": 2,
+   "heure": "12:00",
+   "canaux": [
+    "TikTok (photo mode)",
+    "LinkedIn"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/next-destination/tiktok-01-hook.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/next-destination/tiktok-02-clue1.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/next-destination/tiktok-03-clue2.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/next-destination/tiktok-04-clue3.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/next-destination/tiktok-05-reveal.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/next-destination/tiktok-06-cta.jpg"
+   ],
+   "texte": "3 clues. 1 city. Where are we flying after Phnom Penh? 🤔\nWrong answers only... or the right one 👇\nFree seat on the Passport: link in bio\n#digitalnomad #remotework #southeastasia #travel2027 #kohnomad"
+  },
+  {
+   "j": 3,
+   "heure": "09:00",
+   "canaux": [
+    "Pinterest"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/next-destination/pin-03-three-clues.jpg"
+   ],
+   "texte": "3 clues, 1 city: guess KOH NOMAD's next digital nomad base in Southeast Asia",
+   "note": "Tableau Southeast Asia, lien = https://koh-nomad.app/next-destination?utm_source=pinterest&utm_campaign=next_destination"
+  },
+  {
+   "j": 6,
+   "heure": "09:00",
+   "canaux": [
+    "Pinterest"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/next-destination/pin-02-reserve-seat.jpg"
+   ],
+   "texte": "Reserve your window seat: free KOH NOMAD Passport, secret city revealed 1 February",
+   "note": "Tableau Digital nomad life, lien = https://koh-nomad.app/next-destination?utm_source=pinterest&utm_campaign=next_destination"
+  },
+  {
+   "j": 7,
+   "heure": "17:00",
+   "canaux": [
+    "TikTok"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/next-destination/tiktok-02-clue1.jpg"
+   ],
+   "texte": "Clue 01: sea on one side, mountains on the other 🌊⛰️ Your guess? 👇 #digitalnomad #remotework #southeastasia #travel2027 #kohnomad"
+  },
+  {
+   "j": 14,
+   "heure": "17:00",
+   "canaux": [
+    "TikTok"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/next-destination/tiktok-03-clue2.jpg"
+   ],
+   "texte": "Clue 02: a coffee culture with its own way of brewing ☕ Still guessing? 👇 #digitalnomad #remotework #southeastasia #travel2027 #kohnomad"
+  },
+  {
+   "j": 21,
+   "heure": "17:00",
+   "canaux": [
+    "TikTok"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/next-destination/tiktok-04-clue3.jpg"
+   ],
+   "texte": "Clue 03: one short flight from Phnom Penh ✈️ Last chance to guess 👇 #digitalnomad #remotework #southeastasia #travel2027 #kohnomad"
+  },
+  {
+   "j": 28,
+   "heure": "17:00",
+   "canaux": [
+    "TikTok",
+    "YouTube Shorts"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/next-destination/reel-next-destination.mp4"
+   ],
+   "texte": "Revealed on 1 February. Reserve your free window seat before the doors close ✈️ link in bio #digitalnomad #remotework #southeastasia #travel2027 #kohnomad"
+  },
+  {
+   "j": 35,
+   "heure": "09:00",
+   "canaux": [
+    "Pinterest"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/next-destination/pin-01-next-destination.jpg"
+   ],
+   "texte": "Next destination ??? Revealed 1 February 2027",
+   "note": "Réépingle, tableau Southeast Asia"
+  }
+ ]
+}

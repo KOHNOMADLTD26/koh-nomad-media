@@ -1,0 +1,115 @@
+{
+ "produit": "100 Abundance Rituals (e-book + workbook + pack, The 100 Essentials, Book 25)",
+ "prix": "9,99 € e-book ou workbook, 14,99 € le pack",
+ "lancement": "2026-12-17",
+ "condition": "PR koh-nomad 622 fusionnée + Publish Lovable + migrations 20261216080000/080100 appliquées (phrase du soir). Si {lien} n'ouvre pas encore l'achat, décaler d'un jour. Pas d'Instagram ni de Facebook (comptes Meta perdus).",
+ "liens": {
+  "lien": "https://koh-nomad.app/the-100/100-abundance-rituals"
+ },
+ "pulse_article": {
+  "slug": "abundance-manifestation-without-magic",
+  "statut": "créé dans la PR koh-nomad 622 (rubrique Abundance, 4 articles)"
+ },
+ "posts": [
+  {
+   "j": 0,
+   "heure": "19:00",
+   "canaux": [
+    "TikTok (photo mode)"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-rituals/slide-01.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-rituals/slide-02.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-rituals/slide-03.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-rituals/slide-04.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-rituals/slide-05.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-rituals/slide-06.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-rituals/slide-07.jpg"
+   ],
+   "mot_cle_dm": "RITUALS",
+   "texte": "100 abundance rituals, no magic required ✨\nGratitude in 2 minutes, kakeibo money journal, Stoic reviews, affirmations that actually help, manifestation with a plan. E-book + workbook with a 30-day tracker.\nLink in bio 👆\n#abundance #manifestation #gratitude #moneymindset #selfcare #kohnomad"
+  },
+  {
+   "j": 0,
+   "heure": "08:30",
+   "canaux": [
+    "LinkedIn"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-rituals/slide-01.jpg"
+   ],
+   "texte": "New in The 100 Essentials: 100 Abundance Rituals.\n\nNot a promise that money will appear. A practical way to look after your mental and financial health: gratitude in two minutes, a weekly money date, Stoic reviews, affirmations that are believable and tied to an action, and WOOP to turn a goal into a plan.\n\nE-book, workbook with a 30-day tracker, or both.\n👉 {lien}\n\n#mentalhealth #financialwellness #entrepreneurship #kohnomad"
+  },
+  {
+   "j": 0,
+   "heure": "09:00",
+   "canaux": [
+    "Pinterest"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/abundance-rituals/abundance-morning-rituals.jpg"
+   ],
+   "texte": "5 morning rituals for a calm, rich day",
+   "note": "Tableau Abundance rituals, lien = https://koh-nomad.app/the-100/100-abundance-rituals"
+  },
+  {
+   "j": 1,
+   "heure": "09:00",
+   "canaux": [
+    "Pinterest"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/abundance-rituals/abundance-gratitude-2-minutes.jpg"
+   ],
+   "texte": "Gratitude rituals that take 2 minutes a day",
+   "note": "Tableau Abundance rituals, lien = https://koh-nomad.app/guides/abundance-gratitude-rituals-two-minutes"
+  },
+  {
+   "j": 1,
+   "heure": "17:00",
+   "canaux": [
+    "TikTok (vidéo)",
+    "YouTube Shorts"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-rituals/reel.mp4"
+   ],
+   "texte": "Abundance is something you practise 🌅 100 rituals from Japan to Denmark, with their sources and a 30-day tracker. Link in bio.\n#abundance #manifestation #gratitudejournal #kohnomad"
+  },
+  {
+   "j": 2,
+   "heure": "09:00",
+   "canaux": [
+    "Pinterest"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/abundance-rituals/abundance-manifestation-plan.jpg"
+   ],
+   "texte": "Manifest with a plan: the WOOP method",
+   "note": "Tableau Abundance rituals, lien = https://koh-nomad.app/guides/abundance-manifestation-without-magic"
+  },
+  {
+   "j": 3,
+   "heure": "09:00",
+   "canaux": [
+    "Pinterest"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/abundance-rituals/abundance-money-rituals.jpg"
+   ],
+   "texte": "Money rituals for financial calm",
+   "note": "Tableau Abundance rituals, lien = https://koh-nomad.app/the-100/100-abundance-rituals"
+  },
+  {
+   "j": 4,
+   "heure": "08:30",
+   "canaux": [
+    "LinkedIn"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/abundance-rituals/abundance-manifestation-plan.jpg"
+   ],
+   "texte": "Positive thinking alone can drain motivation. Psychologist Gabriele Oettingen's WOOP adds what is missing: Wish, Outcome, Obstacle, Plan.\n\nWe wrote about manifestation without magic on Pulse:\n👉 https://koh-nomad.app/guides/abundance-manifestation-without-magic\n\n#psychology #goals #kohnomad"
+  }
+ ]
+}

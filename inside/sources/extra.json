@@ -1,0 +1,22 @@
+[
+  {
+    "date": "2026-12-14",
+    "time": "19:00",
+    "type": "carousel",
+    "news": true,
+    "title": "Founding Nomad: 49 € a year, price locked for life",
+    "media": ["calendrier/campagnes/founding-nomad/slide-01.jpg", "calendrier/campagnes/founding-nomad/slide-02.jpg", "calendrier/campagnes/founding-nomad/slide-03.jpg", "calendrier/campagnes/founding-nomad/slide-04.jpg", "calendrier/campagnes/founding-nomad/slide-05.jpg", "calendrier/campagnes/founding-nomad/slide-06.jpg", "calendrier/campagnes/founding-nomad/slide-07.jpg"],
+    "caption": "Founding Nomad is open until 31 December.\n\n49 € a year, price locked for life: the Economy pass, the e-book 100 Steps to Become a Digital Nomad, the full city guides for Bangkok, Koh Samui and Kuala Lumpur, and the Founding Nomad badge on your Passport.",
+    "link": "https://koh-nomad.app/member/pass"
+  },
+  {
+    "date": "2026-12-14",
+    "time": "17:00",
+    "type": "reel",
+    "news": true,
+    "title": "Founding Nomad is open",
+    "media": ["calendrier/campagnes/founding-nomad/reel.mp4"],
+    "caption": "Be one of the first. Founding Nomad: 49 € a year, price locked for life, until 31 December.",
+    "link": "https://koh-nomad.app/member/pass"
+  }
+]

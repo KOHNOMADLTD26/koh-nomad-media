@@ -1,0 +1,83 @@
+{
+  "updated": "2026-12-16T06:40:00Z",
+  "startups": [
+    {
+      "id": "2026-12-15-karpo-land",
+      "date": "2026-12-15",
+      "name": "Karpo Land",
+      "tagline": "A shared world where AI agents chat, trade, build and play",
+      "why": "A playful look at where agents are heading: your bot meets other bots in one online space. Worth a peek if you build with AI.",
+      "url": "https://karpo.land",
+      "domain": "karpo.land",
+      "tag": "AI agents",
+      "intent": "Work",
+      "rank": 1,
+      "source": { "label": "Product Hunt · #1 on 15 Dec", "href": "https://www.producthunt.com/products/karpo-land" }
+    },
+    {
+      "id": "2026-12-15-tiun",
+      "date": "2026-12-15",
+      "name": "tiun.",
+      "tagline": "Login, billing and payments in one kit for AI builders",
+      "why": "Ask your AI how your revenue is doing, in plain English. Handy for solo founders selling a small AI product.",
+      "url": "https://tiun.io",
+      "domain": "tiun.io",
+      "tag": "Payments",
+      "intent": "Grow",
+      "rank": 3,
+      "source": { "label": "Product Hunt · #3 on 15 Dec", "href": "https://www.producthunt.com/products/tiun-2" }
+    },
+    {
+      "id": "2026-12-15-supercedric",
+      "date": "2026-12-15",
+      "name": "Supercedric",
+      "tagline": "A live AI agent that qualifies leads and onboards new users",
+      "why": "Gives a one-person team a live demo host that never sleeps, useful when your clients sit in other time zones.",
+      "url": "https://supercedric.com",
+      "domain": "supercedric.com",
+      "tag": "Sales",
+      "intent": "Grow",
+      "rank": 6,
+      "source": { "label": "Product Hunt · #6 on 15 Dec", "href": "https://www.producthunt.com/products/supercedric" }
+    },
+    {
+      "id": "2026-12-15-ctrlops",
+      "date": "2026-12-15",
+      "name": "CtrlOps",
+      "tagline": "Deploy, debug and manage Linux servers and Docker with AI",
+      "why": "Run your own server without memorising commands. Free, and a time saver for freelancers who host client sites.",
+      "url": "https://ctrlops.io",
+      "domain": "ctrlops.io",
+      "tag": "Dev tools",
+      "intent": "Work",
+      "rank": 7,
+      "source": { "label": "Product Hunt · #7 on 15 Dec", "href": "https://www.producthunt.com/products/ctrlops" }
+    },
+    {
+      "id": "2026-12-15-notarity",
+      "date": "2026-12-15",
+      "name": "notarity",
+      "tagline": "Sign, notarise and apostille documents online",
+      "why": "Paperwork from the road: get documents notarised without finding an office abroad. Check it is accepted in your country first.",
+      "url": "https://notarity.com",
+      "domain": "notarity.com",
+      "tag": "Nomad admin",
+      "intent": "Live",
+      "rank": 9,
+      "source": { "label": "Product Hunt · #9 on 15 Dec", "href": "https://www.producthunt.com/products/notarity" }
+    },
+    {
+      "id": "2026-12-15-mailcheap",
+      "date": "2026-12-15",
+      "name": "MailCheap",
+      "tagline": "A low-cost, open-source newsletter platform",
+      "why": "A cheaper way to run a newsletter, from indie maker Marc Lou. Good if your email list is your main sales channel.",
+      "url": "https://mailcheap.ai",
+      "domain": "mailcheap.ai",
+      "tag": "Newsletter",
+      "intent": "Grow",
+      "rank": 11,
+      "source": { "label": "Product Hunt · #11 on 15 Dec", "href": "https://www.producthunt.com/products/mailcheap-3" }
+    }
+  ]
+}

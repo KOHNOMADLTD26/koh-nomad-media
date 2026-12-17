@@ -1,0 +1,522 @@
+{
+  "version": 1,
+  "command": "social_saved_sync",
+  "requestedBy": "ChatGPT",
+  "generatedAt": "2026-12-16T07:22:23.729Z",
+  "items": [
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thehive.com/thailand/prakanong/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Hive Prakanong",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Phra Khanong",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "5/F Chavanich Building, 38 Sukhumvit Soi 69, Phra Khanong Nuea, Watthana, Bangkok 10110",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thehive.com/thailand/prakanong/",
+        "coordinatesSourceUrl": null,
+        "website": "https://thehive.com/thailand/prakanong/",
+        "email": "prakanong@thehive.co.th",
+        "officialInstagram": null,
+        "description": "Hot desks and day access near Phra Khanong BTS.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thehive.com/thailand/ploenchit/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Common Ground Ploenchit",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Lumphini",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Canvas Building, Phloen Chit Road, Lumphini, Pathum Wan, Bangkok 10330",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thehive.com/thailand/ploenchit/",
+        "coordinatesSourceUrl": null,
+        "website": "https://thehive.com/thailand/ploenchit/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Shared desks and meeting rooms near Phloen Chit BTS.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.industriousoffice.com/en-GB/locations/1-convent-road-silom-bangrak-bangkok",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Industrious Park Silom",
+        "aliases": [
+          "The Great Room Park Silom"
+        ],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Silom",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Levels 29–30, Park Silom, 1 Convent Road, Silom, Bang Rak, Bangkok 10500",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.industriousoffice.com/en-GB/locations/1-convent-road-silom-bangrak-bangkok",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.industriousoffice.com/en-GB/locations/1-convent-road-silom-bangrak-bangkok",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Coworking and day access; formerly The Great Room Park Silom.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.theurbanoffice.com/locations/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Urban Office Quant Sukhumvit 25",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Asok",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Level 6, Quant Building, 2 Soi Sukhumvit 25, Khlong Toei Nuea, Watthana, Bangkok 10110",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.theurbanoffice.com/locations/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.theurbanoffice.com/locations/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Flexible workspace near Asok BTS and Sukhumvit MRT.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.theurbanoffice.com/locations/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Urban Office Summer Point",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Phra Khanong",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Level 2, Summer Point Building, 7 Sukhumvit 69 Road, Phra Khanong Nuea, Watthana, Bangkok 10110",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.theurbanoffice.com/locations/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.theurbanoffice.com/locations/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Shared workspace at Summer Point. Confirm pass availability directly.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.spacesworks.com/en/th/phaya-thai/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "HQ SPE Tower",
+        "aliases": [
+          "HQ Bangkok SPE Tower"
+        ],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Sam Sen Nai",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "10th floor, SPE Tower, 252 Phahonyothin Road, Sam Sen Nai, Phaya Thai, Bangkok 10400",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.spacesworks.com/en/th/phaya-thai/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.spacesworks.com/en/th/phaya-thai/coworking",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Shared office and coworking desks in SPE Tower.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://aireio.com/cities/thailand/bangkok/cocon-coworking-space-bangkok",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "cocon coworking space",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Sanam Pao",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "3/F The Seasons Mall, 899 Phahonyothin Road, Phaya Thai, Bangkok 10400",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://aireio.com/cities/thailand/bangkok/cocon-coworking-space-bangkok",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Dedicated workspace in The Seasons Mall. Exact address corroborated by Waze.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://www.workfromanywhere.co/cities/koh-samui/coworking/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Chosan Coffee",
+        "aliases": [],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Maret",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "127/78 Moo 3, Maret, Koh Samui, Surat Thani 84310",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.workfromanywhere.co/cities/koh-samui/coworking/",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Work guide reports sockets and upstairs seating; Samui Map Info confirms the branch address.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://www.workfromanywhere.co/cities/koh-samui/coworking/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Double T Samui",
+        "aliases": [],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Mae Nam",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "215/19 Moo 3, Mae Nam, Koh Samui, Surat Thani 84320",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.workfromanywhere.co/cities/koh-samui/coworking/",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Work guide reports power sockets and a separate work room. Address corroborated by Atly and Wongnai.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://wspace.com/contact-us/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "WSPACE GTower",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Ampang Park",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Level 28, GTower, Jalan Tun Razak, Kuala Lumpur 50450",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://wspace.com/contact-us/",
+        "coordinatesSourceUrl": null,
+        "website": "https://wspace.com/contact-us/",
+        "email": "connectus@wspace.com",
+        "officialInstagram": null,
+        "description": "Operator offers coworking at GTower; published contact is shared across WSPACE branches.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://cafe.accea.com.my/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "ACCEA CAFÉ Plaza Sentral",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "KL Sentral",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Unit 4-1-1, Block 4 Level 1, Plaza Sentral, Jalan Stesen Sentral 5, Kuala Lumpur 50470",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://cafe.accea.com.my/",
+        "coordinatesSourceUrl": null,
+        "website": "https://cafe.accea.com.my/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Dedicated desks and work pods at Plaza Sentral.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://commonground.work/malaysia/bukit-kl/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Hive Bukit KL",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Desa Petaling",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "68 Kuala Lumpur–Seremban Expressway, Taman Bukit, Kuala Lumpur 57100",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://commonground.work/malaysia/bukit-kl/",
+        "coordinatesSourceUrl": null,
+        "website": "https://commonground.work/malaysia/bukit-kl/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Flexible workspace in Bukit Kuala Lumpur Retail Park.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://commonground.work/malaysia/damansara-heights/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Common Ground Damansara Heights",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Bukit Damansara",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Level 16 Penthouse 16-1, Wisma UOA Damansara II, 6 Changkat Semantan, Bukit Damansara, Kuala Lumpur 50490",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://commonground.work/malaysia/damansara-heights/",
+        "coordinatesSourceUrl": null,
+        "website": "https://commonground.work/malaysia/damansara-heights/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Coworking and office space near Semantan MRT.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://commonground.work/mont-kiara/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Common Ground Mont Kiara",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Mont Kiara",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Levels 13 and 13A, Wisma Mont Kiara, 1 Jalan Kiara, Mont Kiara, Kuala Lumpur 50480",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://commonground.work/mont-kiara/",
+        "coordinatesSourceUrl": null,
+        "website": "https://commonground.work/mont-kiara/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Shared office space at the 1 Mont Kiara complex.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://commonground.work/malaysia/klcc/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Common Ground KLCC",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "KLCC",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Level 6, Menara Darussalam, 12 Jalan Pinang, Kuala Lumpur 50450",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://commonground.work/malaysia/klcc/",
+        "coordinatesSourceUrl": null,
+        "website": "https://commonground.work/malaysia/klcc/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Flexible office and meeting space in Menara Darussalam.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.commonground.work/malaysia/bangsar-south/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Common Ground Bangsar South",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Bangsar South",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Levels 1 and 2, Tower 3, Avenue 7, Horizon 2, Bangsar South City, Kuala Lumpur 59200",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.commonground.work/malaysia/bangsar-south/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.commonground.work/malaysia/bangsar-south/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Shared workspace near Kerinchi LRT.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://colony.work/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Colony KL Eco City",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "KL Eco City",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Levels 16–20, Boutique Office 1 (B-O1-D), Menara 2, 3 Jalan Bangsar, KL Eco City, Kuala Lumpur 59200",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://colony.work/",
+        "coordinatesSourceUrl": null,
+        "website": "https://colony.work/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Coworking in Boutique Office 1, distinct from nearby operators in the same complex.",
+        "confidence": "HIGH"
+      }
+    }
+  ]
+}

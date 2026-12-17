@@ -1,0 +1,308 @@
+{
+  "version": 1,
+  "command": "social_saved_sync",
+  "requestedBy": "Founder",
+  "generatedAt": "2026-12-17T01:30:00.000Z",
+  "items": [
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Phnom Penh",
+        "url": "https://www.rosewoodhotels.com/en/phnom-penh/faq",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Rosewood Phnom Penh",
+        "aliases": [],
+        "city": "Phnom Penh",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Wat Phnom",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "Vattanac Capital Tower, 66 Monivong Boulevard, Sangkat Wat Phnom, Khan Daun Penh, Phnom Penh 120211",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.rosewoodhotels.com/en/phnom-penh/faq",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.rosewoodhotels.com/en/phnom-penh",
+        "officialInstagram": null,
+        "email": "phnompenh@rosewoodhotels.com",
+        "description": "Sky-high luxury hotel on the top floors of Vattanac Capital Tower, with lounges and bars overlooking the city: a work-with-a-view address.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Phnom Penh",
+        "url": "https://b2b-cambodia.com/cambodia-business-directory/hotel-sofitel-phnom-penh-phokeethra",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Sofitel Phnom Penh Phokeethra",
+        "aliases": [],
+        "city": "Phnom Penh",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Tonle Bassac",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "26 Old August Site, Sothearos Boulevard, Sangkat Tonle Bassac, Phnom Penh",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://b2b-cambodia.com/cambodia-business-directory/hotel-sofitel-phnom-penh-phokeethra",
+        "coordinatesSourceUrl": null,
+        "website": "https://sofitel.accor.com/en/hotels/6526.html",
+        "officialInstagram": null,
+        "email": "h6526@sofitel.com",
+        "description": "French-style five-star hotel near the Mekong and Bassac rivers, with calm lobby lounges and cafés for focused work sessions.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Phnom Penh",
+        "url": "https://ibccambodia.com/?p=2805",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Raffles Hotel Le Royal",
+        "aliases": [],
+        "city": "Phnom Penh",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Wat Phnom",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "92 Rukhak Vithei Daun Penh, Sangkat Wat Phnom, Phnom Penh",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://ibccambodia.com/?p=2805",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.raffles.com/phnom-penh/",
+        "officialInstagram": null,
+        "email": "phnompenh@raffles.com",
+        "description": "Legendary 1929 colonial hotel with the Elephant Bar and garden courtyards, a classic Phnom Penh landmark.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Phnom Penh",
+        "url": "https://b2b-cambodia.com/cambodia-business-directory/hyatt-regency-phnom-penh",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Hyatt Regency Phnom Penh",
+        "aliases": [],
+        "city": "Phnom Penh",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Daun Penh",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "55 Preah Ang Makhak Vann (St 178) and Sothearos Boulevard, Phnom Penh",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://b2b-cambodia.com/cambodia-business-directory/hyatt-regency-phnom-penh",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.hyatt.com/hyatt-regency/en-US/pnhrp-hyatt-regency-phnom-penh",
+        "officialInstagram": null,
+        "email": "info.phnompenh@hyatt.com",
+        "description": "Modern riverside-district hotel near the Royal Palace, with a lobby lounge and rooftop bar suited to laptop days.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Siem Reap",
+        "url": "https://b2b-cambodia.com/cambodia-business-directory/park-hyatt-siem-reap",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Park Hyatt Siem Reap",
+        "aliases": [],
+        "city": "Siem Reap",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Sivutha",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "Sivutha Boulevard, Siem Reap",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://b2b-cambodia.com/cambodia-business-directory/park-hyatt-siem-reap",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.hyatt.com/en-US/hotel/cambodia/park-hyatt-siem-reap/repph",
+        "officialInstagram": null,
+        "email": "siemreap.park@hyatt.com",
+        "description": "Design hotel in the heart of Siem Reap with The Living Room café and patisserie, popular for calm work sessions.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Siem Reap",
+        "url": "https://www.anantara.com/en/angkor-siem-reap/contact",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Anantara Angkor Resort",
+        "aliases": [],
+        "city": "Siem Reap",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Svay Dangkum",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "National Road No. 6, Khum Svay Dangkum, Siem Reap 17252",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.anantara.com/en/angkor-siem-reap/contact",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.anantara.com/en/angkor-siem-reap",
+        "officialInstagram": null,
+        "email": "angkor@anantara.com",
+        "description": "All-suite resort between the airport and town, with quiet courtyards and a pool for slow, focused days near Angkor.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Siem Reap",
+        "url": "https://www.raffles.com/siem-reap/about",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Raffles Grand Hotel d'Angkor",
+        "aliases": [],
+        "city": "Siem Reap",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Charles de Gaulle",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "1 Vithei Charles de Gaulle, Khum Svay Dangkum, Siem Reap 17252",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.raffles.com/siem-reap/about",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.raffles.com/siem-reap/",
+        "officialInstagram": null,
+        "email": "bookus.siemreap@raffles.com",
+        "description": "Historic 1932 grand hotel facing the royal gardens, with the Elephant Bar and colonial lounges on the road to Angkor.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Siem Reap",
+        "url": "https://shintamani.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Shinta Mani Angkor",
+        "aliases": [],
+        "city": "Siem Reap",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Old French Quarter",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "Junction of Oum Khun Street and 14th Street, Siem Reap",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://shintamani.com/",
+        "coordinatesSourceUrl": null,
+        "website": "https://shintamani.com/",
+        "officialInstagram": null,
+        "email": "info@shintamani.com",
+        "description": "Bill Bensley-designed boutique hotel whose profits fund the Shinta Mani Foundation: social impact in the old French quarter.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Siem Reap",
+        "url": "https://www.jayahousehotels.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Jaya House River Park",
+        "aliases": [],
+        "city": "Siem Reap",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Riverside",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "River Road, Treang Village, Slor Kram Commune, Siem Reap",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.jayahousehotels.com/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.jayahousehotels.com/",
+        "officialInstagram": null,
+        "email": "info@jayahouseriverpark.com",
+        "description": "Plastic-free boutique hotel on the Siem Reap river with a strong community programme and a calm, green work setting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Siem Reap",
+        "url": "https://sokhahotels.com.kh/angkor/contact-us",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Sokha Angkor Resort",
+        "aliases": [],
+        "city": "Siem Reap",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Sivatha",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "National Road No 6 and Sivatha Street junction, Siem Reap",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://sokhahotels.com.kh/angkor/contact-us",
+        "coordinatesSourceUrl": null,
+        "website": "https://sokhahotels.com.kh/angkor/",
+        "officialInstagram": null,
+        "email": "reservations.sr@sokhahotels.com",
+        "description": "Large central resort at the Sivatha junction, walking distance to Pub Street, with lounges and meeting spaces for workdays.",
+        "confidence": "HIGH"
+      }
+    }
+  ]
+}

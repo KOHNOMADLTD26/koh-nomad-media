@@ -1,6 +1,376 @@
 {
-  "updated": "2026-12-16T05:45:52Z",
+  "updated": "2026-12-17T05:46:43Z",
   "articles": [
+    {
+      "slug": "news-2026-12-17-claude-widgets-ios-android",
+      "published": "2026-12-17",
+      "reviewed": "17 December 2026",
+      "title": "Claude can now build home-screen widgets for your phone from a simple prompt",
+      "description": "Describe the widget you want, Claude builds it, and it sits on your iPhone or Android home screen. Available on paid plans.",
+      "intro": "Anthropic rolled out custom widgets for the Claude app on iOS and Android on 15 December. You describe what you want in chat, Claude builds a small app that runs on your device, and you add it to your home screen without going through an app store.",
+      "image": "https://images.pexels.com/photos/36680543/pexels-photo-36680543.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "How it works",
+          "paragraphs": [
+            "Finished widgets show up in your phone's normal widget picker, or you can add one straight from the chat. A widget can draw on Claude itself and on apps or websites you have connected to Claude.",
+            "It is available to Pro, Max and Ultra subscribers, on Android 12 or later and on iPhone or iPad running iOS or iPadOS 26.4. Google launched a similar feature for Gemini on Android earlier this year."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "For freelancers and founders, this is a quick way to put the numbers you check ten times a day on one screen: a client to-do list, a countdown to a launch, a daily focus prompt, without hiring a developer.",
+            "Keep it simple: a widget that only shows what you need is less distracting than another app. And think about what data you connect, since a widget can read from connected services."
+          ],
+          "links": [
+            {
+              "label": "Free course: AI made easy",
+              "href": "/free-course"
+            }
+          ]
+        }
+      ],
+      "checklist": [
+        "Pick one thing you check every day and describe it to Claude as a widget.",
+        "Only connect the services the widget really needs.",
+        "Remove widgets you stop using after a week."
+      ],
+      "sources": [
+        {
+          "label": "TechCrunch – Claude now lets you create widgets on iOS and Android",
+          "href": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"
+        }
+      ]
+    },
+    {
+      "slug": "news-2026-12-17-ramp-3b-raise-78b-valuation",
+      "published": "2026-12-17",
+      "reviewed": "17 December 2026",
+      "title": "Ramp raises $3B at a $78B valuation, its third round this year",
+      "description": "The expense-management company nearly doubled its value in six months and is pouring the money into AI tools for finance teams.",
+      "intro": "Ramp, the New York company behind corporate cards and expense software, is raising a $3 billion primary round at a $78 billion valuation, TechCrunch reported on 16 December. Coatue led, with Thrive Capital, Founders Fund and TPG joining.",
+      "image": "https://images.pexels.com/photos/4393427/pexels-photo-4393427.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "The numbers",
+          "paragraphs": [
+            "It is Ramp's third raise of 2026: $750 million at $44 billion in June, $1.85 billion at $60 billion in October, and now $3 billion at $78 billion.",
+            "Ramp says it expects $2.5 billion in annualised revenue by the end of 2026, with positive cash flow, and processes more than $350 billion a year in payments for about 100,000 businesses."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Investors are paying top prices for software that saves companies money on boring tasks: receipts, approvals, invoices. Ramp is now spending on AI tools, including one that picks the cheapest AI model for each job.",
+            "For a small business or freelancer, the lesson is practical: automate your expenses early. Snapping receipts and categorising spending every week saves hours at tax time, whatever tool you use."
+          ],
+          "links": [
+            {
+              "label": "Explore work-ready places",
+              "href": "/explore"
+            }
+          ]
+        }
+      ],
+      "checklist": [
+        "Set up automatic receipt capture for every business card you use.",
+        "Review your subscriptions monthly and cancel what you no longer use.",
+        "Keep business and personal spending on separate cards."
+      ],
+      "sources": [
+        {
+          "label": "TechCrunch – Ramp's valuation nearly doubles in six months with $3B raise",
+          "href": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
+        }
+      ]
+    },
+    {
+      "slug": "news-2026-12-17-mailbird-installer-malware",
+      "published": "2026-12-17",
+      "reviewed": "17 December 2026",
+      "title": "Official Mailbird installer for Windows was tampered with to spread malware",
+      "description": "Some downloads and updates of Mailbird Next 4.38.2 carried malware. Here is who is affected and what to do now.",
+      "intro": "Email app maker Mailbird said some of its official Windows installers and in-app updates for Mailbird Next version 4.38.2 (x64) were modified to carry malware, BleepingComputer reported on 14 December. The company says only a limited number of users were affected.",
+      "image": "https://images.pexels.com/photos/5483248/pexels-photo-5483248.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "What happened",
+          "paragraphs": [
+            "Clean and tampered packages carried the same version number, so not every 4.38.2 install is infected. Both direct downloads and automatic updates could be affected. Mailbird has not said how attackers got in or how many people were hit.",
+            "The company describes the code as broad-access malware that could give an attacker a way into the computer. It released version 4.39.1, which includes a scanner that tries to detect and remove it, and pulled the bad files."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "This is a supply-chain attack: the danger came from the official source, not a shady website. Nomads who work from one laptop are especially exposed, because that machine holds client files, banking and passwords.",
+            "If you use Mailbird on Windows, act today. If not, use this as a reminder that updates can be a door too: keep backups and multi-factor authentication on every key account."
+          ],
+          "links": [
+            {
+              "label": "Cybersecurity for digital nomads",
+              "href": "/guides/cybersecurity-for-digital-nomads"
+            }
+          ]
+        }
+      ],
+      "checklist": [
+        "Mailbird users: update to 4.39.1 and run a full antivirus scan.",
+        "Change key passwords from another clean device and turn on MFA.",
+        "Back up your laptop weekly to a drive or cloud you control."
+      ],
+      "sources": [
+        {
+          "label": "BleepingComputer – Official Windows Mailbird installer compromised to push malware",
+          "href": "https://bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware"
+        }
+      ]
+    },
+    {
+      "slug": "news-2026-12-17-american-airlines-silverbird-status",
+      "published": "2026-12-17",
+      "reviewed": "17 December 2026",
+      "title": "American Airlines adds Silverbird, a new entry status tier, and raises the bar for top tiers",
+      "description": "Silverbird starts at 10,000 points and comes automatically with Citi co-branded cards, while higher tiers get harder to reach.",
+      "intro": "American Airlines is adding Silverbird, a new entry-level AAdvantage status tier, Skift reported on 16 December. It requires 10,000 loyalty points, and holders of American's Citi co-branded credit cards get it automatically.",
+      "image": "https://images.pexels.com/photos/19331892/pexels-photo-19331892.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "What changes",
+          "paragraphs": [
+            "Gold stays at 40,000 points. Platinum rises from 75,000 to 80,000 points, Platinum Pro from 125,000 to 140,000, and Executive Platinum from 200,000 to 225,000.",
+            "From 4 May 2027, members with no status will earn 3 miles per dollar instead of 5. Earning rates for status members do not change. Skift notes that Delta and United have no comparable low tier."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Airlines are tying loyalty more and more to credit cards rather than flying. If you fly American only now and then, the cheapest route to some status may be the card, not the seat.",
+            "Long-term travellers should run the numbers: a card's annual fee only pays off if you use its perks. And with no-status earning cut, picking one alliance and sticking with it matters more."
+          ]
+        }
+      ],
+      "checklist": [
+        "Check your current AAdvantage points against the new thresholds.",
+        "Compare a co-branded card's annual fee with the perks you would really use.",
+        "Concentrate flights on one airline alliance to reach status faster."
+      ],
+      "sources": [
+        {
+          "label": "Skift – American Airlines adds a lower status tier that Delta and United don't have",
+          "href": "https://skift.com/2026/12/16/american-airlines-adds-a-lower-status-tier-that-delta-and-united-dont-have/"
+        }
+      ]
+    },
+    {
+      "slug": "news-2026-12-17-us-vietnam-trade-deal-g20",
+      "published": "2026-12-17",
+      "reviewed": "17 December 2026",
+      "title": "US and Vietnam sign a trade deal: Vietnam to drop tariffs on nearly all US goods",
+      "description": "Signed at the G20 in Florida, the deal comes with Boeing orders. The US tariff on Vietnamese goods has not been made public.",
+      "intro": "US President Donald Trump and Vietnamese President To Lam signed a trade agreement on 14 December at the G20 summit in Doral, Florida, AP reported. Vietnam will remove tariffs on almost all US exports and lift other trade barriers, according to the White House.",
+      "image": "https://images.pexels.com/photos/20633112/pexels-photo-20633112.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "What is in it",
+          "paragraphs": [
+            "The White House says Vietnam will scrap tariffs on substantially all US industrial and farm goods and remove barriers to US digital services. Sun PhuQuoc Airways plans to buy up to 20 Boeing 777-9 jets in a $13.2 billion sale, and Vietnam Airlines will lease more Boeing 737-8s.",
+            "AP noted that the US had proposed tariffs of up to 35% on Vietnamese goods, and neither leader said whether a lower rate was agreed. The deal takes effect once finalised."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Vietnam is one of Southeast Asia's fastest-growing economies and a favourite base for nomads, with Da Nang, Hanoi and Ho Chi Minh City on many lists. More US trade and flights usually mean more business and more routes.",
+            "For e-commerce sellers who source from Vietnam, watch the final US tariff rate before planning 2027 orders: it is the number that will change your margins."
+          ],
+          "links": [
+            {
+              "label": "Explore places in Southeast Asia",
+              "href": "/explore"
+            }
+          ]
+        }
+      ],
+      "checklist": [
+        "If you source products from Vietnam, check the final US tariff before ordering.",
+        "Watch for new routes as Vietnamese airlines expand their fleets.",
+        "Follow Southeast Asia news daily on Pulse."
+      ],
+      "sources": [
+        {
+          "label": "AP via CP24 – US, Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on US goods",
+          "href": "https://www.cp24.com/news/world/2026/12/14/trump-says-us-vietnam-sign-trade-deal-that-includes-purchase-of-boeing-planes-and-end-to-nearly-all-tariffs-on-us-goods/"
+        },
+        {
+          "label": "The White House – Fact sheet on the US-Vietnam trade deal",
+          "href": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/"
+        }
+      ]
+    },
+    {
+      "slug": "news-2026-12-17-g20-doral-takeaways",
+      "published": "2026-12-17",
+      "reviewed": "17 December 2026",
+      "title": "G20 in Florida: Ukraine, AI and trade dominate Trump's summit",
+      "description": "Putin joined by video and faced criticism, leaders argued over how to talk about AI, and trade deals were signed on the sidelines.",
+      "intro": "The G20 summit opened on 14 December at Donald Trump's Doral golf club near Miami, with trade, artificial intelligence and global conflicts on the agenda, Reuters reported. The UK takes over the G20 presidency in 2027.",
+      "image": "https://images.pexels.com/photos/18571883/pexels-photo-18571883.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "The key moments",
+          "paragraphs": [
+            "Russian President Vladimir Putin took part by video link and was pressed by Western leaders over the war in Ukraine; Ukraine's Volodymyr Zelenskiy was not invited and South Africa was excluded. Trump had hoped to announce a ceasefire, but talks have stalled.",
+            "On AI, several leaders called for stronger guardrails, and most kept the term 'artificial intelligence' rather than Trump's preferred 'super intelligence'. On trade, the US signed a deal with Vietnam and a meeting with China's Xi Jinping was planned on the sidelines."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Big summits set the mood for markets, tariffs and travel rules for months. The US-China trade truce, due to expire on 10 January 2027, is the number one thing to watch for anyone who buys or sells across borders.",
+            "For founders building with AI, the push for guardrails is a signal: rules on safety and transparency are coming in more countries, so document what your AI features do now."
+          ]
+        }
+      ],
+      "checklist": [
+        "Note 10 January 2027, when the US-China trade truce is due to expire.",
+        "Write down how your product uses AI, in plain words, for future rules.",
+        "Read The Brief on Pulse each morning for the essentials."
+      ],
+      "sources": [
+        {
+          "label": "Reuters via Daily Maverick – Tensions over Ukraine war dominate opening of Trump's G20 summit",
+          "href": "https://www.dailymaverick.co.za/article/2026-12-14-tensions-over-ukraine-war-dominate-opening-of-trumps-g20-summit.md"
+        },
+        {
+          "label": "Reuters via The Star – Gold, golf and a grilling for Putin: takeaways from Trump's G20 summit",
+          "href": "https://www.thestar.com.my/news/world/2026/12/15/gold-golf-and-a-grilling-for-putin-takeaways-from-trump039s-g20-summit-in-florida"
+        }
+      ]
+    },
+    {
+      "slug": "news-2026-12-17-the-brief",
+      "published": "2026-12-17",
+      "reviewed": "17 December 2026",
+      "title": "The Brief, 17 December",
+      "description": "Phone widgets built by AI, Ramp's $78B round, a poisoned email app, a new airline status tier, a US-Vietnam deal and the G20.",
+      "intro": "Your morning in two minutes: the news that matters for founders, freelancers and nomads, by theme. No markets update today: nothing new and verified in the last 48 hours beyond what we covered on 15 December.",
+      "image": "https://images.pexels.com/photos/36830917/pexels-photo-36830917.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "WORK · AI",
+          "paragraphs": [
+            "Describe the widget you want, Claude builds it, and it sits on your iPhone or Android home screen. Available on paid plans."
+          ],
+          "links": [
+            {
+              "label": "Claude can now build phone widgets from a prompt",
+              "href": "/guides/news-2026-12-17-claude-widgets-ios-android"
+            }
+          ]
+        },
+        {
+          "heading": "WORK · Business",
+          "paragraphs": [
+            "The expense-management company nearly doubled its value in six months and is pouring the money into AI tools for finance teams."
+          ],
+          "links": [
+            {
+              "label": "Ramp raises $3B at a $78B valuation",
+              "href": "/guides/news-2026-12-17-ramp-3b-raise-78b-valuation"
+            }
+          ]
+        },
+        {
+          "heading": "WORK · Cybersecurity",
+          "paragraphs": [
+            "Some downloads and updates of Mailbird Next 4.38.2 carried malware. Here is who is affected and what to do now."
+          ],
+          "links": [
+            {
+              "label": "Mailbird's official Windows installer carried malware",
+              "href": "/guides/news-2026-12-17-mailbird-installer-malware"
+            }
+          ]
+        },
+        {
+          "heading": "LIVE · Travel",
+          "paragraphs": [
+            "Silverbird starts at 10,000 points and comes automatically with Citi co-branded cards, while higher tiers get harder to reach."
+          ],
+          "links": [
+            {
+              "label": "American Airlines adds the Silverbird status tier",
+              "href": "/guides/news-2026-12-17-american-airlines-silverbird-status"
+            }
+          ]
+        },
+        {
+          "heading": "LIVE · Southeast Asia",
+          "paragraphs": [
+            "Signed at the G20 in Florida, the deal comes with Boeing orders. The US tariff on Vietnamese goods has not been made public."
+          ],
+          "links": [
+            {
+              "label": "US and Vietnam sign a trade deal",
+              "href": "/guides/news-2026-12-17-us-vietnam-trade-deal-g20"
+            }
+          ]
+        },
+        {
+          "heading": "World",
+          "paragraphs": [
+            "Putin joined by video and faced criticism, leaders argued over how to talk about AI, and trade deals were signed on the sidelines."
+          ],
+          "links": [
+            {
+              "label": "G20 in Florida: Ukraine, AI and trade",
+              "href": "/guides/news-2026-12-17-g20-doral-takeaways"
+            }
+          ]
+        }
+      ],
+      "checklist": [
+        "Mailbird users on Windows: update to 4.39.1 today.",
+        "Save the date: 10 January 2027, end of the US-China trade truce.",
+        "Share Pulse with one friend who travels for work."
+      ],
+      "sources": [
+        {
+          "label": "TechCrunch – Claude now lets you create widgets on iOS and Android",
+          "href": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"
+        },
+        {
+          "label": "TechCrunch – Ramp's valuation nearly doubles in six months with $3B raise",
+          "href": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
+        },
+        {
+          "label": "BleepingComputer – Official Windows Mailbird installer compromised to push malware",
+          "href": "https://bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware"
+        },
+        {
+          "label": "Skift – American Airlines adds a lower status tier that Delta and United don't have",
+          "href": "https://skift.com/2026/12/16/american-airlines-adds-a-lower-status-tier-that-delta-and-united-dont-have/"
+        },
+        {
+          "label": "AP via CP24 – US, Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on US goods",
+          "href": "https://www.cp24.com/news/world/2026/12/14/trump-says-us-vietnam-sign-trade-deal-that-includes-purchase-of-boeing-planes-and-end-to-nearly-all-tariffs-on-us-goods/"
+        },
+        {
+          "label": "The White House – Fact sheet on the US-Vietnam trade deal",
+          "href": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/"
+        },
+        {
+          "label": "Reuters via Daily Maverick – Tensions over Ukraine war dominate opening of Trump's G20 summit",
+          "href": "https://www.dailymaverick.co.za/article/2026-12-14-tensions-over-ukraine-war-dominate-opening-of-trumps-g20-summit.md"
+        },
+        {
+          "label": "Reuters via The Star – Gold, golf and a grilling for Putin: takeaways from Trump's G20 summit",
+          "href": "https://www.thestar.com.my/news/world/2026/12/15/gold-golf-and-a-grilling-for-putin-takeaways-from-trump039s-g20-summit-in-florida"
+        }
+      ]
+    },
     {
       "slug": "news-2026-12-16-openai-skydive-mac-computer-control",
       "published": "2026-12-16",

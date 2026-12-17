@@ -1,6 +1,102 @@
 {
-  "updated": "2026-12-16T06:40:00Z",
+  "updated": "2026-12-17T05:46:43Z",
   "startups": [
+    {
+      "id": "2026-12-16-g-mos",
+      "date": "2026-12-16",
+      "name": "G-MOS",
+      "tagline": "Ad creatives that update themselves from your product feed",
+      "why": "Sell online? Design one template and your product ads refresh when prices or stock change, ready for Pinterest, TikTok and more.",
+      "url": "https://g-mos.com/product-feed-image-editor",
+      "domain": "g-mos.com",
+      "tag": "Ads",
+      "intent": "Grow",
+      "rank": 1,
+      "source": {
+        "label": "Product Hunt · #1 on 16 Dec",
+        "href": "https://www.producthunt.com/products/g-mos"
+      }
+    },
+    {
+      "id": "2026-12-16-kea",
+      "date": "2026-12-16",
+      "name": "Kea by Heard Labs",
+      "tagline": "AI teammates that join your meetings and finish the follow-up",
+      "why": "Each agent has a job and tools: it joins Google Meet, drafts the brief and follows up in Slack or email, so calls turn into done tasks.",
+      "url": "https://joinkea.com",
+      "domain": "joinkea.com",
+      "tag": "AI agents",
+      "intent": "Work",
+      "rank": 2,
+      "source": {
+        "label": "Product Hunt · #2 on 16 Dec",
+        "href": "https://www.producthunt.com/products/kea-by-heard-labs"
+      }
+    },
+    {
+      "id": "2026-12-16-sparrowcrm",
+      "date": "2026-12-16",
+      "name": "SparrowCRM",
+      "tagline": "An AI CRM that does the research and follow-ups for you",
+      "why": "Freelancers juggling clients get notes, next steps and follow-up emails pulled from calls and inboxes, while you keep the decisions.",
+      "url": "https://www.sparrowcrm.com",
+      "domain": "sparrowcrm.com",
+      "tag": "CRM",
+      "intent": "Work",
+      "rank": 4,
+      "source": {
+        "label": "Product Hunt · #4 on 16 Dec",
+        "href": "https://www.producthunt.com/products/sparrowcrm"
+      }
+    },
+    {
+      "id": "2026-12-16-sunflower",
+      "date": "2026-12-16",
+      "name": "Sunflower",
+      "tagline": "A calm, private email app for iPhone with a built-in assistant",
+      "why": "Shows only the few emails that need you and keeps mail on your phone. Ask it things like how far your hotel is from the airport.",
+      "url": "https://sunflower.me",
+      "domain": "sunflower.me",
+      "tag": "Email",
+      "intent": "Live",
+      "rank": 6,
+      "source": {
+        "label": "Product Hunt · #6 on 16 Dec",
+        "href": "https://www.producthunt.com/products/sunflower-3"
+      }
+    },
+    {
+      "id": "2026-12-16-cra",
+      "date": "2026-12-16",
+      "name": "Cra",
+      "tagline": "A free, open-source Mac browser for Arc fans",
+      "why": "Spaces, split view and a command bar, free and open source, and it imports your Arc sidebar: an easy switch if Arc left you stranded.",
+      "url": "https://crabrowser.app",
+      "domain": "crabrowser.app",
+      "tag": "Browser",
+      "intent": "Work",
+      "rank": 8,
+      "source": {
+        "label": "Product Hunt · #8 on 16 Dec",
+        "href": "https://www.producthunt.com/products/cra"
+      }
+    },
+    {
+      "id": "2026-12-16-viewtower",
+      "date": "2026-12-16",
+      "name": "viewtower.ai",
+      "tagline": "Keep your team's AI coding agent rules in sync",
+      "why": "Small dev teams share the same agent skills, MCP servers and rules across Claude Code, Codex and more. Free for up to 3 users.",
+      "url": "https://viewtower.ai",
+      "domain": "viewtower.ai",
+      "tag": "Dev tools",
+      "intent": "Work",
+      "rank": 10,
+      "source": {
+        "label": "Product Hunt · #10 on 16 Dec",
+        "href": "https://www.producthunt.com/products/viewtower-ai"
+      }
+    },
     {
       "id": "2026-12-15-karpo-land",
       "date": "2026-12-15",
@@ -12,7 +108,10 @@
       "tag": "AI agents",
       "intent": "Work",
       "rank": 1,
-      "source": { "label": "Product Hunt · #1 on 15 Dec", "href": "https://www.producthunt.com/products/karpo-land" }
+      "source": {
+        "label": "Product Hunt · #1 on 15 Dec",
+        "href": "https://www.producthunt.com/products/karpo-land"
+      }
     },
     {
       "id": "2026-12-15-tiun",
@@ -25,7 +124,10 @@
       "tag": "Payments",
       "intent": "Grow",
       "rank": 3,
-      "source": { "label": "Product Hunt · #3 on 15 Dec", "href": "https://www.producthunt.com/products/tiun-2" }
+      "source": {
+        "label": "Product Hunt · #3 on 15 Dec",
+        "href": "https://www.producthunt.com/products/tiun-2"
+      }
     },
     {
       "id": "2026-12-15-supercedric",
@@ -38,7 +140,10 @@
       "tag": "Sales",
       "intent": "Grow",
       "rank": 6,
-      "source": { "label": "Product Hunt · #6 on 15 Dec", "href": "https://www.producthunt.com/products/supercedric" }
+      "source": {
+        "label": "Product Hunt · #6 on 15 Dec",
+        "href": "https://www.producthunt.com/products/supercedric"
+      }
     },
     {
       "id": "2026-12-15-ctrlops",
@@ -51,7 +156,10 @@
       "tag": "Dev tools",
       "intent": "Work",
       "rank": 7,
-      "source": { "label": "Product Hunt · #7 on 15 Dec", "href": "https://www.producthunt.com/products/ctrlops" }
+      "source": {
+        "label": "Product Hunt · #7 on 15 Dec",
+        "href": "https://www.producthunt.com/products/ctrlops"
+      }
     },
     {
       "id": "2026-12-15-notarity",
@@ -64,7 +172,10 @@
       "tag": "Nomad admin",
       "intent": "Live",
       "rank": 9,
-      "source": { "label": "Product Hunt · #9 on 15 Dec", "href": "https://www.producthunt.com/products/notarity" }
+      "source": {
+        "label": "Product Hunt · #9 on 15 Dec",
+        "href": "https://www.producthunt.com/products/notarity"
+      }
     },
     {
       "id": "2026-12-15-mailcheap",
@@ -77,7 +188,10 @@
       "tag": "Newsletter",
       "intent": "Grow",
       "rank": 11,
-      "source": { "label": "Product Hunt · #11 on 15 Dec", "href": "https://www.producthunt.com/products/mailcheap-3" }
+      "source": {
+        "label": "Product Hunt · #11 on 15 Dec",
+        "href": "https://www.producthunt.com/products/mailcheap-3"
+      }
     }
   ]
 }

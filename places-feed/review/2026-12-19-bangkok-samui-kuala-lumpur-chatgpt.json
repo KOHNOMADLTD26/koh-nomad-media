@@ -1,0 +1,248 @@
+{
+  "version": 1,
+  "command": "social_saved_sync",
+  "requestedBy": "ChatGPT",
+  "generatedAt": "2026-12-19T07:42:35.236Z",
+  "items": [
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.wework.com/buildings/spring-tower--bangkok",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "WeWork Spring Tower",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Ratchathewi",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Spring Tower, Phayathai Road, Thung Phaya Thai, Ratchathewi, Bangkok 10400",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.wework.com/buildings/spring-tower--bangkok",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.wework.com/buildings/spring-tower--bangkok",
+        "email": null,
+        "officialInstagram": null,
+        "description": "The operator lists coworking memberships and dedicated desks at Spring Tower.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.spacesworks.com/en/th/bangkok",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Spaces Chamchuri Square",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Pathum Wan",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "24th Floor, Chamchuri Square Building, 319 Phayathai Road, Pathum Wan, Bangkok 10330",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.spacesworks.com/en/th/bangkok",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.spacesworks.com/en/th/bangkok",
+        "email": null,
+        "officialInstagram": null,
+        "description": "The operator lists this 24th-floor centre in its Bangkok coworking network.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.ceosuite.com/locations/bangkok-athenee-tower/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "CEO SUITE Athenee Tower",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Lumphini",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "23rd Floor, Athenee Tower, 63 Wireless Road, Lumphini, Pathum Wan, Bangkok 10330",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.ceosuite.com/locations/bangkok-athenee-tower/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.ceosuite.com/locations/bangkok-athenee-tower/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "The operator lists a coworking day pass and a dedicated workstation option.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.theurbanoffice.com/locations/l3-ideo-q-chula-samyan/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Urban Office IDEO Q Chula-Samyan",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bang Rak",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Level 3, IDEO Q Chula-Samyan, Rama IV Road, Maha Phruettharam, Bang Rak, Bangkok 10500",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.theurbanoffice.com/locations/l3-ideo-q-chula-samyan/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.theurbanoffice.com/locations/l3-ideo-q-chula-samyan/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "The location page explicitly lists shared coworking desks.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.theurbanoffice.com/locations/l20-s-metro-building/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Urban Office S-Metro Building",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Watthana",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Level 20, S-Metro Building, 725 Sukhumvit Road, Khlong Toei Nuea, Watthana, Bangkok 10110",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.theurbanoffice.com/locations/l20-s-metro-building/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.theurbanoffice.com/locations/l20-s-metro-building/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "The location page explicitly lists shared coworking desks.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.ceosuite.com/en-my/location/q-sentral/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "CEO SUITE Q Sentral",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "KL Sentral",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Level 35-02, East Wing, Q Sentral, 2A Jalan Stesen Sentral 2, Kuala Lumpur Sentral, 50470 Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.ceosuite.com/en-my/location/q-sentral/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.ceosuite.com/en-my/location/q-sentral/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "The operator lists bookable coworking desks at level 35, distinct from the other operators in Q Sentral.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://twork-app.com/thailand/ko-samui/sunshine-samui-cafe-chumchon-chaweng-yai-soi-4-amphoe-ko-samui",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Sunshine Samui Cafe",
+        "aliases": [],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Chaweng",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "G2PW+4RH, Chumchon Chaweng Yai Soi 4, Bo Put, Koh Samui, Surat Thani 84320",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://restaurantguru.com/Sunshine-Samui-Ko-Samui",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "A dated visitor report documents Wi-Fi and outlets; the café can be noisy.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://cafeandcowork.com/koh-samui/kokoa/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "kokoa – SALA Chaweng",
+        "aliases": [],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Chaweng",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "90/44 Chaweng-Choeng Mon Road, Bo Phut, Koh Samui, Surat Thani 84320",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.wongnai.com/restaurants/2448435cC-kokoa-artisan-ice-cream-sala-chaweng",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "A visitor report documents Wi-Fi and limited outlets; this café is separate from the SALA hotel listing.",
+        "confidence": "MEDIUM"
+      }
+    }
+  ]
+}

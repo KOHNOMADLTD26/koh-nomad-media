@@ -1,6 +1,185 @@
 {
-  "updated": "2026-12-17T05:46:43Z",
+  "updated": "2026-12-20T06:00:00Z",
   "articles": [
+    {
+      "slug": "news-2026-12-20-deepseek-v4-1-flash-1214-open-weights",
+      "published": "2026-12-20",
+      "reviewed": "20 December 2026",
+      "title": "DeepSeek's new Flash model: open weights, 1M context, parallel tools",
+      "description": "DeepSeek released V4.1-Flash-1214, an MIT-licensed open-weight model built for coding and computer-use agents, with a one-million-token context window.",
+      "intro": "DeepSeek has shipped a fresh update to its fast model, V4.1-Flash-1214. The headline: open weights under the MIT licence, a context window of one million tokens and the ability to fire several tool calls in a single turn. It launched on Product Hunt on 19 December and is usable in DeepSeek's web app, mobile app and API.",
+      "sections": [
+        {
+          "heading": "What changed",
+          "paragraphs": [
+            "The model is tuned for agents that write code or operate a computer. Its main new trick is parallel tool calling: instead of running one action, waiting, then running the next, it can launch several independent actions at once, which speeds up multi-step tasks.",
+            "DeepSeek's own benchmark table shows large jumps over the October version on agent tests such as Terminal-Bench and OSWorld. These are the company's numbers, not independent tests, so treat them as a direction rather than a guarantee."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "If you run automations or a small product on top of an AI model, an open-weight model with a huge context window gives you a cheaper option and the freedom to host it yourself if you need to keep data in-house.",
+            "For everyday freelancers, the practical win is speed: agents that can do several things in parallel finish chores like research, file clean-up or code fixes faster. We have not tested it ourselves yet."
+          ]
+        }
+      ],
+      "checklist": [
+        "Try it on one real task you already do with another AI tool and compare the result.",
+        "Check your client contracts before sending their data to any third-party AI service.",
+        "If you self-host, read the MIT licence terms and the hardware requirements first."
+      ],
+      "sources": [
+        {
+          "label": "Product Hunt – DeepSeek-V4.1-Flash-1214 launch (19 Dec 2026)",
+          "href": "https://www.producthunt.com/products/deepseek"
+        },
+        {
+          "label": "Product Hunt – Daily leaderboard, 19 December 2026",
+          "href": "https://www.producthunt.com/leaderboard/daily/2026/12/19"
+        }
+      ]
+    },
+    {
+      "slug": "news-2026-12-20-heygen-identity-vault-ai-avatar-likeness",
+      "published": "2026-12-20",
+      "reviewed": "20 December 2026",
+      "title": "HeyGen's Identity Vault: lock your face against AI avatar copies",
+      "description": "HeyGen launched Identity Vault, which blocks uploads of your face unless you have recorded your consent. A useful step, with clear limits.",
+      "intro": "Anyone with a few videos of you online can try to turn your face into an AI avatar. HeyGen, one of the big AI video platforms, launched Identity Vault on 19 December to stop that happening on its own service: you verify yourself once, and from then on uploads of your face are screened and blocked unless you said yes.",
+      "image": "https://images.pexels.com/photos/8090124/pexels-photo-8090124.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "How it works",
+          "paragraphs": [
+            "You record a short consent video to prove who you are. HeyGen then checks new avatar uploads against your verified face and blocks matches that lack your permission. You can still let a teammate or partner create an avatar of you, but only with your recorded consent, and you can be notified when an attempt is blocked."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "If you show your face in reels, courses or client calls, your likeness is an asset that can be copied. This tool closes one door, on one platform. It does not cover voice cloning or deepfakes made with other apps, as the launch discussion itself points out.",
+            "So treat it as one layer: protect your face where you can, and keep an eye out for fake ads or videos using your image."
+          ]
+        }
+      ],
+      "checklist": [
+        "If you already use HeyGen, turn on Identity Vault for your verified avatar.",
+        "Search your name and brand on video platforms once a month for fakes.",
+        "Tell clients and followers which channels are officially yours."
+      ],
+      "sources": [
+        {
+          "label": "Product Hunt – HeyGen Identity Vault launch (19 Dec 2026)",
+          "href": "https://www.producthunt.com/products/heygen"
+        },
+        {
+          "label": "HeyGen – Identity Vault",
+          "href": "https://www.heygen.com/identity-vault"
+        }
+      ]
+    },
+    {
+      "slug": "news-2026-12-20-thailand-29-million-arrivals-malaysia-surge",
+      "published": "2026-12-20",
+      "reviewed": "20 December 2026",
+      "title": "Thailand nears 29.5 million visitors as Malaysians flock in for December",
+      "description": "Thailand counted 29.49 million foreign arrivals by 12 December, down 4.15% on last year, but weekly numbers are climbing into the high season.",
+      "intro": "Thailand's tourism ministry says the country welcomed 29,490,591 international visitors between 1 January and 12 December 2026, 4.15% fewer than a year earlier. Spending by foreign visitors reached nearly 1.44 trillion baht, down 2.64%. The trend is turning with the high season, though: weekly arrivals rose again and Malaysian visitors jumped by a third.",
+      "sections": [
+        {
+          "heading": "The numbers",
+          "paragraphs": [
+            "China remains the top market with more than 4.62 million visitors this year, ahead of Malaysia (3.68 million) and India (2.24 million). In the week of 6 to 12 December, Thailand recorded 700,690 arrivals, about 100,000 a day, up 1.74% on the week before. Malaysian arrivals that week rose 32.76% to 94,160, and long-haul travellers grew slightly faster than short-haul ones."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "For nomads in Bangkok or Koh Samui, a softer year means good deals outside peak weeks, but the end of December is filling up fast, especially with weekend visitors from Malaysia in the south.",
+            "Book your Christmas and New Year stays and transfers now, and expect busier cafés and coworking spaces in tourist areas until mid-January."
+          ]
+        }
+      ],
+      "checklist": [
+        "Lock in accommodation for 24 December to 2 January now if you have not yet.",
+        "Plan focused work days in quieter neighbourhoods during the holiday peak.",
+        "Find laptop-friendly spots near you on koh-nomad.app/coworking/bangkok."
+      ],
+      "sources": [
+        {
+          "label": "The Nation – Thailand records 29.49m foreign tourist arrivals by Dec 12",
+          "href": "https://www.nationthailand.com/news/tourism/40074691"
+        }
+      ]
+    },
+    {
+      "slug": "news-2026-12-20-the-brief",
+      "published": "2026-12-20",
+      "reviewed": "20 December 2026",
+      "title": "The Brief, 20 December",
+      "description": "An open-weight DeepSeek model for agents, a shield for your face against AI avatars, and Thailand's high-season rebound.",
+      "intro": "Your weekend in two minutes: the news that matters for founders, freelancers and nomads. No business or travel-rules update today: nothing new and verified in the last 48 hours.",
+      "sections": [
+        {
+          "heading": "WORK · AI",
+          "paragraphs": [
+            "MIT-licensed weights, a one-million-token context and parallel tool calls, built for coding and computer-use agents."
+          ],
+          "links": [
+            {
+              "label": "DeepSeek's new Flash model: open weights, 1M context",
+              "href": "/guides/news-2026-12-20-deepseek-v4-1-flash-1214-open-weights"
+            }
+          ]
+        },
+        {
+          "heading": "WORK · Cybersecurity",
+          "paragraphs": [
+            "HeyGen now blocks avatars of your face unless you recorded your consent. Useful, but only on HeyGen."
+          ],
+          "links": [
+            {
+              "label": "Lock your face against AI avatar copies",
+              "href": "/guides/news-2026-12-20-heygen-identity-vault-ai-avatar-likeness"
+            }
+          ]
+        },
+        {
+          "heading": "LIVE · Southeast Asia",
+          "paragraphs": [
+            "29.49 million visitors by 12 December, down 4.15% on the year, but weekly arrivals are rising and Malaysians are pouring in."
+          ],
+          "links": [
+            {
+              "label": "Thailand nears 29.5 million visitors",
+              "href": "/guides/news-2026-12-20-thailand-29-million-arrivals-malaysia-surge"
+            }
+          ]
+        }
+      ],
+      "checklist": [
+        "Pick one article and act on its checklist today."
+      ],
+      "sources": [
+        {
+          "label": "Product Hunt – DeepSeek-V4.1-Flash-1214 launch (19 Dec 2026)",
+          "href": "https://www.producthunt.com/products/deepseek"
+        },
+        {
+          "label": "Product Hunt – Daily leaderboard, 19 December 2026",
+          "href": "https://www.producthunt.com/leaderboard/daily/2026/12/19"
+        },
+        {
+          "label": "Product Hunt – HeyGen Identity Vault launch (19 Dec 2026)",
+          "href": "https://www.producthunt.com/products/heygen"
+        },
+        {
+          "label": "HeyGen – Identity Vault",
+          "href": "https://www.heygen.com/identity-vault"
+        }
+      ]
+    },
     {
       "slug": "news-2026-12-17-claude-widgets-ios-android",
       "published": "2026-12-17",

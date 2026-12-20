@@ -1,6 +1,52 @@
 {
-  "updated": "2026-12-20T06:00:00Z",
+  "updated": "2026-12-20T10:30:00Z",
   "articles": [
+    {
+      "slug": "news-2026-12-21-top-of-the-week-places",
+      "published": "2026-12-21",
+      "reviewed": "21 December 2026",
+      "title": "Top of the week: the places nomads really loved, city by city",
+      "description": "A new weekly ranking of cafés and coworkings in each city, built only on real member saves, views and bookings. Nobody can pay to be in it.",
+      "intro": "Most \"best cafés\" lists are ads in disguise. Our new Top of the week is the opposite: it only moves when real nomads save, open, book or ask for directions to a place.",
+      "sections": [
+        {
+          "heading": "How it works",
+          "paragraphs": [
+            "Every place gets points from the last 7 days of real activity on KOH NOMAD: a view, a request for directions, a save, a booking. Saves and bookings weigh the most, because they show real intent.",
+            "The list refreshes on its own, every day of the week. No editor picks it, and no sponsor can buy a spot."
+          ]
+        },
+        {
+          "heading": "Why a small café can win",
+          "paragraphs": [
+            "Being a partner, being certified or running Nomad Ads changes nothing here. A tiny café that members love can sit above a big chain."
+          ],
+          "links": [
+            {
+              "label": "See the city guides",
+              "href": "/city-guides"
+            }
+          ]
+        },
+        {
+          "heading": "Where to find it",
+          "paragraphs": [
+            "On the home page, here in Pulse, and at the top of every city guide: Kuala Lumpur, Bangkok, Koh Samui, Siem Reap and Phnom Penh."
+          ]
+        }
+      ],
+      "checklist": [
+        "Save the places you love: it counts",
+        "Book through KOH NOMAD to push your favourite up",
+        "Check your city's top every week"
+      ],
+      "sources": [
+        {
+          "label": "KOH NOMAD – city guides",
+          "href": "https://koh-nomad.app/city-guides"
+        }
+      ]
+    },
     {
       "slug": "news-2026-12-20-deepseek-v4-1-flash-1214-open-weights",
       "published": "2026-12-20",

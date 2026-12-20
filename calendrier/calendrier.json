@@ -1518,6 +1518,38 @@
  },
  {
   "date": "2026-12-21",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Top of the week (lieux par ville)",
+  "source": "pulse-news/index.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/top-of-the-week/top-of-the-week.jpg"
+  ],
+  "texte": "Épingle → koh-nomad.app/guides/news-2026-12-21-top-of-the-week-places",
+  "id": "2026-12-21 09:00 Top of the week Pinterest"
+ },
+ {
+  "date": "2026-12-21",
+  "heure": "10:00",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Top of the week (lieux par ville)",
+  "source": "pulse-news/index.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/top-of-the-week/top-of-the-week.jpg"
+  ],
+  "texte": "linkedin/queue.json n°171",
+  "id": "2026-12-21 10:00 Top of the week LinkedIn"
+ },
+ {
+  "date": "2026-12-21",
   "heure": "12:00",
   "canaux": [
    "TikTok (photo mode)",

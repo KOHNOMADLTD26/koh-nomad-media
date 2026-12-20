@@ -1,0 +1,887 @@
+{
+  "version": 1,
+  "command": "social_saved_sync",
+  "requestedBy": "Founder",
+  "generatedAt": "2026-12-20T10:10:00.000Z",
+  "items": [
+    {
+      "source": {
+        "platform": "instagram",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.instagram.com/merchantslane/",
+        "creator": "merchantslane",
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Merchant's Lane",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Petaling Street",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "150 Jalan Petaling, 50000 Kuala Lumpur",
+        "latitude": 3.141045,
+        "longitude": 101.698096,
+        "verificationUrl": "https://eatbook.sg/aesthetic-kuala-lumpur-cafes/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4437315492",
+        "website": null,
+        "officialInstagram": "https://www.instagram.com/merchantslane/",
+        "description": "Heritage shophouse café in Chinatown with a tree growing on the wall.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "instagram",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.instagram.com/pokokbybh/",
+        "creator": "pokokbybh",
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Pokok KL",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "MAHSA Avenue",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "Block B, MAHSA Avenue, Jalan Ilmu, 59100 Kuala Lumpur",
+        "latitude": 3.119627,
+        "longitude": 101.655532,
+        "verificationUrl": "https://eatbook.sg/aesthetic-kuala-lumpur-cafes/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1021001334",
+        "website": null,
+        "officialInstagram": "https://www.instagram.com/pokokbybh/",
+        "description": "Greenhouse-style glass-roof café with city views.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "instagram",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.instagram.com/breakfastthieveskl/",
+        "creator": "breakfastthieveskl",
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Breakfast Thieves",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Bangsar",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "29-5 Jalan Riong, Bangsar, 59100 Kuala Lumpur",
+        "latitude": 3.124327,
+        "longitude": 101.674182,
+        "verificationUrl": "https://eatbook.sg/aesthetic-kuala-lumpur-cafes/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5596043628",
+        "website": null,
+        "officialInstagram": "https://www.instagram.com/breakfastthieveskl/",
+        "description": "Glasshouse interior with suspended stairs.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "instagram",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.instagram.com/transparent_kl/",
+        "creator": "transparent_kl",
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Transparent Coffee",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Kampung Attap",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "Sam Mansion Flat, Jalan Tuba, Kampung Attap, 50460 Kuala Lumpur",
+        "latitude": 3.138617,
+        "longitude": 101.697327,
+        "verificationUrl": "https://www.pamper.my/news/lifestyle/top-10-instagramable-cafes-kuala-lumpur-2026",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11006989205",
+        "website": null,
+        "officialInstagram": "https://www.instagram.com/transparent_kl/",
+        "description": "Glass panels and earthy tones in a retro flat block.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "instagram",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.instagram.com/vcrlovesyou/",
+        "creator": "vcrlovesyou",
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "VCR",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Bukit Bintang",
+        "category": "cafe",
+        "mode": "WORK",
+        "address": "2 Jalan Galloway, Bukit Bintang, 50150 Kuala Lumpur",
+        "latitude": 3.143253,
+        "longitude": 101.705448,
+        "verificationUrl": "https://eatbook.sg/work-friendly-cafes-kl/amp",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/2582028959",
+        "website": null,
+        "officialInstagram": "https://www.instagram.com/vcrlovesyou/",
+        "description": "Iconic heritage-house café; the upstairs floor has wifi and charging points.",
+        "confidence": "HIGH",
+        "track": "extraordinary"
+      }
+    },
+    {
+      "source": {
+        "platform": "instagram",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.instagram.com/loklcoffee/",
+        "creator": "loklcoffee",
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "LOKL Coffee Co",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "City Centre",
+        "category": "cafe",
+        "mode": "WORK",
+        "address": "30 Jalan Tun H.S. Lee, 50000 Kuala Lumpur",
+        "latitude": 3.148788,
+        "longitude": 101.697994,
+        "verificationUrl": "https://eatbook.sg/work-friendly-cafes-kl/amp",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4332356289",
+        "website": null,
+        "officialInstagram": "https://www.instagram.com/loklcoffee/",
+        "description": "Restored shophouse café in the old town, fast wifi and plenty of sockets.",
+        "confidence": "HIGH",
+        "track": "extraordinary"
+      }
+    },
+    {
+      "source": {
+        "platform": "instagram",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.instagram.com/superluna.kl/",
+        "creator": "superluna.kl",
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Superluna KL",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "KL Eco City",
+        "category": "cafe",
+        "mode": "WORK",
+        "address": "Lot G-01, KLEC Mall, 3 Jalan Bangsar, 59200 Kuala Lumpur",
+        "latitude": 3.119022,
+        "longitude": 101.673794,
+        "verificationUrl": "https://eatbook.sg/work-friendly-cafes-kl/amp",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/14491586864",
+        "website": null,
+        "officialInstagram": "https://www.instagram.com/superluna.kl/",
+        "description": "Space-themed café with strong wifi and charging.",
+        "confidence": "HIGH",
+        "track": "extraordinary"
+      }
+    },
+    {
+      "source": {
+        "platform": "instagram",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.instagram.com/beanbrothers.my/",
+        "creator": "beanbrothers.my",
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Bean Brothers KL",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Ampang Park",
+        "category": "cafe",
+        "mode": "WORK",
+        "address": "G-1, The LINC, 360 Jalan Tun Razak, 50400 Kuala Lumpur",
+        "latitude": 3.159797,
+        "longitude": 101.721068,
+        "verificationUrl": "https://eatbook.sg/work-friendly-cafes-kl/amp",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6406803386",
+        "website": null,
+        "officialInstagram": "https://www.instagram.com/beanbrothers.my/",
+        "description": "Loft café with wifi and charging, popular with remote workers.",
+        "confidence": "HIGH",
+        "track": "discovery"
+      }
+    },
+    {
+      "source": {
+        "platform": "instagram",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.instagram.com/feekacoffeeroasters/",
+        "creator": "feekacoffeeroasters",
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Feeka Coffee Roasters",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Bukit Bintang",
+        "category": "cafe",
+        "mode": "WORK",
+        "address": "19 Jalan Mesui, 50200 Kuala Lumpur",
+        "latitude": 3.154084,
+        "longitude": 101.718464,
+        "verificationUrl": "https://eatbook.sg/work-friendly-cafes-kl/amp",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3742150290",
+        "website": null,
+        "officialInstagram": "https://www.instagram.com/feekacoffeeroasters/",
+        "description": "Reliable wifi, plug points and great coffee off Changkat.",
+        "confidence": "HIGH",
+        "track": "discovery"
+      }
+    },
+    {
+      "source": {
+        "platform": "instagram",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.instagram.com/pucksandfriends/",
+        "creator": "pucksandfriends",
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Pucks Coffee",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "City Centre",
+        "category": "cafe",
+        "mode": "WORK",
+        "address": "180 Jalan Tun H.S. Lee, 50000 Kuala Lumpur",
+        "latitude": 3.143636,
+        "longitude": 101.696944,
+        "verificationUrl": "https://eatbook.sg/work-friendly-cafes-kl/amp",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11659077139",
+        "website": null,
+        "officialInstagram": "https://www.instagram.com/pucksandfriends/",
+        "description": "Open-plan café with communal work tables in the old town.",
+        "confidence": "HIGH",
+        "track": "discovery"
+      }
+    },
+    {
+      "source": {
+        "platform": "instagram",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.instagram.com/kofiby77_/",
+        "creator": "kofiby77_",
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Kofi by 77",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Mont Kiara",
+        "category": "cafe",
+        "mode": "WORK",
+        "address": "Shoplot 7, Vista Kiara, 3 Jalan Kiara, 50480 Kuala Lumpur",
+        "latitude": 3.166851,
+        "longitude": 101.648943,
+        "verificationUrl": "https://eatbook.sg/work-friendly-cafes-kl/amp",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/10591077826",
+        "website": null,
+        "officialInstagram": "https://www.instagram.com/kofiby77_/",
+        "description": "Wifi, bay-window bar seats and a projector room in Mont Kiara.",
+        "confidence": "HIGH",
+        "track": "discovery"
+      }
+    },
+    {
+      "source": {
+        "platform": "instagram",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.instagram.com/collective.my/",
+        "creator": "collective.my",
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Collective",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Bukit Damansara",
+        "category": "cafe",
+        "mode": "WORK",
+        "address": "E-GF-01, Block E, The Five @ KPD, Jalan Dungun, 50490 Kuala Lumpur",
+        "latitude": 3.137783,
+        "longitude": 101.6971,
+        "verificationUrl": "https://www.tatlerasia.com/dining/food/best-work-study-friendly-cafes-klang-valley",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5110735578",
+        "website": null,
+        "officialInstagram": "https://www.instagram.com/collective.my/",
+        "description": "Quiet, focused café in Bukit Damansara.",
+        "confidence": "HIGH",
+        "track": "discovery"
+      }
+    },
+    {
+      "source": {
+        "platform": "instagram",
+        "collection": "Koh Samui",
+        "url": "https://www.instagram.com/coffeecollectivesamui/",
+        "creator": "coffeecollectivesamui",
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Coffee Collective Samui",
+        "aliases": [],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Maenam",
+        "category": "cafe",
+        "mode": "WORK",
+        "address": "70/38 Moo 1, Maenam, Ko Samui, Surat Thani 84330",
+        "latitude": 9.56703,
+        "longitude": 100.000603,
+        "verificationUrl": "https://www.atly.com/location/CoffeeCollectiveSamui.md",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12662094007",
+        "website": null,
+        "officialInstagram": "https://www.instagram.com/coffeecollectivesamui/",
+        "description": "Minimalist glass café with shaded seating, work friendly.",
+        "confidence": "HIGH",
+        "track": "discovery"
+      }
+    },
+    {
+      "source": {
+        "platform": "instagram",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.instagram.com/monkey.coffee.cup/",
+        "creator": "monkey.coffee.cup",
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Monkey Coffee Cup",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Taman Tun Dr Ismail",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "117, Jalan Aminuddin Baki, Taman Tun Dr Ismail, 60000 Kuala Lumpur",
+        "latitude": 3.152907,
+        "longitude": 101.621044,
+        "verificationUrl": "https://klfoodie.com/20-best-cafes-in-kl-pj-2026-edition/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/14219287963",
+        "website": null,
+        "officialInstagram": "https://www.instagram.com/monkey.coffee.cup/",
+        "description": "Cosy Korean-style café in TTDI.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "instagram",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.instagram.com/urbandaybreak/",
+        "creator": "urbandaybreak",
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Urban Daybreak",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Bangsar",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "11, Jalan Telawi 5, Bangsar, 59100 Kuala Lumpur",
+        "latitude": 3.132742,
+        "longitude": 101.671559,
+        "verificationUrl": "https://klfoodie.com/20-best-cafes-in-kl-pj-2026-edition/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/8335670015",
+        "website": null,
+        "officialInstagram": "https://www.instagram.com/urbandaybreak/",
+        "description": "Bright brunch café on Bangsar's Telawi strip.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "instagram",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.instagram.com/sincethen_bangsar/",
+        "creator": "sincethen_bangsar",
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Since Then",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Bangsar",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "6, Jalan Liku, Bangsar, 59100 Kuala Lumpur",
+        "latitude": 3.122806,
+        "longitude": 101.674763,
+        "verificationUrl": "https://klfoodie.com/20-best-cafes-in-kl-pj-2026-edition/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13780591508",
+        "website": null,
+        "officialInstagram": "https://www.instagram.com/sincethen_bangsar/",
+        "description": "Stylish all-day café in a Bangsar house.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "instagram",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.instagram.com/donabakehouse/",
+        "creator": "donabakehouse",
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Doña Bakehouse",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Imbi",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "L1-01, TSLAW Tower, 39 Jalan Kamuning, Imbi, 55100 Kuala Lumpur",
+        "latitude": 3.144251,
+        "longitude": 101.719912,
+        "verificationUrl": "https://klfoodie.com/20-best-cafes-in-kl-pj-2026-edition/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12644499329",
+        "website": null,
+        "officialInstagram": "https://www.instagram.com/donabakehouse/",
+        "description": "Pastry café in Imbi, calm in the morning.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://eatbook.sg/aesthetic-kuala-lumpur-cafes/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Mingle Cafe",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "City Centre",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "55 Jalan Sultan, City Centre, 50000 Kuala Lumpur",
+        "latitude": 3.142969,
+        "longitude": 101.698745,
+        "verificationUrl": "https://eatbook.sg/aesthetic-kuala-lumpur-cafes/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6547114885",
+        "website": null,
+        "officialInstagram": null,
+        "description": "Hostel café near Petaling Street.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://glitz.beautyinsider.my/working-friendly-cafe-kl/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Lachér Patisserie",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Mont Kiara",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "LG 01-02, Menara The MET, Jalan Dutamas 2, Mont Kiara, 50480 Kuala Lumpur",
+        "latitude": 3.181216,
+        "longitude": 101.664707,
+        "verificationUrl": "https://glitz.beautyinsider.my/working-friendly-cafe-kl/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12514803247",
+        "website": null,
+        "officialInstagram": null,
+        "description": "Quiet patisserie café with work tables.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://klfoodie.com/20-best-cafes-in-kl-pj-2026-edition/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Grumpy Bagels",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Imbi",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "5, Jalan Kamuning, off Jalan Imbi, 55100 Kuala Lumpur",
+        "latitude": 3.145683,
+        "longitude": 101.716244,
+        "verificationUrl": "https://klfoodie.com/20-best-cafes-in-kl-pj-2026-edition/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12387478188",
+        "website": null,
+        "officialInstagram": null,
+        "description": "Bagel café in Imbi.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://www.arrivalguides.com/en/Travelguide/KOHSAMUI/cafes/about-cafe-128238",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "About Cafe",
+        "aliases": [],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Mae Nam",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "160/1 Moo 1, Mae Nam, Ko Samui, Surat Thani 84330",
+        "latitude": 9.570789,
+        "longitude": 99.997243,
+        "verificationUrl": "https://www.arrivalguides.com/en/Travelguide/KOHSAMUI/cafes/about-cafe-128238",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5574877625",
+        "website": null,
+        "officialInstagram": null,
+        "description": "Simple café, laptop-usable with limited plugs.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.sandboxco.space/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Sandbox Coworking Sri Petaling",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Sri Petaling",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "22-1 Jalan Radin Bagus 3, Sri Petaling, 57000 Kuala Lumpur",
+        "latitude": 3.070218,
+        "longitude": 101.693788,
+        "verificationUrl": "https://www.sandboxco.space/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/10868960905",
+        "website": "https://www.sandboxco.space/",
+        "officialInstagram": null,
+        "email": "info@sandboxco.space",
+        "description": "Neighbourhood coworking in Sri Petaling with hot desks, private offices and meeting rooms.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Phnom Penh",
+        "url": "https://phnompenh.impacthub.net/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Impact Hub Phnom Penh",
+        "aliases": [],
+        "city": "Phnom Penh",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Tuol Tompoung",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "#65 Street 123, Tuol Tompoung 1, Chamkar Mon, Phnom Penh",
+        "latitude": 11.552426,
+        "longitude": 104.925804,
+        "verificationUrl": "https://phnompenh.impacthub.net/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6200178587",
+        "website": "https://phnompenh.impacthub.net/",
+        "officialInstagram": "impacthubpp",
+        "email": null,
+        "description": "Community coworking and start-up hub near the Russian Market, with events and meeting rooms.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://colony.work/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Colony KLCC",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "KLCC",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Vipod Residences, 6 Jalan Kia Peng, 50450 Kuala Lumpur",
+        "latitude": 3.152011,
+        "longitude": 101.713058,
+        "verificationUrl": "https://colony.work/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6138428907",
+        "website": "https://colony.work/",
+        "officialInstagram": "colony.work",
+        "email": null,
+        "description": "Design-led coworking and private offices a short walk from the Petronas Towers.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://thirddesk.co/malaysia/kuala-lumpur/quiet",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "F CAFE",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": null,
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "16, Jalan Liku, 1st Floor, Off, Jalan Riong, Bangsar, 59100 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
+        "latitude": 3.122691,
+        "longitude": 101.674345,
+        "verificationUrl": "https://thirddesk.co/malaysia/kuala-lumpur/quiet",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/14191377682",
+        "website": null,
+        "officialInstagram": null,
+        "email": null,
+        "description": "Café listed as suitable for laptop work by a published guide. Check current house rules before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://thirddesk.co/malaysia/kuala-lumpur/aperture",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Aperture",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": null,
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "12A, Lorong Datuk Sulaiman 1, Taman Tun Dr Ismail, 60000 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
+        "latitude": 3.149131,
+        "longitude": 101.629858,
+        "verificationUrl": "https://thirddesk.co/malaysia/kuala-lumpur/aperture",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13033437978",
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Café with work amenities documented by a work guide. Confirm current house rules.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://thirddesk.co/malaysia/kuala-lumpur/cafe-in-house",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Cafe:in House",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": null,
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Unit 1-01, Mercu, 8, Jalan Cendana, Kampung Baru, 50250 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
+        "latitude": 3.15893,
+        "longitude": 101.705011,
+        "verificationUrl": "https://thirddesk.co/malaysia/kuala-lumpur/cafe-in-house",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/10564124609",
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Café with work amenities documented by a work guide. Confirm current house rules.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Da Nang",
+        "url": "https://coworkingdanang.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Coworking Danang",
+        "aliases": [],
+        "city": "Da Nang",
+        "country": "Vietnam",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "area": "Khue My",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "28 Tran Van Thanh, Khue My, Ngu Hanh Son, Da Nang",
+        "latitude": 16.038658,
+        "longitude": 108.24824,
+        "verificationUrl": "https://coworkingdanang.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1283819198",
+        "website": "https://coworkingdanang.com/",
+        "officialInstagram": "https://www.instagram.com/coworkingdanang/",
+        "email": null,
+        "description": "Coworking in a house with a garden near My Khe beach, phone booths, day/week/month passes.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Phnom Penh",
+        "url": "https://b2b-cambodia.com/cambodia-business-directory/hotel-sofitel-phnom-penh-phokeethra",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Sofitel Phnom Penh Phokeethra",
+        "aliases": [],
+        "city": "Phnom Penh",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Tonle Bassac",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "26 Old August Site, Sothearos Boulevard, Sangkat Tonle Bassac, Phnom Penh",
+        "latitude": 11.546213,
+        "longitude": 104.933465,
+        "verificationUrl": "https://b2b-cambodia.com/cambodia-business-directory/hotel-sofitel-phnom-penh-phokeethra",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6604515775",
+        "website": "https://sofitel.accor.com/en/hotels/6526.html",
+        "officialInstagram": null,
+        "email": "h6526@sofitel.com",
+        "description": "French-style five-star hotel near the Mekong and Bassac rivers, with calm lobby lounges and cafés for focused work sessions.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Siem Reap",
+        "url": "https://b2b-cambodia.com/cambodia-business-directory/park-hyatt-siem-reap",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Park Hyatt Siem Reap",
+        "aliases": [],
+        "city": "Siem Reap",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Sivutha",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "Sivutha Boulevard, Siem Reap",
+        "latitude": 13.358364,
+        "longitude": 103.853925,
+        "verificationUrl": "https://b2b-cambodia.com/cambodia-business-directory/park-hyatt-siem-reap",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/2555412304",
+        "website": "https://www.hyatt.com/en-US/hotel/cambodia/park-hyatt-siem-reap/repph",
+        "officialInstagram": null,
+        "email": "siemreap.park@hyatt.com",
+        "description": "Design hotel in the heart of Siem Reap with The Living Room café and patisserie, popular for calm work sessions.",
+        "confidence": "HIGH"
+      }
+    }
+  ]
+}

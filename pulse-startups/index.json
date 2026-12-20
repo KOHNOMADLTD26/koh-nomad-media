@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-17T05:46:43Z",
+  "updated": "2026-12-20T06:00:00Z",
   "startups": [
+    {
+      "id": "2026-12-19-polystatus",
+      "date": "2026-12-19",
+      "name": "polystatus.dev",
+      "tagline": "A free status page for your website, set up in seconds",
+      "why": "Run a site or a small SaaS? Give clients a public page showing if you are up or down, so they stop emailing you every time something breaks.",
+      "url": "https://polystatus.dev",
+      "domain": "polystatus.dev",
+      "tag": "Monitoring",
+      "intent": "Work",
+      "rank": 1,
+      "source": {
+        "label": "Product Hunt · #1 on 19 Dec",
+        "href": "https://www.producthunt.com/products/polylane"
+      }
+    },
+    {
+      "id": "2026-12-19-wring",
+      "date": "2026-12-19",
+      "name": "Wring 2.0",
+      "tagline": "Offline Mac toolbox that hides secrets before you paste into AI",
+      "why": "Flags API keys, tokens and passwords in logs so you can redact them before asking an AI for help. One-time $4.99, no account, works offline.",
+      "url": "https://getwring.app",
+      "domain": "getwring.app",
+      "tag": "Dev tools",
+      "intent": "Work",
+      "rank": 14,
+      "source": {
+        "label": "Product Hunt · #14 on 19 Dec",
+        "href": "https://www.producthunt.com/products/wring"
+      }
+    },
+    {
+      "id": "2026-12-19-ginnel",
+      "date": "2026-12-19",
+      "name": "Ginnel",
+      "tagline": "A Windows-style taskbar, Start menu and PC shortcuts for your Mac",
+      "why": "Switched from a PC or juggle both on the road? Get a taskbar, Alt-Tab and window snapping on macOS. 14-day free trial, then a one-time price.",
+      "url": "https://ginnel.onibaku.co.uk",
+      "domain": "ginnel.onibaku.co.uk",
+      "tag": "Mac app",
+      "intent": "Work",
+      "rank": 10,
+      "source": {
+        "label": "Product Hunt · #10 on 19 Dec",
+        "href": "https://www.producthunt.com/products/ginnel"
+      }
+    },
     {
       "id": "2026-12-16-g-mos",
       "date": "2026-12-16",

@@ -1,6 +1,206 @@
 {
-  "updated": "2026-12-20T10:30:00Z",
+  "updated": "2026-12-21T07:00:00Z",
   "articles": [
+    {
+      "slug": "news-2026-12-21-live-voice-ai-gpt-live-gemini-inkling",
+      "title": "Talking AI just got real-time: OpenAI, Google and Thinking Machines ship live models",
+      "description": "Three live interaction models landed within days: AI that listens, sees and answers while it works in the background. Here is what it changes for solo founders.",
+      "intro": "In mid-December, OpenAI, Google and Thinking Machines each released a \"live\" model: AI you talk to like a person, that can interrupt, look at video and hand heavy work to a smarter model in the background.",
+      "image": "https://images.pexels.com/photos/4790267/pexels-photo-4790267.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "What launched",
+          "paragraphs": [
+            "Google released Gemini Live Duplex 1, its first full-duplex audio and video model, plus Live 1 for production with 70+ languages. Thinking Machines opened Inkling Interaction, a model that keeps talking while it runs tool calls, as a free US preview.",
+            "OpenAI extended GPT-Live to video with GPT-Live-1.2, now the default voice model for paid ChatGPT plans, with a setting that controls how quickly it jumps in."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Voice is becoming a real work interface: client calls, live translation in a new country, or walking through a task out loud while the AI does it. Test it on one real workflow before paying for anything new, and never share client data in a preview product."
+          ]
+        }
+      ],
+      "checklist": [
+        "Try a live voice mode on one real task this week",
+        "Use live translation for your next local errand abroad",
+        "Keep client data out of preview tools"
+      ],
+      "sources": [
+        {
+          "label": "Latent Space – OpenAI, Google and Thinking Machines release three live models in three days",
+          "href": "https://latent.space/p/ainews-gpt-live-1-2/"
+        },
+        {
+          "label": "Google – Gemini Live Duplex 1",
+          "href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+        },
+        {
+          "label": "Thinking Machines – Inkling Interaction",
+          "href": "https://thinkingmachines.ai/news/inkling-interaction/"
+        }
+      ],
+      "published": "2026-12-21",
+      "reviewed": "21 December 2026"
+    },
+    {
+      "slug": "news-2026-12-21-kakao-naver-ai-assistants-ad-fears",
+      "title": "Kakao and Naver launch AI assistants, and investors punish them for it",
+      "description": "Both Korean giants lost more than 7% in two days after their AI assistant launches. The lesson for every business that lives on search and ads.",
+      "intro": "Kakao and Naver launched their own AI assistants on 15 and 16 December. Instead of cheering, the market sent both shares down more than 7% over those two days.",
+      "image": "https://images.pexels.com/photos/1119723/pexels-photo-1119723.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "Why investors are nervous",
+          "paragraphs": [
+            "Analysts quoted by Tech in Asia say assistants can answer questions directly, which means fewer searches and fewer ad clicks, the money that funds both companies. Google has described the same tension, saying AI Mode earns less than classic search ads."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "If your customers find you through search ads or SEO, more of them will now meet you inside an AI answer. Clear, factual pages, reviews and up-to-date listings are what assistants pick up, so they matter more than ever."
+          ]
+        }
+      ],
+      "checklist": [
+        "Ask an AI assistant about your business and read what it says",
+        "Update your listings, prices and opening hours",
+        "Track how many visits still come from search"
+      ],
+      "sources": [
+        {
+          "label": "Tech in Asia – Kakao, Naver shares fall 7% on AI assistant ad fears",
+          "href": "https://www.techinasia.com/news/kakao-naver-shares-fall-7-ai-assistant-ad-fears"
+        }
+      ],
+      "published": "2026-12-21",
+      "reviewed": "21 December 2026"
+    },
+    {
+      "slug": "news-2026-12-21-anthropic-2-trillion-nasdaq-100",
+      "title": "Anthropic crosses $2 trillion weeks after a weak market debut",
+      "description": "The AI company closed above $2 trillion on 18 December after a 12% jump, and is expected to join the Nasdaq-100. What it tells you about AI and your money.",
+      "intro": "Anthropic, listed in November under the ticker ANT, closed above $2 trillion in market value for the first time on 18 December after shares rose 12% in one day.",
+      "image": "https://images.pexels.com/photos/6770610/pexels-photo-6770610.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "The numbers",
+          "paragraphs": [
+            "According to Tech in Asia, the stock has had only two down days since 25 November, after a weak first trading period. Piper Sandler started coverage on 16 December with an overweight rating and a $170 target. The company was expected to be added to the Nasdaq-100 on 21 December."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Index entry means many index funds and ETFs that track the Nasdaq-100 will hold it, so you may own a piece without choosing to. Big moves after a listing can reverse fast: look at what you already own before chasing a hot name. This is news and context, not financial advice."
+          ]
+        }
+      ],
+      "checklist": [
+        "Check if your index fund tracks the Nasdaq-100",
+        "Look at how concentrated your portfolio is in AI names",
+        "Never buy on a single headline"
+      ],
+      "sources": [
+        {
+          "label": "Tech in Asia – Anthropic tops $2T market value ahead of Nasdaq-100 entry",
+          "href": "https://www.techinasia.com/news/anthropic-tops-2t-market-nasdaq100-entry"
+        }
+      ],
+      "published": "2026-12-21",
+      "reviewed": "21 December 2026"
+    },
+    {
+      "slug": "news-2026-12-21-faa-ai-air-traffic-whistleblower",
+      "title": "An air traffic controller blows the whistle on the FAA's AI tool",
+      "description": "A US controller told Congress that the rushed rollout of the AI system SMART is confusing staff. What it means if you fly a lot over the holidays.",
+      "intro": "FAA air traffic controller Michael Rejent has filed a whistleblower disclosure to Congress about SMART, an AI tool whose recommendations he says contradicted local experts several times this autumn.",
+      "image": "https://images.pexels.com/photos/35986954/pexels-photo-35986954.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "What he says",
+          "paragraphs": [
+            "His lawyers say he does not oppose the tool itself and accept it could help, but argue it was rolled out too fast, adding work and confusion for controllers. FAA chief Bryan Bedford has pushed for AI to take over some duties, such as supervising high-altitude traffic. After a nationwide ground stop in November, he said there was \"zero evidence of anything AI-related\"."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Nothing changes for your ticket today, but US air traffic is in a busy and fragile season. If you connect through the US over the holidays, leave buffer time and keep your airline app notifications on."
+          ]
+        }
+      ],
+      "checklist": [
+        "Book connections with at least 2 hours of buffer",
+        "Turn on flight alerts in your airline app",
+        "Check your travel insurance covers delays"
+      ],
+      "sources": [
+        {
+          "label": "TechCrunch – FAA whistleblower says AI rollout is leaving air traffic controllers confused and frustrated",
+          "href": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+        }
+      ],
+      "published": "2026-12-21",
+      "reviewed": "21 December 2026"
+    },
+    {
+      "slug": "news-2026-12-21-the-brief",
+      "title": "The Brief, 21 December",
+      "description": "Live voice AI goes mainstream, Korean giants pay for their AI assistants, Anthropic tops $2 trillion, and a whistleblower on AI in air traffic.",
+      "intro": "Four stories worth your coffee this Monday.",
+      "sections": [
+        {
+          "heading": "Today in 4 links",
+          "paragraphs": [
+            "Work: real-time talking AI from OpenAI, Google and Thinking Machines. Business: Kakao and Naver drop after launching assistants. Money: Anthropic crosses $2 trillion. Travel: an FAA controller warns about a rushed AI rollout."
+          ],
+          "links": [
+            {
+              "label": "Talking AI just got real-time: OpenAI, Google and Thinking Machines ship live models",
+              "href": "/guides/news-2026-12-21-live-voice-ai-gpt-live-gemini-inkling"
+            },
+            {
+              "label": "Kakao and Naver launch AI assistants, and investors punish them for it",
+              "href": "/guides/news-2026-12-21-kakao-naver-ai-assistants-ad-fears"
+            },
+            {
+              "label": "Anthropic crosses $2 trillion weeks after a weak market debut",
+              "href": "/guides/news-2026-12-21-anthropic-2-trillion-nasdaq-100"
+            },
+            {
+              "label": "An air traffic controller blows the whistle on the FAA's AI tool",
+              "href": "/guides/news-2026-12-21-faa-ai-air-traffic-whistleblower"
+            }
+          ]
+        }
+      ],
+      "checklist": [
+        "Pick one story and act on its checklist today"
+      ],
+      "sources": [
+        {
+          "label": "Latent Space – OpenAI, Google and Thinking Machines release three live models in three days",
+          "href": "https://latent.space/p/ainews-gpt-live-1-2/"
+        },
+        {
+          "label": "Tech in Asia – Kakao, Naver shares fall 7% on AI assistant ad fears",
+          "href": "https://www.techinasia.com/news/kakao-naver-shares-fall-7-ai-assistant-ad-fears"
+        },
+        {
+          "label": "Tech in Asia – Anthropic tops $2T market value ahead of Nasdaq-100 entry",
+          "href": "https://www.techinasia.com/news/anthropic-tops-2t-market-nasdaq100-entry"
+        },
+        {
+          "label": "TechCrunch – FAA whistleblower says AI rollout is leaving air traffic controllers confused and frustrated",
+          "href": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+        }
+      ],
+      "published": "2026-12-21",
+      "reviewed": "21 December 2026"
+    },
     {
       "slug": "news-2026-12-21-top-of-the-week-places",
       "published": "2026-12-21",

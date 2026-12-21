@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T10:10:00.000Z",
+  "updatedAt": "2026-12-21T00:43:24.000Z",
   "batches": [
     "2026-11-22-work-places",
     "2026-11-22-work-places-2",
@@ -20,6 +20,7 @@
     "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt",
     "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt",
     "2026-12-17-cambodia-hotels",
-    "2026-12-20-osm-pins"
+    "2026-12-20-osm-pins",
+    "2026-12-21-chatgpt"
   ]
 }

@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-20T06:00:00Z",
+  "updated": "2026-12-21T07:00:00Z",
   "startups": [
+    {
+      "id": "2026-12-20-morgen-mcp",
+      "date": "2026-12-20",
+      "name": "Morgen MCP",
+      "tagline": "Plan your day by talking to Claude or ChatGPT",
+      "why": "Ask your AI assistant to shuffle meetings and block focus time across your calendars, instead of dragging events around by hand.",
+      "url": "https://www.morgen.so",
+      "domain": "morgen.so",
+      "tag": "Calendar",
+      "intent": "Work",
+      "rank": 2,
+      "source": {
+        "label": "Product Hunt · #2 on 20 Dec",
+        "href": "https://www.producthunt.com/products/morgen"
+      }
+    },
+    {
+      "id": "2026-12-20-fish-audio-realtime1-mini",
+      "date": "2026-12-20",
+      "name": "Fish Audio Realtime1-Mini",
+      "tagline": "Open-weight voice agent that answers in about 77 ms",
+      "why": "Building a voice bot for bookings or support? An open model you can host yourself keeps costs and client data under your control.",
+      "url": "https://fish.audio",
+      "domain": "fish.audio",
+      "tag": "Voice AI",
+      "intent": "Grow",
+      "rank": 4,
+      "source": {
+        "label": "Product Hunt · #4 on 20 Dec",
+        "href": "https://www.producthunt.com/products/fish-speech"
+      }
+    },
+    {
+      "id": "2026-12-20-folderklick",
+      "date": "2026-12-20",
+      "name": "FolderKlick",
+      "tagline": "Click a Finder window and your save dialog jumps there",
+      "why": "A free little Mac fix that saves dozens of clicks a day when you juggle client folders on a laptop.",
+      "url": "https://benwie.ch/klick",
+      "domain": "benwie.ch",
+      "tag": "Mac utility",
+      "intent": "Work",
+      "rank": 6,
+      "source": {
+        "label": "Product Hunt · #6 on 20 Dec",
+        "href": "https://www.producthunt.com/products/folderklick"
+      }
+    },
     {
       "id": "2026-12-19-polystatus",
       "date": "2026-12-19",

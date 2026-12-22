@@ -1,0 +1,1212 @@
+{
+ "grid": "KOH GRID (H3, src/lib/koh-grid), résolution 7 = une case de travail (~5 km²)",
+ "updated": "2026-12-22",
+ "rule": "Une case passe à done quand on y a cherché tous les cafés, coworkings, hôtels et restos travail-friendly sur OpenStreetMap, avec GPS + e-mail public. Ajouter une ligne, jamais d'autre grille.",
+ "cities": {
+  "Bangkok": {
+   "center": [
+    13.7466,
+    100.5393
+   ],
+   "cells": [
+    {
+     "cell": "8764a4b16ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a484bffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4ba5ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4b12ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4b10ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4b14ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4849ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4848ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a484affffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4ba4ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4ba0ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4ba1ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4bacffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4b13ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4b11ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4b15ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4b33ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4b32ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a484dffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a484cffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a484effffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a485dffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4859ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4ba6ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4ba2ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4ba3ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4baeffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4ba8ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4badffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4b1effffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4b1cffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4b02ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4b06ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4b31ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4b30ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4b36ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a486bffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a486affffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4841ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4843ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a485cffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4858ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a485bffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4bb5ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4bb1ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4b84ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4b85ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4baaffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4babffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4ba9ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4b1affffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4b18ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4b1dffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4b03ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4b00ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4b04ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4b22ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4b35ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4b34ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4869ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8764a4868ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    }
+   ]
+  },
+  "Kuala Lumpur": {
+   "center": [
+    3.1478,
+    101.6953
+   ],
+   "cells": [
+    {
+     "cell": "876505093ffffff",
+     "status": "started",
+     "places_with_gps": 4
+    },
+    {
+     "cell": "876505092ffffff",
+     "status": "started",
+     "places_with_gps": 7
+    },
+    {
+     "cell": "87650546cffffff",
+     "status": "started",
+     "places_with_gps": 1
+    },
+    {
+     "cell": "87650546dffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87650509effffff",
+     "status": "started",
+     "places_with_gps": 1
+    },
+    {
+     "cell": "876505091ffffff",
+     "status": "started",
+     "places_with_gps": 4
+    },
+    {
+     "cell": "876505090ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876505096ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876505465ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876505461ffffff",
+     "status": "started",
+     "places_with_gps": 1
+    },
+    {
+     "cell": "87650546effffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876505468ffffff",
+     "status": "started",
+     "places_with_gps": 1
+    },
+    {
+     "cell": "876505469ffffff",
+     "status": "started",
+     "places_with_gps": 1
+    },
+    {
+     "cell": "87650509affffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876505098ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87650509cffffff",
+     "status": "started",
+     "places_with_gps": 1
+    },
+    {
+     "cell": "876505082ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876505095ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876505094ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876505549ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87650554bffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876505464ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876505460ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876505463ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876505445ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87650546affffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87650546bffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876505736ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876505734ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87650509bffffff",
+     "status": "started",
+     "places_with_gps": 2
+    },
+    {
+     "cell": "876505099ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87650509dffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876505083ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876505080ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876505086ffffff",
+     "status": "started",
+     "places_with_gps": 1
+    },
+    {
+     "cell": "8765050b3ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8765050b2ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87650554dffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876505548ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87650554affffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876505559ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876505466ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876505462ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876505444ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876505440ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876505441ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87650544cffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87650544dffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876505732ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876505730ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876505735ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876505726ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876505724ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87650508affffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87650508effffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876505081ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876505085ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876505084ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8765050b1ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8765050b0ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8765050b6ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    }
+   ]
+  },
+  "Koh Samui": {
+   "center": [
+    9.512,
+    100.0136
+   ],
+   "cells": [
+    {
+     "cell": "876436a6affffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876436a45ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876436a41ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876436a4cffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876436a6bffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876436a68ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876436a6effffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876436a63ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876436a44ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876436a40ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876436a43ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876436a4effffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876436a48ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876436a4dffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876430d36ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876436a69ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876436a6dffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876436a6cffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876436a61ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876436a60ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876436a62ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876436a71ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876436a46ffffff",
+     "status": "started",
+     "places_with_gps": 1
+    },
+    {
+     "cell": "876436a42ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876436a5cffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876436a5dffffff",
+     "status": "started",
+     "places_with_gps": 2
+    },
+    {
+     "cell": "876436a4affffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876436a4bffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876436a49ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876430d32ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876430d30ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876430d34ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87643469affffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87643469effffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876434693ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876434692ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876436a65ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    }
+   ]
+  },
+  "Siem Reap": {
+   "center": [
+    13.3633,
+    103.8564
+   ],
+   "cells": [
+    {
+     "cell": "87659c866ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87659c95bffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87659c875ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87659c862ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87659c860ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87659c864ffffff",
+     "status": "started",
+     "places_with_gps": 1
+    },
+    {
+     "cell": "87659c959ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87659c958ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87659c95affffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87659c874ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87659c870ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87659c871ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87659c844ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87659c863ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87659c861ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87659c865ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87659c94bffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87659c94affffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87659c95dffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87659c95cffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87659c95effffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87659c82dffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87659c829ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87659c876ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87659c872ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87659c873ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87659c846ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87659c840ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87659c845ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87659c86effffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87659c86cffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876583492ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876583496ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87659c949ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87659c948ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87659c94effffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87659c943ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    }
+   ]
+  },
+  "Phnom Penh": {
+   "center": [
+    11.5564,
+    104.9282
+   ],
+   "cells": [
+    {
+     "cell": "8765846aeffffff",
+     "status": "started",
+     "places_with_gps": 2
+    },
+    {
+     "cell": "8765846a3ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876584685ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8765846aaffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8765846a8ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8765846acffffff",
+     "status": "started",
+     "places_with_gps": 1
+    },
+    {
+     "cell": "8765846a1ffffff",
+     "status": "started",
+     "places_with_gps": 1
+    },
+    {
+     "cell": "8765846a0ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8765846a2ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876584684ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876584680ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876584681ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87658468cffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8765846abffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8765846a9ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8765846adffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876584613ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876584612ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8765846a5ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8765846a4ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8765846a6ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8765846b5ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8765846b1ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876584686ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876584682ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876584683ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87658468effffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876584688ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87658468dffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8765846f6ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "8765846f4ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87658461affffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87658461effffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876584611ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876584610ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "876584616ffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    },
+    {
+     "cell": "87658478bffffff",
+     "status": "todo",
+     "places_with_gps": 0
+    }
+   ]
+  }
+ }
+}

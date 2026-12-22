@@ -1,6 +1,70 @@
 {
-  "updated": "2026-12-21T07:00:00Z",
+  "updated": "2026-12-22T06:00:00Z",
   "startups": [
+    {
+      "id": "2026-12-21-koji",
+      "date": "2026-12-21",
+      "name": "Koji",
+      "tagline": "AI interviews with your customers, without the calls",
+      "why": "Hear what customers really think before you build or raise prices: the AI runs the conversations and hands you a report.",
+      "url": "https://www.koji.so",
+      "domain": "koji.so",
+      "tag": "Research",
+      "intent": "Grow",
+      "rank": 2,
+      "source": {
+        "label": "Product Hunt · #2 on 21 Dec",
+        "href": "https://www.producthunt.com/products/koji-ai-native-research-platform"
+      }
+    },
+    {
+      "id": "2026-12-21-boski",
+      "date": "2026-12-21",
+      "name": "Boski",
+      "tagline": "A shopping assistant you text",
+      "why": "Send a message with your budget and it finds the item, buys only after your yes, then follows the delivery and the return.",
+      "url": "https://boski.com",
+      "domain": "boski.com",
+      "tag": "Shopping",
+      "intent": "Live",
+      "rank": 4,
+      "source": {
+        "label": "Product Hunt · #4 on 21 Dec",
+        "href": "https://www.producthunt.com/products/boski"
+      }
+    },
+    {
+      "id": "2026-12-21-elyx",
+      "date": "2026-12-21",
+      "name": "Elyx",
+      "tagline": "A design tool that lives next to your code",
+      "why": "Solo makers can compare screens side by side and let an AI agent help, with a free editor on Mac, Windows and Linux.",
+      "url": "https://elyx.design",
+      "domain": "elyx.design",
+      "tag": "Design",
+      "intent": "Work",
+      "rank": 9,
+      "source": {
+        "label": "Product Hunt · #9 on 21 Dec",
+        "href": "https://www.producthunt.com/products/elyx-2"
+      }
+    },
+    {
+      "id": "2026-12-21-openwaka",
+      "date": "2026-12-21",
+      "name": "OpenWaka",
+      "tagline": "An open-source AI teammate for your chat apps",
+      "why": "Ask for research, reports or sales leads from Slack, WhatsApp or Telegram, and self-host it if you want to keep control.",
+      "url": "https://openwaka.com",
+      "domain": "openwaka.com",
+      "tag": "AI agent",
+      "intent": "Work",
+      "rank": 12,
+      "source": {
+        "label": "Product Hunt · #12 on 21 Dec",
+        "href": "https://www.producthunt.com/products/openwaka"
+      }
+    },
     {
       "id": "2026-12-20-morgen-mcp",
       "date": "2026-12-20",

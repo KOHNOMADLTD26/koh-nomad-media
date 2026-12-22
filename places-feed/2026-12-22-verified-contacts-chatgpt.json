@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "command": "social_saved_sync",
+  "requestedBy": "Tania / ChatGPT — rattrapage e-mails vérifiés (22/12/2026)",
+  "generatedAt": "2026-12-22T06:11:26.832Z",
+  "items": [
+    {
+      "source": {
+        "platform": "other",
+        "collection": "KOH GRID — rattrapage e-mails",
+        "url": "https://linktr.ee/impacthubphnompenh"
+      },
+      "candidate": {
+        "name": "Impact Hub Phnom Penh",
+        "city": "Phnom Penh",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "category": "coworking",
+        "mode": "WORK",
+        "address": "#65 Street 123, Tuol Tompoung 1, Chamkar Mon, Phnom Penh, Cambodia",
+        "latitude": 11.552426,
+        "longitude": 104.925804,
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6200178587",
+        "verificationUrl": "https://linktr.ee/impacthubphnompenh",
+        "website": "https://phnompenh.impacthub.net/",
+        "email": "phnompenh@impacthub.net",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "KOH GRID — rattrapage e-mails",
+        "url": "https://www.lacherpatisserie.com/pages/contact-us"
+      },
+      "candidate": {
+        "name": "Lachér Patisserie",
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "category": "cafe",
+        "mode": "WORK",
+        "address": "LG 01-02, Menara The MET, Jalan Dutamas 2, Mont Kiara, 50480 Kuala Lumpur",
+        "latitude": 3.181216,
+        "longitude": 101.664707,
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12514803247",
+        "verificationUrl": "https://www.lacherpatisserie.com/pages/contact-us",
+        "website": "https://www.lacherpatisserie.com/",
+        "email": "bonjour@lacherpatisserie.com",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "KOH GRID — rattrapage e-mails",
+        "url": "https://lancasterbangkok.com/contact-us/"
+      },
+      "candidate": {
+        "name": "Lancaster Garden Terrace",
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "category": "Hotel / creative event venue",
+        "mode": "OTHER",
+        "address": "1777 New Phetchaburi Road, Bangkok 10310, Thailand",
+        "latitude": 13.748952,
+        "longitude": 100.56697,
+        "coordinatesSourceUrl": "https://mapcarta.com/W331967781",
+        "verificationUrl": "https://lancasterbangkok.com/contact-us/",
+        "website": "https://lancasterbangkok.com/",
+        "email": "salesadm@lancasterbangkok.com",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "KOH GRID — rattrapage e-mails",
+        "url": "https://www.salahospitality.com/rattanakosin-bangkok/eat-drink/rooftop-bar/"
+      },
+      "candidate": {
+        "name": "Sala Rattanakosin Rooftop Bar",
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "category": "Hotel / creative event venue",
+        "mode": "OTHER",
+        "address": "39 Maharat Road, Rattanakosin Island, Bangkok 10200, Thailand",
+        "latitude": 13.745353,
+        "longitude": 100.490593,
+        "coordinatesSourceUrl": "https://www.hotelprio.com/en/hotel/thailand-th/407070-sala-rattanakosin-bangkok/",
+        "verificationUrl": "https://www.salahospitality.com/rattanakosin-bangkok/eat-drink/rooftop-bar/",
+        "website": "https://www.salahospitality.com/rattanakosin-bangkok/eat-drink/rooftop-bar/",
+        "email": "experiences@salarattanakosin.com",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "KOH GRID — rattrapage e-mails",
+        "url": "https://rivercitybangkok.com/galleries/"
+      },
+      "candidate": {
+        "name": "River City Bangkok · creative/event spaces",
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "category": "Hotel / creative event venue",
+        "mode": "OTHER",
+        "address": "23 Trok Rong Nam Khaeng, Yotha Road, Talat Noi, Samphanthawong, Bangkok 10100, Thailand",
+        "latitude": 13.73035,
+        "longitude": 100.51326,
+        "coordinatesSourceUrl": "https://mapcarta.com/W342182317",
+        "verificationUrl": "https://rivercitybangkok.com/galleries/",
+        "website": "https://rivercitybangkok.com/",
+        "email": "rcbinformation@rivercity.co.th",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "KOH GRID — rattrapage e-mails",
+        "url": "https://www.siamatsiam.com/contact-us/"
+      },
+      "candidate": {
+        "name": "Siam@Siam Design Hotel · Rooftop / Art spaces",
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "category": "Hotel / creative event venue",
+        "mode": "OTHER",
+        "address": "865 Rama 1 Road, Wang Mai, Patumwan, Bangkok 10330, Thailand",
+        "latitude": 13.747061,
+        "longitude": 100.526971,
+        "coordinatesSourceUrl": "https://roomcard.com/hotel/siamatsiam-design-hotel-bangkok/25483155",
+        "verificationUrl": "https://www.siamatsiam.com/contact-us/",
+        "website": "https://www.siamatsiam.com/bangkok/",
+        "email": "central.rsvn@siamatsiam.com",
+        "confidence": "HIGH"
+      }
+    }
+  ]
+}

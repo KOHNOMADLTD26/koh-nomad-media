@@ -14,6 +14,7 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
 | 09:00 | Pinterest | Épingle : How to test GPT-6.3 Astra: 5 smart steps for solo founders | `pinterest/2026-12-13/pins.json` | 🟢 |
+| 10:00 | Instagram Story, Facebook Story | Story : repartager le post de 12:00 + sondage | `règle` | 🟢 |
 | 11:00 | Pinterest | Épingle : How to pick the right business bank as a freelancer | `pinterest/2026-12-13/pins.json` | 🟢 |
 | 12:00 | TikTok | Carrousel tour de l'appli | `Metricool` | 🤖 |
 | 12:00 | TikTok (photo mode), LinkedIn (document/carrousel, jour ouvré sinon lundi suivant) | Carrousel Pulse 02-ia-vc | `pulse/carrousels-pulse-dec13/planning.json` | 🟢 |

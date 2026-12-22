@@ -21,6 +21,8 @@
 
 Règle : **chaque canal a au moins un post chaque jour** (filet de sécurité dans build.py).
 
+Règle : **chaque canal a au moins un post chaque jour** (filet de sécurité dans build.py).
+
 ## Routine Muse
 
 1. Chaque matin, ouvrir `CALENDRIER.md` au jour J.

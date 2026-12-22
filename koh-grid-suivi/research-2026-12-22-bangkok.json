@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-22",
+  "cell": "8764a4b16ffffff",
+  "status": "started",
+  "verified_new_places": 0,
+  "verified_gps": 0,
+  "notes": [
+    "Première case du registre Bangkok, centre urbain déclaré 13.7466,100.5393. Géométrie H3 de la case et appartenance exacte des pistes non démontrées.",
+    "Recherche OSM indexée web sans objet node/way exploitable; bibliothèque h3 non disponible. Ne pas marquer done. Aucun index d'import modifié.",
+    "Toutes les pistes doivent être dédupliquées contre Radar/main et localisées sur OSM avant intégration."
+  ],
+  "candidates": [
+    {
+      "name": "Glowfish Siam",
+      "source": "https://www.glowfishworkplace.com/branch/club-siam-glowfish/",
+      "email": "info@glowfishworkplace.com",
+      "address": "Patumwan House floors 10 and 11, Bangkok",
+      "note": "Coworking confirmé; e-mail groupe, déduplication et GPS en attente."
+    },
+    {
+      "name": "True Space Siam Square Soi 2",
+      "source": "https://www.truespaceth.com/en/co-working-space-siam-square-soi2/",
+      "address": "232/5 Siam Square Soi 2 Rama 1 Road Pathumwan Bangkok 10330",
+      "note": "Coworking confirmé; téléphone, pas d'e-mail vu; GPS en attente."
+    },
+    {
+      "name": "True Space CenterPoint of Siam Square",
+      "source": "https://www.truespaceth.com/en/centerpoint-of-siam-square/",
+      "address": "411 Centerpoint of Siam Square Flr.4 Siam Square Soi 4 Rama 1 Road Pathumwan Bangkok 10330",
+      "note": "Coworking confirmé; pas d'e-mail vu; GPS en attente."
+    },
+    {
+      "name": "True Space Siam Square Soi 3",
+      "source": "https://www.truespaceth.com/en/siam-square-soi-3/",
+      "address": "262/7, 264 Siam Square Soi 3, 4th Floor, Rama 1 Road, Pathumwan District, Bangkok 10330",
+      "note": "Coworking confirmé; vérifier recouvrement CenterPoint, GPS et contact."
+    }
+  ]
+}

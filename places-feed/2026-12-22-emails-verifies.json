@@ -1,0 +1,580 @@
+{
+ "version": 1,
+ "command": "social_saved_sync",
+ "requestedBy": "Founder",
+ "generatedAt": "2026-12-22T07:00:00.000Z",
+ "items": [
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://thegreatroom.co/coworking-spaces-bangkok",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "The Great Room Gaysorn Tower",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Chit Lom",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "Level 25 & 26, 127 Ratchadamri Road, Lumpini, Pathumwan, Bangkok 10330",
+    "latitude": 13.7459748,
+    "longitude": 100.540911,
+    "verificationUrl": "https://thegreatroom.co/coworking-spaces-bangkok",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/332660380",
+    "website": "https://thegreatroom.co/coworking-spaces-bangkok",
+    "officialInstagram": null,
+    "email": "gaysorntower@thegreatroom.co",
+    "description": "Design-led hotel-style coworking on the top floors of Gaysorn Tower.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://kaizencoffee.com/locations",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Kaizen Coffee Ekamai",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Ekkamai",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Shop 6-7, 888 C Condo Ekamai, Sukhumvit 63, Khlong Tan Nuea, Watthana, Bangkok 10110",
+    "latitude": 13.7397499,
+    "longitude": 100.589555,
+    "verificationUrl": "https://kaizencoffee.com/locations",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4772856321",
+    "website": "https://kaizencoffee.com/locations",
+    "officialInstagram": null,
+    "email": "ekamai@kaizencoffee.com",
+    "description": "Bangkok specialty coffee and brunch since 2015, a favourite Ekkamai work café.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Phnom Penh",
+    "url": "https://www.instagram.com/ws_by_factory/",
+    "creator": "ws_by_factory",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Workspace by Factory",
+    "aliases": [
+     "Workspace 1"
+    ],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Mean Chey",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "1159 National Road 2, Phnom Penh, Cambodia",
+    "latitude": 11.5232257,
+    "longitude": 104.9310596,
+    "verificationUrl": "https://citynomads.com/best-cafes-for-remote-work-in-phnom-penh-cambodia/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/877733541",
+    "website": "https://factoryphnompenh.com/workspace-1/",
+    "officialInstagram": "https://www.instagram.com/ws_by_factory/",
+    "description": "Coworking at Factory Phnom Penh: fast internet, call booths, Fulcrum café next door.",
+    "confidence": "HIGH",
+    "email": "work@factoryphnompenh.com"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://colony.work/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Colony KLCC",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "KLCC",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Vipod Residences, 6 Jalan Kia Peng, 50450 Kuala Lumpur",
+    "latitude": 3.1520107,
+    "longitude": 101.7130582,
+    "verificationUrl": "https://colony.work/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6138428907",
+    "website": "https://colony.work/",
+    "officialInstagram": null,
+    "email": "ask@colony.work",
+    "description": "Design-led coworking and private offices a short walk from the Petronas Towers.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://worq.space/location/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "WORQ TTDI",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": null,
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Lot 3A-01A, Level 3A, Glo Damansara Shopping Mall, 699 Jalan Damansara, Kuala Lumpur 60000",
+    "latitude": 3.1352655,
+    "longitude": 101.6299671,
+    "verificationUrl": "https://worq.space/location/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/7029101416",
+    "website": "https://worq.space/location/ttdi/",
+    "officialInstagram": null,
+    "email": "sales@worq.space",
+    "description": "Coworking listing. Check access with the operator before visiting.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://wander-lush.org/best-coffee-phnom-penh-cafes/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Enso Cafe",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "BKK1",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "#50B Street 240, Phnom Penh",
+    "latitude": 11.5596608,
+    "longitude": 104.9279629,
+    "verificationUrl": "https://wander-lush.org/best-coffee-phnom-penh-cafes/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6125938386",
+    "website": "https://enso-cafe.com",
+    "officialInstagram": null,
+    "description": "Calm café on Street 240 with healthy plates and coffee; quiet corners for focused work.",
+    "confidence": "HIGH",
+    "email": "dine@enso-cafe.com"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://thirddesk.co/thailand/koh-samui/king-of-bread-bophut",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "King of Bread Bophut",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "122/11, Bo Phut, Koh Samui 84320",
+    "latitude": 9.5544697,
+    "longitude": 100.0325743,
+    "verificationUrl": "https://thirddesk.co/thailand/koh-samui/king-of-bread-bophut",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/169723195",
+    "website": "https://kingofbread.co/find-us/bophut-village/",
+    "officialInstagram": null,
+    "email": "contact@kingofbread.co",
+    "description": "Café listed as suitable for laptop work by a published guide. Check current house rules before visiting.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://thirddesk.co/malaysia/kuala-lumpur",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Bean Brothers at The Linc KL",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "G-1, THE LINC No, 360, Jln Tun Razak, Taman U Thant, 50400 Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+    "latitude": 3.1593086,
+    "longitude": 101.7209973,
+    "verificationUrl": "https://thirddesk.co/malaysia/kuala-lumpur",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/relation/17383905",
+    "website": "https://beanbrothers.my/pages/locations",
+    "officialInstagram": null,
+    "email": "info@beanbrothers.my",
+    "description": "Café listed as suitable for laptop work by a published guide. Check current house rules before visiting.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://thirddesk.co/thailand/koh-samui/the-coffee-club-central-festival-samui",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "The Coffee Club Central Festival Samui",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Room 129–130, Floor 1, Central Festival Samui, 209 Moo 2, Bo Phut, Koh Samui 84320",
+    "latitude": 9.5326991,
+    "longitude": 100.0615083,
+    "verificationUrl": "https://thirddesk.co/thailand/koh-samui/the-coffee-club-central-festival-samui",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4121383216",
+    "website": "https://www.thecoffeeclub.co.th/",
+    "officialInstagram": null,
+    "email": "thecoffeeclubthailand@minor.com",
+    "description": "Café listed as suitable for laptop work by a published guide. Check current house rules before visiting.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://thelittleredfoxespresso.com/contact-us",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "The Little Red Fox Espresso",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Kandal Village",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "593 Hap Guan Street, Kandal Village, Siem Reap, Cambodia",
+    "latitude": 13.3574412,
+    "longitude": 103.8564709,
+    "verificationUrl": "https://thelittleredfoxespresso.com/contact-us",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3327899888",
+    "website": "https://thelittleredfoxespresso.com/",
+    "officialInstagram": null,
+    "description": "Independent espresso bar with an upstairs work room.",
+    "confidence": "HIGH",
+    "email": "admin@thelittleredfoxespresso.com"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://thehive.com/thailand/ploenchit/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Common Ground Ploenchit",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Lumphini",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Canvas Building, Phloen Chit Road, Lumphini, Pathum Wan, Bangkok 10330",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://thehive.com/thailand/ploenchit/",
+    "coordinatesSourceUrl": null,
+    "website": "https://thehive.com/thailand/ploenchit/",
+    "email": "contact@thehive.com",
+    "officialInstagram": null,
+    "description": "Shared desks and meeting rooms near Phloen Chit BTS.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://smart.com.kh/smart-startup-space",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Smart Startup Space",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Koh Pich",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "1st floor, Connexion Building, Koh Pich, Phnom Penh",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://smart.com.kh/smart-startup-space",
+    "coordinatesSourceUrl": null,
+    "website": "https://smart.com.kh/smart-startup-space",
+    "officialInstagram": null,
+    "email": "customercare@smart.com.kh",
+    "description": "Smart Axiata's workspace and community for startups and small businesses on Koh Pich.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "instagram",
+    "collection": "Koh Samui",
+    "url": "https://www.instagram.com/deskandchairsamui/",
+    "creator": "deskandchairsamui",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Desk+Chair Samui",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Chaweng",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Ring road near Lotus Chaweng, opposite Banana IT, Bo Phut, Ko Samui, Surat Thani 84320",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://www.deskandchairsamui.com/our-location",
+    "coordinatesSourceUrl": null,
+    "website": "https://www.deskandchairsamui.com/",
+    "officialInstagram": "https://www.instagram.com/deskandchairsamui/",
+    "description": "24/7 coworking with café, near Chaweng.",
+    "confidence": "HIGH",
+    "email": "info@deskandchairsamui.com"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://lemon-treehouse.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Lemon Treehouse Bangsar South",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Bangsar South",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Unit 3A-06, Tower A, Vertical Business Suite, Bangsar South City, No. 8 Jalan Kerinchi, 59200 Kuala Lumpur",
+    "latitude": null,
+    "longitude": null,
+    "verificationUrl": "https://lemon-treehouse.com/",
+    "coordinatesSourceUrl": null,
+    "website": "https://lemon-treehouse.com/",
+    "officialInstagram": null,
+    "email": "leohee@leohee.com",
+    "description": "Small coworking in Bangsar South for freelancers and small teams.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "http://theworkloft.com/",
+    "creator": "The Work Loft Silom",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "The Work Loft Silom",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Silom",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "281/19-23 NST One Building, Soi Silom 1, Silom Rd, Bangrak, Bangkok 10500",
+    "latitude": 13.728109,
+    "longitude": 100.533899,
+    "verificationUrl": "http://theworkloft.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4841595724",
+    "website": "http://theworkloft.com/",
+    "officialInstagram": null,
+    "email": "info@theworkloft.com",
+    "description": "Coworking loft over several floors just off Silom Road.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.imjerry.la/petaling-street-coworking-space/",
+    "creator": "Jerry Coworking TTDI",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Jerry Coworking TTDI",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Taman Tun Dr Ismail",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "Unit 8A, Jalan Wan Kadir 1, Taman Tun Dr Ismail, Kuala Lumpur",
+    "latitude": 3.1393423,
+    "longitude": 101.6296414,
+    "verificationUrl": "https://www.imjerry.la/petaling-street-coworking-space/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/9704427054",
+    "website": "https://www.imjerry.la/petaling-street-coworking-space/",
+    "officialInstagram": null,
+    "email": "hello@imjerry.la",
+    "description": "Neighbourhood coworking by Jerry in leafy TTDI.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://co-labs.asia/locations/co-labs-coworking-naza-tower",
+    "creator": "Co-labs Coworking Naza Tower",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Co-labs Coworking Naza Tower",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "KLCC",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "Naza Tower, 10 Persiaran KLCC, Kuala Lumpur 50088",
+    "latitude": 3.1544528,
+    "longitude": 101.7186828,
+    "verificationUrl": "https://co-labs.asia/locations/co-labs-coworking-naza-tower",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1410471151",
+    "website": "https://co-labs.asia/locations/co-labs-coworking-naza-tower",
+    "officialInstagram": null,
+    "email": "hello@co-labs.asia",
+    "description": "Coworking in Naza Tower, steps from the Twin Towers.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.escapebyetiqa.com/",
+    "creator": "Escape by Etiqa",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Escape by Etiqa",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Bangsar",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "Level 16, Menara Etiqa, Jalan Bangsar Utama 1, Bangsar, Kuala Lumpur 59000",
+    "latitude": 3.1271166,
+    "longitude": 101.6780555,
+    "verificationUrl": "https://www.escapebyetiqa.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/261874181",
+    "website": "https://www.escapebyetiqa.com/",
+    "officialInstagram": null,
+    "email": "hello@escapebyetiqa.com",
+    "description": "Sky-high coworking lounge on level 16 of Menara Etiqa in Bangsar.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://theshop-cambodia.com",
+    "creator": "The Shop 240",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "The Shop 240",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Street 240",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "39 Street 240, Chaktomuk, Daun Penh, Phnom Penh",
+    "latitude": 11.5603647,
+    "longitude": 104.9289064,
+    "verificationUrl": "https://theshop-cambodia.com",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4505479890",
+    "website": "https://theshop-cambodia.com",
+    "officialInstagram": null,
+    "email": "info@theshop-cambodia.com",
+    "description": "Bakery-café on Street 240, a calm spot to work over brunch.",
+    "confidence": "HIGH"
+   }
+  }
+ ]
+}

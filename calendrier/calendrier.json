@@ -17,19 +17,6 @@
  },
  {
   "date": "2026-12-13",
-  "heure": "10:00",
-  "canaux": [
-   "Instagram Story",
-   "Facebook Story"
-  ],
-  "quoi": "Story : repartager le post de 12:00 + sondage",
-  "source": "règle",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2026-12-13 10:00 Story : repartager le post de 12:00 + sondage"
- },
- {
-  "date": "2026-12-13",
   "heure": "11:00",
   "canaux": [
    "Pinterest"
@@ -1379,18 +1366,6 @@
  },
  {
   "date": "2026-12-20",
-  "heure": "09:00",
-  "canaux": [
-   "Pinterest"
-  ],
-  "quoi": "Épingle : couverture du carrousel du jour (lien Pulse)",
-  "source": "règle",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2026-12-20 09:00 Épingle : couverture du carrousel du jour (lien Pulse)"
- },
- {
-  "date": "2026-12-20",
   "heure": "10:00",
   "canaux": [
    "TikTok (photo mode)",
@@ -1531,9 +1506,9 @@
  },
  {
   "date": "2026-12-21",
-  "heure": "09:00",
+  "heure": "08:30",
   "canaux": [
-   "Pinterest"
+   "LinkedIn"
   ],
   "quoi": "100 Abundance Rituals (e-book + workbook + pack, The 100 Essentials, Book 25)",
   "source": "calendrier/campagnes/abundance-rituals/campagne.json",
@@ -1847,19 +1822,6 @@
  },
  {
   "date": "2026-12-23",
-  "heure": "10:00",
-  "canaux": [
-   "Instagram Story",
-   "Facebook Story"
-  ],
-  "quoi": "Story : repartager le post de 12:00 + sondage",
-  "source": "règle",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2026-12-23 10:00 Story : repartager le post de 12:00 + sondage"
- },
- {
-  "date": "2026-12-23",
   "heure": "12:00",
   "canaux": [
    "TikTok (photo mode)"
@@ -2044,19 +2006,6 @@
  },
  {
   "date": "2026-12-25",
-  "heure": "10:00",
-  "canaux": [
-   "Instagram Story",
-   "Facebook Story"
-  ],
-  "quoi": "Story : repartager le post de 12:00 + sondage",
-  "source": "règle",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2026-12-25 10:00 Story : repartager le post de 12:00 + sondage"
- },
- {
-  "date": "2026-12-25",
   "heure": "12:00",
   "canaux": [
    "TikTok (photo mode)"
@@ -2140,7 +2089,7 @@
   "media": [
    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/boarding-pass/slide-01.jpg"
   ],
-  "texte": "Less than a coffee: €0.99 for a Boarding Pass, our mini guide for your first day in a new city. Visa basics, money, SIM, transport, nomad tips and a map, offline on your phone.\n\nBangkok, Kuala Lumpur, Koh Samui.\n\n👉 https://koh-nomad.app/shop?collection=BANGKOK_001_BOARDING_PASS#mini-city-guide\n\n#travel #digitalnomad #remotework #kohnomad",
+  "texte": "Less than a coffee: €0.99 for a Boarding Pass, our mini guide for your first day in a new city. Visa basics, money, SIM, transport, nomad tips and a map, offline on your phone.\n\nBangkok, Kuala Lumpur, Koh Samui. With the city's work guide, both are €4.49.\n\n👉 https://koh-nomad.app/shop?collection=BANGKOK_001_BOARDING_PASS#mini-city-guide\n\n#travel #digitalnomad #remotework #kohnomad",
   "id": "2026-12-26 08:30 Boarding Pass (mini guide d'arrivée)"
  },
  {
@@ -2321,19 +2270,6 @@
  },
  {
   "date": "2026-12-28",
-  "heure": "10:00",
-  "canaux": [
-   "Instagram Story",
-   "Facebook Story"
-  ],
-  "quoi": "Story : repartager le post de 12:00 + sondage",
-  "source": "règle",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2026-12-28 10:00 Story : repartager le post de 12:00 + sondage"
- },
- {
-  "date": "2026-12-28",
   "heure": "12:00",
   "canaux": [
    "TikTok (photo mode)"
@@ -2383,19 +2319,6 @@
   "par": "Claude → Muse",
   "texte": "Couverture du carrousel du jour, lien Pulse ou produit.",
   "id": "2026-12-29 09:00 Épingle : Where to work in Bangkok : top 3"
- },
- {
-  "date": "2026-12-29",
-  "heure": "10:00",
-  "canaux": [
-   "Instagram Story",
-   "Facebook Story"
-  ],
-  "quoi": "Story : repartager le post de 12:00 + sondage",
-  "source": "règle",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2026-12-29 10:00 Story : repartager le post de 12:00 + sondage"
  },
  {
   "date": "2026-12-29",
@@ -2639,18 +2562,6 @@
  },
  {
   "date": "2027-01-02",
-  "heure": "10:30",
-  "canaux": [
-   "LinkedIn"
-  ],
-  "quoi": "Post suivant de linkedin/queue.json",
-  "source": "linkedin/queue.json",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2027-01-02 10:30 Post suivant de linkedin/queue.json"
- },
- {
-  "date": "2027-01-02",
   "heure": "12:00",
   "canaux": [
    "TikTok (photo mode)"
@@ -2687,18 +2598,6 @@
   "par": "Claude → Muse",
   "texte": "Couverture du carrousel du jour.",
   "id": "2027-01-03 09:00 Épingle : Pulse Debate"
- },
- {
-  "date": "2027-01-03",
-  "heure": "10:30",
-  "canaux": [
-   "LinkedIn"
-  ],
-  "quoi": "Post suivant de linkedin/queue.json",
-  "source": "linkedin/queue.json",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2027-01-03 10:30 Post suivant de linkedin/queue.json"
  },
  {
   "date": "2027-01-03",
@@ -3063,18 +2962,6 @@
  },
  {
   "date": "2027-01-09",
-  "heure": "10:30",
-  "canaux": [
-   "LinkedIn"
-  ],
-  "quoi": "Post suivant de linkedin/queue.json",
-  "source": "linkedin/queue.json",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2027-01-09 10:30 Post suivant de linkedin/queue.json"
- },
- {
-  "date": "2027-01-09",
   "heure": "12:00",
   "canaux": [
    "TikTok (photo mode)"
@@ -3123,18 +3010,6 @@
   "par": "Claude → Muse",
   "texte": "Couverture du carrousel du jour.",
   "id": "2027-01-10 09:00 Épingle : Pulse Debate"
- },
- {
-  "date": "2027-01-10",
-  "heure": "10:30",
-  "canaux": [
-   "LinkedIn"
-  ],
-  "quoi": "Post suivant de linkedin/queue.json",
-  "source": "linkedin/queue.json",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2027-01-10 10:30 Post suivant de linkedin/queue.json"
  },
  {
   "date": "2027-01-10",
@@ -3488,18 +3363,6 @@
  },
  {
   "date": "2027-01-16",
-  "heure": "10:30",
-  "canaux": [
-   "LinkedIn"
-  ],
-  "quoi": "Post suivant de linkedin/queue.json",
-  "source": "linkedin/queue.json",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2027-01-16 10:30 Post suivant de linkedin/queue.json"
- },
- {
-  "date": "2027-01-16",
   "heure": "12:00",
   "canaux": [
    "TikTok (photo mode)"
@@ -3548,18 +3411,6 @@
   "par": "Claude → Muse",
   "texte": "Couverture du carrousel du jour.",
   "id": "2027-01-17 09:00 Épingle : Pulse Debate"
- },
- {
-  "date": "2027-01-17",
-  "heure": "10:30",
-  "canaux": [
-   "LinkedIn"
-  ],
-  "quoi": "Post suivant de linkedin/queue.json",
-  "source": "linkedin/queue.json",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2027-01-17 10:30 Post suivant de linkedin/queue.json"
  },
  {
   "date": "2027-01-17",
@@ -3924,18 +3775,6 @@
  },
  {
   "date": "2027-01-23",
-  "heure": "10:30",
-  "canaux": [
-   "LinkedIn"
-  ],
-  "quoi": "Post suivant de linkedin/queue.json",
-  "source": "linkedin/queue.json",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2027-01-23 10:30 Post suivant de linkedin/queue.json"
- },
- {
-  "date": "2027-01-23",
   "heure": "12:00",
   "canaux": [
    "TikTok (photo mode)"
@@ -3984,18 +3823,6 @@
   "par": "Claude → Muse",
   "texte": "Couverture du carrousel du jour.",
   "id": "2027-01-24 09:00 Épingle : Pulse Debate"
- },
- {
-  "date": "2027-01-24",
-  "heure": "10:30",
-  "canaux": [
-   "LinkedIn"
-  ],
-  "quoi": "Post suivant de linkedin/queue.json",
-  "source": "linkedin/queue.json",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2027-01-24 10:30 Post suivant de linkedin/queue.json"
  },
  {
   "date": "2027-01-24",
@@ -4345,18 +4172,6 @@
  },
  {
   "date": "2027-01-30",
-  "heure": "10:30",
-  "canaux": [
-   "LinkedIn"
-  ],
-  "quoi": "Post suivant de linkedin/queue.json",
-  "source": "linkedin/queue.json",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2027-01-30 10:30 Post suivant de linkedin/queue.json"
- },
- {
-  "date": "2027-01-30",
   "heure": "12:00",
   "canaux": [
    "TikTok (photo mode)"
@@ -4393,18 +4208,6 @@
   "par": "Claude → Muse",
   "texte": "Couverture du carrousel du jour.",
   "id": "2027-01-31 09:00 Épingle : Pulse Debate"
- },
- {
-  "date": "2027-01-31",
-  "heure": "10:30",
-  "canaux": [
-   "LinkedIn"
-  ],
-  "quoi": "Post suivant de linkedin/queue.json",
-  "source": "linkedin/queue.json",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2027-01-31 10:30 Post suivant de linkedin/queue.json"
  },
  {
   "date": "2027-01-31",

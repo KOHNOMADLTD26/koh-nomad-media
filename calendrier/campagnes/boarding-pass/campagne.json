@@ -1,11 +1,11 @@
 {
  "produit": "Boarding Pass (mini guide d'arrivée)",
  "prix": "0,99 € par ville",
- "lancement": null,
+ "lancement": "2026-12-26",
  "lancement_prevu": "2026-12-18",
- "condition": "Poster seulement quand le prix affiché sur le site est 0,99 € (aujourd'hui 1,99 USD) et que {lien} ouvre la page d'achat.",
+ "condition": "0,99 € en ligne (vérifié le 22/12 via le catalogue public).",
  "liens": {
-  "lien": null
+  "lien": "https://koh-nomad.app/shop?collection=BANGKOK_001_BOARDING_PASS#mini-city-guide"
  },
  "pulse_article": {
   "slug": "boarding-pass-land-like-a-local",
@@ -16,10 +16,7 @@
    "j": 0,
    "heure": "19:00",
    "canaux": [
-    "Instagram carrousel",
-    "Facebook page (album)",
-    "TikTok (photo mode)",
-    "Threads"
+    "TikTok (photo mode)"
    ],
    "media": [
     "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/boarding-pass/slide-01.jpg",
@@ -30,8 +27,7 @@
     "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/boarding-pass/slide-06.jpg",
     "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/boarding-pass/slide-07.jpg"
    ],
-   "mot_cle_dm": "PASS",
-   "texte": "Land like a local for €0.99 ✈️\nVisa basics, money, SIM, getting out of the airport, nomad tips and a small map: one phone-sized guide instead of 40 tabs. Bangkok, Kuala Lumpur, Koh Samui.\nComment PASS for the link 👇\n#travelhacks #digitalnomad #bangkok #kualalumpur #kohnomad"
+   "texte": "Land like a local for €0.99 ✈️\nVisa basics, money, SIM, getting out of the airport, nomad tips and a small map: one phone-sized guide instead of 40 tabs. Bangkok, Kuala Lumpur, Koh Samui.\nLink in bio 👆\n#travelhacks #digitalnomad #bangkok #kualalumpur #kohnomad"
   },
   {
    "j": 0,
@@ -42,7 +38,7 @@
    "media": [
     "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/boarding-pass/slide-01.jpg"
    ],
-   "texte": "Less than a coffee: €0.99 for a Boarding Pass, our mini guide for your first day in a new city. Visa basics, money, SIM, transport, nomad tips and a map, offline on your phone.\n\nBangkok, Kuala Lumpur, Koh Samui.\n\n👉 {lien}\n\n#travel #digitalnomad #remotework #kohnomad"
+   "texte": "Less than a coffee: €0.99 for a Boarding Pass, our mini guide for your first day in a new city. Visa basics, money, SIM, transport, nomad tips and a map, offline on your phone.\n\nBangkok, Kuala Lumpur, Koh Samui. With the city's work guide, both are €4.49.\n\n👉 {lien}\n\n#travel #digitalnomad #remotework #kohnomad"
   },
   {
    "j": 0,
@@ -57,43 +53,17 @@
    "note": "Tableau Southeast Asia, lien = {lien}"
   },
   {
-   "j": 0,
-   "heure": "20:00",
-   "canaux": [
-    "Groupe Facebook (1 groupe)"
-   ],
-   "media": [
-    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/boarding-pass/slide-01.jpg"
-   ],
-   "texte": "For anyone flying into Bangkok, KL or Koh Samui soon: we made a tiny arrival guide (visa basics, money, SIM, airport transport, tips), €0.99. Questions welcome here too 🙂 {lien}"
-  },
-  {
    "j": 1,
    "heure": "19:00",
    "canaux": [
-    "Instagram Reel",
     "TikTok",
-    "Facebook Reel",
     "YouTube Shorts"
    ],
    "media": [
     "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/boarding-pass/reel.mp4"
    ],
    "musique": "Ajouter un son tendance (fichier muet)",
-   "mot_cle_dm": "PASS",
-   "texte": "Day one in a new city, sorted for €0.99 ✈️ Comment PASS for the link.\n#travelhacks #digitalnomad #kohnomad"
-  },
-  {
-   "j": 2,
-   "heure": "10:00",
-   "canaux": [
-    "Instagram Story",
-    "Facebook Story"
-   ],
-   "media": [
-    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/boarding-pass/slide-01.jpg"
-   ],
-   "texte": "Sticker lien : {lien} · Quiz « Which city is next for you? »"
+   "texte": "Day one in a new city, sorted for €0.99 ✈️ Link in bio.\n#travelhacks #digitalnomad #kohnomad"
   }
  ]
 }

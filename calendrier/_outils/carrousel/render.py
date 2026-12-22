@@ -151,7 +151,7 @@ def slides(p):
         else:
             items=''.join(f'<div class="glass li"><i>{j}</i><span>{html.escape(x)}</span></div>' for j,x in enumerate(s[2],1))
             out.append(page(f"""<div style="margin-top:120px">{BEAT}</div><div class="tt">{hl(s[1])}</div><div class="lis">{items}</div>""",k,n))
-    out.append(page(f"""<div class="kw">Comment</div><div class="kwb{' m' if len(p['kw'])>6 else ''}">“{p['kw']}”</div>
+    out.append(page(f"""<div class="kw">{p.get('kw_label','Comment')}</div><div class="kwb{' m' if len(p['kw'])>6 else ''}">{p['kw'] if p.get('kw_label') else '“'+p['kw']+'”'}</div>
 <div class="stm" style="font-size:44px;margin:30px 0 40px">{html.escape(p['cta'])}</div>
 <div class="glass"><div class="link"><div><small>LINK IN BIO</small><b>{p.get('url','koh-nomad.app/pulse')}</b></div><span class="arr">↗</span></div></div>
 <div class="meta" style="margin-top:30px"><span class="pill">{p.get('pill','Free · No account needed')}</span><span class="ghost">Save · Share</span></div>

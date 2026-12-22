@@ -1,0 +1,34 @@
+[
+ {
+  "image": "choose-ai-model-for-your-work.jpg",
+  "title": "How to choose the right AI model for your work",
+  "description": "Google just launched Gemini Helium, a leaner model for everyday tasks. 5 simple steps to compare AI models on your own work before you switch. Read on KOH NOMAD Pulse",
+  "link": "https://koh-nomad.app/guides/news-2026-12-22-gemini-helium-google-cheaper-ai",
+  "board": "AI & Tools",
+  "statut": "à publier"
+ },
+ {
+  "image": "access-token-security-checklist.jpg",
+  "title": "Access token security checklist for small businesses",
+  "description": "A stolen GitHub token opened the door to the Redis breach. 5 quick actions to protect your apps, code and customer data. Read on KOH NOMAD Pulse",
+  "link": "https://koh-nomad.app/guides/news-2026-12-22-redis-breach-github-token",
+  "board": "Cybersecurity",
+  "statut": "à publier"
+ },
+ {
+  "image": "flight-strike-travel-checklist.jpg",
+  "title": "Flying during an airport strike: 5 step checklist",
+  "description": "Eight Spanish airports run under strike rules this holiday season. What to check before you fly, how to book and how to protect your work days. Read on KOH NOMAD Pulse",
+  "link": "https://koh-nomad.app/guides/news-2026-12-22-spain-air-traffic-strike-christmas-flights",
+  "board": "Digital Nomad Life",
+  "statut": "à publier"
+ },
+ {
+  "image": "bangkok-new-year-countdown-guide.jpg",
+  "title": "Bangkok New Year 2027: where to count down",
+  "description": "CentralWorld, ICONSIAM or One Bangkok? Dates, places and late trains for New Year's Eve in Bangkok, plus an island option on Koh Samui. Read on KOH NOMAD Pulse",
+  "link": "https://koh-nomad.app/guides/news-2026-12-22-bangkok-new-year-2027-countdown-guide",
+  "board": "Southeast Asia",
+  "statut": "à publier"
+ }
+]

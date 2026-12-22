@@ -1,0 +1,1388 @@
+{
+ "version": 1,
+ "command": "social_saved_sync",
+ "requestedBy": "Founder",
+ "generatedAt": "2026-12-22T08:00:00.000Z",
+ "items": [
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/node/6222576525",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Berm Berm Coffees",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Melbourne Avenue, ក្រុងសៀមរាប, 171210",
+    "latitude": 13.3768201,
+    "longitude": 103.8247215,
+    "verificationUrl": "https://www.openstreetmap.org/node/6222576525",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6222576525",
+    "website": "https://www.bermberm.com/",
+    "officialInstagram": null,
+    "email": "bermbermcoffee@gmail.com",
+    "description": "Café with Wi-Fi in Siem Reap, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/node/3327899888",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "The Little Red Fox Espresso Cafe",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "593 ផ្លូវ ហាប់ហ្គាង, ក្រុងសៀមរាប, 123456",
+    "latitude": 13.3574412,
+    "longitude": 103.8564709,
+    "verificationUrl": "https://www.openstreetmap.org/node/3327899888",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3327899888",
+    "website": "https://www.thelittleredfoxespresso.com/",
+    "officialInstagram": null,
+    "email": "admin@thelittleredfoxespresso.com",
+    "description": "Café with Wi-Fi in Siem Reap, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/node/4672897489",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Coffee Town",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ផ្លូវ ៩, ក្រុងសៀមរាប, 171000",
+    "latitude": 13.3540859,
+    "longitude": 103.8549455,
+    "verificationUrl": "https://www.openstreetmap.org/node/4672897489",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4672897489",
+    "website": "https://www.facebook.com/coffeetownsiemreap",
+    "officialInstagram": null,
+    "email": "omakaseguide@gmail.com",
+    "description": "Café with Wi-Fi in Siem Reap, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/node/13523148513",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "The Village Bakery and Café",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ផ្លូវ ហាប់ហ្គាង, ក្រុងសៀមរាប, 123456",
+    "latitude": 13.3573741,
+    "longitude": 103.8568957,
+    "verificationUrl": "https://www.openstreetmap.org/node/13523148513",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13523148513",
+    "website": null,
+    "officialInstagram": null,
+    "email": "thevillagebakerysr@gmail.com",
+    "description": "Café with Wi-Fi in Siem Reap, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/node/3141337334",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "BioLab Café",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "#0418 ផ្លូវ ២២, ក្រុងសៀមរាប, 171000",
+    "latitude": 13.3559425,
+    "longitude": 103.859535,
+    "verificationUrl": "https://www.openstreetmap.org/node/3141337334",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3141337334",
+    "website": "https://biolabcafe.com/",
+    "officialInstagram": null,
+    "email": "info@biolabcafe.com",
+    "description": "Café in Siem Reap, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/node/3600775097",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "AngkorHUB - Coworking & Café",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "896 AngkorHUB Alley, ក្រុងសៀមរាប, 171202",
+    "latitude": 13.3525542,
+    "longitude": 103.8512893,
+    "verificationUrl": "https://www.openstreetmap.org/node/3600775097",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3600775097",
+    "website": "https://angkorhub.com",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Siem Reap, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/way/1346512287",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Mocha & Krem",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ផ្លូវ ៥៣, Vincent Consultacy Services, 171202",
+    "latitude": 13.3574549,
+    "longitude": 103.8506998,
+    "verificationUrl": "https://www.openstreetmap.org/way/1346512287",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1346512287",
+    "website": "https://reservations@reservoirhotels.com",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Siem Reap, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/node/13786437018",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Wat Chocolate",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ផ្លូវ ព្រះសង្ឃរាជ ទេព វង្ស, ក្រុងសៀមរាប, 123456",
+    "latitude": 13.3581737,
+    "longitude": 103.8549636,
+    "verificationUrl": "https://www.openstreetmap.org/node/13786437018",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13786437018",
+    "website": "https://www.watchocolate.com/",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Siem Reap, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/node/11099392937",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Grace Café",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Preah Norodom Sihamoni Street, ក្រុងសៀមរាប, 171253",
+    "latitude": 13.3731941,
+    "longitude": 103.8568054,
+    "verificationUrl": "https://www.openstreetmap.org/node/11099392937",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11099392937",
+    "website": "https://www.facebook.com/GraceCafeSiemReap",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Siem Reap, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/node/2921644025",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "The 1961 Coffee and Art Space",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ផ្លូវ ២០ ឧសភា, ក្រុងសៀមរាប, 171201",
+    "latitude": 13.370042,
+    "longitude": 103.8632622,
+    "verificationUrl": "https://www.openstreetmap.org/node/2921644025",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/2921644025",
+    "website": "https://www.facebook.com/the1961sr/",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Siem Reap, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/node/569017232",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "The Blue Pumpkin",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "563 ផ្លូវ២ធ្នូ, ក្រុងសៀមរាប, 171000",
+    "latitude": 13.3548489,
+    "longitude": 103.8553677,
+    "verificationUrl": "https://www.openstreetmap.org/node/569017232",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/569017232",
+    "website": "https://tbpumpkin.com/",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Siem Reap, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/node/13648819001",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "POPLE Cafe & Tours",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "រុក្ខវិថី ព្រះសីហនុ, ក្រុងសៀមរាប, 171201",
+    "latitude": 13.368199,
+    "longitude": 103.861383,
+    "verificationUrl": "https://www.openstreetmap.org/node/13648819001",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13648819001",
+    "website": "https://www.pople.life/",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Siem Reap, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/node/14356089746",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Fame Cafe",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ផ្លូវ អ៊ុំ ឃុន, ក្រុងសៀមរាប, 123456",
+    "latitude": 13.3611804,
+    "longitude": 103.8544827,
+    "verificationUrl": "https://www.openstreetmap.org/node/14356089746",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/14356089746",
+    "website": "https://www.facebook.com/famecoffeeandbakery",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Siem Reap, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/node/2841140522",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "New Leaf Book Cafe",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ផ្លូវ ៩, ក្រុងសៀមរាប, 171000",
+    "latitude": 13.3545012,
+    "longitude": 103.8562571,
+    "verificationUrl": "https://www.openstreetmap.org/node/2841140522",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/2841140522",
+    "website": "https://newleafeatery.com/",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Siem Reap, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/node/6585796828",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "the Globalhub",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "P3 ផ្លូវ ផ្សារកណ្តាល, ក្រុងសៀមរាប, 123456",
+    "latitude": 13.3572211,
+    "longitude": 103.8556033,
+    "verificationUrl": "https://www.openstreetmap.org/node/6585796828",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6585796828",
+    "website": "https://www.globalteer.org/theglobalhub",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Siem Reap, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/node/3248764120",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Jungle Burger",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ផ្លូវ ២៦, ក្រុងសៀមរាប, 171000",
+    "latitude": 13.3543496,
+    "longitude": 103.8580934,
+    "verificationUrl": "https://www.openstreetmap.org/node/3248764120",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3248764120",
+    "website": "https://www.jungleburgersiemreap.com/",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Siem Reap, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/node/4557097093",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Gelato Lab",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "The Alley, ក្រុងសៀមរាប, 171000",
+    "latitude": 13.3541966,
+    "longitude": 103.8540212,
+    "verificationUrl": "https://www.openstreetmap.org/node/4557097093",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4557097093",
+    "website": "https://facebook.com/gelatolabsiemreap",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Siem Reap, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/node/2936643031",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Beyond Unique Escapes",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "213 វិថី ព្រះនរោត្ដមសីហមុនី, ក្រុងសៀមរាប, 123456",
+    "latitude": 13.3541911,
+    "longitude": 103.8537373,
+    "verificationUrl": "https://www.openstreetmap.org/node/2936643031",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/2936643031",
+    "website": "https://tbpumpkin.com/",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Siem Reap, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/node/4180334416",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Joe to Go",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "វិថី​ស៊ីវុត្ថា, ក្រុងសៀមរាប, 171000",
+    "latitude": 13.3543404,
+    "longitude": 103.8535528,
+    "verificationUrl": "https://www.openstreetmap.org/node/4180334416",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4180334416",
+    "website": "https://www.joetogo.org",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Siem Reap, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/node/5470357221",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "My Little Cafe",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ផ្លូវ តាភុល, ក្រុងសៀមរាប, 123456",
+    "latitude": 13.3601318,
+    "longitude": 103.8530192,
+    "verificationUrl": "https://www.openstreetmap.org/node/5470357221",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5470357221",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Siem Reap, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/node/4350538892",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Temple Coffee n Bakery",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ផ្លូវ ៨, ក្រុងសៀមរាប, 171000",
+    "latitude": 13.3546506,
+    "longitude": 103.8545456,
+    "verificationUrl": "https://www.openstreetmap.org/node/4350538892",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4350538892",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Siem Reap, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/node/8117112865",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "June Cafè",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Kruy Psar Ler, ក្រុងសៀមរាប, 171209",
+    "latitude": 13.3488981,
+    "longitude": 103.8770529,
+    "verificationUrl": "https://www.openstreetmap.org/node/8117112865",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/8117112865",
+    "website": "https://june-cafe-by-malinin.business.site/",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café in Siem Reap, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/node/11821038173",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Domo Café",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ផ្លូវ ទន្លេ, ក្រុងសៀមរាប, 171201",
+    "latitude": 13.3656947,
+    "longitude": 103.8625172,
+    "verificationUrl": "https://www.openstreetmap.org/node/11821038173",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11821038173",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Siem Reap, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/node/14382588301",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Vintage Siem Reap",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Wat Damnak Market Street, ក្រុងសៀមរាប, 171000",
+    "latitude": 13.3506004,
+    "longitude": 103.8567616,
+    "verificationUrl": "https://www.openstreetmap.org/node/14382588301",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/14382588301",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Siem Reap, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/way/504235040",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "M21-Café",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "21 ផ្លូវ​ ផ្សារដើម ក្រលាញ់, ក្រុងសៀមរាប, 171253",
+    "latitude": 13.3751584,
+    "longitude": 103.8508527,
+    "verificationUrl": "https://www.openstreetmap.org/way/504235040",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/504235040",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Siem Reap, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/way/515735887",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Tag Café",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ផ្លូវ ២៦ វត្តបូព៌, ក្រុងសៀមរាប, 171209",
+    "latitude": 13.3530089,
+    "longitude": 103.8625955,
+    "verificationUrl": "https://www.openstreetmap.org/way/515735887",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/515735887",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Siem Reap, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/node/12600542137",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Krousar Café",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ផ្លូវ សាលាកំរើក, ក្រុងសៀមរាប, 171204",
+    "latitude": 13.3494626,
+    "longitude": 103.8586685,
+    "verificationUrl": "https://www.openstreetmap.org/node/12600542137",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12600542137",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Siem Reap, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/node/12600542136",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "New York Bagels",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Street No. D.36, ក្រុងសៀមរាប, 171209",
+    "latitude": 13.3531902,
+    "longitude": 103.8587485,
+    "verificationUrl": "https://www.openstreetmap.org/node/12600542136",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12600542136",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Siem Reap, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/node/10709317705",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "3 Spoon Restaurant",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ផ្លូវ ២១, ក្រុងសៀមរាប, 171002",
+    "latitude": 13.3576011,
+    "longitude": 103.861304,
+    "verificationUrl": "https://www.openstreetmap.org/node/10709317705",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/10709317705",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Siem Reap, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/node/2500267086",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "The Sun",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ផ្លូវ ៨, ក្រុងសៀមរាប, 171000",
+    "latitude": 13.3544673,
+    "longitude": 103.8541376,
+    "verificationUrl": "https://www.openstreetmap.org/node/2500267086",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/2500267086",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Siem Reap, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/way/505408732",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "CAFE Roly Poly",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ផ្លូវ វត្ត​ដំណាក់, ក្រុងសៀមរាប, 171000",
+    "latitude": 13.3501043,
+    "longitude": 103.8555195,
+    "verificationUrl": "https://www.openstreetmap.org/way/505408732",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/505408732",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Siem Reap, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/node/5219302022",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Happy Tite Jam Cafe",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ផ្លូវ ផ្សារកណ្តាល, ក្រុងសៀមរាប, 123456",
+    "latitude": 13.3573408,
+    "longitude": 103.854904,
+    "verificationUrl": "https://www.openstreetmap.org/node/5219302022",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5219302022",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Siem Reap, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/way/1454904760",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Brolaom Coffee",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ផ្លូវ ២៥, ក្រុងសៀមរាប, 171000",
+    "latitude": 13.3546855,
+    "longitude": 103.8582022,
+    "verificationUrl": "https://www.openstreetmap.org/way/1454904760",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1454904760",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Siem Reap, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/node/5344710123",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Waffles & Coffee",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ផ្លូវ ហាប់ហ្គាង, ក្រុងសៀមរាប, 123456",
+    "latitude": 13.3571512,
+    "longitude": 103.856904,
+    "verificationUrl": "https://www.openstreetmap.org/node/5344710123",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5344710123",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Siem Reap, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/node/14356089748",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "TUBE Coffee",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ផ្លូវ អ៊ុំ ឃុន, ក្រុងសៀមរាប, 123456",
+    "latitude": 13.3608288,
+    "longitude": 103.8550931,
+    "verificationUrl": "https://www.openstreetmap.org/node/14356089748",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/14356089748",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Siem Reap, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/node/13194840620",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "The Corner Cafe II",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ផ្លូវ ២០ ឧសភា, ក្រុងសៀមរាប, 171253",
+    "latitude": 13.3830521,
+    "longitude": 103.8663446,
+    "verificationUrl": "https://www.openstreetmap.org/node/13194840620",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13194840620",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Siem Reap, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/node/13959316466",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Amélie Cafe",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ផ្លូវ ២៦ វត្តបូព៌, ក្រុងសៀមរាប, 171209",
+    "latitude": 13.3530718,
+    "longitude": 103.8622629,
+    "verificationUrl": "https://www.openstreetmap.org/node/13959316466",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13959316466",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Siem Reap, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/way/1197739171",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "V Team Coffee",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "វិថី អាចារ្យហែមចៀវ, ក្រុងសៀមរាប, 171209",
+    "latitude": 13.3550858,
+    "longitude": 103.8594733,
+    "verificationUrl": "https://www.openstreetmap.org/way/1197739171",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1197739171",
+    "website": "https://www.facebook.com/vteamcoffee",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café in Siem Reap, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/node/2534631067",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Sister Srey Café",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "វិថី ពោធិកំបោរ, ក្រុងសៀមរាប, 171000",
+    "latitude": 13.3538998,
+    "longitude": 103.8560657,
+    "verificationUrl": "https://www.openstreetmap.org/node/2534631067",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/2534631067",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Siem Reap, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/node/3482814128",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Blend Cafe",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "C14 ផ្លូវ ផ្សារកណ្តាល, ក្រុងសៀមរាប, 123456",
+    "latitude": 13.3574166,
+    "longitude": 103.8544254,
+    "verificationUrl": "https://www.openstreetmap.org/node/3482814128",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3482814128",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Siem Reap, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/node/10019777479",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Astro Coffee & Eatery",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Chocolate Road, ក្រុងសៀមរាប, 171204",
+    "latitude": 13.3472464,
+    "longitude": 103.8631156,
+    "verificationUrl": "https://www.openstreetmap.org/node/10019777479",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/10019777479",
+    "website": "https://www.foodpanda.com.kh/en/restaurant/pjbe/astro-coffee-and-eatery",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café in Siem Reap, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/node/13951109038",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "PINK Coffee",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Angkor Tree Street, ក្រុងសៀមរាប, 171201",
+    "latitude": 13.3713696,
+    "longitude": 103.8685047,
+    "verificationUrl": "https://www.openstreetmap.org/node/13951109038",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13951109038",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Siem Reap, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/node/14079762320",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Fame Café",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "វិថី អាចារ្យហែមចៀវ, ក្រុងសៀមរាប, 171209",
+    "latitude": 13.3557554,
+    "longitude": 103.8597647,
+    "verificationUrl": "https://www.openstreetmap.org/node/14079762320",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/14079762320",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Siem Reap, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/node/14488908508",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Daily Coffee House",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ផ្លូវ តាភុល, ក្រុងសៀមរាប, 123456",
+    "latitude": 13.361795,
+    "longitude": 103.8538656,
+    "verificationUrl": "https://www.openstreetmap.org/node/14488908508",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/14488908508",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Siem Reap, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/node/5780852353",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Bloom",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ផ្លូវ២ធ្នូ, ក្រុងសៀមរាប, 171000",
+    "latitude": 13.3566627,
+    "longitude": 103.8541795,
+    "verificationUrl": "https://www.openstreetmap.org/node/5780852353",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5780852353",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Siem Reap, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/node/4320545894",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Snow village",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ផ្លូវ អេ៥, ក្រុងសៀមរាប, 123456",
+    "latitude": 13.3595166,
+    "longitude": 103.8551244,
+    "verificationUrl": "https://www.openstreetmap.org/node/4320545894",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4320545894",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Siem Reap, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  }
+ ]
+}

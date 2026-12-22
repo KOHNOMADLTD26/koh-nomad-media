@@ -1,0 +1,1868 @@
+{
+ "version": 1,
+ "command": "social_saved_sync",
+ "requestedBy": "Founder",
+ "generatedAt": "2026-12-22T08:00:00.000Z",
+ "items": [
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/14315477613",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Nomad Living Co-Working",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "12/65 ถนนทวีราษฎร์ภักดี, อำเภอเกาะสมุย, 84330",
+    "latitude": 9.5708118,
+    "longitude": 99.9908997,
+    "verificationUrl": "https://www.openstreetmap.org/node/14315477613",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/14315477613",
+    "website": "https://nomadlivingsamui.com",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Coworking space with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/5577529267",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Be Productive Lamai Coworking",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "145/1 Hat Lamai 4, อำเภอเกาะสมุย, 84310",
+    "latitude": 9.4698801,
+    "longitude": 100.0485766,
+    "verificationUrl": "https://www.openstreetmap.org/node/5577529267",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5577529267",
+    "website": "https://beproductive.place",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Coworking space in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/11810944900",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Magical Garden",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "78 Thanon Laan Thong, อำเภอเกาะสมุย, 84320",
+    "latitude": 9.5592912,
+    "longitude": 100.029318,
+    "verificationUrl": "https://www.openstreetmap.org/node/11810944900",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11810944900",
+    "website": "http://www.magicalweedgarden.com",
+    "officialInstagram": null,
+    "email": "sonsamuigarden@gmail.com",
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/8219683718",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Beach Coconuts Bowls Samui",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "15 Moo 1 Thanon Haad Bo Phut, อำเภอเกาะสมุย, 84320",
+    "latitude": 9.5595928,
+    "longitude": 100.0318135,
+    "verificationUrl": "https://www.openstreetmap.org/node/8219683718",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/8219683718",
+    "website": "https://beachcoconutsbowls.com/",
+    "officialInstagram": null,
+    "email": "beachcoconuts.kohsamui@gmail.com",
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/6380706385",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "futurehippie café",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "276/1 Moo 3 Nara Taling Ngam, อำเภอเกาะสมุย, 84010",
+    "latitude": 9.4572521,
+    "longitude": 99.9345773,
+    "verificationUrl": "https://www.openstreetmap.org/node/6380706385",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6380706385",
+    "website": "https://www.futurehippie.life/",
+    "officialInstagram": null,
+    "email": "info@futurehippie.life",
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/7079677504",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Spices Cafe",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ถนนทวีราษฎร์ภักดี, อำเภอเกาะสมุย, 84330",
+    "latitude": 9.5718506,
+    "longitude": 99.989966,
+    "verificationUrl": "https://www.openstreetmap.org/node/7079677504",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/7079677504",
+    "website": null,
+    "officialInstagram": null,
+    "email": "spicescafesamui@gmail.com",
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/7003434285",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Charmer",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "257 ซอยหาดเฉวง 6, อำเภอเกาะสมุย, 84320",
+    "latitude": 9.5434928,
+    "longitude": 100.0444384,
+    "verificationUrl": "https://www.openstreetmap.org/node/7003434285",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/7003434285",
+    "website": null,
+    "officialInstagram": null,
+    "email": "lanacharmer@gmail.com",
+    "description": "Café in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/way/190554167",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "No.11 CAFE & BAR",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "125/17 หมู่3, Koh Samui, 84310",
+    "latitude": 9.4555605,
+    "longitude": 100.0409329,
+    "verificationUrl": "https://www.openstreetmap.org/way/190554167",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/190554167",
+    "website": "https://www.instagram.com/no11.kohsamui/",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/5344089027",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Charm Thong Cafe",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ถนนเฉวง-เชิงมนต์, อำเภอเกาะสมุย, 24320",
+    "latitude": 9.5650663,
+    "longitude": 100.0821602,
+    "verificationUrl": "https://www.openstreetmap.org/node/5344089027",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5344089027",
+    "website": "https://www.facebook.com/Charmthongres",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/11499420184",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "No.11 CAFE & BAR, Koh Samui",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "125/17 หมู่ 3, Koh Samui, 84310",
+    "latitude": 9.4555552,
+    "longitude": 100.0409325,
+    "verificationUrl": "https://www.openstreetmap.org/node/11499420184",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11499420184",
+    "website": "https://www.instagram.com/no11.kohsamui/",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/10677832505",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Homegrown x Café K.O.B",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ถนนทวีราษฎร์ภักดี, อำเภอเกาะสมุย, 84310",
+    "latitude": 9.4438231,
+    "longitude": 100.0241404,
+    "verificationUrl": "https://www.openstreetmap.org/node/10677832505",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/10677832505",
+    "website": "https://cafekob.com/",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/3208702888",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Cafe 69",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ถนนทวีราษฎร์ภักดี, อำเภอเกาะสมุย, 84320",
+    "latitude": 9.5590226,
+    "longitude": 100.0255659,
+    "verificationUrl": "https://www.openstreetmap.org/node/3208702888",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3208702888",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/6711644085",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "HOLIDAY CAFE",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ถนนทวีราษฎร์ภักดี, อำเภอเกาะสมุย, 84310",
+    "latitude": 9.4529315,
+    "longitude": 100.0390926,
+    "verificationUrl": "https://www.openstreetmap.org/node/6711644085",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6711644085",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/way/1431615336",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "A PIECE OF CAKE",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "25, 48 Chumchon Chaweng Yai Soi 3, อำเภอเกาะสมุย, 84320",
+    "latitude": 9.5348001,
+    "longitude": 100.0422088,
+    "verificationUrl": "https://www.openstreetmap.org/way/1431615336",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1431615336",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/6324762185",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Le Café Gourmand",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "หาดละไม, อำเภอเกาะสมุย, 84310",
+    "latitude": 9.4647455,
+    "longitude": 100.0439221,
+    "verificationUrl": "https://www.openstreetmap.org/node/6324762185",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6324762185",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/5109096929",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Phaluang Coffee House",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "29/4 ถนนทวีราษฎร์ภักดี, อำเภอเกาะสมุย, 84310",
+    "latitude": 9.4583043,
+    "longitude": 99.9887155,
+    "verificationUrl": "https://www.openstreetmap.org/node/5109096929",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5109096929",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/6283590588",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Tree Bridge Coffee Samui",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Way to Waterfall 2, อำเภอเกาะสมุย, 84330",
+    "latitude": 9.5359224,
+    "longitude": 99.9908297,
+    "verificationUrl": "https://www.openstreetmap.org/node/6283590588",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6283590588",
+    "website": "https://www.treebridgezipline.com",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/10724496949",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Friends of Friends",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Haa Chaweng 1, อำเภอเกาะสมุย, 24320",
+    "latitude": 9.5116876,
+    "longitude": 100.0547057,
+    "verificationUrl": "https://www.openstreetmap.org/node/10724496949",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/10724496949",
+    "website": "http://friendsofsamui.com/",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/4941364223",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Chao Doi",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ถนนทวีราษฎร์ภักดี, อำเภอเกาะสมุย, 84140",
+    "latitude": 9.5344254,
+    "longitude": 99.9359636,
+    "verificationUrl": "https://www.openstreetmap.org/node/4941364223",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4941364223",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/10680019005",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Pure Vegan Heaven",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "131/1 หาดละไม, อำเภอเกาะสมุย, 84310",
+    "latitude": 9.4675893,
+    "longitude": 100.0469087,
+    "verificationUrl": "https://www.openstreetmap.org/node/10680019005",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/10680019005",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/5996740590",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Esan Inter",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ถนนทวีราษฎร์ภักดี, อำเภอเกาะสมุย, 84310",
+    "latitude": 9.4717626,
+    "longitude": 100.0482637,
+    "verificationUrl": "https://www.openstreetmap.org/node/5996740590",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5996740590",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/12861731860",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Roaming Coffee",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Had Lamai, อำเภอเกาะสมุย, 84310",
+    "latitude": 9.4688823,
+    "longitude": 100.0478298,
+    "verificationUrl": "https://www.openstreetmap.org/node/12861731860",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12861731860",
+    "website": "https://www.facebook.com/ChinnawatVeerasakul",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/5928548985",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Home Anchan",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ถนนทวีราษฎร์ภักดี, อำเภอเกาะสมุย, 84310",
+    "latitude": 9.4695813,
+    "longitude": 100.0403688,
+    "verificationUrl": "https://www.openstreetmap.org/node/5928548985",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5928548985",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/5109091524",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Deezap",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ถนนทวีราษฎร์ภักดี, อำเภอเกาะสมุย, 84320",
+    "latitude": 9.5658726,
+    "longitude": 100.0160994,
+    "verificationUrl": "https://www.openstreetmap.org/node/5109091524",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5109091524",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/3981237189",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Samui Food Factory",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "80/11 ถนนทวีราษฎร์ภักดี, อำเภอเกาะสมุย, 84140",
+    "latitude": 9.465449,
+    "longitude": 100.0397509,
+    "verificationUrl": "https://www.openstreetmap.org/node/3981237189",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3981237189",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/way/1433944491",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "ME-KHWAM-SOOK",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "123, อำเภอเกาะสมุย, 84320",
+    "latitude": 9.5219002,
+    "longitude": 100.0483741,
+    "verificationUrl": "https://www.openstreetmap.org/way/1433944491",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1433944491",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/5358742324",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Nun Bao",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Pang Ka, อำเภอเกาะสมุย, 84010",
+    "latitude": 9.4273639,
+    "longitude": 99.9376496,
+    "verificationUrl": "https://www.openstreetmap.org/node/5358742324",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5358742324",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/10677420206",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Breadie",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ถนนทวีราษฎร์ภักดี, อำเภอเกาะสมุย, 84310",
+    "latitude": 9.4733739,
+    "longitude": 100.0429219,
+    "verificationUrl": "https://www.openstreetmap.org/node/10677420206",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/10677420206",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/8675712617",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "To be sweet",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ถนนทวีราษฎร์ภักดี, อำเภอเกาะสมุย, 84310",
+    "latitude": 9.5029317,
+    "longitude": 100.0544266,
+    "verificationUrl": "https://www.openstreetmap.org/node/8675712617",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/8675712617",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/5468423621",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Samui Elephant Sanctuary Bophut",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ถนนทวีราษฎร์ภักดี, อำเภอเกาะสมุย, 84320",
+    "latitude": 9.5493189,
+    "longitude": 100.0378218,
+    "verificationUrl": "https://www.openstreetmap.org/node/5468423621",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5468423621",
+    "website": "https://www.samuielephantsanctuary.org/",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/6165083186",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Samui Paleang",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ถนนทวีราษฎร์ภักดี, อำเภอเกาะสมุย, 84310",
+    "latitude": 9.5120566,
+    "longitude": 100.0514074,
+    "verificationUrl": "https://www.openstreetmap.org/node/6165083186",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6165083186",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/11665431981",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "44square-wa cafe",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "20/22 Sunset Avenue, อำเภอเกาะสมุย, 84140",
+    "latitude": 9.4979768,
+    "longitude": 99.9558651,
+    "verificationUrl": "https://www.openstreetmap.org/node/11665431981",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11665431981",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/5318388522",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Prava",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Mae Nam 5, อำเภอเกาะสมุย, 84330",
+    "latitude": 9.5702723,
+    "longitude": 99.9970013,
+    "verificationUrl": "https://www.openstreetmap.org/node/5318388522",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5318388522",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/6104207519",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Le Dry",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "80/24 Haa Chaweng 1, อำเภอเกาะสมุย, 84320",
+    "latitude": 9.5118867,
+    "longitude": 100.0546725,
+    "verificationUrl": "https://www.openstreetmap.org/node/6104207519",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6104207519",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/4279947490",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "The Coffee Room",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ถนนทวีราษฎร์ภักดี, อำเภอเกาะสมุย, 84320",
+    "latitude": 9.5605143,
+    "longitude": 100.0232174,
+    "verificationUrl": "https://www.openstreetmap.org/node/4279947490",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4279947490",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/7069181885",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Homemade Burgers and Sandwiches",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ถนนทวีราษฎร์ภักดี, อำเภอเกาะสมุย, 84330",
+    "latitude": 9.5776736,
+    "longitude": 99.971755,
+    "verificationUrl": "https://www.openstreetmap.org/node/7069181885",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/7069181885",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/11665431980",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Samui Chocolate",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "32/3 ถนนทวีราษฎร์ภักดี, อำเภอเกาะสมุย, 84140",
+    "latitude": 9.4630423,
+    "longitude": 99.9863369,
+    "verificationUrl": "https://www.openstreetmap.org/node/11665431980",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11665431980",
+    "website": "https://www.instagram.com/samui.chocolate/",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/4192773895",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Grasshopper",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ถนนสายบ่อผุด-ปลายแหลม, อำเภอเกาะสมุย, 84320",
+    "latitude": 9.5686217,
+    "longitude": 100.0617141,
+    "verificationUrl": "https://www.openstreetmap.org/node/4192773895",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4192773895",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/5403498825",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Sweet sisters",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "4170, อำเภอเกาะสมุย, 84010",
+    "latitude": 9.4287997,
+    "longitude": 99.9872576,
+    "verificationUrl": "https://www.openstreetmap.org/node/5403498825",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5403498825",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/7870974885",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Nowi Butchery",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Nara Taling Ngam Road, อำเภอเกาะสมุย, 84140",
+    "latitude": 9.4839693,
+    "longitude": 99.9304634,
+    "verificationUrl": "https://www.openstreetmap.org/node/7870974885",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/7870974885",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/5505309822",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Schnitzel House",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ถนนหาดเฉวงใหญ่, อำเภอเกาะสมุย, 24320",
+    "latitude": 9.5294553,
+    "longitude": 100.06046,
+    "verificationUrl": "https://www.openstreetmap.org/node/5505309822",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5505309822",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/6220440489",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Mr. KAI Kitchen",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "105/62 ถนนทวีราษฎร์ภักดี, อำเภอเกาะสมุย, 84320",
+    "latitude": 9.561166,
+    "longitude": 100.022223,
+    "verificationUrl": "https://www.openstreetmap.org/node/6220440489",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6220440489",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/6300722440",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Cafe the Hill",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ซอยหาดเฉวง 4, อำเภอเกาะสมุย, 84320",
+    "latitude": 9.5367967,
+    "longitude": 100.0583402,
+    "verificationUrl": "https://www.openstreetmap.org/node/6300722440",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6300722440",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/5190430022",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "café de O",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ถนนทวีราษฎร์ภักดี, อำเภอเกาะสมุย, 84330",
+    "latitude": 9.5780359,
+    "longitude": 99.9740462,
+    "verificationUrl": "https://www.openstreetmap.org/node/5190430022",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5190430022",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/7066071848",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Le Kiosque Boulangerie Française / French Bakery",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "82/6 4170, อำเภอเกาะสมุย, 84140",
+    "latitude": 9.420479,
+    "longitude": 99.9562298,
+    "verificationUrl": "https://www.openstreetmap.org/node/7066071848",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/7066071848",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/9805938018",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Coffman@ThePierSamui",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ถนนชลวิถี, อำเภอเกาะสมุย, 84140",
+    "latitude": 9.539424,
+    "longitude": 99.9340612,
+    "verificationUrl": "https://www.openstreetmap.org/node/9805938018",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/9805938018",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/6645461485",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "The Secret brunch",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ถนนทวีราษฎร์ภักดี, อำเภอเกาะสมุย, 84310",
+    "latitude": 9.4573064,
+    "longitude": 100.0384961,
+    "verificationUrl": "https://www.openstreetmap.org/node/6645461485",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6645461485",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/12896411538",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Fraction Theory Coffeeshop",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "125/25 ถนนทวีราษฎร์ภักดี, อำเภอเกาะสมุย, 84320",
+    "latitude": 9.5405643,
+    "longitude": 100.0402999,
+    "verificationUrl": "https://www.openstreetmap.org/node/12896411538",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12896411538",
+    "website": "https://fractiontheory.com/",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/14511127540",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Izzy's Specialty Coffee",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "105/105 ถนนทวีราษฎร์ภักดี, อำเภอเกาะสมุย, 84320",
+    "latitude": 9.5614748,
+    "longitude": 100.0213886,
+    "verificationUrl": "https://www.openstreetmap.org/node/14511127540",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/14511127540",
+    "website": "https://izzyscoffeesamui.com",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/10684966705",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "GoodThings Koh Samui",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Thanon Haad Bo Phut, อำเภอเกาะสมุย, 84320",
+    "latitude": 9.5597011,
+    "longitude": 100.0311848,
+    "verificationUrl": "https://www.openstreetmap.org/node/10684966705",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/10684966705",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/6804626686",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "The Acai Café & Relax",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ถนนสายบ่อผุด-ปลายแหลม, อำเภอเกาะสมุย, 84320",
+    "latitude": 9.5644184,
+    "longitude": 100.0624248,
+    "verificationUrl": "https://www.openstreetmap.org/node/6804626686",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6804626686",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/6241264085",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Khun Yak",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ถนนเฉวง-เชิงมนต์, อำเภอเกาะสมุย, 24320",
+    "latitude": 9.5695994,
+    "longitude": 100.0818357,
+    "verificationUrl": "https://www.openstreetmap.org/node/6241264085",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6241264085",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/3464880233",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Ko Dang",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ถนนทวีราษฎร์ภักดี, อำเภอเกาะสมุย, 84140",
+    "latitude": 9.5311573,
+    "longitude": 99.9359819,
+    "verificationUrl": "https://www.openstreetmap.org/node/3464880233",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3464880233",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/4965883522",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Bangrak Cafe",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ถนนสายบ่อผุด-ปลายแหลม, อำเภอเกาะสมุย, 84320",
+    "latitude": 9.5603299,
+    "longitude": 100.0595388,
+    "verificationUrl": "https://www.openstreetmap.org/node/4965883522",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4965883522",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/5055280922",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Big Buddha Coffee Shop",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ถนนสายบ่อผุด-ปลายแหลม, อำเภอเกาะสมุย, 84320",
+    "latitude": 9.5701725,
+    "longitude": 100.06059,
+    "verificationUrl": "https://www.openstreetmap.org/node/5055280922",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5055280922",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/5109096927",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Popeye",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "หาดละไม, อำเภอเกาะสมุย, 84310",
+    "latitude": 9.4672863,
+    "longitude": 100.0460931,
+    "verificationUrl": "https://www.openstreetmap.org/node/5109096927",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5109096927",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/4522534989",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Jano",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Mae Nam 3, อำเภอเกาะสมุย, 84330",
+    "latitude": 9.5633974,
+    "longitude": 99.9993088,
+    "verificationUrl": "https://www.openstreetmap.org/node/4522534989",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4522534989",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/5323318323",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Imchai Thaifood",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "4 ถนนทวีราษฎร์ภักดี, อำเภอเกาะสมุย, 84310",
+    "latitude": 9.4720458,
+    "longitude": 100.0556925,
+    "verificationUrl": "https://www.openstreetmap.org/node/5323318323",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5323318323",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/4225396293",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Potato V-twin Coffee",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ถนนทวีราษฎร์ภักดี, อำเภอเกาะสมุย, 84310",
+    "latitude": 9.4564613,
+    "longitude": 99.992302,
+    "verificationUrl": "https://www.openstreetmap.org/node/4225396293",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4225396293",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/10689653404",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Panya",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ถนนเฉวง-เชิงมนต์, อำเภอเกาะสมุย, 24320",
+    "latitude": 9.5669122,
+    "longitude": 100.0831058,
+    "verificationUrl": "https://www.openstreetmap.org/node/10689653404",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/10689653404",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/10687414005",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Nara Coffee",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Had Lamai 3, อำเภอเกาะสมุย, 84310",
+    "latitude": 9.4692274,
+    "longitude": 100.0435995,
+    "verificationUrl": "https://www.openstreetmap.org/node/10687414005",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/10687414005",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.openstreetmap.org/node/5479514021",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Zee Coffee",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "หาดละไม, อำเภอเกาะสมุย, 84310",
+    "latitude": 9.4693986,
+    "longitude": 100.0480333,
+    "verificationUrl": "https://www.openstreetmap.org/node/5479514021",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5479514021",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Koh Samui, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+name: Réveil du site (import lieux + e-mails auto)
+# Le site n'importe le flux places-feed et n'envoie les invitations/relances
+# que lorsqu'on l'appelle. Ce réveil gratuit l'appelle toutes les heures,
+# même sans visiteur. Dépôt public = minutes Actions gratuites.
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+jobs:
+  wake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Appeler founder-batches
+        run: |
+          curl -fsS -m 120 https://koh-nomad.app/api/internal/founder-batches \
+            | python3 -c "import json,sys;d=json.load(sys.stdin);o=d.get('outreach') or {};print('sent',len(o.get('sent') or []),'failed',len(o.get('failed') or []),'bound',o.get('bound'))"

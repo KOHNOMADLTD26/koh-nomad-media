@@ -6,8 +6,6 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 
 ## Produits en attente de lancement
 
-- **Boarding Pass (mini guide d'arrivée)** (prévu 2026-12-18) : Poster seulement quand le prix affiché sur le site est 0,99 € (aujourd'hui 1,99 USD) et que le lien ouvre la page d'achat.
-- **City guides « Where to work »** (prévu 2026-12-16) : Poster seulement si le lien ouvre bien la page du city guide. Sinon décaler toute la campagne.
 - **Teaser Next destination ??? (Passport)** (prévu 2026-12-18) : Poster seulement quand https://koh-nomad.app/next-destination affiche le hublot (PR koh-nomad 621 fusionnée + Publish Lovable). Ne JAMAIS écrire le nom de la ville avant le 1er février 2027.
 
 
@@ -69,7 +67,6 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
 | 01:00 | TikTok, YouTube Shorts | (ex-Instagram) Founding Nomad €49/year | `Metricool` | 🟢 |
-| 08:30 | LinkedIn | City guides « Where to work » | `calendrier/campagnes/city-guides/campagne.json` | ⏳ |
 | 09:00 | Pinterest | Épingle : 5 rules before you let an AI agent use your Mac (ChatGPT Skydive) | `pinterest/2026-12-16/pins.json` | 🟢 |
 | 10:00 | TikTok (photo mode), LinkedIn, Pinterest | Passport · Stories (3) | `passport/posts-muse-dec13/planning.json` | 🟢 |
 | 11:00 | Pinterest | Épingle : Why AI agents need CPUs, not just GPUs: Cloudflare's $8.6B deal | `pinterest/2026-12-16/pins.json` | 🟢 |
@@ -78,7 +75,6 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | 15:00 | TikTok (photo mode), LinkedIn, Pinterest | Muse post #5 (place) | `muse-posts/queue.json` | 🟢 |
 | 15:00 | Pinterest | Épingle : Phnom Penh for digital nomads: 5 things to know before 2027 | `pinterest/2026-12-16/pins.json` | 🟢 |
 | 18:00 | Pinterest | Épingle : How world events shape your Europe to Asia flights | `pinterest/2026-12-16/pins.json` | 🟢 |
-| 19:00 | TikTok (photo mode) | City guides « Where to work » | `calendrier/campagnes/city-guides/campagne.json` | ⏳ |
 | 20:30 | Pinterest | Épingle city guide : Where to work in Siem Reap | `pinterest/city-guides/pins.json` | 🟢 |
 
 ## jeu 17/12/2026
@@ -87,53 +83,58 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 |---|---|---|---|---|
 | 01:00 | TikTok | Nomad truths #2 | `Metricool` | 🤖 |
 | 08:30 | LinkedIn | 100 Abundance Rituals (e-book + workbook + pack, The 100 Essentials, Book 25) | `calendrier/campagnes/abundance-rituals/campagne.json` | 🟢 |
+| 09:00 | Pinterest | Épingle : Build your own phone widget with AI (Claude for iPhone & Android) | `pinterest/2026-12-17/pins.json` | 🟢 |
 | 09:00 | Pinterest | 100 Abundance Rituals (e-book + workbook + pack, The 100 Essentials, Book 25) | `calendrier/campagnes/abundance-rituals/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Founding Nomad (offre de décembre) | `calendrier/campagnes/founding-nomad/campagne.json` | 🟢 |
+| 11:00 | Pinterest | Épingle : Why investors love expense software: Ramp's $78B valuation explained | `pinterest/2026-12-17/pins.json` | 🟢 |
 | 12:00 | TikTok (photo mode), LinkedIn (document/carrousel, jour ouvré sinon lundi suivant) | Carrousel Pulse 06-solo | `pulse/carrousels-pulse-dec13/planning.json` | 🟢 |
+| 13:00 | Pinterest | Épingle : What to do if an app update had malware: 5 security steps | `pinterest/2026-12-17/pins.json` | 🟢 |
 | 15:00 | TikTok (photo mode), LinkedIn, Pinterest | Muse post #6 (pulse) | `muse-posts/queue.json` | 🟢 |
+| 15:00 | Pinterest | Épingle : Airline status in 2027: 5 smart moves (American Airlines Silverbird) | `pinterest/2026-12-17/pins.json` | 🟢 |
 | 17:00 | TikTok (photo), LinkedIn | Passport · Carrousel | `passport/posts-muse-dec13/planning.json` | 🟢 |
+| 18:00 | Pinterest | Épingle : US-Vietnam trade deal: what it means for sellers and nomads | `pinterest/2026-12-17/pins.json` | 🟢 |
+| 18:00 | YouTube Shorts | Short : carrousel de 12:00 animé | `règle` | 🛠️ |
 | 19:00 | TikTok (photo mode) | 100 Abundance Rituals (e-book + workbook + pack, The 100 Essentials, Book 25) | `calendrier/campagnes/abundance-rituals/campagne.json` | 🟢 |
-| 19:00 | TikTok, YouTube Shorts | City guides « Where to work » | `calendrier/campagnes/city-guides/campagne.json` | ⏳ |
 | 20:30 | Pinterest | Épingle city guide : Where to work in Phnom Penh | `pinterest/city-guides/pins.json` | 🟢 |
+| 21:00 | Pinterest | Épingle : G20 2026 explained: Ukraine, AI and trade in 3 themes | `pinterest/2026-12-17/pins.json` | 🟢 |
 
 ## ven 18/12/2026
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
 | 01:00 | TikTok, YouTube Shorts | (ex-Instagram) Add to cart: nomad starter kit | `Metricool` | 🟢 |
-| 08:30 | LinkedIn | Boarding Pass (mini guide d'arrivée) | `calendrier/campagnes/boarding-pass/campagne.json` | ⏳ |
 | 08:30 | LinkedIn | Teaser Next destination ??? (Passport) | `calendrier/campagnes/next-destination/campagne.json` | ⏳ |
 | 09:00 | Pinterest | 100 Abundance Rituals (e-book + workbook + pack, The 100 Essentials, Book 25) | `calendrier/campagnes/abundance-rituals/campagne.json` | 🟢 |
-| 09:00 | Pinterest | Boarding Pass (mini guide d'arrivée) | `calendrier/campagnes/boarding-pass/campagne.json` | ⏳ |
 | 09:00 | Pinterest | Teaser Next destination ??? (Passport) | `calendrier/campagnes/next-destination/campagne.json` | ⏳ |
 | 12:00 | TikTok (photo mode), LinkedIn (document/carrousel, jour ouvré sinon lundi suivant) | Carrousel Pulse 07-vc | `pulse/carrousels-pulse-dec13/planning.json` | 🟢 |
 | 15:00 | TikTok (photo mode), LinkedIn, Pinterest | Muse post #7 (app) | `muse-posts/queue.json` | 🟢 |
 | 17:00 | TikTok, YouTube Shorts | Passport · Reel | `passport/posts-muse-dec13/planning.json` | 🟢 |
 | 17:00 | TikTok (vidéo), YouTube Shorts | 100 Abundance Rituals (e-book + workbook + pack, The 100 Essentials, Book 25) | `calendrier/campagnes/abundance-rituals/campagne.json` | 🟢 |
 | 17:00 | TikTok, YouTube Shorts | Teaser Next destination ??? (Passport) | `calendrier/campagnes/next-destination/campagne.json` | ⏳ |
-| 19:00 | TikTok (photo mode) | Boarding Pass (mini guide d'arrivée) | `calendrier/campagnes/boarding-pass/campagne.json` | ⏳ |
 
 ## sam 19/12/2026
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
 | 01:00 | TikTok | Me: I haven't done much this year | `Metricool` | 🤖 |
-| 08:30 | LinkedIn | City guides « Where to work » | `calendrier/campagnes/city-guides/campagne.json` | ⏳ |
 | 09:00 | Pinterest | 100 Abundance Rituals (e-book + workbook + pack, The 100 Essentials, Book 25) | `calendrier/campagnes/abundance-rituals/campagne.json` | 🟢 |
 | 12:00 | TikTok (photo mode), LinkedIn (document/carrousel, jour ouvré sinon lundi suivant) | Carrousel Pulse 08-outils | `pulse/carrousels-pulse-dec13/planning.json` | 🟢 |
 | 15:00 | TikTok (photo mode), LinkedIn, Pinterest | Muse post #8 (place) | `muse-posts/queue.json` | 🟢 |
-| 19:00 | TikTok, YouTube Shorts | Boarding Pass (mini guide d'arrivée) | `calendrier/campagnes/boarding-pass/campagne.json` | ⏳ |
+| 18:00 | YouTube Shorts | Short : carrousel de 12:00 animé | `règle` | 🛠️ |
 
 ## dim 20/12/2026
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
 | 01:00 | TikTok, YouTube Shorts | (ex-Instagram) 4 businesses you can run from a café | `Metricool` | 🟢 |
+| 09:00 | Pinterest | Épingle : Open-weight AI model for agents: how to test DeepSeek's new Flash model | `pinterest/2026-12-20/pins.json` | 🟢 |
 | 09:00 | Pinterest | 100 Abundance Rituals (e-book + workbook + pack, The 100 Essentials, Book 25) | `calendrier/campagnes/abundance-rituals/campagne.json` | 🟢 |
 | 10:00 | TikTok (photo mode), LinkedIn, Pinterest | Passport · Stories (rediffusion) | `passport/posts-muse-dec13/planning.json` | 🟢 |
+| 11:00 | Pinterest | Épingle : How to protect your face from AI avatar copies and deepfakes | `pinterest/2026-12-20/pins.json` | 🟢 |
 | 12:00 | TikTok | Carrousel 6 lieux en Asie du Sud-Est | `Metricool` | 🤖 |
 | 12:00 | TikTok (photo mode), LinkedIn (document/carrousel, jour ouvré sinon lundi suivant) | Carrousel Pulse 09-cambodge | `pulse/carrousels-pulse-dec13/planning.json` | 🟢 |
 | 12:00 | TikTok (photo mode), LinkedIn | Teaser Next destination ??? (Passport) | `calendrier/campagnes/next-destination/campagne.json` | ⏳ |
+| 13:00 | Pinterest | Épingle : Thailand high season for digital nomads: book early, work smart | `pinterest/2026-12-20/pins.json` | 🟢 |
 | 15:00 | TikTok (photo mode), LinkedIn, Pinterest | Muse post #9 (pulse) | `muse-posts/queue.json` | 🟢 |
 
 ## lun 21/12/2026
@@ -142,9 +143,13 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 |---|---|---|---|---|
 | 01:00 | TikTok | KL underrated workspaces | `Metricool` | 🤖 |
 | 08:30 | LinkedIn | 100 Abundance Rituals (e-book + workbook + pack, The 100 Essentials, Book 25) | `calendrier/campagnes/abundance-rituals/campagne.json` | 🟢 |
+| 09:00 | Pinterest | Épingle : Live voice AI for solo founders: how to use talking AI at work | `pinterest/2026-12-21/pins.json` | 🟢 |
 | 09:00 | Pinterest | Teaser Next destination ??? (Passport) | `calendrier/campagnes/next-destination/campagne.json` | ⏳ |
+| 11:00 | Pinterest | Épingle : How to get your business found by AI assistants | `pinterest/2026-12-21/pins.json` | 🟢 |
 | 12:00 | TikTok (photo mode), LinkedIn (document/carrousel, jour ouvré sinon lundi suivant) | Carrousel Pulse 10-budget | `pulse/carrousels-pulse-dec13/planning.json` | 🟢 |
+| 13:00 | Pinterest | Épingle : Do you already own AI stocks through your index fund? | `pinterest/2026-12-21/pins.json` | 🟢 |
 | 15:00 | TikTok (photo mode), LinkedIn, Pinterest | Muse post #10 (app) | `muse-posts/queue.json` | 🟢 |
+| 15:00 | Pinterest | Épingle : Holiday flight tips: make your connections delay-proof | `pinterest/2026-12-21/pins.json` | 🟢 |
 | 18:00 | YouTube Shorts | Short : carrousel de 12:00 animé | `règle` | 🛠️ |
 
 ## mar 22/12/2026
@@ -152,18 +157,25 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
 | 01:00 | TikTok, YouTube Shorts | (ex-Instagram) Temples at sunrise (Siem Reap) | `Metricool` | 🟢 |
+| 09:00 | Pinterest | Épingle : How to choose the right AI model for your work | `pinterest/2026-12-22/pins.json` | 🟢 |
 | 09:00 | Pinterest | Épingle : Siem Reap J-13 | `calendrier/plan-a-produire.json` | 🛠️ |
+| 11:00 | Pinterest | Épingle : Access token security checklist for small businesses | `pinterest/2026-12-22/pins.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Siem Reap J-13 | `calendrier/plan-a-produire.json` | 🛠️ |
+| 13:00 | Pinterest | Épingle : Flying during an airport strike: 5 step checklist | `pinterest/2026-12-22/pins.json` | 🟢 |
 | 15:00 | TikTok (photo mode), LinkedIn, Pinterest | Muse post #11 (place) | `muse-posts/queue.json` | 🟢 |
+| 15:00 | Pinterest | Épingle : Bangkok New Year 2027: where to count down | `pinterest/2026-12-22/pins.json` | 🟢 |
 
 ## mer 23/12/2026
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
+| 08:30 | LinkedIn | City guides « Where to work » | `calendrier/campagnes/city-guides/campagne.json` | 🟢 |
+| 09:00 | Pinterest | City guides « Where to work » | `calendrier/campagnes/city-guides/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Épingle : Pulse news de la semaine | `calendrier/plan-a-produire.json` | 🛠️ |
 | 12:00 | TikTok (photo mode) | Pulse news de la semaine | `calendrier/plan-a-produire.json` | 🛠️ |
 | 15:00 | TikTok (photo mode), LinkedIn, Pinterest | Muse post #12 (app) | `muse-posts/queue.json` | 🟢 |
 | 18:00 | YouTube Shorts | Short : carrousel de 12:00 animé | `règle` | 🛠️ |
+| 19:00 | TikTok (photo mode) | City guides « Where to work » | `calendrier/campagnes/city-guides/campagne.json` | 🟢 |
 
 ## jeu 24/12/2026
 
@@ -175,6 +187,7 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | 12:00 | TikTok (photo mode) | Gift guide nomade | `calendrier/plan-a-produire.json` | 🛠️ |
 | 15:00 | TikTok (photo mode), LinkedIn, Pinterest | Muse post #13 (place) | `muse-posts/queue.json` | 🟢 |
 | 17:00 | TikTok, YouTube Shorts | Réel : Gift guide nomade | `calendrier/plan-a-produire.json` | 🛠️ |
+| 19:00 | TikTok, YouTube Shorts | City guides « Where to work » | `calendrier/campagnes/city-guides/campagne.json` | 🟢 |
 
 ## ven 25/12/2026
 
@@ -191,10 +204,12 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
 | 01:00 | TikTok, YouTube Shorts | (ex-Instagram) Merry Christmas: everything free | `Metricool` | 🟢 |
+| 08:30 | LinkedIn | Boarding Pass (mini guide d'arrivée) | `calendrier/campagnes/boarding-pass/campagne.json` | 🟢 |
+| 09:00 | Pinterest | Boarding Pass (mini guide d'arrivée) | `calendrier/campagnes/boarding-pass/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Épingle : Koh Nomad 2026 en chiffres | `calendrier/plan-a-produire.json` | 🛠️ |
-| 10:30 | LinkedIn | Post suivant de linkedin/queue.json | `linkedin/queue.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Koh Nomad 2026 en chiffres | `calendrier/plan-a-produire.json` | 🛠️ |
 | 17:00 | TikTok, YouTube Shorts | Réel : Koh Nomad 2026 en chiffres | `calendrier/plan-a-produire.json` | 🛠️ |
+| 19:00 | TikTok (photo mode) | Boarding Pass (mini guide d'arrivée) | `calendrier/campagnes/boarding-pass/campagne.json` | 🟢 |
 
 ## dim 27/12/2026
 
@@ -203,14 +218,14 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | 09:00 | Pinterest | Épingle : Mind & money : se reposer sans culpabiliser | `calendrier/plan-a-produire.json` | 🛠️ |
 | 10:30 | LinkedIn | Post suivant de linkedin/queue.json | `linkedin/queue.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Mind & money : se reposer sans culpabiliser | `calendrier/plan-a-produire.json` | 🛠️ |
-| 18:00 | YouTube Shorts | Short : carrousel de 12:00 animé | `règle` | 🛠️ |
+| 19:00 | TikTok, YouTube Shorts | Boarding Pass (mini guide d'arrivée) | `calendrier/campagnes/boarding-pass/campagne.json` | 🟢 |
 
 ## lun 28/12/2026
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
 | 01:00 | TikTok, YouTube Shorts | (ex-Instagram) Before, I waited. Now I ship | `Metricool` | 🟢 |
-| 08:30 | LinkedIn | Post suivant de linkedin/queue.json | `linkedin/queue.json` | 🟢 |
+| 08:30 | LinkedIn | City guides « Where to work » | `calendrier/campagnes/city-guides/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Épingle : Plan 2027 en 5 étapes | `calendrier/plan-a-produire.json` | 🛠️ |
 | 12:00 | TikTok (photo mode) | Plan 2027 en 5 étapes | `calendrier/plan-a-produire.json` | 🛠️ |
 | 17:00 | TikTok, YouTube Shorts | Réel : Plan 2027 en 5 étapes | `calendrier/plan-a-produire.json` | 🛠️ |

@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "command": "social_saved_sync",
+  "requestedBy": "Tania / ChatGPT — rattrapage e-mails vérifiés (22/12/2026)",
+  "generatedAt": "2026-12-22T06:22:58.892Z",
+  "items": [
+    {
+      "source": {
+        "platform": "other",
+        "collection": "KOH GRID — rattrapage e-mails",
+        "url": "https://www.centarahotelsresorts.com/centaragrand/cglb/blue-sky-rooftop-restaurant"
+      },
+      "candidate": {
+        "name": "Blue Sky Rooftop · Centara Grand Ladprao",
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "category": "Existing Night Host commercial venue",
+        "mode": "OTHER",
+        "address": "1695 Phaholyothin Road, Ladprao, Chatuchak, Bangkok 10900, Thailand",
+        "latitude": 13.817942158864,
+        "longitude": 100.56001245975,
+        "coordinatesSourceUrl": "https://prod.centarahotelsresorts.com/centaragrand/CGLB/contact",
+        "verificationUrl": "https://www.centarahotelsresorts.com/centaragrand/cglb/blue-sky-rooftop-restaurant",
+        "website": "https://www.centarahotelsresorts.com/centaragrand/cglb/blue-sky-rooftop-restaurant",
+        "email": "diningcglb@chr.co.th",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "KOH GRID — rattrapage e-mails",
+        "url": "https://www.mandarinoriental.com/en/bangkok/chao-phraya-river/dine/the-bamboo-bar"
+      },
+      "candidate": {
+        "name": "The Bamboo Bar · Mandarin Oriental",
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "category": "Existing Night Host commercial venue",
+        "mode": "OTHER",
+        "address": "48 Oriental Avenue, Bangkok 10500, Thailand",
+        "latitude": 13.72357,
+        "longitude": 100.51428,
+        "coordinatesSourceUrl": "https://mapcarta.com/N3083236051",
+        "verificationUrl": "https://www.mandarinoriental.com/en/bangkok/chao-phraya-river/dine/the-bamboo-bar",
+        "website": "https://www.mandarinoriental.com/en/bangkok/chao-phraya-river/dine/the-bamboo-bar",
+        "email": "mobkk-bamboobar@mohg.com",
+        "confidence": "HIGH"
+      }
+    }
+  ]
+}

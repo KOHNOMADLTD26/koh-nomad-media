@@ -1,0 +1,319 @@
+{
+  "version": 1,
+  "command": "social_saved_sync",
+  "requestedBy": "Founder",
+  "generatedAt": "2026-12-22T00:53:07.000Z",
+  "items": [
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Siem Reap",
+        "url": "https://www.sinakaangkorhotel.com/contact-us/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Sinaka Angkor Hotel",
+        "aliases": [],
+        "city": "Siem Reap",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Wat Bo",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "Street 20th, Junction Wat Bo, Siem Reap, Cambodia",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.sinakaangkorhotel.com/contact-us/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.sinakaangkorhotel.com/",
+        "officialInstagram": null,
+        "email": "info@sinakaangkorhotel.com",
+        "description": "Sinaka Angkor Hotel offers meeting facilities at the junction of Street 20 and Wat Bo.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Siem Reap",
+        "url": "https://www.royalangkorresort.com/contact-us.html",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Royal Angkor Resort",
+        "aliases": [
+          "Royal Angkor Resort & Spa"
+        ],
+        "city": "Siem Reap",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Phum Kasekam",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "Highway No. 6, Phum Kasekam, Siem Reap, Cambodia",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.royalangkorresort.com/contact-us.html",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.royalangkorresort.com/",
+        "officialInstagram": null,
+        "email": "info@royalangkorresort.com",
+        "description": "This resort in Kasekam hosts meetings and events along Highway 6.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Siem Reap",
+        "url": "https://www.j7hotel.com/contact/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "J7 Hotel",
+        "aliases": [
+          "J7 Hotel Siem Reap"
+        ],
+        "city": "Siem Reap",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Royal Residence",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "Road 6, next to the Royal Residence, Siem Reap, Cambodia",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.j7hotel.com/contact/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.j7hotel.com/",
+        "officialInstagram": null,
+        "email": "info@j7hotel.com",
+        "description": "J7 Hotel is next to the Royal Residence on Road 6 in central Siem Reap.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Siem Reap",
+        "url": "https://angkorhowardhotel.com/contact-us/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Angkor Howard Hotel",
+        "aliases": [],
+        "city": "Siem Reap",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Kaksekam",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "National Road 6 (Airport Road), Kaksekam Village, Sror Nge Commune, Siem Reap, Cambodia",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://angkorhowardhotel.com/contact-us/",
+        "coordinatesSourceUrl": null,
+        "website": "https://angkorhowardhotel.com/",
+        "officialInstagram": null,
+        "email": "info@angkorhoward.com",
+        "description": "Angkor Howard Hotel is in Kaksekam Village on the stretch of National Road 6 known as Airport Road.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Siem Reap",
+        "url": "https://www.taprohmhotel.com/contact-us.html",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Ta Prohm Hotel",
+        "aliases": [],
+        "city": "Siem Reap",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Mondul I",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "Pokambor Avenue, Mondul I, Sangkat Svay Dangkum, Siem Reap, Cambodia",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.taprohmhotel.com/contact-us.html",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.taprohmhotel.com/",
+        "officialInstagram": null,
+        "email": "info@taprohmhotel.com",
+        "description": "This hotel sits on Pokambor Avenue in the Mondul I neighbourhood of Siem Reap.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Phnom Penh",
+        "url": "https://www.newyorkhotel.com.kh/about-us/contact-location/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "New York Hotel Phnom Penh",
+        "aliases": [
+          "New York Hotel"
+        ],
+        "city": "Phnom Penh",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Boeung Raing",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "256 Monivong Boulevard, Boeung Raing, Khan Daun Penh, Phnom Penh, Cambodia",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.newyorkhotel.com.kh/about-us/contact-location/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.newyorkhotel.com.kh/",
+        "officialInstagram": null,
+        "email": "info@newyorkhotel.com.kh",
+        "description": "New York Hotel is on Monivong Boulevard in the Boeung Raing area of Daun Penh.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Phnom Penh",
+        "url": "https://www.wyndhamgrandphnompenhcapital.com/en/meeting",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Wyndham Grand Phnom Penh Capital",
+        "aliases": [],
+        "city": "Phnom Penh",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Preah Monivong Boulevard",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "103 Preah Monivong Boulevard (93), Phnom Penh, Cambodia",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.wyndhamgrandphnompenhcapital.com/en/meeting",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.wyndhamgrandphnompenhcapital.com/",
+        "officialInstagram": null,
+        "email": "info@wyndhamgrandphnompenhcapital.com",
+        "description": "The hotel offers meeting rooms, an exhibition space and high-speed Wi-Fi for events on Monivong Boulevard.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Phnom Penh",
+        "url": "https://penhhouse.asia/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Penh House",
+        "aliases": [
+          "Penh House Hotel"
+        ],
+        "city": "Phnom Penh",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Street 240",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "34A Oknha Chhun Street (240), Phnom Penh, Cambodia",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://penhhouse.asia/",
+        "coordinatesSourceUrl": null,
+        "website": "https://penhhouse.asia/",
+        "officialInstagram": null,
+        "email": "reservation@penhhouse.asia",
+        "description": "Penh House offers meeting space on Street 240 and a rooftop restaurant beside the pool.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Phnom Penh",
+        "url": "https://www.indrahotel.asia/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Indra Hotel",
+        "aliases": [],
+        "city": "Phnom Penh",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Touk Kork",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "95 Street 592, Beungkak 2, Touk Kork, Phnom Penh, Cambodia",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.indrahotel.asia/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.indrahotel.asia/",
+        "officialInstagram": null,
+        "email": "info@indrahotel.asia",
+        "description": "This hotel in Touk Kork has a café and two dining venues on Street 592.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Phnom Penh",
+        "url": "https://ohanahotelpp.com/contact-us/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Ohana Phnom Penh Palace Hotel",
+        "aliases": [
+          "The Ohana Phnom Penh Palace Hotel",
+          "Ohana Hotel Phnom Penh"
+        ],
+        "city": "Phnom Penh",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Phsar Kandal",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "4 & 6 Street 148, Phsar Kandal, Phnom Penh, Cambodia",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://ohanahotelpp.com/contact-us/",
+        "coordinatesSourceUrl": null,
+        "website": "https://ohanahotelpp.com/",
+        "officialInstagram": null,
+        "email": "reservation@ohanahotelpp.com",
+        "description": "Ohana Phnom Penh Palace Hotel occupies numbers 4 and 6 on Street 148 in Phsar Kandal.",
+        "confidence": "HIGH"
+      }
+    }
+  ]
+}

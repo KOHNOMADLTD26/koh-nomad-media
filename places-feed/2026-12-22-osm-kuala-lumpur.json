@@ -1,0 +1,1058 @@
+{
+ "version": 1,
+ "command": "social_saved_sync",
+ "requestedBy": "Founder",
+ "generatedAt": "2026-12-22T08:00:00.000Z",
+ "items": [
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.openstreetmap.org/node/6138428987",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "NEM Blockchain Centre",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": null,
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Jalan Damansara, Kuala Lumpur, 47308",
+    "latitude": 3.1353406,
+    "longitude": 101.6299681,
+    "verificationUrl": "https://www.openstreetmap.org/node/6138428987",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6138428987",
+    "website": "https://nem.my/",
+    "officialInstagram": null,
+    "email": "nbc@nem.my",
+    "description": "Coworking space in Kuala Lumpur, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.openstreetmap.org/node/7029101416",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "WORQ",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": null,
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Jalan Damansara, Kuala Lumpur, 47308",
+    "latitude": 3.1352655,
+    "longitude": 101.6299671,
+    "verificationUrl": "https://www.openstreetmap.org/node/7029101416",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/7029101416",
+    "website": "https://worq.space",
+    "officialInstagram": null,
+    "email": "glo@worq.space",
+    "description": "Coworking space in Kuala Lumpur, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.openstreetmap.org/node/9704427054",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Jerry Coworking Space TTDI",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Taman Tun Dr Ismail",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Unit 8A Jalan Wan Kadir 1, Taman Tun Dr Ismail, Kuala Lumpur, 60000",
+    "latitude": 3.1393423,
+    "longitude": 101.6296414,
+    "verificationUrl": "https://www.openstreetmap.org/node/9704427054",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/9704427054",
+    "website": "https://www.imjerry.la/",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Coworking space in Taman Tun Dr Ismail, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.openstreetmap.org/node/12537363105",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Colony Coworking & Event Space - Mont Kiara",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Segambut",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "20 Jalan Dutamas 2, Segambut, Kuala Lumpur, 51200",
+    "latitude": 3.1811929,
+    "longitude": 101.6646205,
+    "verificationUrl": "https://www.openstreetmap.org/node/12537363105",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12537363105",
+    "website": "https://colony.work/",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Coworking space in Segambut, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.openstreetmap.org/node/9886290189",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Sita Group Of Companies",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "SS 26",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "No. 15, 3A Jalan SS 26/5, SS 26, Petaling Jaya, 47301",
+    "latitude": 3.1164929,
+    "longitude": 101.605134,
+    "verificationUrl": "https://www.openstreetmap.org/node/9886290189",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/9886290189",
+    "website": "https://www.sita.com.my/",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Coworking space in SS 26, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.openstreetmap.org/node/6297828723",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "WOTSO Summer Suites",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": null,
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "8 Jalan Cendana, Kuala Lumpur, 50250",
+    "latitude": 3.1588611,
+    "longitude": 101.7048464,
+    "verificationUrl": "https://www.openstreetmap.org/node/6297828723",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6297828723",
+    "website": "https://www.wotsoworkspace.com.au/locations/malaysia/kuala-lumpur/",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Coworking space in Kuala Lumpur, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.openstreetmap.org/node/13540160298",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Gua Cafe",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Sri Hartamas",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "8 Jalan 28/70A, Sri Hartamas, Kuala Lumpur, 50480",
+    "latitude": 3.163152,
+    "longitude": 101.6493792,
+    "verificationUrl": "https://www.openstreetmap.org/node/13540160298",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13540160298",
+    "website": "https://www.guakl.com/",
+    "officialInstagram": null,
+    "email": "guagrillkl@gmail.com",
+    "description": "Café with Wi-Fi in Sri Hartamas, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.openstreetmap.org/node/10868942505",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Triune Center Coworking Space",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Bangsar",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Jalan Bangsar, Bangsar, Kuala Lumpur, 50614",
+    "latitude": 3.1192767,
+    "longitude": 101.6737414,
+    "verificationUrl": "https://www.openstreetmap.org/node/10868942505",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/10868942505",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Coworking space in Bangsar, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.openstreetmap.org/way/798258111",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "seTempat",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Taman Tun Dr Ismail",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "14 Jalan Wan Kadir 1, Taman Tun Dr Ismail, Kuala Lumpur, 60000",
+    "latitude": 3.1392221,
+    "longitude": 101.629753,
+    "verificationUrl": "https://www.openstreetmap.org/way/798258111",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/798258111",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Coworking space in Taman Tun Dr Ismail, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.openstreetmap.org/node/13879118476",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Kongsi Kreatif",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Bukit Bintang",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Jalan Raja, Bukit Bintang, Kuala Lumpur, 50050",
+    "latitude": 3.1475801,
+    "longitude": 101.694303,
+    "verificationUrl": "https://www.openstreetmap.org/node/13879118476",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13879118476",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Coworking space in Bukit Bintang, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.openstreetmap.org/node/5439465271",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Uppercase Bangsar",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Bangsar",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "29-07 Jalan Riong, Bangsar, Kuala Lumpur, 59100",
+    "latitude": 3.1241165,
+    "longitude": 101.6738328,
+    "verificationUrl": "https://www.openstreetmap.org/node/5439465271",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5439465271",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Coworking space in Bangsar, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.openstreetmap.org/node/7474115841",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Colony",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": null,
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Jalan Mayang, Kuala Lumpur, 50400",
+    "latitude": 3.1609642,
+    "longitude": 101.7117231,
+    "verificationUrl": "https://www.openstreetmap.org/node/7474115841",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/7474115841",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Coworking space in Kuala Lumpur, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.openstreetmap.org/node/11890637491",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Regus",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Pantai Dalam",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Jalan Kerinchi, Pantai Dalam, Kuala Lumpur, 59200",
+    "latitude": 3.1118866,
+    "longitude": 101.6659692,
+    "verificationUrl": "https://www.openstreetmap.org/node/11890637491",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11890637491",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Coworking space in Pantai Dalam, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.openstreetmap.org/node/12577674365",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Colab Love",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Bangsar",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Jalan Bangsar Utama 1, Bangsar, Kuala Lumpur, 59000",
+    "latitude": 3.1271052,
+    "longitude": 101.6766607,
+    "verificationUrl": "https://www.openstreetmap.org/node/12577674365",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12577674365",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Coworking space in Bangsar, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.openstreetmap.org/node/7374219986",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "The Pejabat",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Taman Tun Dr Ismail",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Jalan Tun Mohd Fuad, Taman Tun Dr Ismail, Kuala Lumpur, 60000",
+    "latitude": 3.1397394,
+    "longitude": 101.6282505,
+    "verificationUrl": "https://www.openstreetmap.org/node/7374219986",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/7374219986",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Coworking space in Taman Tun Dr Ismail, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.openstreetmap.org/node/7322126677",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Kenny Hills Bakers & Bistro",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Bukit Tunku",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Taman Tunku, Bukit Tunku, Kuala Lumpur, 50480",
+    "latitude": 3.1743342,
+    "longitude": 101.6792935,
+    "verificationUrl": "https://www.openstreetmap.org/node/7322126677",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/7322126677",
+    "website": "https://www.kennyhillsbakers.com/",
+    "officialInstagram": null,
+    "email": "contact@kennyhillsbakers.com",
+    "description": "Café in Bukit Tunku, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.openstreetmap.org/node/8108651717",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Kee Nguyen Caphe",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Seksyen 14",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "17-SubLot1 Jalan 14/20, Seksyen 14, Petaling Jaya, 46100",
+    "latitude": 3.1098188,
+    "longitude": 101.6360608,
+    "verificationUrl": "https://www.openstreetmap.org/node/8108651717",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/8108651717",
+    "website": "https://www.keenguyencaphe.com/",
+    "officialInstagram": null,
+    "email": "keenguyencaphe@gmail.com",
+    "description": "Café in Seksyen 14, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.openstreetmap.org/node/3614702465",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Await Cafe 珈琲工坊",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Taman Desa",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "9-1-5 Jalan 3/109F, Taman Desa, Kuala Lumpur, 58100",
+    "latitude": 3.1003332,
+    "longitude": 101.687082,
+    "verificationUrl": "https://www.openstreetmap.org/node/3614702465",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3614702465",
+    "website": "https://www.facebook.com/AwaitCafeKualaLumpur",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Taman Desa, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.openstreetmap.org/node/9808423859",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Ginger KL Cafe",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Batu",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "P05 To management office, Batu, Kuala Lumpur, 51200",
+    "latitude": 3.1938127,
+    "longitude": 101.6735631,
+    "verificationUrl": "https://www.openstreetmap.org/node/9808423859",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/9808423859",
+    "website": "https://brickhouse.my/outlets/ginger-kl/",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Batu, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.openstreetmap.org/node/6095219214",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Ra-Ft Café/Bistro",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Kampung Datuk Keramat",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Unit G1 Lorong Binjai, Kampung Datuk Keramat, Kuala Lumpur, 50450",
+    "latitude": 3.1587416,
+    "longitude": 101.7174746,
+    "verificationUrl": "https://www.openstreetmap.org/node/6095219214",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6095219214",
+    "website": "https://ra-ft.com/",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Kampung Datuk Keramat, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.openstreetmap.org/node/13240450101",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Miss Coco",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Bukit Bintang",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Lorong Ceylon, Bukit Bintang, Kuala Lumpur, 50200",
+    "latitude": 3.1491097,
+    "longitude": 101.7077201,
+    "verificationUrl": "https://www.openstreetmap.org/node/13240450101",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13240450101",
+    "website": "https://www.misscococafe.com/",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Bukit Bintang, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.openstreetmap.org/node/9398227917",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Tujoh Cafe",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Seksyen 17",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "617 Jalan 17/10, Seksyen 17, Petaling Jaya, 46400",
+    "latitude": 3.1220979,
+    "longitude": 101.6355257,
+    "verificationUrl": "https://www.openstreetmap.org/node/9398227917",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/9398227917",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Seksyen 17, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.openstreetmap.org/node/10032628817",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "No. 10 Cafe",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Sentul",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Jalan Sentul, Sentul, Kuala Lumpur, 51000",
+    "latitude": 3.1813973,
+    "longitude": 101.6917925,
+    "verificationUrl": "https://www.openstreetmap.org/node/10032628817",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/10032628817",
+    "website": "https://no10-cafe.business.site",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café in Sentul, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.openstreetmap.org/node/5677616522",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Bacon and Brew",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Damansara Utama",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "52 Jalan SS 21/58, Damansara Utama, Petaling Jaya, 47400",
+    "latitude": 3.1374818,
+    "longitude": 101.6213824,
+    "verificationUrl": "https://www.openstreetmap.org/node/5677616522",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5677616522",
+    "website": "https://www.facebook.com/baconandbrews/",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café in Damansara Utama, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.openstreetmap.org/node/9196355761",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "He & She Coffee",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Bangsar",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Dataran UM Sentral Lingkungan Budi, Bangsar, Kuala Lumpur, 50603",
+    "latitude": 3.1208224,
+    "longitude": 101.6536825,
+    "verificationUrl": "https://www.openstreetmap.org/node/9196355761",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/9196355761",
+    "website": "https://www.facebook.com/profile.php?id=100062929524579",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café in Bangsar, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.openstreetmap.org/node/5069175421",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Jersey Jack Gelato",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Bukit Bintang",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "49 Jalan Berangan, Bukit Bintang, Kuala Lumpur, 50200",
+    "latitude": 3.1475153,
+    "longitude": 101.7090327,
+    "verificationUrl": "https://www.openstreetmap.org/node/5069175421",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5069175421",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Bukit Bintang, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.openstreetmap.org/node/10590396909",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "What's On Tap Mont' Kiara",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Sri Hartamas",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Lebuhraya Sprint (Hubungan Penchala), Sri Hartamas, Kuala Lumpur, 50480",
+    "latitude": 3.1654681,
+    "longitude": 101.6514436,
+    "verificationUrl": "https://www.openstreetmap.org/node/10590396909",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/10590396909",
+    "website": "https://whatsontapkl.com/",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café in Sri Hartamas, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.openstreetmap.org/way/564678826",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Pulp by Papa Palheta",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Bangsar",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "29-01 Jalan Riong, Bangsar, Kuala Lumpur, 59100",
+    "latitude": 3.1242286,
+    "longitude": 101.6743472,
+    "verificationUrl": "https://www.openstreetmap.org/way/564678826",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/564678826",
+    "website": "https://papapalheta.com.my/",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café in Bangsar, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.openstreetmap.org/node/12150039408",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Seven Bistro Hartamas",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Sri Hartamas",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "33 Jalan Sri Hartamas 7, Sri Hartamas, Kuala Lumpur, 50480",
+    "latitude": 3.1577601,
+    "longitude": 101.6498428,
+    "verificationUrl": "https://www.openstreetmap.org/node/12150039408",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12150039408",
+    "website": "http://sevenbistrohartamas.com.my/",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café in Sri Hartamas, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.openstreetmap.org/node/12702877199",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Lachér to-go",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Bukit Bintang",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Jalan Kia Peng, Bukit Bintang, Kuala Lumpur, 50088",
+    "latitude": 3.1509694,
+    "longitude": 101.719849,
+    "verificationUrl": "https://www.openstreetmap.org/node/12702877199",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12702877199",
+    "website": "https://store.lacherpatisserie.com/",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café in Bukit Bintang, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.openstreetmap.org/node/4946789822",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Second Cup",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Sentul",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "100 Jalan Putra, Sentul, Kuala Lumpur, 50350",
+    "latitude": 3.1665499,
+    "longitude": 101.6923622,
+    "verificationUrl": "https://www.openstreetmap.org/node/4946789822",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4946789822",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Sentul, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.openstreetmap.org/node/14017283388",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Aether Cafe @ Taman Tun Dr Ismail",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Taman Tun Dr Ismail",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Jalan Abang Haji Openg, Taman Tun Dr Ismail, Kuala Lumpur, 60000",
+    "latitude": 3.1412008,
+    "longitude": 101.6319141,
+    "verificationUrl": "https://www.openstreetmap.org/node/14017283388",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/14017283388",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Taman Tun Dr Ismail, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.openstreetmap.org/node/12189879032",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Brew & Bread",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Taman Desa",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Jalan Desa Utama, Taman Desa, Kuala Lumpur, 58100",
+    "latitude": 3.1031578,
+    "longitude": 101.6824395,
+    "verificationUrl": "https://www.openstreetmap.org/node/12189879032",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12189879032",
+    "website": "https://brewnbread.com/",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café in Taman Desa, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.openstreetmap.org/node/4506377268",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Camp5 Climbing Gym",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Bandar Utama",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Lebuh Bandar Utama, Bandar Utama, Petaling Jaya, 47800",
+    "latitude": 3.1501164,
+    "longitude": 101.6163919,
+    "verificationUrl": "https://www.openstreetmap.org/node/4506377268",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4506377268",
+    "website": "https://camp5.com/",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café in Bandar Utama, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.openstreetmap.org/node/12167240034",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "READ Cafe",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Semarak",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Blok PA 6 Jalan Sultan Yahya Petra, Semarak, Kuala Lumpur, 50578",
+    "latitude": 3.1743705,
+    "longitude": 101.7202975,
+    "verificationUrl": "https://www.openstreetmap.org/node/12167240034",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12167240034",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Semarak, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  }
+ ]
+}

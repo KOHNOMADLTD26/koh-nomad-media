@@ -1,0 +1,1508 @@
+{
+ "version": 1,
+ "command": "social_saved_sync",
+ "requestedBy": "Founder",
+ "generatedAt": "2026-12-22T08:00:00.000Z",
+ "items": [
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/node/5629883980",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Factory Phnom Penh",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ផ្លូវជាតិលេខ២, ខណ្ឌមានជ័យ, 120601",
+    "latitude": 11.5237465,
+    "longitude": 104.931249,
+    "verificationUrl": "https://www.openstreetmap.org/node/5629883980",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5629883980",
+    "website": "https://factoryphnompenh.com/",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Coworking space in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/node/4603515389",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Coffee Culture",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "100 ផ្លូវ ៤៣០, ខណ្ឌចំការមន, 120112",
+    "latitude": 11.5399507,
+    "longitude": 104.9101352,
+    "verificationUrl": "https://www.openstreetmap.org/node/4603515389",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4603515389",
+    "website": "https://www.facebook.com/coffeeculture",
+    "officialInstagram": null,
+    "email": "coffeeculture430@gmail.com",
+    "description": "Café with Wi-Fi in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/way/1420222041",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "The Helix Office",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "មហាវិថី ព្រះមុនីវង្ស (៩៣), ខណ្ឌដូនពេញ, 120202",
+    "latitude": 11.5700984,
+    "longitude": 104.9181282,
+    "verificationUrl": "https://www.openstreetmap.org/way/1420222041",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1420222041",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Coworking space in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/node/6455235452",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "The Desk",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "មហាវិថី ព្រះនរោត្តម (៤១), ខណ្ឌបឹងកេងកង, 120102",
+    "latitude": 11.5450482,
+    "longitude": 104.9287791,
+    "verificationUrl": "https://www.openstreetmap.org/node/6455235452",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6455235452",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Coworking space in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/node/12816300408",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "The Dexk Flagship Daun Penh",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "វិថី សម្តេច ចក្រីប៉ុន (២០៨), ខណ្ឌដូនពេញ, 120204",
+    "latitude": 11.5610461,
+    "longitude": 104.920585,
+    "verificationUrl": "https://www.openstreetmap.org/node/12816300408",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12816300408",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Coworking space in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/node/4941465021",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Racer",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "#204 ផ្លូវ ១៥៥, ខណ្ឌចំការមន, 120112",
+    "latitude": 11.5363933,
+    "longitude": 104.9155461,
+    "verificationUrl": "https://www.openstreetmap.org/node/4941465021",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4941465021",
+    "website": "http://www.racercoffees.com",
+    "officialInstagram": null,
+    "email": "info@racercoffees.com",
+    "description": "Café in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/node/9956258729",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Planta",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Palace Lane ផ្លូវ ២៤៤, ខណ្ឌដូនពេញ, 120207",
+    "latitude": 11.5603206,
+    "longitude": 104.9302008,
+    "verificationUrl": "https://www.openstreetmap.org/node/9956258729",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/9956258729",
+    "website": null,
+    "officialInstagram": null,
+    "email": "plantacambodia@gmail.com",
+    "description": "Café with Wi-Fi in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/node/6359434885",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Winnis Coffee",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "648 ផ្លូវ ក៥, ខណ្ឌឫស្សីកែវ, 120706",
+    "latitude": 11.5859496,
+    "longitude": 104.9096736,
+    "verificationUrl": "https://www.openstreetmap.org/node/6359434885",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6359434885",
+    "website": null,
+    "officialInstagram": null,
+    "email": "winniscoffeeroaster@gmail.com",
+    "description": "Café with Wi-Fi in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/node/5692981722",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Happy Cafe 1",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "មហាវិថី ព្រះនរោត្តម (៤១), ខណ្ឌបឹងកេងកង, 120102",
+    "latitude": 11.5532357,
+    "longitude": 104.9286803,
+    "verificationUrl": "https://www.openstreetmap.org/node/5692981722",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5692981722",
+    "website": null,
+    "officialInstagram": null,
+    "email": "cafehappy98@gmail.com",
+    "description": "Café in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/node/5040016921",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Tokio",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "118 ផ្លូវ ៣៣០, ខណ្ឌបឹងកេងកង, 120104",
+    "latitude": 11.5498649,
+    "longitude": 104.9180691,
+    "verificationUrl": "https://www.openstreetmap.org/node/5040016921",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5040016921",
+    "website": null,
+    "officialInstagram": null,
+    "email": "bakcafe.tokio@gmail.com",
+    "description": "Café in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/node/13959801307",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Kafe Drip",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "144 ផ្លូវ ៥៩, ខណ្ឌដូនពេញ, 120204",
+    "latitude": 11.5573952,
+    "longitude": 104.9237148,
+    "verificationUrl": "https://www.openstreetmap.org/node/13959801307",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13959801307",
+    "website": "https://www.facebook.com/kafedrip/",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/node/11940264769",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Fox Tale",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "2 វិថីវិមលធម្មថោង (២៤៦), ខណ្ឌដូនពេញ, 120208",
+    "latitude": 11.5612441,
+    "longitude": 104.9346173,
+    "verificationUrl": "https://www.openstreetmap.org/node/11940264769",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11940264769",
+    "website": "https://g.co/kgs/LP1DT2",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/node/11034057756",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Lumhor Coffee and Eatery",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "357 ផ្លូវ ហៃតិច, ខណ្ឌច្បារអំពៅ, 121202",
+    "latitude": 11.5209248,
+    "longitude": 104.9455216,
+    "verificationUrl": "https://www.openstreetmap.org/node/11034057756",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11034057756",
+    "website": "https://www.facebook.com/lumhorcoffee",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/node/9129764440",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "KOI Thé Toul Kork",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ផ្លូវ ៣១៥, ខណ្ឌទួលគោក, 120407",
+    "latitude": 11.5826419,
+    "longitude": 104.8975622,
+    "verificationUrl": "https://www.openstreetmap.org/node/9129764440",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/9129764440",
+    "website": "http://koithe.com/en",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/node/9129803706",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "KOI Thé Eden Garden",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Exhibition Street (159), ខណ្ឌដូនពេញ, 120210",
+    "latitude": 11.5774473,
+    "longitude": 104.9111231,
+    "verificationUrl": "https://www.openstreetmap.org/node/9129803706",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/9129803706",
+    "website": "http://www.koithe.com/en",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/node/5336059722",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Norry Cafe",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "មហាវិថី ហ្សាវ៉ាហាឡាល នេរុហ៍ (ផ្លូវ ២១៥), ប្រាំពីរមករា, 120307",
+    "latitude": 11.559419,
+    "longitude": 104.907613,
+    "verificationUrl": "https://www.openstreetmap.org/node/5336059722",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5336059722",
+    "website": "https://fb.com/norrycafe",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/node/2683091666",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "coLAB",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "263 ផ្លូវ ១៦៣, ខណ្ឌចំការមន, 120112",
+    "latitude": 11.5391763,
+    "longitude": 104.9139551,
+    "verificationUrl": "https://www.openstreetmap.org/node/2683091666",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/2683091666",
+    "website": "https://colab-cambodia.com/",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/node/4055832538",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Feel Good Café",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "136 ផ្លូវ ១៣៦, ខណ្ឌដូនពេញ, 120209",
+    "latitude": 11.570701,
+    "longitude": 104.9270873,
+    "verificationUrl": "https://www.openstreetmap.org/node/4055832538",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4055832538",
+    "website": "http://feelgoodcoffee.com.kh",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/node/1792698144",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Brown Riverside",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "1 វិថី ឧកញ៉ា សន្ធរម៉ុក (៩៨), ខណ្ឌដូនពេញ, 120211",
+    "latitude": 11.5760658,
+    "longitude": 104.9260883,
+    "verificationUrl": "https://www.openstreetmap.org/node/1792698144",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/1792698144",
+    "website": "https://www.browncoffee.com.kh/",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/way/1311175027",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Flat White Cafe",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ផ្លូវ ១៩៥២, ខណ្ឌសែនសុខ, 120801",
+    "latitude": 11.5835105,
+    "longitude": 104.8813891,
+    "verificationUrl": "https://www.openstreetmap.org/way/1311175027",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1311175027",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/way/324478513",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Cafe With",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "បឹងទំពុន",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ផ្លូវ ៤៣BT, បឹងទំពុន, ខណ្ឌមានជ័យ, 120606",
+    "latitude": 11.5263467,
+    "longitude": 104.9081869,
+    "verificationUrl": "https://www.openstreetmap.org/way/324478513",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/324478513",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in បឹងទំពុន, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/node/13108077628",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Lumiere Cafe",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "វិថី ព្រះអង្គឌួង (១១០), ខណ្ឌដូនពេញ, 120201",
+    "latitude": 11.5725051,
+    "longitude": 104.9228736,
+    "verificationUrl": "https://www.openstreetmap.org/node/13108077628",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13108077628",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/node/5122316221",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Cafe 4 U",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ផ្លូវ ប៉ាស្ទ័រ (៥១), ខណ្ឌបឹងកេងកង, 120102",
+    "latitude": 11.5621914,
+    "longitude": 104.9245072,
+    "verificationUrl": "https://www.openstreetmap.org/node/5122316221",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5122316221",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/node/8572608517",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Cafe 0071",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "#25 ផ្លូវ ៣២០, ខណ្ឌបឹងកេងកង, 120104",
+    "latitude": 11.5503409,
+    "longitude": 104.9155501,
+    "verificationUrl": "https://www.openstreetmap.org/node/8572608517",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/8572608517",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/node/6174837387",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Poba Cafe 2",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "បឹងទំពុន",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ផ្លូវ ៥៣BT, បឹងទំពុន, ខណ្ឌមានជ័យ, 120607",
+    "latitude": 11.5264608,
+    "longitude": 104.9174469,
+    "verificationUrl": "https://www.openstreetmap.org/node/6174837387",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6174837387",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in បឹងទំពុន, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/node/2383137618",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Bloom Cafe",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "40 វិថី សម្តេច សង្ឈរជទៀង (២២២), ខណ្ឌដូនពេញ, 120204",
+    "latitude": 11.5594765,
+    "longitude": 104.9231118,
+    "verificationUrl": "https://www.openstreetmap.org/node/2383137618",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/2383137618",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/node/4742888722",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "KOI Thé REACHTHEANY",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "១១៩ ផ្លូវ ១២២, ខណ្ឌទួលគោក, 120404",
+    "latitude": 11.5673399,
+    "longitude": 104.8955751,
+    "verificationUrl": "https://www.openstreetmap.org/node/4742888722",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4742888722",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/node/4982289323",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Tous les Jours",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "298 មហាវិថី ព្រះមុនីវង្ស (៩៣), ខណ្ឌដូនពេញ, 120204",
+    "latitude": 11.5588329,
+    "longitude": 104.9204063,
+    "verificationUrl": "https://www.openstreetmap.org/node/4982289323",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4982289323",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/node/1722514046",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Olala Cafe",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "245 ផ្លូវ ១៣៦, ខណ្ឌដូនពេញ, 120209",
+    "latitude": 11.5713793,
+    "longitude": 104.9295528,
+    "verificationUrl": "https://www.openstreetmap.org/node/1722514046",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/1722514046",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/node/6566851985",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Tes'me coffee",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ផ្លូវ ៤៤០, ខណ្ឌចំការមន, 120112",
+    "latitude": 11.5409855,
+    "longitude": 104.9156998,
+    "verificationUrl": "https://www.openstreetmap.org/node/6566851985",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6566851985",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/node/2383980326",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "The Shop Too",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "38 វិថី បង់ហ្គាបាន់ឌូ សេកមូជីប (៣៣៧), ខណ្ឌទួលគោក, 120407",
+    "latitude": 11.5837993,
+    "longitude": 104.8940275,
+    "verificationUrl": "https://www.openstreetmap.org/node/2383980326",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/2383980326",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/node/3145034337",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Scoop",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "តីរវិថី ព្រះស៊ីសុវត្តិ, ខណ្ឌដូនពេញ, 120205",
+    "latitude": 11.5704871,
+    "longitude": 104.9298246,
+    "verificationUrl": "https://www.openstreetmap.org/node/3145034337",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3145034337",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/way/291546426",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Angkor Cafe",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ផ្លូវ ២៧១, ខណ្ឌសែនសុខ, 120805",
+    "latitude": 11.5572884,
+    "longitude": 104.8868006,
+    "verificationUrl": "https://www.openstreetmap.org/way/291546426",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/291546426",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/node/3143192651",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Conekla Cafe",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "168 ផ្លូវ ប៉ាស្ទ័រ (៥១), ខណ្ឌបឹងកេងកង, 120102",
+    "latitude": 11.5493954,
+    "longitude": 104.9272565,
+    "verificationUrl": "https://www.openstreetmap.org/node/3143192651",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3143192651",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/node/4724394788",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "CoffeeToday",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ផ្លូវ ១៦៤, ប្រាំពីរមករា, 120307",
+    "latitude": 11.5632364,
+    "longitude": 104.9117077,
+    "verificationUrl": "https://www.openstreetmap.org/node/4724394788",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4724394788",
+    "website": "https://www.coffeetoday-shop.com/",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/node/4369608074",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Roasters",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "កោះពេជ្រ",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Samdech Heng Samrin Street, កោះពេជ្រ, ខណ្ឌចំការមន, 120101",
+    "latitude": 11.5534151,
+    "longitude": 104.9376644,
+    "verificationUrl": "https://www.openstreetmap.org/node/4369608074",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4369608074",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in កោះពេជ្រ, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/node/2903663264",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Chatime",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "មហាវិថី សហព័ន្ធរុស្ស៊ី, ខណ្ឌទួលគោក, 120401",
+    "latitude": 11.5701745,
+    "longitude": 104.900465,
+    "verificationUrl": "https://www.openstreetmap.org/node/2903663264",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/2903663264",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/node/5123503321",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Palm Coffee Bakery and Restaurant",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "មហាវិថី ព្រះមុនីវង្ស (៩៣), រាជធានីភ្នំពេញ, 120210",
+    "latitude": 11.5815475,
+    "longitude": 104.9169645,
+    "verificationUrl": "https://www.openstreetmap.org/node/5123503321",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5123503321",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/node/9420035517",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Suzy Anti-Café",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ផ្លូវ ៣៥០, ខណ្ឌបឹងកេងកង, 120104",
+    "latitude": 11.548768,
+    "longitude": 104.9185976,
+    "verificationUrl": "https://www.openstreetmap.org/node/9420035517",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/9420035517",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/node/5397391621",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "You Len Coffee",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ផ្លូវ ១១៣, ខណ្ឌបឹងកេងកង, 120104",
+    "latitude": 11.5549089,
+    "longitude": 104.9179511,
+    "verificationUrl": "https://www.openstreetmap.org/node/5397391621",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5397391621",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/node/4297446490",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Artease",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "មហាវិថី ព្រះមុនីវង្ស (៩៣), ខណ្ឌចំការមន, 120112",
+    "latitude": 11.5430379,
+    "longitude": 104.92227,
+    "verificationUrl": "https://www.openstreetmap.org/node/4297446490",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4297446490",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/node/13666574203",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Endless Cafe",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "វិថី ព្រះអង្គផានុវង្ស (២៤០), ខណ្ឌដូនពេញ, 120204",
+    "latitude": 11.5580501,
+    "longitude": 104.9215756,
+    "verificationUrl": "https://www.openstreetmap.org/node/13666574203",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13666574203",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/node/2533277165",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Doi Chaang Coffee",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ផ្លូវ ៥៧, ខណ្ឌបឹងកេងកង, 120102",
+    "latitude": 11.5514771,
+    "longitude": 104.9253761,
+    "verificationUrl": "https://www.openstreetmap.org/node/2533277165",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/2533277165",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/node/10086485152",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Cottage Coffee",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "វិថី ព្រះអង្គយុគន្ធរ (១៩), ខណ្ឌដូនពេញ, 120206",
+    "latitude": 11.5701939,
+    "longitude": 104.9254179,
+    "verificationUrl": "https://www.openstreetmap.org/node/10086485152",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/10086485152",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/node/14459819201",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Cuffeine",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "មហាវិថី សម្តេច សុធារស (៣), ខណ្ឌដូនពេញ, 120205",
+    "latitude": 11.5672842,
+    "longitude": 104.9307317,
+    "verificationUrl": "https://www.openstreetmap.org/node/14459819201",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/14459819201",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/node/4848149091",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Team Coffee",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ផ្លូវ ឧកញ៉ា ម៉ុងឫទ្ធី (១៩២៨), ខណ្ឌសែនសុខ, 120801",
+    "latitude": 11.5899215,
+    "longitude": 104.8822078,
+    "verificationUrl": "https://www.openstreetmap.org/node/4848149091",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4848149091",
+    "website": "https://www.facebook.com/teamcoffee.cambodia",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/way/188369597",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Well Coffee",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "1 ផ្លូវ ១៦៤, ប្រាំពីរមករា, 120303",
+    "latitude": 11.5667488,
+    "longitude": 104.9164989,
+    "verificationUrl": "https://www.openstreetmap.org/way/188369597",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/188369597",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/node/4209266194",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Cozy Coffee",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ផ្លូវ ៤៥៤, ខណ្ឌចំការមន, 120112",
+    "latitude": 11.5393898,
+    "longitude": 104.9185697,
+    "verificationUrl": "https://www.openstreetmap.org/node/4209266194",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4209266194",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/node/5142120721",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Poro Café",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "45B មហាវិថី សហព័ន្ធរុស្ស៊ី, ខណ្ឌសែនសុខ, 120802",
+    "latitude": 11.5624074,
+    "longitude": 104.8780381,
+    "verificationUrl": "https://www.openstreetmap.org/node/5142120721",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5142120721",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.openstreetmap.org/node/4941696321",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "cyclo",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": null,
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "#146 ផ្លូវ ១៦៣, ខណ្ឌចំការមន, 120112",
+    "latitude": 11.5360407,
+    "longitude": 104.9143424,
+    "verificationUrl": "https://www.openstreetmap.org/node/4941696321",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4941696321",
+    "website": "http://www.racercoffees.com",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café in Phnom Penh, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  }
+ ]
+}

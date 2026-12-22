@@ -1,0 +1,2048 @@
+{
+ "version": 1,
+ "command": "social_saved_sync",
+ "requestedBy": "Founder",
+ "generatedAt": "2026-12-22T08:00:00.000Z",
+ "items": [
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/way/292574906",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "The Hive",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตวัฒนา",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "46/9 ซอยสุขุมวิท 49, เขตวัฒนา, กรุงเทพมหานคร, 10110",
+    "latitude": 13.7320059,
+    "longitude": 100.5766205,
+    "verificationUrl": "https://www.openstreetmap.org/way/292574906",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/292574906",
+    "website": "http://thehive.co.th/",
+    "officialInstagram": null,
+    "email": "contact@thehive.co.th",
+    "description": "Coworking space in เขตวัฒนา, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/10048722799",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "BOB Space",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตวัฒนา",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "65 ซอยสุขุมวิท 13 แยก 1-1, เขตวัฒนา, กรุงเทพมหานคร, 10110",
+    "latitude": 13.7468547,
+    "longitude": 100.5575652,
+    "verificationUrl": "https://www.openstreetmap.org/node/10048722799",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/10048722799",
+    "website": "https://www.bobspaces.net/",
+    "officialInstagram": null,
+    "email": "bobspacesbkk@protonmail.com",
+    "description": "Coworking space in เขตวัฒนา, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/12317637826",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Paper Plane Project",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตคลองเตย",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ซอยสุขุมวิท 40, เขตคลองเตย, กรุงเทพมหานคร, 10110",
+    "latitude": 13.7222582,
+    "longitude": 100.5804018,
+    "verificationUrl": "https://www.openstreetmap.org/node/12317637826",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12317637826",
+    "website": "https://www.paperplaneproject.net",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Coworking space with Wi-Fi in เขตคลองเตย, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/way/1228623859",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "WOLF Co-Working Space",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตบางรัก",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "32/6;32/6-7 ซอยสีลม 21, เขตบางรัก, กรุงเทพมหานคร, 10500",
+    "latitude": 13.7212758,
+    "longitude": 100.5190179,
+    "verificationUrl": "https://www.openstreetmap.org/way/1228623859",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1228623859",
+    "website": "https://www.wolfwork.com",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Coworking space in เขตบางรัก, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/3593895307",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Ma:D Social Entepreneurs Hub",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตวัฒนา",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ซอยเอกมัย 4, เขตวัฒนา, กรุงเทพมหานคร, 10110",
+    "latitude": 13.72458,
+    "longitude": 100.5873074,
+    "verificationUrl": "https://www.openstreetmap.org/node/3593895307",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3593895307",
+    "website": "http://www.madeehub.com",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Coworking space in เขตวัฒนา, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/10685524664",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Mint Worklounge Serviced Office Thonglor Soi 13",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตวัฒนา",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "283/39,41 ซอยสุขุมวิท 55, เขตวัฒนา, กรุงเทพมหานคร, 10110",
+    "latitude": 13.7335349,
+    "longitude": 100.5820929,
+    "verificationUrl": "https://www.openstreetmap.org/node/10685524664",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/10685524664",
+    "website": "https://www.mintworklounge.com",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Coworking space in เขตวัฒนา, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/4841595724",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "The Work Loft",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตบางรัก",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ซอยสีลม 1, เขตบางรัก, กรุงเทพมหานคร, 10500",
+    "latitude": 13.728109,
+    "longitude": 100.533899,
+    "verificationUrl": "https://www.openstreetmap.org/node/4841595724",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4841595724",
+    "website": "https://www.theworkloft.com",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Coworking space in เขตบางรัก, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/way/457285024",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Hubba",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตวัฒนา",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "19 ซอยเอกมัย 4, เขตวัฒนา, กรุงเทพมหานคร, 10110",
+    "latitude": 13.7252911,
+    "longitude": 100.5876503,
+    "verificationUrl": "https://www.openstreetmap.org/way/457285024",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/457285024",
+    "website": "https://www.hubbathailand.com/",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Coworking space in เขตวัฒนา, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/way/1232561059",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "TLoft",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตบางรัก",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "1233 ถนนเจริญกรุง, เขตบางรัก, กรุงเทพมหานคร, 10500",
+    "latitude": 13.7242944,
+    "longitude": 100.5165946,
+    "verificationUrl": "https://www.openstreetmap.org/way/1232561059",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1232561059",
+    "website": "https://tloftbkk.com",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Coworking space in เขตบางรัก, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/10638664715",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "PLEARN Space",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตปทุมวัน",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ถนนไฮโซ, เขตปทุมวัน, กรุงเทพมหานคร, 10330",
+    "latitude": 13.7350713,
+    "longitude": 100.5320956,
+    "verificationUrl": "https://www.openstreetmap.org/node/10638664715",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/10638664715",
+    "website": "https://cunex.home.blog/2020/08/14/plearn-space/",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Coworking space in เขตปทุมวัน, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/10575864894",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "CU Hangout Space",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตปทุมวัน",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ซอยจุฬาลงกรณ์ 13, เขตปทุมวัน, กรุงเทพมหานคร, 10330",
+    "latitude": 13.7420256,
+    "longitude": 100.5272742,
+    "verificationUrl": "https://www.openstreetmap.org/node/10575864894",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/10575864894",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Coworking space with Wi-Fi in เขตปทุมวัน, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/10960662791",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "C asean Samyan CO-OP",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตปทุมวัน",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "อุโมงค์เชื่อมมิตร, เขตปทุมวัน, กรุงเทพมหานคร, 10330",
+    "latitude": 13.7338529,
+    "longitude": 100.5281169,
+    "verificationUrl": "https://www.openstreetmap.org/node/10960662791",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/10960662791",
+    "website": "https://caseansamyancoop.samyan-mitrtown.com",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Coworking space in เขตปทุมวัน, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/way/1220676771",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Experiment Café",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตปทุมวัน",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "222;224 ซอยจุฬาลงกรณ์ 50, เขตปทุมวัน, กรุงเทพมหานคร, 10330",
+    "latitude": 13.7342499,
+    "longitude": 100.5266644,
+    "verificationUrl": "https://www.openstreetmap.org/way/1220676771",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1220676771",
+    "website": "https://www.experimentcafe.co",
+    "officialInstagram": null,
+    "email": "info@experimentcafe.co",
+    "description": "Café with Wi-Fi in เขตปทุมวัน, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/way/1387773006",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "WE Workspace",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตพญาไท",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ซอยพิบูลวัฒนา 3, เขตพญาไท, กรุงเทพมหานคร, 10400",
+    "latitude": 13.7849036,
+    "longitude": 100.5362683,
+    "verificationUrl": "https://www.openstreetmap.org/way/1387773006",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1387773006",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Coworking space in เขตพญาไท, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/11282650914",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Coqoon",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตสาทร",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ถนนนางลิ้นจี่, เขตสาทร, กรุงเทพมหานคร, 10120",
+    "latitude": 13.7150734,
+    "longitude": 100.5398538,
+    "verificationUrl": "https://www.openstreetmap.org/node/11282650914",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11282650914",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Coworking space in เขตสาทร, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/12317920489",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "WeWork",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตคลองเตย",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ซอยสุขุมวิท 40, เขตคลองเตย, กรุงเทพมหานคร, 10110",
+    "latitude": 13.7221983,
+    "longitude": 100.5806298,
+    "verificationUrl": "https://www.openstreetmap.org/node/12317920489",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12317920489",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Coworking space in เขตคลองเตย, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/way/395155243",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Spaces",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตจตุจักร",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ถนนพหลโยธิน, เขตจตุจักร, กรุงเทพมหานคร, 10900",
+    "latitude": 13.8205898,
+    "longitude": 100.5639846,
+    "verificationUrl": "https://www.openstreetmap.org/way/395155243",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/395155243",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Coworking space in เขตจตุจักร, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/11271475035",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Kloud",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตปทุมวัน",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ถนนคนเดินสยามสแควร์, เขตปทุมวัน, กรุงเทพมหานคร, 10330",
+    "latitude": 13.7444482,
+    "longitude": 100.5325754,
+    "verificationUrl": "https://www.openstreetmap.org/node/11271475035",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11271475035",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Coworking space in เขตปทุมวัน, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/11380819280",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "คิดNap",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตปทุมวัน",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ซอยจุฬาลงกรณ์ 8, เขตปทุมวัน, กรุงเทพมหานคร, 10330",
+    "latitude": 13.7450464,
+    "longitude": 100.5236297,
+    "verificationUrl": "https://www.openstreetmap.org/node/11380819280",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11380819280",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Coworking space in เขตปทุมวัน, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/11419961276",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "theCanvas",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตบางรัก",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ซอยศาลาแดง 1, เขตบางรัก, กรุงเทพมหานคร, 10500",
+    "latitude": 13.7259651,
+    "longitude": 100.5384889,
+    "verificationUrl": "https://www.openstreetmap.org/node/11419961276",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11419961276",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Coworking space in เขตบางรัก, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/444402401",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Sci Space",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตปทุมวัน",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "254 ถนนพญาไท, เขตปทุมวัน, กรุงเทพมหานคร, 10330",
+    "latitude": 13.7365387,
+    "longitude": 100.5304172,
+    "verificationUrl": "https://www.openstreetmap.org/node/444402401",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/444402401",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Coworking space in เขตปทุมวัน, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/way/1302706424",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Envies café",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตสัมพันธวงศ์",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "920 ถนนเจริญกรุง, เขตสัมพันธวงศ์, กรุงเทพมหานคร, 10100",
+    "latitude": 13.7339233,
+    "longitude": 100.5141282,
+    "verificationUrl": "https://www.openstreetmap.org/way/1302706424",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1302706424",
+    "website": "https://www.instagram.com/envies_cafe/",
+    "officialInstagram": null,
+    "email": "enviescafe@gmail.com",
+    "description": "Café in เขตสัมพันธวงศ์, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/12169287823",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Huan Roastery",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตพระโขนง",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "101/1 ซอยสุขุมวิท 101/1, เขตพระโขนง, กรุงเทพมหานคร, 10260",
+    "latitude": 13.6844333,
+    "longitude": 100.6122887,
+    "verificationUrl": "https://www.openstreetmap.org/node/12169287823",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12169287823",
+    "website": "https://linktr.ee/huan.roastery",
+    "officialInstagram": null,
+    "email": "huan.roastery@gmail.com",
+    "description": "Café in เขตพระโขนง, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/13200160154",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "292 Slowbar Cafe",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตพระนคร",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ตรอกวัดอินทรวิหาร, เขตพระนคร, กรุงเทพมหานคร, 10200",
+    "latitude": 13.768096,
+    "longitude": 100.5032387,
+    "verificationUrl": "https://www.openstreetmap.org/node/13200160154",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13200160154",
+    "website": "https://www.coffeecateringby292slowbar.com/",
+    "officialInstagram": null,
+    "email": "292slowbarcafe@gmail.com",
+    "description": "Café in เขตพระนคร, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/6324526688",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Breakfast Story",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตวัฒนา",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "593/27 ซอยสุขุมวิท 33/1, เขตวัฒนา, กรุงเทพมหานคร, 10110",
+    "latitude": 13.7325007,
+    "longitude": 100.5681243,
+    "verificationUrl": "https://www.openstreetmap.org/node/6324526688",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6324526688",
+    "website": "https://www.breakfaststorybkk.com/",
+    "officialInstagram": null,
+    "email": "team@breakfaststorybkk.com",
+    "description": "Café in เขตวัฒนา, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/2065920182",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Spoonful Zakka cafe",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตปทุมวัน",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ซอยหลังสวน, เขตปทุมวัน, กรุงเทพมหานคร, 10330",
+    "latitude": 13.742217,
+    "longitude": 100.5439247,
+    "verificationUrl": "https://www.openstreetmap.org/node/2065920182",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/2065920182",
+    "website": "http://www.spoonfulzakka.com",
+    "officialInstagram": null,
+    "email": "spoonful.bkk@gmail.com",
+    "description": "Café in เขตปทุมวัน, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/way/1562718223",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Neat Coffee Bar",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตพระนคร",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "99/3 ถนนบุญศิริ, เขตพระนคร, กรุงเทพมหานคร, 10200",
+    "latitude": 13.7547369,
+    "longitude": 100.4975592,
+    "verificationUrl": "https://www.openstreetmap.org/way/1562718223",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1562718223",
+    "website": null,
+    "officialInstagram": null,
+    "email": "neatcafe.bistro@gmail.com",
+    "description": "Café in เขตพระนคร, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/12299318760",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "CityFresh centralwOrld",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตปทุมวัน",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "5th Floor, Unit KC504 ถนนราชดำริ, เขตปทุมวัน, กรุงเทพมหานคร, 10330",
+    "latitude": 13.7467986,
+    "longitude": 100.538756,
+    "verificationUrl": "https://www.openstreetmap.org/node/12299318760",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12299318760",
+    "website": "https://www.cityfreshfruit.com/",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in เขตปทุมวัน, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/4584070590",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Phil Coffee",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตวัฒนา",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "21 ซอยสุขุมวิท 61, เขตวัฒนา, กรุงเทพมหานคร, 10110",
+    "latitude": 13.7245132,
+    "longitude": 100.5827315,
+    "verificationUrl": "https://www.openstreetmap.org/node/4584070590",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4584070590",
+    "website": "https://philscoffeecompany.com",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in เขตวัฒนา, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/4267994894",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Hor Hidden Café",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตพญาไท",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ซอยอารีย์ 1, เขตพญาไท, กรุงเทพมหานคร, 10400",
+    "latitude": 13.7793302,
+    "longitude": 100.5431359,
+    "verificationUrl": "https://www.openstreetmap.org/node/4267994894",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4267994894",
+    "website": "https://www.facebook.com/horhiddencafe",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in เขตพญาไท, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/11789621369",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Plantiful",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตวัฒนา",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "27 ซอยสุขุมวิท 61, เขตวัฒนา, กรุงเทพมหานคร, 10110",
+    "latitude": 13.7250381,
+    "longitude": 100.5832247,
+    "verificationUrl": "https://www.openstreetmap.org/node/11789621369",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11789621369",
+    "website": "https://www.plantifulbkk.com",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in เขตวัฒนา, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/way/1534911698",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Casa Verde | Cafe and Curated Greens",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตวัฒนา",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ซอยทองหล่อ 11, เขตวัฒนา, กรุงเทพมหานคร, 10110",
+    "latitude": 13.7335304,
+    "longitude": 100.579734,
+    "verificationUrl": "https://www.openstreetmap.org/way/1534911698",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1534911698",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in เขตวัฒนา, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/5485728107",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Ken Café",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตราชเทวี",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ซอยเพชรบุรี 22, เขตราชเทวี, กรุงเทพมหานคร, 10400",
+    "latitude": 13.7500226,
+    "longitude": 100.5374018,
+    "verificationUrl": "https://www.openstreetmap.org/node/5485728107",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5485728107",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in เขตราชเทวี, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/7412967748",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Flow Coffee Roasters",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตห้วยขวาง",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "2118 ซอย 20 มิถุนา แยก 21 ซอย 20 มิถุนา แยก 21, เขตห้วยขวาง, กรุงเทพมหานคร, 10310",
+    "latitude": 13.7817512,
+    "longitude": 100.5833793,
+    "verificationUrl": "https://www.openstreetmap.org/node/7412967748",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/7412967748",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in เขตห้วยขวาง, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/4783790060",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Vespa Cafe",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตพระนคร",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "24 ซอยสามเสน 3, เขตพระนคร, กรุงเทพมหานคร, 10200",
+    "latitude": 13.7658147,
+    "longitude": 100.4979314,
+    "verificationUrl": "https://www.openstreetmap.org/node/4783790060",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4783790060",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in เขตพระนคร, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/way/1563409217",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Siam Charoen Nakhon",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตธนบุรี",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ถนนเจริญนคร, เขตธนบุรี, กรุงเทพมหานคร, 10600",
+    "latitude": 13.7032619,
+    "longitude": 100.4915492,
+    "verificationUrl": "https://www.openstreetmap.org/way/1563409217",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1563409217",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in เขตธนบุรี, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/10235119400",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Vanich House",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตสัมพันธวงศ์",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ซอยโจวซือกง, เขตสัมพันธวงศ์, กรุงเทพมหานคร, 10100",
+    "latitude": 13.7350188,
+    "longitude": 100.5115434,
+    "verificationUrl": "https://www.openstreetmap.org/node/10235119400",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/10235119400",
+    "website": "https://aprsaprsaprs.com/Timo-Tintin",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café in เขตสัมพันธวงศ์, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/4496346290",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Fresh Milk Coffe",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตพระนคร",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ถนนมหาไชย, เขตพระนคร, กรุงเทพมหานคร, 10200",
+    "latitude": 13.7512487,
+    "longitude": 100.5042867,
+    "verificationUrl": "https://www.openstreetmap.org/node/4496346290",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4496346290",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in เขตพระนคร, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/13208084801",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Bump Coffee Space",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตวัฒนา",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "12 ซอยต่อศักดิ์ 1, เขตวัฒนา, กรุงเทพมหานคร, 10110",
+    "latitude": 13.7369309,
+    "longitude": 100.5783396,
+    "verificationUrl": "https://www.openstreetmap.org/node/13208084801",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13208084801",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in เขตวัฒนา, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/way/1220676769",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "* small moment",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตปทุมวัน",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "226 ซอยจุฬาลงกรณ์ 50, เขตปทุมวัน, กรุงเทพมหานคร, 10330",
+    "latitude": 13.7342426,
+    "longitude": 100.5267117,
+    "verificationUrl": "https://www.openstreetmap.org/way/1220676769",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1220676769",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in เขตปทุมวัน, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/13864318601",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Vivin Suk 22",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตคลองเตย",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "267/5 ซอยสุขุมวิท 22, เขตคลองเตย, กรุงเทพมหานคร, 10110",
+    "latitude": 13.7290398,
+    "longitude": 100.5652036,
+    "verificationUrl": "https://www.openstreetmap.org/node/13864318601",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13864318601",
+    "website": "https://vivingrocery.com/",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café in เขตคลองเตย, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/12304860756",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "GATTA CAfe (ICONSIAM) - Specialty Coffee",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตคลองสาน",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "299 ถนนเจริญนคร, เขตคลองสาน, กรุงเทพมหานคร, 10600",
+    "latitude": 13.7262188,
+    "longitude": 100.5102942,
+    "verificationUrl": "https://www.openstreetmap.org/node/12304860756",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12304860756",
+    "website": "https://www.gattacafe.com/",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café in เขตคลองสาน, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/way/1562796464",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Joseph Café & Bar",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตคลองสาน",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ตรอกมานะวิทยา, เขตคลองสาน, กรุงเทพมหานคร, 10600",
+    "latitude": 13.7216788,
+    "longitude": 100.4962537,
+    "verificationUrl": "https://www.openstreetmap.org/way/1562796464",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1562796464",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in เขตคลองสาน, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/4932163326",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Sunset Café and woodworks",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตสัมพันธวงศ์",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ถนนทรงวาด, เขตสัมพันธวงศ์, กรุงเทพมหานคร, 10100",
+    "latitude": 13.7366849,
+    "longitude": 100.5104508,
+    "verificationUrl": "https://www.openstreetmap.org/node/4932163326",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4932163326",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in เขตสัมพันธวงศ์, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/4592385994",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "granja-cafeteria",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตสัมพันธวงศ์",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ตรอกสะพานยาว, เขตสัมพันธวงศ์, กรุงเทพมหานคร, 10100",
+    "latitude": 13.7399932,
+    "longitude": 100.5027178,
+    "verificationUrl": "https://www.openstreetmap.org/node/4592385994",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4592385994",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in เขตสัมพันธวงศ์, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/4198101406",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Artis Coffee",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตคลองเตย",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ซอยสุขุมวิท 18, เขตคลองเตย, กรุงเทพมหานคร, 10110",
+    "latitude": 13.7351382,
+    "longitude": 100.5626169,
+    "verificationUrl": "https://www.openstreetmap.org/node/4198101406",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4198101406",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in เขตคลองเตย, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/10789487793",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Cabbages & Condoms",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตดินแดง",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "302 ถนนรัชดาภิเษก, เขตดินแดง, กรุงเทพมหานคร, 10400",
+    "latitude": 13.7899924,
+    "longitude": 100.5744055,
+    "verificationUrl": "https://www.openstreetmap.org/node/10789487793",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/10789487793",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in เขตดินแดง, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/12762661383",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Warabimochi Kamakura (One Bangkok)",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตปทุมวัน",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "1877 B1 Unit A1 ถนนพระรามที่ 4, เขตปทุมวัน, กรุงเทพมหานคร, 10330",
+    "latitude": 13.7260766,
+    "longitude": 100.5476849,
+    "verificationUrl": "https://www.openstreetmap.org/node/12762661383",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12762661383",
+    "website": "https://www.instagram.com/kamakura_thailand/",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café in เขตปทุมวัน, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/14308713501",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "OhGuangTai",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตสัมพันธวงศ์",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "1396 ถนนทรงวาด, เขตสัมพันธวงศ์, กรุงเทพมหานคร, 10100",
+    "latitude": 13.7373457,
+    "longitude": 100.5086283,
+    "verificationUrl": "https://www.openstreetmap.org/node/14308713501",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/14308713501",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in เขตสัมพันธวงศ์, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/5109057126",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Roots",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตวัฒนา",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "335 ซอยทองหล่อ 17, เขตวัฒนา, กรุงเทพมหานคร, 10110",
+    "latitude": 13.7351527,
+    "longitude": 100.58214,
+    "verificationUrl": "https://www.openstreetmap.org/node/5109057126",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5109057126",
+    "website": "http://www.rootsbkk.com",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café in เขตวัฒนา, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/way/332011985",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "FABLAB Cafe & Dining",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตวัฒนา",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "126/43 ซอยสุขุมวิท 63, เขตวัฒนา, กรุงเทพมหานคร, 10110",
+    "latitude": 13.7314048,
+    "longitude": 100.586871,
+    "verificationUrl": "https://www.openstreetmap.org/way/332011985",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/332011985",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in เขตวัฒนา, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/311073637",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Cafe Bangrak",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตบางรัก",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ถนนสีลม, เขตบางรัก, กรุงเทพมหานคร, 10500",
+    "latitude": 13.7289158,
+    "longitude": 100.5355833,
+    "verificationUrl": "https://www.openstreetmap.org/node/311073637",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/311073637",
+    "website": "http://www.cafebangrak.com",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café in เขตบางรัก, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/13956711501",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Love U So Matcha",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตวัฒนา",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "1/8 ซอยสุขุมวิท 49, เขตวัฒนา, กรุงเทพมหานคร, 10110",
+    "latitude": 13.7270876,
+    "longitude": 100.5753009,
+    "verificationUrl": "https://www.openstreetmap.org/node/13956711501",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13956711501",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in เขตวัฒนา, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/3593895305",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "honey bear bistro",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตวัฒนา",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ซอยเอกมัย 4, เขตวัฒนา, กรุงเทพมหานคร, 10110",
+    "latitude": 13.7249035,
+    "longitude": 100.5872474,
+    "verificationUrl": "https://www.openstreetmap.org/node/3593895305",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3593895305",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in เขตวัฒนา, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/13354722302",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "BCA Specialty Cofee",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตวัฒนา",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ซอยปรีดี พนมยงค์ 37, เขตวัฒนา, กรุงเทพมหานคร, 10110",
+    "latitude": 13.7317541,
+    "longitude": 100.5940556,
+    "verificationUrl": "https://www.openstreetmap.org/node/13354722302",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13354722302",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in เขตวัฒนา, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/5072593361",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Trica",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตวัฒนา",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "252/1-2 ถนนอ่อนนุช, เขตวัฒนา, กรุงเทพมหานคร, 10110",
+    "latitude": 13.7108039,
+    "longitude": 100.602956,
+    "verificationUrl": "https://www.openstreetmap.org/node/5072593361",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5072593361",
+    "website": "http://trica-hostel.com/",
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café in เขตวัฒนา, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/4496875189",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Wonderwall",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตวัฒนา",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "28 ซอยพร้อมจิต, เขตวัฒนา, กรุงเทพมหานคร, 10110",
+    "latitude": 13.7375501,
+    "longitude": 100.567372,
+    "verificationUrl": "https://www.openstreetmap.org/node/4496875189",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4496875189",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in เขตวัฒนา, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/10258426045",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Nom Nua",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตราชเทวี",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ถนนพญาไท, เขตราชเทวี, กรุงเทพมหานคร, 10400",
+    "latitude": 13.7570537,
+    "longitude": 100.5336205,
+    "verificationUrl": "https://www.openstreetmap.org/node/10258426045",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/10258426045",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in เขตราชเทวี, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/4496875089",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Strange Neighbours",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตคลองเตย",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ซอยพิชัยรณรงค์สงคราม, เขตคลองเตย, กรุงเทพมหานคร, 10110",
+    "latitude": 13.7248711,
+    "longitude": 100.5693891,
+    "verificationUrl": "https://www.openstreetmap.org/node/4496875089",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4496875089",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in เขตคลองเตย, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/4030892008",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Cafe Siriwan",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตพระนคร",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "125 ถนนจักรเพชร, เขตพระนคร, กรุงเทพมหานคร, 10200",
+    "latitude": 13.7421032,
+    "longitude": 100.5005737,
+    "verificationUrl": "https://www.openstreetmap.org/node/4030892008",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4030892008",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in เขตพระนคร, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/14275581101",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "CHI Cöffee & Brunch",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตคลองเตย",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "760 ถนนสุขุมวิท, เขตคลองเตย, กรุงเทพมหานคร, 10110",
+    "latitude": 13.7267751,
+    "longitude": 100.574644,
+    "verificationUrl": "https://www.openstreetmap.org/node/14275581101",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/14275581101",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in เขตคลองเตย, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/10867231505",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Plant Workshop Café",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตราชเทวี",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ถนนเพชรบุรี, เขตราชเทวี, กรุงเทพมหานคร, 10400",
+    "latitude": 13.7532597,
+    "longitude": 100.5321557,
+    "verificationUrl": "https://www.openstreetmap.org/node/10867231505",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/10867231505",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in เขตราชเทวี, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/6295238686",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "co-incidence",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตวัฒนา",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ซอยสุขุมวิท 49, เขตวัฒนา, กรุงเทพมหานคร, 10110",
+    "latitude": 13.7273541,
+    "longitude": 100.575413,
+    "verificationUrl": "https://www.openstreetmap.org/node/6295238686",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6295238686",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in เขตวัฒนา, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/4728912489",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Unbranded Cafe",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตพระนคร",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ถนนตะนาว, เขตพระนคร, กรุงเทพมหานคร, 10200",
+    "latitude": 13.7562725,
+    "longitude": 100.4987315,
+    "verificationUrl": "https://www.openstreetmap.org/node/4728912489",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4728912489",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in เขตพระนคร, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/4486660390",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Blue Whale 392",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตพระนคร",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "392/37 ถนนมหาราช, เขตพระนคร, กรุงเทพมหานคร, 10200",
+    "latitude": 13.7446485,
+    "longitude": 100.4922636,
+    "verificationUrl": "https://www.openstreetmap.org/node/4486660390",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4486660390",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in เขตพระนคร, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/4566943828",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "The Coffee Club",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตธนบุรี",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ถนนเจริญนคร, เขตธนบุรี, กรุงเทพมหานคร, 10600",
+    "latitude": 13.7052591,
+    "longitude": 100.4907024,
+    "verificationUrl": "https://www.openstreetmap.org/node/4566943828",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4566943828",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in เขตธนบุรี, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/way/1463046074",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "T-REX'S Gastrobar",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตธนบุรี",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ซอยเจริญนคร 64, เขตธนบุรี, กรุงเทพมหานคร, 10600",
+    "latitude": 13.7015818,
+    "longitude": 100.4876461,
+    "verificationUrl": "https://www.openstreetmap.org/way/1463046074",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1463046074",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in เขตธนบุรี, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.openstreetmap.org/node/11743213951",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "iki haus",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "เขตวัฒนา",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "ถนนสุขุมวิท 71, เขตวัฒนา, กรุงเทพมหานคร, 12060",
+    "latitude": 13.7235513,
+    "longitude": 100.5956966,
+    "verificationUrl": "https://www.openstreetmap.org/node/11743213951",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11743213951",
+    "website": null,
+    "officialInstagram": null,
+    "email": null,
+    "description": "Café with Wi-Fi in เขตวัฒนา, mapped on OpenStreetMap.",
+    "confidence": "HIGH"
+   }
+  }
+ ]
+}

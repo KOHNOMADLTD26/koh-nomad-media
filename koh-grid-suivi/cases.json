@@ -11,18 +11,18 @@
    "cells": [
     {
      "cell": "8764a4b16ffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 7
     },
     {
      "cell": "8764a484bffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 2
     },
     {
      "cell": "8764a4ba5ffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 1
     },
     {
      "cell": "8764a4b12ffffff",
@@ -31,23 +31,23 @@
     },
     {
      "cell": "8764a4b10ffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 7
     },
     {
      "cell": "8764a4b14ffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 9
     },
     {
      "cell": "8764a4849ffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 5
     },
     {
      "cell": "8764a4848ffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 7
     },
     {
      "cell": "8764a484affffff",
@@ -56,8 +56,8 @@
     },
     {
      "cell": "8764a4ba4ffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 2
     },
     {
      "cell": "8764a4ba0ffffff",
@@ -66,8 +66,8 @@
     },
     {
      "cell": "8764a4ba1ffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 1
     },
     {
      "cell": "8764a4bacffffff",
@@ -76,18 +76,18 @@
     },
     {
      "cell": "8764a4b13ffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 5
     },
     {
      "cell": "8764a4b11ffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 4
     },
     {
      "cell": "8764a4b15ffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 5
     },
     {
      "cell": "8764a4b33ffffff",
@@ -96,18 +96,18 @@
     },
     {
      "cell": "8764a4b32ffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 1
     },
     {
      "cell": "8764a484dffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 8
     },
     {
      "cell": "8764a484cffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 6
     },
     {
      "cell": "8764a484effffff",
@@ -131,8 +131,8 @@
     },
     {
      "cell": "8764a4ba2ffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 2
     },
     {
      "cell": "8764a4ba3ffffff",
@@ -166,13 +166,13 @@
     },
     {
      "cell": "8764a4b02ffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 2
     },
     {
      "cell": "8764a4b06ffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 1
     },
     {
      "cell": "8764a4b31ffffff",
@@ -281,8 +281,8 @@
     },
     {
      "cell": "8764a4b00ffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 1
     },
     {
      "cell": "8764a4b04ffffff",
@@ -311,8 +311,8 @@
     },
     {
      "cell": "8764a4868ffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 1
     }
    ]
   },
@@ -325,17 +325,17 @@
     {
      "cell": "876505093ffffff",
      "status": "started",
-     "places_with_gps": 4
+     "places_with_gps": 5
     },
     {
      "cell": "876505092ffffff",
      "status": "started",
-     "places_with_gps": 7
+     "places_with_gps": 12
     },
     {
      "cell": "87650546cffffff",
      "status": "started",
-     "places_with_gps": 1
+     "places_with_gps": 3
     },
     {
      "cell": "87650546dffffff",
@@ -350,7 +350,7 @@
     {
      "cell": "876505091ffffff",
      "status": "started",
-     "places_with_gps": 4
+     "places_with_gps": 10
     },
     {
      "cell": "876505090ffffff",
@@ -370,37 +370,37 @@
     {
      "cell": "876505461ffffff",
      "status": "started",
-     "places_with_gps": 1
+     "places_with_gps": 5
     },
     {
      "cell": "87650546effffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 1
     },
     {
      "cell": "876505468ffffff",
      "status": "started",
-     "places_with_gps": 1
+     "places_with_gps": 4
     },
     {
      "cell": "876505469ffffff",
      "status": "started",
-     "places_with_gps": 1
+     "places_with_gps": 3
     },
     {
      "cell": "87650509affffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 1
     },
     {
      "cell": "876505098ffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 1
     },
     {
      "cell": "87650509cffffff",
      "status": "started",
-     "places_with_gps": 1
+     "places_with_gps": 3
     },
     {
      "cell": "876505082ffffff",
@@ -409,8 +409,8 @@
     },
     {
      "cell": "876505095ffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 1
     },
     {
      "cell": "876505094ffffff",
@@ -449,8 +449,8 @@
     },
     {
      "cell": "87650546affffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 1
     },
     {
      "cell": "87650546bffffff",
@@ -470,7 +470,7 @@
     {
      "cell": "87650509bffffff",
      "status": "started",
-     "places_with_gps": 2
+     "places_with_gps": 12
     },
     {
      "cell": "876505099ffffff",
@@ -479,8 +479,8 @@
     },
     {
      "cell": "87650509dffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 1
     },
     {
      "cell": "876505083ffffff",
@@ -584,8 +584,8 @@
     },
     {
      "cell": "876505724ffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 1
     },
     {
      "cell": "87650508affffff",
@@ -672,23 +672,23 @@
     },
     {
      "cell": "876436a63ffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 1
     },
     {
      "cell": "876436a44ffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 3
     },
     {
      "cell": "876436a40ffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 4
     },
     {
      "cell": "876436a43ffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 8
     },
     {
      "cell": "876436a4effffff",
@@ -697,8 +697,8 @@
     },
     {
      "cell": "876436a48ffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 1
     },
     {
      "cell": "876436a4dffffff",
@@ -712,13 +712,13 @@
     },
     {
      "cell": "876436a69ffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 1
     },
     {
      "cell": "876436a6dffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 2
     },
     {
      "cell": "876436a6cffffff",
@@ -727,8 +727,8 @@
     },
     {
      "cell": "876436a61ffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 12
     },
     {
      "cell": "876436a60ffffff",
@@ -748,12 +748,12 @@
     {
      "cell": "876436a46ffffff",
      "status": "started",
-     "places_with_gps": 1
+     "places_with_gps": 4
     },
     {
      "cell": "876436a42ffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 1
     },
     {
      "cell": "876436a5cffffff",
@@ -763,12 +763,12 @@
     {
      "cell": "876436a5dffffff",
      "status": "started",
-     "places_with_gps": 2
+     "places_with_gps": 6
     },
     {
      "cell": "876436a4affffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 2
     },
     {
      "cell": "876436a4bffffff",
@@ -782,8 +782,8 @@
     },
     {
      "cell": "876430d32ffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 1
     },
     {
      "cell": "876430d30ffffff",
@@ -802,18 +802,18 @@
     },
     {
      "cell": "87643469effffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 1
     },
     {
      "cell": "876434693ffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 1
     },
     {
      "cell": "876434692ffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 4
     },
     {
      "cell": "876436a65ffffff",
@@ -830,8 +830,8 @@
    "cells": [
     {
      "cell": "87659c866ffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 9
     },
     {
      "cell": "87659c95bffffff",
@@ -840,8 +840,8 @@
     },
     {
      "cell": "87659c875ffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 1
     },
     {
      "cell": "87659c862ffffff",
@@ -856,12 +856,12 @@
     {
      "cell": "87659c864ffffff",
      "status": "started",
-     "places_with_gps": 1
+     "places_with_gps": 36
     },
     {
      "cell": "87659c959ffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 1
     },
     {
      "cell": "87659c958ffffff",
@@ -895,8 +895,8 @@
     },
     {
      "cell": "87659c863ffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 1
     },
     {
      "cell": "87659c861ffffff",
@@ -1024,7 +1024,7 @@
     {
      "cell": "8765846aeffffff",
      "status": "started",
-     "places_with_gps": 2
+     "places_with_gps": 23
     },
     {
      "cell": "8765846a3ffffff",
@@ -1033,23 +1033,23 @@
     },
     {
      "cell": "876584685ffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 1
     },
     {
      "cell": "8765846aaffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 6
     },
     {
      "cell": "8765846a8ffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 3
     },
     {
      "cell": "8765846acffffff",
      "status": "started",
-     "places_with_gps": 1
+     "places_with_gps": 12
     },
     {
      "cell": "8765846a1ffffff",
@@ -1083,23 +1083,23 @@
     },
     {
      "cell": "87658468cffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 2
     },
     {
      "cell": "8765846abffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 2
     },
     {
      "cell": "8765846a9ffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 1
     },
     {
      "cell": "8765846adffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 1
     },
     {
      "cell": "876584613ffffff",
@@ -1108,8 +1108,8 @@
     },
     {
      "cell": "876584612ffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 3
     },
     {
      "cell": "8765846a5ffffff",
@@ -1163,13 +1163,13 @@
     },
     {
      "cell": "87658468dffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 2
     },
     {
      "cell": "8765846f6ffffff",
-     "status": "todo",
-     "places_with_gps": 0
+     "status": "started",
+     "places_with_gps": 1
     },
     {
      "cell": "8765846f4ffffff",

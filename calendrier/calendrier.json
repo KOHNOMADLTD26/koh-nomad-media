@@ -17,19 +17,6 @@
  },
  {
   "date": "2026-12-13",
-  "heure": "10:00",
-  "canaux": [
-   "Instagram Story",
-   "Facebook Story"
-  ],
-  "quoi": "Story : repartager le post de 12:00 + sondage",
-  "source": "règle",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2026-12-13 10:00 Story : repartager le post de 12:00 + sondage"
- },
- {
-  "date": "2026-12-13",
   "heure": "11:00",
   "canaux": [
    "Pinterest"
@@ -1379,18 +1366,6 @@
  },
  {
   "date": "2026-12-20",
-  "heure": "09:00",
-  "canaux": [
-   "Pinterest"
-  ],
-  "quoi": "Épingle : couverture du carrousel du jour (lien Pulse)",
-  "source": "règle",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2026-12-20 09:00 Épingle : couverture du carrousel du jour (lien Pulse)"
- },
- {
-  "date": "2026-12-20",
   "heure": "10:00",
   "canaux": [
    "TikTok (photo mode)",
@@ -1531,9 +1506,9 @@
  },
  {
   "date": "2026-12-21",
-  "heure": "09:00",
+  "heure": "08:30",
   "canaux": [
-   "Pinterest"
+   "LinkedIn"
   ],
   "quoi": "100 Abundance Rituals (e-book + workbook + pack, The 100 Essentials, Book 25)",
   "source": "calendrier/campagnes/abundance-rituals/campagne.json",
@@ -1813,7 +1788,7 @@
   "media": [
    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/city-guides/slide-01.jpg"
   ],
-  "texte": "Our city guides are live.\n\nOne question only: where can I work today? Cafés, coworkings and work-friendly hotels in Kuala Lumpur, Bangkok, Koh Samui, Siem Reap and Phnom Penh, kept up to date by KOH NOMAD.\n\nThe Top 10 of each city is free with an account. The full live guide is €3.99, with a new PDF every month. Flying in? Add the city's Boarding Pass: both for €4.49.\n\n👉 https://koh-nomad.app/city-guides\n\n#remotework #digitalnomad #coworking #kohnomad",
+  "texte": "Our city guides are live.\n\nOne question only: where can I work today? Cafés, coworkings and work-friendly hotels in Kuala Lumpur, Bangkok, Koh Samui, Siem Reap and Phnom Penh, kept up to date by KOH NOMAD.\n\nThe Top 10 of each city is free with an account. The full live guide is €3.99, with a new PDF every month.\n\n👉 https://koh-nomad.app/city-guides\n\n#remotework #digitalnomad #coworking #kohnomad",
   "id": "2026-12-23 08:30 City guides « Where to work »"
  },
  {
@@ -1844,19 +1819,6 @@
   "par": "Claude → Muse",
   "texte": "Couverture du carrousel du jour, lien Pulse ou produit.",
   "id": "2026-12-23 09:00 Épingle : Pulse news de la semaine"
- },
- {
-  "date": "2026-12-23",
-  "heure": "10:00",
-  "canaux": [
-   "Instagram Story",
-   "Facebook Story"
-  ],
-  "quoi": "Story : repartager le post de 12:00 + sondage",
-  "source": "règle",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2026-12-23 10:00 Story : repartager le post de 12:00 + sondage"
  },
  {
   "date": "2026-12-23",
@@ -2044,19 +2006,6 @@
  },
  {
   "date": "2026-12-25",
-  "heure": "10:00",
-  "canaux": [
-   "Instagram Story",
-   "Facebook Story"
-  ],
-  "quoi": "Story : repartager le post de 12:00 + sondage",
-  "source": "règle",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2026-12-25 10:00 Story : repartager le post de 12:00 + sondage"
- },
- {
-  "date": "2026-12-25",
   "heure": "12:00",
   "canaux": [
    "TikTok (photo mode)"
@@ -2171,31 +2120,6 @@
   "par": "Claude → Muse",
   "texte": "Couverture du carrousel du jour, lien Pulse ou produit.",
   "id": "2026-12-26 09:00 Épingle : Koh Nomad 2026 en chiffres"
- },
- {
-  "date": "2026-12-26",
-  "heure": "10:00",
-  "canaux": [
-   "Instagram Story",
-   "Facebook Story"
-  ],
-  "quoi": "Story : repartager le post de 12:00 + sondage",
-  "source": "règle",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2026-12-26 10:00 Story : repartager le post de 12:00 + sondage"
- },
- {
-  "date": "2026-12-26",
-  "heure": "10:30",
-  "canaux": [
-   "LinkedIn"
-  ],
-  "quoi": "Post suivant de linkedin/queue.json",
-  "source": "linkedin/queue.json",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2026-12-26 10:30 Post suivant de linkedin/queue.json"
  },
  {
   "date": "2026-12-26",
@@ -2346,19 +2270,6 @@
  },
  {
   "date": "2026-12-28",
-  "heure": "10:00",
-  "canaux": [
-   "Instagram Story",
-   "Facebook Story"
-  ],
-  "quoi": "Story : repartager le post de 12:00 + sondage",
-  "source": "règle",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2026-12-28 10:00 Story : repartager le post de 12:00 + sondage"
- },
- {
-  "date": "2026-12-28",
   "heure": "12:00",
   "canaux": [
    "TikTok (photo mode)"
@@ -2408,19 +2319,6 @@
   "par": "Claude → Muse",
   "texte": "Couverture du carrousel du jour, lien Pulse ou produit.",
   "id": "2026-12-29 09:00 Épingle : Where to work in Bangkok : top 3"
- },
- {
-  "date": "2026-12-29",
-  "heure": "10:00",
-  "canaux": [
-   "Instagram Story",
-   "Facebook Story"
-  ],
-  "quoi": "Story : repartager le post de 12:00 + sondage",
-  "source": "règle",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2026-12-29 10:00 Story : repartager le post de 12:00 + sondage"
  },
  {
   "date": "2026-12-29",
@@ -2664,18 +2562,6 @@
  },
  {
   "date": "2027-01-02",
-  "heure": "10:30",
-  "canaux": [
-   "LinkedIn"
-  ],
-  "quoi": "Post suivant de linkedin/queue.json",
-  "source": "linkedin/queue.json",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2027-01-02 10:30 Post suivant de linkedin/queue.json"
- },
- {
-  "date": "2027-01-02",
   "heure": "12:00",
   "canaux": [
    "TikTok (photo mode)"
@@ -2712,18 +2598,6 @@
   "par": "Claude → Muse",
   "texte": "Couverture du carrousel du jour.",
   "id": "2027-01-03 09:00 Épingle : Pulse Debate"
- },
- {
-  "date": "2027-01-03",
-  "heure": "10:30",
-  "canaux": [
-   "LinkedIn"
-  ],
-  "quoi": "Post suivant de linkedin/queue.json",
-  "source": "linkedin/queue.json",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2027-01-03 10:30 Post suivant de linkedin/queue.json"
  },
  {
   "date": "2027-01-03",
@@ -3088,18 +2962,6 @@
  },
  {
   "date": "2027-01-09",
-  "heure": "10:30",
-  "canaux": [
-   "LinkedIn"
-  ],
-  "quoi": "Post suivant de linkedin/queue.json",
-  "source": "linkedin/queue.json",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2027-01-09 10:30 Post suivant de linkedin/queue.json"
- },
- {
-  "date": "2027-01-09",
   "heure": "12:00",
   "canaux": [
    "TikTok (photo mode)"
@@ -3148,18 +3010,6 @@
   "par": "Claude → Muse",
   "texte": "Couverture du carrousel du jour.",
   "id": "2027-01-10 09:00 Épingle : Pulse Debate"
- },
- {
-  "date": "2027-01-10",
-  "heure": "10:30",
-  "canaux": [
-   "LinkedIn"
-  ],
-  "quoi": "Post suivant de linkedin/queue.json",
-  "source": "linkedin/queue.json",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2027-01-10 10:30 Post suivant de linkedin/queue.json"
  },
  {
   "date": "2027-01-10",
@@ -3513,18 +3363,6 @@
  },
  {
   "date": "2027-01-16",
-  "heure": "10:30",
-  "canaux": [
-   "LinkedIn"
-  ],
-  "quoi": "Post suivant de linkedin/queue.json",
-  "source": "linkedin/queue.json",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2027-01-16 10:30 Post suivant de linkedin/queue.json"
- },
- {
-  "date": "2027-01-16",
   "heure": "12:00",
   "canaux": [
    "TikTok (photo mode)"
@@ -3573,18 +3411,6 @@
   "par": "Claude → Muse",
   "texte": "Couverture du carrousel du jour.",
   "id": "2027-01-17 09:00 Épingle : Pulse Debate"
- },
- {
-  "date": "2027-01-17",
-  "heure": "10:30",
-  "canaux": [
-   "LinkedIn"
-  ],
-  "quoi": "Post suivant de linkedin/queue.json",
-  "source": "linkedin/queue.json",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2027-01-17 10:30 Post suivant de linkedin/queue.json"
  },
  {
   "date": "2027-01-17",
@@ -3949,18 +3775,6 @@
  },
  {
   "date": "2027-01-23",
-  "heure": "10:30",
-  "canaux": [
-   "LinkedIn"
-  ],
-  "quoi": "Post suivant de linkedin/queue.json",
-  "source": "linkedin/queue.json",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2027-01-23 10:30 Post suivant de linkedin/queue.json"
- },
- {
-  "date": "2027-01-23",
   "heure": "12:00",
   "canaux": [
    "TikTok (photo mode)"
@@ -4009,18 +3823,6 @@
   "par": "Claude → Muse",
   "texte": "Couverture du carrousel du jour.",
   "id": "2027-01-24 09:00 Épingle : Pulse Debate"
- },
- {
-  "date": "2027-01-24",
-  "heure": "10:30",
-  "canaux": [
-   "LinkedIn"
-  ],
-  "quoi": "Post suivant de linkedin/queue.json",
-  "source": "linkedin/queue.json",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2027-01-24 10:30 Post suivant de linkedin/queue.json"
  },
  {
   "date": "2027-01-24",
@@ -4370,18 +4172,6 @@
  },
  {
   "date": "2027-01-30",
-  "heure": "10:30",
-  "canaux": [
-   "LinkedIn"
-  ],
-  "quoi": "Post suivant de linkedin/queue.json",
-  "source": "linkedin/queue.json",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2027-01-30 10:30 Post suivant de linkedin/queue.json"
- },
- {
-  "date": "2027-01-30",
   "heure": "12:00",
   "canaux": [
    "TikTok (photo mode)"
@@ -4418,18 +4208,6 @@
   "par": "Claude → Muse",
   "texte": "Couverture du carrousel du jour.",
   "id": "2027-01-31 09:00 Épingle : Pulse Debate"
- },
- {
-  "date": "2027-01-31",
-  "heure": "10:30",
-  "canaux": [
-   "LinkedIn"
-  ],
-  "quoi": "Post suivant de linkedin/queue.json",
-  "source": "linkedin/queue.json",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2027-01-31 10:30 Post suivant de linkedin/queue.json"
  },
  {
   "date": "2027-01-31",

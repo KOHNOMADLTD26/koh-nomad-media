@@ -1819,5 +1819,29 @@
    "execution": "non confirmée",
    "reason": "Compteurs absents convertis en zéro possible. Cadence horaire et lien avec la dernière acceptation non établis."
   }
+ },
+ "afterWake": {
+  "run": 51208408691,
+  "at": "2026-12-23T00:28:46Z",
+  "reported": {
+   "sent": 2,
+   "failed": 3,
+   "bound": 0
+  },
+  "radarRead": "2026-12-23T08:29+08:00",
+  "acceptedTodayUTC": 4,
+  "sharedLimit": 20,
+  "alreadyContacted": 77,
+  "latestAcceptance": "2026-12-23T00:28:41.848457Z",
+  "latestType": "INVITATION",
+  "latestVenue": "Racer",
+  "sending": 0,
+  "stuck": 2,
+  "failuresToday": 0,
+  "optOut": 4,
+  "provisionalInvitations": 10,
+  "provisionalFollowUps": 5,
+  "confirmedEligible": null,
+  "observations": "Blue Sky et Racer sortis de la liste provisoire. Seul Racer identifié dans la dernière acceptation. Vérifier Blue Sky (404) sans supposer un envoi. Trois échecs déclarés par le réveil contre zéro dans le journal du jour. Cadence et rapprochement individuel non confirmés. Aucun nouvel essai."
  }
 }

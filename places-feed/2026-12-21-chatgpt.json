@@ -2,134 +2,8 @@
   "version": 1,
   "command": "social_saved_sync",
   "requestedBy": "Founder",
-  "generatedAt": "2026-12-21T00:43:24.000Z",
+  "generatedAt": "2026-12-23T00:26:55Z",
   "items": [
-    {
-      "source": {
-        "platform": "other",
-        "collection": "Siem Reap",
-        "url": "https://angkorland.org/contact/",
-        "creator": null,
-        "postKind": "OTHER"
-      },
-      "candidate": {
-        "name": "Angkor Land Urban Boutique",
-        "aliases": [
-          "Angkor Land"
-        ],
-        "city": "Siem Reap",
-        "country": "Cambodia",
-        "timezone": "Asia/Phnom_Penh",
-        "area": "Ta Phul",
-        "category": "hotel",
-        "mode": "WORK",
-        "track": "extraordinary",
-        "address": "Ta Phul Road, Ta Phul Village, Sangkat Svay Dangkum, Siem Reap, Cambodia",
-        "latitude": null,
-        "longitude": null,
-        "verificationUrl": "https://angkorland.org/contact/",
-        "coordinatesSourceUrl": null,
-        "website": "https://angkorland.org/",
-        "officialInstagram": null,
-        "email": "sales@angkorland.org",
-        "description": "This gallery hotel near Pub Street handles group stays and meeting requests through its sales team.",
-        "confidence": "HIGH"
-      }
-    },
-    {
-      "source": {
-        "platform": "other",
-        "collection": "Siem Reap",
-        "url": "https://grangesiemreap.com/contact-us/",
-        "creator": null,
-        "postKind": "OTHER"
-      },
-      "candidate": {
-        "name": "The Grange Siem Reap",
-        "aliases": [
-          "Grange Siem Reap"
-        ],
-        "city": "Siem Reap",
-        "country": "Cambodia",
-        "timezone": "Asia/Phnom_Penh",
-        "area": "Bakheng Road",
-        "category": "hotel",
-        "mode": "WORK",
-        "track": "extraordinary",
-        "address": "Bakheng Road, Siem Reap, Cambodia",
-        "latitude": null,
-        "longitude": null,
-        "verificationUrl": "https://grangesiemreap.com/contact-us/",
-        "coordinatesSourceUrl": null,
-        "website": "https://grangesiemreap.com/",
-        "officialInstagram": null,
-        "email": "info@grange-siemreap.com",
-        "description": "The Grange offers air-conditioned rooms with high-speed Wi-Fi on Bakheng Road.",
-        "confidence": "HIGH"
-      }
-    },
-    {
-      "source": {
-        "platform": "other",
-        "collection": "Siem Reap",
-        "url": "https://www.kingrockboutique.com/contact.html",
-        "creator": null,
-        "postKind": "OTHER"
-      },
-      "candidate": {
-        "name": "King Rock Boutique Hotel",
-        "aliases": [],
-        "city": "Siem Reap",
-        "country": "Cambodia",
-        "timezone": "Asia/Phnom_Penh",
-        "area": "Sala Kamreuk",
-        "category": "hotel",
-        "mode": "WORK",
-        "track": "extraordinary",
-        "address": "Wat Damnak Road, Sala Kamreuk Commune, Siem Reap, Cambodia",
-        "latitude": null,
-        "longitude": null,
-        "verificationUrl": "https://www.kingrockboutique.com/contact.html",
-        "coordinatesSourceUrl": null,
-        "website": "https://www.kingrockboutique.com/",
-        "officialInstagram": null,
-        "email": "info@kingrockboutique.com",
-        "description": "This hotel on Wat Damnak Road has a pool and an on-site restaurant called The Rock.",
-        "confidence": "HIGH"
-      }
-    },
-    {
-      "source": {
-        "platform": "other",
-        "collection": "Siem Reap",
-        "url": "https://www.savadaangkor.com/contact-us.html",
-        "creator": null,
-        "postKind": "OTHER"
-      },
-      "candidate": {
-        "name": "Savada Angkor Boutique Hotel",
-        "aliases": [
-          "Savada Angkor Hotel"
-        ],
-        "city": "Siem Reap",
-        "country": "Cambodia",
-        "timezone": "Asia/Phnom_Penh",
-        "area": "Sala Kamroek",
-        "category": "hotel",
-        "mode": "WORK",
-        "track": "extraordinary",
-        "address": "St. 10 Makara, Chun Lung, Sala Kamroek 17254, Siem Reap, Cambodia",
-        "latitude": null,
-        "longitude": null,
-        "verificationUrl": "https://www.savadaangkor.com/contact-us.html",
-        "coordinatesSourceUrl": null,
-        "website": "https://www.savadaangkor.com/",
-        "officialInstagram": null,
-        "email": "info@savadaangkor.com",
-        "description": "A boutique hotel with a swimming pool on 10 Makara Street in the Chun Lung area.",
-        "confidence": "HIGH"
-      }
-    },
     {
       "source": {
         "platform": "other",
@@ -151,10 +25,10 @@
         "mode": "WORK",
         "track": "extraordinary",
         "address": "No. 10B, St. 264, Sangkat Chaktomuk, Khan Doun Penh, Phnom Penh, Cambodia",
-        "latitude": null,
-        "longitude": null,
+        "latitude": 11.5584437,
+        "longitude": 104.9315412,
         "verificationUrl": "https://palacegateapp.com/meeting-space/",
-        "coordinatesSourceUrl": null,
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5453788624",
         "website": "https://palacegateapp.com/",
         "officialInstagram": null,
         "email": "info@palacegateapp.com",
@@ -183,14 +57,14 @@
         "mode": "WORK",
         "track": "extraordinary",
         "address": "134Z, St. 51 (Pasteur), BKK1, Phnom Penh, Cambodia",
-        "latitude": null,
-        "longitude": null,
-        "verificationUrl": "https://patio-hotel.com/map-contact-us.php",
-        "coordinatesSourceUrl": null,
+        "latitude": 11.5544493,
+        "longitude": 104.92681695,
+        "verificationUrl": "https://patio-hotel.com/facilities.php",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/373415419",
         "website": "https://patio-hotel.com/",
         "officialInstagram": null,
         "email": "info@patio-hotel.com",
-        "description": "Patio sits on Pasteur Street in BKK1, just behind the Independence Monument.",
+        "description": "Patio sits on Pasteur Street in BKK1, just behind the Independence Monument. A business centre is available on site.",
         "confidence": "HIGH"
       }
     },
@@ -215,44 +89,14 @@
         "mode": "WORK",
         "track": "extraordinary",
         "address": "No. 5, St. 240, Sangkat Chakto Mukh, Khan Daun Penh, Phnom Penh, Cambodia",
-        "latitude": null,
-        "longitude": null,
-        "verificationUrl": "https://www.aquariushotel.asia/en/home/location",
-        "coordinatesSourceUrl": null,
+        "latitude": 11.5594717,
+        "longitude": 104.9264786,
+        "verificationUrl": "https://www.aquariushotel.asia/en/home/meetingroom",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4320846092",
         "website": "https://www.aquariushotel.asia/",
         "officialInstagram": null,
         "email": "info@aquariushotel.asia",
-        "description": "This hotel on Street 240 is within walking distance of the Royal Palace and the National Museum.",
-        "confidence": "HIGH"
-      }
-    },
-    {
-      "source": {
-        "platform": "other",
-        "collection": "Phnom Penh",
-        "url": "https://www.arisonhotel.com/contact-us/",
-        "creator": null,
-        "postKind": "OTHER"
-      },
-      "candidate": {
-        "name": "Arison Hotel",
-        "aliases": [],
-        "city": "Phnom Penh",
-        "country": "Cambodia",
-        "timezone": "Asia/Phnom_Penh",
-        "area": "Boeng Keng Kang Ti Muoy",
-        "category": "hotel",
-        "mode": "WORK",
-        "track": "extraordinary",
-        "address": "No. 8B, Street 278, Boeng Keng Kang Ti Muoy, Boeng Keng Kang, Phnom Penh, Cambodia",
-        "latitude": null,
-        "longitude": null,
-        "verificationUrl": "https://www.arisonhotel.com/contact-us/",
-        "coordinatesSourceUrl": null,
-        "website": "https://www.arisonhotel.com/",
-        "officialInstagram": null,
-        "email": "info@arisonhotel.com",
-        "description": "Arison Hotel welcomes business and leisure travellers on Street 278 in Boeng Keng Kang.",
+        "description": "This hotel on Street 240 is within walking distance of the Royal Palace and the National Museum. The meeting room is reserved for hotel guests.",
         "confidence": "HIGH"
       }
     },
@@ -275,14 +119,14 @@
         "mode": "WORK",
         "track": "extraordinary",
         "address": "42, Street 208, Village II, Sangkat Beuong Reang, Khan Daun Penh, Phnom Penh, Cambodia",
-        "latitude": null,
-        "longitude": null,
-        "verificationUrl": "https://hmgrandcentralhotel.com/contact/",
-        "coordinatesSourceUrl": null,
+        "latitude": 11.5611167,
+        "longitude": 104.9227754,
+        "verificationUrl": "https://hmgrandcentralhotel.com/about-us/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6461420628",
         "website": "https://hmgrandcentralhotel.com/",
         "officialInstagram": null,
         "email": "info@hmgrandcentralhotel.com",
-        "description": "The hotel has an on-site restaurant on Samdach Chakrei Ponn Street in Daun Penh.",
+        "description": "The hotel has an on-site restaurant on Samdach Chakrei Ponn Street in Daun Penh. Guests can use the hotel business centre.",
         "confidence": "HIGH"
       }
     },
@@ -305,10 +149,10 @@
         "mode": "WORK",
         "track": "extraordinary",
         "address": "1A, Street 102, Wat Phnom, Daun Penh, Phnom Penh, Cambodia",
-        "latitude": null,
-        "longitude": null,
+        "latitude": 11.5740646,
+        "longitude": 104.9192755,
         "verificationUrl": "https://www.centralmansions.com/",
-        "coordinatesSourceUrl": null,
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3296461023",
         "website": "https://www.centralmansions.com/",
         "officialInstagram": null,
         "email": "info@centralmansions.com",

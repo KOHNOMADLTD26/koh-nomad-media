@@ -2671,6 +2671,18 @@
  },
  {
   "date": "2027-01-02",
+  "heure": "10:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-02 10:30 Post suivant de linkedin/queue.json"
+ },
+ {
+  "date": "2027-01-02",
   "heure": "12:00",
   "canaux": [
    "TikTok (photo mode)"
@@ -2736,6 +2748,18 @@
   ],
   "texte": "Café or coworking? · The nomad debate that never ends",
   "id": "2027-01-03 09:00 Janvier 2027 · lot 1"
+ },
+ {
+  "date": "2027-01-03",
+  "heure": "10:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-03 10:30 Post suivant de linkedin/queue.json"
  },
  {
   "date": "2027-01-03",
@@ -3237,6 +3261,18 @@
  },
  {
   "date": "2027-01-09",
+  "heure": "10:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-09 10:30 Post suivant de linkedin/queue.json"
+ },
+ {
+  "date": "2027-01-09",
   "heure": "12:00",
   "canaux": [
    "TikTok (photo mode)"
@@ -3302,6 +3338,18 @@
   ],
   "texte": "Island or city? · Where do you work best?",
   "id": "2027-01-10 09:00 Janvier 2027 · lot 1"
+ },
+ {
+  "date": "2027-01-10",
+  "heure": "10:30",
+  "canaux": [
+   "LinkedIn"
+  ],
+  "quoi": "Post suivant de linkedin/queue.json",
+  "source": "linkedin/queue.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "id": "2027-01-10 10:30 Post suivant de linkedin/queue.json"
  },
  {
   "date": "2027-01-10",

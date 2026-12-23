@@ -2,6 +2,134 @@
  "updated": "2026-12-23T06:00:00Z",
  "articles": [
   {
+   "slug": "news-2027-01-12-phnom-penh-is-live",
+   "published": "2027-01-12",
+   "reviewed": "12 January 2027",
+   "title": "Phnom Penh is live on KOH NOMAD",
+   "description": "Siem Reap departs, the capital goes live until March: coworkings, cafés and business towers checked for laptop days.",
+   "intro": "Siem Reap now shows DEPARTED on the KOH NOMAD board and Phnom Penh is LIVE from today until 12 March. Both cities stay on the app, alongside Bangkok, Kuala Lumpur and Koh Samui.",
+   "image": "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/_outils/carrousel/photo-2027-01-12.jpg",
+   "sections": [
+    {
+     "heading": "A capital that works",
+     "paragraphs": [
+      "Coworkings, cafés and business towers, from the riverside to Toul Kork. Phnom Penh suits longer stays: two months is enough to build a routine."
+     ],
+     "links": [
+      {
+       "label": "Two months building from Cambodia",
+       "href": "/guides/phnom-penh-two-months-building-from-cambodia"
+      }
+     ]
+    },
+    {
+     "heading": "Where to work",
+     "paragraphs": [
+      "On the map: Impact Hub near the Russian Market, Raintree near Wat Phnom, The Desk, The Atom in Vattanac Capital tower, Smart Startup Space and OMO Hub in Toul Kork. Day passes and hours vary, so check each place page first."
+     ],
+     "links": [
+      {
+       "label": "Phnom Penh laptop café checklist",
+       "href": "/guides/phnom-penh-laptop-cafe-checklist"
+      },
+      {
+       "label": "Phnom Penh city guide (Top 10 free)",
+       "href": "/city-guides"
+      }
+     ]
+    },
+    {
+     "heading": "Coming from Siem Reap?",
+     "paragraphs": [
+      "Your saved spots stay in your Passport. Add a Phnom Penh stamp and keep one link for every city."
+     ],
+     "links": [
+      {
+       "label": "Siem Reap or Phnom Penh for remote work",
+       "href": "/guides/siem-reap-vs-phnom-penh-remote-work"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Open the Phnom Penh Top 10 (free account)",
+    "Ask for a day pass before you sit",
+    "Add the city to your Passport"
+   ],
+   "sources": [
+    {
+     "label": "Kingdom of Cambodia – official e-Visa",
+     "href": "https://www.evisa.gov.kh/"
+    },
+    {
+     "label": "KOH NOMAD – Phnom Penh work spots",
+     "href": "https://koh-nomad.app/city-guides"
+    }
+   ]
+  },
+  {
+   "slug": "news-2027-01-04-siem-reap-is-live",
+   "published": "2027-01-04",
+   "reviewed": "4 January 2027",
+   "title": "Siem Reap is live on KOH NOMAD",
+   "description": "Our first Cambodian city opens today: cafés, coworkings and hotel lounges checked for laptop days, with a free Top 10.",
+   "intro": "From today, Siem Reap is the LIVE city on the KOH NOMAD departures board, until 12 January. Bangkok, Kuala Lumpur and Koh Samui stay live in the app: a new city never switches the old ones off.",
+   "image": "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/_outils/carrousel/photo-2027-01-04.jpg",
+   "sections": [
+    {
+     "heading": "Why Siem Reap",
+     "paragraphs": [
+      "Slow mornings, quiet cafés and a town small enough to cycle. Temples at sunrise, laptop by noon: it is an easy first week in Cambodia for people who work online."
+     ],
+     "links": [
+      {
+       "label": "Siem Reap: your first week, planned",
+       "href": "/guides/siem-reap-digital-nomads-first-week-plan"
+      }
+     ]
+    },
+    {
+     "heading": "Where to work",
+     "paragraphs": [
+      "On the map you will find laptop-friendly cafés such as The Source Cafe and Bang Bang Bakery on Taphul Road, calm hotel lounges like Park Hyatt Siem Reap, and training restaurants such as HAVEN and Marum. Check opening hours on each place page before you go."
+     ],
+     "links": [
+      {
+       "label": "Siem Reap city guide (Top 10 free)",
+       "href": "/city-guides"
+      }
+     ]
+    },
+    {
+     "heading": "Before you fly",
+     "paragraphs": [
+      "Many nationalities can apply online for a Cambodian tourist e-visa (type T) or business e-visa (type E). Fees and rules change: always check the official e-Visa site before you apply. This is not legal advice."
+     ],
+     "links": [
+      {
+       "label": "Cambodia entry checklist for remote workers",
+       "href": "/guides/cambodia-entry-checklist-remote-workers"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Check the official e-Visa site",
+    "Open the Siem Reap Top 10 (free account)",
+    "Save your favourite spots to your Passport"
+   ],
+   "sources": [
+    {
+     "label": "Kingdom of Cambodia – official e-Visa",
+     "href": "https://www.evisa.gov.kh/"
+    },
+    {
+     "label": "KOH NOMAD – Siem Reap work spots",
+     "href": "https://koh-nomad.app/city-guides"
+    }
+   ]
+  },
+  {
    "slug": "news-2026-12-23-claude-opus-sonnet-5-6-3d-builds",
    "title": "Claude can now build 3D models you can edit and export",
    "description": "Anthropic updated its Opus and Sonnet models to version 5.6 and added 3D builds. What changed, what stays the same price and how to test it.",

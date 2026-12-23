@@ -32,7 +32,7 @@ THEME=[("City Pulse : {v}","Visa, coût de vie, quartiers pour travailler à {v}
  ("Passport : fonction de la semaine","Une fonction du Passport gratuit (tampons, tableau des départs, liens), CTA PASSPORT."),
  ("Mind & money","Santé mentale / santé financière des entrepreneurs, CTA e-book lié."),
  ("Pulse Debate","Question à 2 camps tirée de src/lib/pulse-debates.ts, CTA voter sur Pulse.")]
-d=D(2027,1,1)
+d=D(2027,1,16)  # 1-15/01 : produit (campagnes/janvier-lot1)
 while d<=D(2027,1,31):
     v=ville(d); q,b=THEME[d.weekday()]
     if d==D(2027,1,1): q,b="Happy 2027 from Koh Nomad","Vœux + départs 2027 (tableau d'aéroport)."

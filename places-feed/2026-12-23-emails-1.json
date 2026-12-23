@@ -1,0 +1,368 @@
+{
+ "version": 1,
+ "command": "social_saved_sync",
+ "requestedBy": "Founder",
+ "generatedAt": "2026-12-23T01:00:00.000Z",
+ "items": [
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://hspace.co/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "H Space Bangsar South",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Bangsar South",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Level 28, Vertical Corporate Office Tower B, Bangsar South City, Kuala Lumpur",
+    "latitude": 3.1119321,
+    "longitude": 101.66594,
+    "verificationUrl": "https://hspace.co/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/544932550",
+    "website": "https://hspace.co/",
+    "officialInstagram": null,
+    "email": "connect@hspace.co",
+    "description": "High-floor coworking in Bangsar South with city views, hot desks and private offices.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://raintreecambodia.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Raintree Cambodia",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Daun Penh",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "#299 Preah Ang Duong, Sangkat Wat Phnom, Khan Daun Penh, 120211 Phnom Penh",
+    "latitude": 11.5721004,
+    "longitude": 104.9191847,
+    "verificationUrl": "https://raintreecambodia.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6121633082",
+    "website": "https://raintreecambodia.com/",
+    "officialInstagram": null,
+    "email": "hello@raintreecambodia.com",
+    "description": "Creative office hub near Wat Phnom with flexible shared offices (The Core) and a café downstairs.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://infinity8.com.my/locations/reserve-trx",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "INFINITY8 Reserve TRX",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Tun Razak Exchange",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "Level 23, Menara Exchange 106, Lingkaran TRX, Tun Razak Exchange, 55188 Kuala Lumpur",
+    "latitude": 3.1417925,
+    "longitude": 101.7187008,
+    "verificationUrl": "https://infinity8.com.my/locations/reserve-trx",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/503451214",
+    "website": "https://infinity8.com.my/locations/reserve-trx",
+    "officialInstagram": null,
+    "email": "infosales@infinity8.com.my",
+    "description": "Premium coworking on level 23 of Exchange 106 with city views.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://wspace.com/contact-us/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "WSPACE GTower",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Ampang Park",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Level 28, GTower, Jalan Tun Razak, Kuala Lumpur 50450",
+    "latitude": 3.1590042,
+    "longitude": 101.7197559,
+    "verificationUrl": "https://wspace.com/contact-us/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/370519335",
+    "website": "https://wspace.com/contact-us/",
+    "email": "connectus@wspace.com",
+    "officialInstagram": null,
+    "description": "Operator offers coworking at GTower; published contact is shared across WSPACE branches.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://unionspace.co.th/contactUS/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "UnionSPACE Ekkamai 61",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Ekkamai",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "30 Sukhumvit Soi 61, Bangkok",
+    "latitude": 13.7243092,
+    "longitude": 100.5834421,
+    "verificationUrl": "https://unionspace.co.th/contactUS/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/2377092474",
+    "website": "https://unionspace.co.th/contactUS/",
+    "officialInstagram": "https://instagram.com/unionspace.th",
+    "email": "sales@unionspace.co.th",
+    "description": "Coworking and hot desks in Ekkamai, one of UnionSPACE's Bangkok centres.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://de.friends-international.org/?p=25054",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Friends the Restaurant",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Riverside",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "#215 Street 13, Phnom Penh",
+    "latitude": 11.566908,
+    "longitude": 104.9290579,
+    "verificationUrl": "https://de.friends-international.org/?p=25054",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/7085939685",
+    "website": null,
+    "officialInstagram": null,
+    "email": "contact@friends-restaurant.org",
+    "description": "Award-winning social-enterprise restaurant by Friends International, tapas-style Khmer dishes near the riverside.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://de.friends-international.org/?p=25054",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Marum",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Slor Kram",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "#8A,B Phum Slokram, between Wat Polanka and the Catholic Church, Siem Reap",
+    "latitude": 13.3646559,
+    "longitude": 103.8626393,
+    "verificationUrl": "https://de.friends-international.org/?p=25054",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4257823189",
+    "website": null,
+    "officialInstagram": null,
+    "email": "contact@marum-restaurant.org",
+    "description": "Garden training restaurant by Friends International in a wooden house, calm lunch spot.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.havencambodia.com/en/welcome/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "HAVEN",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Wat Damnak",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Chocolate Road, Sangkat Sala Kamreuk, Siem Reap",
+    "latitude": 13.3497414,
+    "longitude": 103.860801,
+    "verificationUrl": "https://www.havencambodia.com/en/welcome/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3906270363",
+    "website": "https://www.havencambodia.com/en/welcome/",
+    "officialInstagram": "https://www.instagram.com/havencambodia/",
+    "email": "eat@havencambodia.com",
+    "description": "Training restaurant for young adults, Khmer and international menu, open Tue-Sun 10am-10pm.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://www.rosewoodhotels.com/en/phnom-penh/faq",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Rosewood Phnom Penh",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Wat Phnom",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "Vattanac Capital Tower, 66 Monivong Boulevard, Sangkat Wat Phnom, Khan Daun Penh, Phnom Penh 120211",
+    "latitude": 11.5733665,
+    "longitude": 104.9192306,
+    "verificationUrl": "https://www.rosewoodhotels.com/en/phnom-penh/faq",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/2604149444",
+    "website": "https://www.rosewoodhotels.com/en/phnom-penh",
+    "officialInstagram": null,
+    "email": "phnompenh@rosewoodhotels.com",
+    "description": "Sky-high luxury hotel on the top floors of Vattanac Capital Tower, with lounges and bars overlooking the city: a work-with-a-view address.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.raffles.com/siem-reap/about",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Raffles Grand Hotel d'Angkor",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Charles de Gaulle",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "1 Vithei Charles de Gaulle, Khum Svay Dangkum, Siem Reap 17252",
+    "latitude": 13.3643621,
+    "longitude": 103.8598013,
+    "verificationUrl": "https://www.raffles.com/siem-reap/about",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/581492663",
+    "website": "https://www.raffles.com/siem-reap/",
+    "officialInstagram": null,
+    "email": "bookus.siemreap@raffles.com",
+    "description": "Historic 1932 grand hotel facing the royal gardens, with the Elephant Bar and colonial lounges on the road to Angkor.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.anantara.com/en/angkor-siem-reap/contact",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Anantara Angkor Resort",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Svay Dangkum",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "National Road No. 6, Khum Svay Dangkum, Siem Reap 17252",
+    "latitude": 13.376375,
+    "longitude": 103.8333887,
+    "verificationUrl": "https://www.anantara.com/en/angkor-siem-reap/contact",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3294769485",
+    "website": "https://www.anantara.com/en/angkor-siem-reap",
+    "officialInstagram": null,
+    "email": "angkor@anantara.com",
+    "description": "All-suite resort between the airport and town, with quiet courtyards and a pool for slow, focused days near Angkor.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.theurbanoffice.com/locations/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "The Urban Office S-Metro",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Phrom Phong",
+    "category": "coworking",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Level 20, S-Metro Building, 725 Sukhumvit Road, Bangkok 10110",
+    "latitude": 13.7299845,
+    "longitude": 100.5713399,
+    "verificationUrl": "https://www.theurbanoffice.com/locations/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/615878309",
+    "website": "https://www.theurbanoffice.com/locations/",
+    "email": "info@theurbanoffice.com",
+    "officialInstagram": null,
+    "description": "Shared workspace on level 20 of the S-Metro Building. Confirm pass availability directly.",
+    "confidence": "HIGH"
+   }
+  }
+ ]
+}

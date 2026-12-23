@@ -1,0 +1,181 @@
+{
+  "checkedAt": "2026-12-23T00:26:55Z",
+  "previousHead": "9470e4f01218400bff974abe7e185a1a30af9a83",
+  "active": false,
+  "osm": "https://download.geofabrik.de/asia/cambodia/cambodia-latest.osm.pbf",
+  "timestamp": "2026-12-22T21:21:12Z",
+  "proof": [
+    {
+      "name": "Sinaka Angkor Hotel",
+      "contact": "https://www.sinakaangkorhotel.com/contact-us/",
+      "osm": "https://www.openstreetmap.org/node/2216721828",
+      "geometry": "node",
+      "workChecked": "https://www.sinakaangkorhotel.com/",
+      "decision": "Domaine Golden Dynasty dans OSM, opérateur à vérifier",
+      "deferred": {
+        "source": {
+          "platform": "other",
+          "collection": "Siem Reap",
+          "url": "https://www.sinakaangkorhotel.com/contact-us/",
+          "creator": null,
+          "postKind": "OTHER"
+        },
+        "candidate": {
+          "name": "Sinaka Angkor Hotel",
+          "aliases": [],
+          "city": "Siem Reap",
+          "country": "Cambodia",
+          "timezone": "Asia/Phnom_Penh",
+          "area": "Wat Bo",
+          "category": "hotel",
+          "mode": "WORK",
+          "track": "extraordinary",
+          "address": "Street 20th, Junction Wat Bo, Siem Reap, Cambodia",
+          "latitude": null,
+          "longitude": null,
+          "verificationUrl": "https://www.sinakaangkorhotel.com/contact-us/",
+          "coordinatesSourceUrl": null,
+          "website": "https://www.sinakaangkorhotel.com/",
+          "officialInstagram": null,
+          "email": "info@sinakaangkorhotel.com",
+          "description": "Sinaka Angkor Hotel offers meeting facilities at the junction of Street 20 and Wat Bo.",
+          "confidence": "HIGH"
+        }
+      }
+    },
+    {
+      "name": "Royal Angkor Resort",
+      "contact": "https://www.royalangkorresort.com/contact-us.html",
+      "osm": "https://www.openstreetmap.org/node/5023362512",
+      "geometry": "node",
+      "workChecked": "https://www.royalangkorresort.com/meeting-event.html",
+      "decision": "GPS + WORK, contrôles Radar en attente"
+    },
+    {
+      "name": "J7 Hotel",
+      "contact": "https://www.j7hotel.com/contact/",
+      "osm": null,
+      "geometry": null,
+      "workChecked": "https://www.j7hotel.com/in-house-experiences/",
+      "decision": "Pas de point OSM attribuable avec certitude",
+      "deferred": {
+        "source": {
+          "platform": "other",
+          "collection": "Siem Reap",
+          "url": "https://www.j7hotel.com/contact/",
+          "creator": null,
+          "postKind": "OTHER"
+        },
+        "candidate": {
+          "name": "J7 Hotel",
+          "aliases": [
+            "J7 Hotel Siem Reap"
+          ],
+          "city": "Siem Reap",
+          "country": "Cambodia",
+          "timezone": "Asia/Phnom_Penh",
+          "area": "Royal Residence",
+          "category": "hotel",
+          "mode": "WORK",
+          "track": "extraordinary",
+          "address": "Road 6, next to the Royal Residence, Siem Reap, Cambodia",
+          "latitude": null,
+          "longitude": null,
+          "verificationUrl": "https://www.j7hotel.com/contact/",
+          "coordinatesSourceUrl": null,
+          "website": "https://www.j7hotel.com/",
+          "officialInstagram": null,
+          "email": "info@j7hotel.com",
+          "description": "J7 Hotel is next to the Royal Residence on Road 6 in central Siem Reap.",
+          "confidence": "HIGH"
+        }
+      }
+    },
+    {
+      "name": "Angkor Howard Hotel",
+      "contact": "https://angkorhowardhotel.com/contact-us/",
+      "osm": "https://www.openstreetmap.org/node/567338359",
+      "geometry": "node",
+      "workChecked": "https://angkorhowardhotel.com/meetings-events/",
+      "decision": "GPS + WORK, contrôles Radar en attente"
+    },
+    {
+      "name": "Ta Prohm Hotel",
+      "contact": "https://www.taprohmhotel.com/contact-us.html",
+      "osm": "https://www.openstreetmap.org/way/222045636",
+      "geometry": "bbox center",
+      "workChecked": "https://www.taprohmhotel.com/facilities.html",
+      "decision": "GPS + WORK, contrôles Radar en attente"
+    },
+    {
+      "name": "New York Hotel Phnom Penh",
+      "contact": "https://www.newyorkhotel.com.kh/about-us/contact-location/",
+      "osm": "https://www.openstreetmap.org/way/404360310",
+      "geometry": "bbox center",
+      "workChecked": "https://www.newyorkhotel.com.kh/",
+      "decision": "GPS + WORK, contrôles Radar en attente"
+    },
+    {
+      "name": "Wyndham Grand Phnom Penh Capital",
+      "contact": "https://www.wyndhamgrandphnompenhcapital.com/en/meeting",
+      "osm": "https://www.openstreetmap.org/way/620755376",
+      "geometry": "bbox center",
+      "workChecked": "https://www.wyndhamgrandphnompenhcapital.com/en/meeting",
+      "decision": "GPS + WORK, contrôles Radar en attente"
+    },
+    {
+      "name": "Penh House",
+      "contact": "https://penhhouse.asia/",
+      "osm": "https://www.openstreetmap.org/way/997312761",
+      "geometry": "bbox center",
+      "workChecked": "https://penhhouse.asia/",
+      "decision": "GPS + WORK, vérifier voisin Planta avant toute activation"
+    },
+    {
+      "name": "Indra Hotel",
+      "contact": "https://www.indrahotel.asia/",
+      "osm": null,
+      "geometry": null,
+      "workChecked": "https://www.indrahotel.asia/",
+      "decision": "Pas de point OSM attribuable avec certitude",
+      "deferred": {
+        "source": {
+          "platform": "other",
+          "collection": "Phnom Penh",
+          "url": "https://www.indrahotel.asia/",
+          "creator": null,
+          "postKind": "OTHER"
+        },
+        "candidate": {
+          "name": "Indra Hotel",
+          "aliases": [],
+          "city": "Phnom Penh",
+          "country": "Cambodia",
+          "timezone": "Asia/Phnom_Penh",
+          "area": "Touk Kork",
+          "category": "hotel",
+          "mode": "WORK",
+          "track": "extraordinary",
+          "address": "95 Street 592, Beungkak 2, Touk Kork, Phnom Penh, Cambodia",
+          "latitude": null,
+          "longitude": null,
+          "verificationUrl": "https://www.indrahotel.asia/",
+          "coordinatesSourceUrl": null,
+          "website": "https://www.indrahotel.asia/",
+          "officialInstagram": null,
+          "email": "info@indrahotel.asia",
+          "description": "This hotel in Touk Kork has a café and two dining venues on Street 592.",
+          "confidence": "HIGH"
+        }
+      }
+    },
+    {
+      "name": "Ohana Phnom Penh Palace Hotel",
+      "contact": "https://ohanahotelpp.com/contact-us/",
+      "osm": "https://www.openstreetmap.org/node/8345641793",
+      "geometry": "node",
+      "workChecked": "https://ohanahotelpp.com/meetings-and-events/",
+      "decision": "GPS + WORK, contrôles Radar en attente"
+    }
+  ]
+}

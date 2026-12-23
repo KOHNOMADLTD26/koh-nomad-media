@@ -2548,6 +2548,19 @@
  },
  {
   "date": "2027-01-01",
+  "heure": "07:00",
+  "canaux": [
+   "Pulse"
+  ],
+  "quoi": "Janvier 2027 · lot 1",
+  "source": "calendrier/campagnes/janvier-lot1/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "texte": "Article Pulse du jour : https://koh-nomad.app/guides/plan-2027-location-independent",
+  "id": "2027-01-01 07:00 Janvier 2027 · lot 1"
+ },
+ {
+  "date": "2027-01-01",
   "heure": "08:30",
   "canaux": [
    "LinkedIn (document/carrousel)"
@@ -2565,7 +2578,7 @@
    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot1/2027-01-01/slide-06.jpg",
    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot1/2027-01-01/slide-07.jpg"
   ],
-  "texte": "Departures 2027.\n\nWhere KOH NOMAD lands this year. Your 2027 boarding kit: A free Passport; A free Top 10 per city; Pulse: the news that matters on the road.\n\n👉 https://koh-nomad.app\n\n#digitalnomad #2027 #newyear #kohnomad",
+  "texte": "Departures 2027.\n\nWhere KOH NOMAD lands this year. Your 2027 boarding kit: A free Passport; A free Top 10 per city; Pulse: the news that matters on the road.\n\n👉 https://koh-nomad.app\n📰 On Pulse: https://koh-nomad.app/guides/plan-2027-location-independent\n\n#digitalnomad #2027 #newyear #kohnomad",
   "id": "2027-01-01 08:30 Janvier 2027 · lot 1"
  },
  {
@@ -2655,6 +2668,19 @@
  },
  {
   "date": "2027-01-02",
+  "heure": "07:00",
+  "canaux": [
+   "Pulse"
+  ],
+  "quoi": "Janvier 2027 · lot 1",
+  "source": "calendrier/campagnes/janvier-lot1/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "texte": "Article Pulse du jour : https://koh-nomad.app/guides/multi-currency-money-setup-nomads",
+  "id": "2027-01-02 07:00 Janvier 2027 · lot 1"
+ },
+ {
+  "date": "2027-01-02",
   "heure": "09:00",
   "canaux": [
    "Pinterest"
@@ -2732,6 +2758,19 @@
   "statut": "à publier",
   "par": "Muse",
   "id": "2027-01-03 01:00 (ex-Instagram) Prompt IA nouvelle ville"
+ },
+ {
+  "date": "2027-01-03",
+  "heure": "07:00",
+  "canaux": [
+   "Pulse"
+  ],
+  "quoi": "Janvier 2027 · lot 1",
+  "source": "calendrier/campagnes/janvier-lot1/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "texte": "Article Pulse du jour : https://koh-nomad.app/guides/best-coworking-spaces-bangkok-by-neighbourhood",
+  "id": "2027-01-03 07:00 Janvier 2027 · lot 1"
  },
  {
   "date": "2027-01-03",
@@ -2815,6 +2854,19 @@
  },
  {
   "date": "2027-01-04",
+  "heure": "07:00",
+  "canaux": [
+   "Pulse"
+  ],
+  "quoi": "Janvier 2027 · lot 1",
+  "source": "calendrier/campagnes/janvier-lot1/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "texte": "Article Pulse du jour : https://koh-nomad.app/guides/news-2027-01-04-siem-reap-is-live",
+  "id": "2027-01-04 07:00 Janvier 2027 · lot 1"
+ },
+ {
+  "date": "2027-01-04",
   "heure": "08:30",
   "canaux": [
    "LinkedIn (document/carrousel)"
@@ -2832,7 +2884,7 @@
    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot1/2027-01-04/slide-06.jpg",
    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot1/2027-01-04/slide-07.jpg"
   ],
-  "texte": "Siem reap is live.\n\nKOH NOMAD lands in Cambodia. Your first week: Apply for the e-visa online; Open the Siem Reap guide; Follow the journey on Pulse.\n\n👉 https://koh-nomad.app/city-guides\n\n#digitalnomad #siemreap #cambodia #kohnomad",
+  "texte": "Siem reap is live.\n\nKOH NOMAD lands in Cambodia. Your first week: Apply for the e-visa online; Open the Siem Reap guide; Follow the journey on Pulse.\n\n👉 https://koh-nomad.app/city-guides\n📰 On Pulse: https://koh-nomad.app/guides/news-2027-01-04-siem-reap-is-live\n\n#digitalnomad #siemreap #cambodia #kohnomad",
   "id": "2027-01-04 08:30 Janvier 2027 · lot 1"
  },
  {
@@ -2893,6 +2945,19 @@
  },
  {
   "date": "2027-01-05",
+  "heure": "07:00",
+  "canaux": [
+   "Pulse"
+  ],
+  "quoi": "Janvier 2027 · lot 1",
+  "source": "calendrier/campagnes/janvier-lot1/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "texte": "Article Pulse du jour : https://koh-nomad.app/guides/cost-of-living-bangkok-digital-nomad-budget",
+  "id": "2027-01-05 07:00 Janvier 2027 · lot 1"
+ },
+ {
+  "date": "2027-01-05",
   "heure": "08:30",
   "canaux": [
    "LinkedIn (document/carrousel)"
@@ -2910,7 +2975,7 @@
    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot1/2027-01-05/slide-06.jpg",
    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot1/2027-01-05/slide-07.jpg"
   ],
-  "texte": "Landing in asia this month?\n\nDay one, sorted for €0.99. Available now: Bangkok; Kuala Lumpur; Koh Samui.\n\n👉 https://koh-nomad.app\n\n#digitalnomad #travelhacks #bangkok #kohnomad",
+  "texte": "Landing in asia this month?\n\nDay one, sorted for €0.99. Available now: Bangkok; Kuala Lumpur; Koh Samui.\n\n👉 https://koh-nomad.app\n📰 On Pulse: https://koh-nomad.app/guides/cost-of-living-bangkok-digital-nomad-budget\n\n#digitalnomad #travelhacks #bangkok #kohnomad",
   "id": "2027-01-05 08:30 Janvier 2027 · lot 1"
  },
  {
@@ -2983,6 +3048,19 @@
  },
  {
   "date": "2027-01-06",
+  "heure": "07:00",
+  "canaux": [
+   "Pulse"
+  ],
+  "quoi": "Janvier 2027 · lot 1",
+  "source": "calendrier/campagnes/janvier-lot1/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "texte": "Article Pulse du jour : https://koh-nomad.app/guides/siem-reap-angkor-remote-work-week",
+  "id": "2027-01-06 07:00 Janvier 2027 · lot 1"
+ },
+ {
+  "date": "2027-01-06",
   "heure": "08:30",
   "canaux": [
    "LinkedIn (document/carrousel)"
@@ -3000,7 +3078,7 @@
    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot1/2027-01-06/slide-06.jpg",
    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot1/2027-01-06/slide-07.jpg"
   ],
-  "texte": "Where to work in siem reap.\n\n3 spots from the KOH NOMAD map. Before you go: Check opening hours on the place page; Ask for the wifi before you order; Save your favourites on your Passport.\n\n👉 https://koh-nomad.app/city-guides\n\n#digitalnomad #siemreap #cambodia #kohnomad",
+  "texte": "Where to work in siem reap.\n\n3 spots from the KOH NOMAD map. Before you go: Check opening hours on the place page; Ask for the wifi before you order; Save your favourites on your Passport.\n\n👉 https://koh-nomad.app/city-guides\n📰 On Pulse: https://koh-nomad.app/guides/siem-reap-angkor-remote-work-week\n\n#digitalnomad #siemreap #cambodia #kohnomad",
   "id": "2027-01-06 08:30 Janvier 2027 · lot 1"
  },
  {
@@ -3061,6 +3139,19 @@
  },
  {
   "date": "2027-01-07",
+  "heure": "07:00",
+  "canaux": [
+   "Pulse"
+  ],
+  "quoi": "Janvier 2027 · lot 1",
+  "source": "calendrier/campagnes/janvier-lot1/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "texte": "Article Pulse du jour : https://koh-nomad.app/guides/koh-samui-coworking-spaces-guide",
+  "id": "2027-01-07 07:00 Janvier 2027 · lot 1"
+ },
+ {
+  "date": "2027-01-07",
   "heure": "08:30",
   "canaux": [
    "LinkedIn (document/carrousel)"
@@ -3078,7 +3169,7 @@
    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot1/2027-01-07/slide-06.jpg",
    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot1/2027-01-07/slide-07.jpg"
   ],
-  "texte": "A guide that stays alive.\n\nWhere to work, in 5 cities. What you get: The Top 10, free; The full live guide, €3.99; A new PDF every month.\n\n👉 https://koh-nomad.app/city-guides\n\n#digitalnomad #coworking #cityguide #kohnomad",
+  "texte": "A guide that stays alive.\n\nWhere to work, in 5 cities. What you get: The Top 10, free; The full live guide, €3.99; A new PDF every month.\n\n👉 https://koh-nomad.app/city-guides\n📰 On Pulse: https://koh-nomad.app/guides/koh-samui-coworking-spaces-guide\n\n#digitalnomad #coworking #cityguide #kohnomad",
   "id": "2027-01-07 08:30 Janvier 2027 · lot 1"
  },
  {
@@ -3151,6 +3242,19 @@
  },
  {
   "date": "2027-01-08",
+  "heure": "07:00",
+  "canaux": [
+   "Pulse"
+  ],
+  "quoi": "Janvier 2027 · lot 1",
+  "source": "calendrier/campagnes/janvier-lot1/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "texte": "Article Pulse du jour : https://koh-nomad.app/guides/why-koh-nomad-goes-to-cambodia-2027",
+  "id": "2027-01-08 07:00 Janvier 2027 · lot 1"
+ },
+ {
+  "date": "2027-01-08",
   "heure": "08:30",
   "canaux": [
    "LinkedIn (document/carrousel)"
@@ -3168,7 +3272,7 @@
    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot1/2027-01-08/slide-06.jpg",
    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot1/2027-01-08/slide-07.jpg"
   ],
-  "texte": "Not a link in bio. a passport.\n\nYour free KOH NOMAD ID. Start today: Create your free account; Claim your handle; Put the link in your bio.\n\n👉 https://koh-nomad.app/member/passport\n\n#digitalnomad #linkinbio #passport #kohnomad",
+  "texte": "Not a link in bio. a passport.\n\nYour free KOH NOMAD ID. Start today: Create your free account; Claim your handle; Put the link in your bio.\n\n👉 https://koh-nomad.app/member/passport\n📰 On Pulse: https://koh-nomad.app/guides/why-koh-nomad-goes-to-cambodia-2027\n\n#digitalnomad #linkinbio #passport #kohnomad",
   "id": "2027-01-08 08:30 Janvier 2027 · lot 1"
  },
  {
@@ -3242,6 +3346,19 @@
   ],
   "texte": "Clue 03: one short flight from Phnom Penh ✈️ Last chance to guess 👇 #digitalnomad #remotework #southeastasia #travel2027 #kohnomad",
   "id": "2027-01-08 17:00 Teaser Next destination ??? (Passport)"
+ },
+ {
+  "date": "2027-01-09",
+  "heure": "07:00",
+  "canaux": [
+   "Pulse"
+  ],
+  "quoi": "Janvier 2027 · lot 1",
+  "source": "calendrier/campagnes/janvier-lot1/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "texte": "Article Pulse du jour : https://koh-nomad.app/guides/money-anxiety-solo-founders",
+  "id": "2027-01-09 07:00 Janvier 2027 · lot 1"
  },
  {
   "date": "2027-01-09",
@@ -3325,6 +3442,19 @@
  },
  {
   "date": "2027-01-10",
+  "heure": "07:00",
+  "canaux": [
+   "Pulse"
+  ],
+  "quoi": "Janvier 2027 · lot 1",
+  "source": "calendrier/campagnes/janvier-lot1/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "texte": "Article Pulse du jour : https://koh-nomad.app/guides/kuala-lumpur-coworking-kl-sentral-golden-triangle",
+  "id": "2027-01-10 07:00 Janvier 2027 · lot 1"
+ },
+ {
+  "date": "2027-01-10",
   "heure": "09:00",
   "canaux": [
    "Pinterest"
@@ -3392,6 +3522,19 @@
  },
  {
   "date": "2027-01-11",
+  "heure": "07:00",
+  "canaux": [
+   "Pulse"
+  ],
+  "quoi": "Janvier 2027 · lot 1",
+  "source": "calendrier/campagnes/janvier-lot1/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "texte": "Article Pulse du jour : https://koh-nomad.app/guides/siem-reap-digital-nomads-first-week-plan",
+  "id": "2027-01-11 07:00 Janvier 2027 · lot 1"
+ },
+ {
+  "date": "2027-01-11",
   "heure": "08:30",
   "canaux": [
    "LinkedIn (document/carrousel)"
@@ -3409,7 +3552,7 @@
    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot1/2027-01-11/slide-06.jpg",
    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot1/2027-01-11/slide-07.jpg"
   ],
-  "texte": "One week in siem reap.\n\nWhat a nomad week looks like. Read the full week: Siem Reap on Pulse; The free Top 10; Save it for your trip.\n\n👉 https://koh-nomad.app/pulse\n\n#digitalnomad #siemreap #cambodia #kohnomad",
+  "texte": "One week in siem reap.\n\nWhat a nomad week looks like. Read the full week: Siem Reap on Pulse; The free Top 10; Save it for your trip.\n\n👉 https://koh-nomad.app/pulse\n📰 On Pulse: https://koh-nomad.app/guides/siem-reap-digital-nomads-first-week-plan\n\n#digitalnomad #siemreap #cambodia #kohnomad",
   "id": "2027-01-11 08:30 Janvier 2027 · lot 1"
  },
  {
@@ -3483,6 +3626,19 @@
  },
  {
   "date": "2027-01-12",
+  "heure": "07:00",
+  "canaux": [
+   "Pulse"
+  ],
+  "quoi": "Janvier 2027 · lot 1",
+  "source": "calendrier/campagnes/janvier-lot1/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "texte": "Article Pulse du jour : https://koh-nomad.app/guides/news-2027-01-12-phnom-penh-is-live",
+  "id": "2027-01-12 07:00 Janvier 2027 · lot 1"
+ },
+ {
+  "date": "2027-01-12",
   "heure": "08:30",
   "canaux": [
    "LinkedIn (document/carrousel)"
@@ -3500,7 +3656,7 @@
    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot1/2027-01-12/slide-06.jpg",
    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot1/2027-01-12/slide-07.jpg"
   ],
-  "texte": "Phnom penh is live.\n\nThe capital joins KOH NOMAD. Your first days: Pick a coworking near you; Open the Phnom Penh guide; Follow the journey on Pulse.\n\n👉 https://koh-nomad.app/city-guides\n\n#digitalnomad #phnompenh #cambodia #kohnomad",
+  "texte": "Phnom penh is live.\n\nThe capital joins KOH NOMAD. Your first days: Pick a coworking near you; Open the Phnom Penh guide; Follow the journey on Pulse.\n\n👉 https://koh-nomad.app/city-guides\n📰 On Pulse: https://koh-nomad.app/guides/news-2027-01-12-phnom-penh-is-live\n\n#digitalnomad #phnompenh #cambodia #kohnomad",
   "id": "2027-01-12 08:30 Janvier 2027 · lot 1"
  },
  {
@@ -3573,6 +3729,19 @@
  },
  {
   "date": "2027-01-13",
+  "heure": "07:00",
+  "canaux": [
+   "Pulse"
+  ],
+  "quoi": "Janvier 2027 · lot 1",
+  "source": "calendrier/campagnes/janvier-lot1/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "texte": "Article Pulse du jour : https://koh-nomad.app/guides/phnom-penh-laptop-cafe-checklist",
+  "id": "2027-01-13 07:00 Janvier 2027 · lot 1"
+ },
+ {
+  "date": "2027-01-13",
   "heure": "08:30",
   "canaux": [
    "LinkedIn (document/carrousel)"
@@ -3590,7 +3759,7 @@
    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot1/2027-01-13/slide-06.jpg",
    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot1/2027-01-13/slide-07.jpg"
   ],
-  "texte": "Where to work in phnom penh.\n\nCoworkings from the KOH NOMAD map. Before you go: Check hours on the place page; Ask for a day pass; Save it to your Passport.\n\n👉 https://koh-nomad.app/city-guides\n\n#digitalnomad #phnompenh #cambodia #kohnomad",
+  "texte": "Where to work in phnom penh.\n\nCoworkings from the KOH NOMAD map. Before you go: Check hours on the place page; Ask for a day pass; Save it to your Passport.\n\n👉 https://koh-nomad.app/city-guides\n📰 On Pulse: https://koh-nomad.app/guides/phnom-penh-laptop-cafe-checklist\n\n#digitalnomad #phnompenh #cambodia #kohnomad",
   "id": "2027-01-13 08:30 Janvier 2027 · lot 1"
  },
  {
@@ -3651,6 +3820,19 @@
  },
  {
   "date": "2027-01-14",
+  "heure": "07:00",
+  "canaux": [
+   "Pulse"
+  ],
+  "quoi": "Janvier 2027 · lot 1",
+  "source": "calendrier/campagnes/janvier-lot1/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "texte": "Article Pulse du jour : https://koh-nomad.app/guides/siem-reap-vs-phnom-penh-remote-work",
+  "id": "2027-01-14 07:00 Janvier 2027 · lot 1"
+ },
+ {
+  "date": "2027-01-14",
   "heure": "08:30",
   "canaux": [
    "LinkedIn (document/carrousel)"
@@ -3668,7 +3850,7 @@
    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot1/2027-01-14/slide-06.jpg",
    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot1/2027-01-14/slide-07.jpg"
   ],
-  "texte": "A stamp for every city.\n\nYour travels, on your Passport. Start now: Create your free account; Add your first stamp; Share your Passport.\n\n👉 https://koh-nomad.app/member/passport\n\n#digitalnomad #linkinbio #passport #kohnomad",
+  "texte": "A stamp for every city.\n\nYour travels, on your Passport. Start now: Create your free account; Add your first stamp; Share your Passport.\n\n👉 https://koh-nomad.app/member/passport\n📰 On Pulse: https://koh-nomad.app/guides/siem-reap-vs-phnom-penh-remote-work\n\n#digitalnomad #linkinbio #passport #kohnomad",
   "id": "2027-01-14 08:30 Janvier 2027 · lot 1"
  },
  {
@@ -3741,6 +3923,19 @@
  },
  {
   "date": "2027-01-15",
+  "heure": "07:00",
+  "canaux": [
+   "Pulse"
+  ],
+  "quoi": "Janvier 2027 · lot 1",
+  "source": "calendrier/campagnes/janvier-lot1/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "texte": "Article Pulse du jour : https://koh-nomad.app/guides/build-log-closing-2026-opening-2027",
+  "id": "2027-01-15 07:00 Janvier 2027 · lot 1"
+ },
+ {
+  "date": "2027-01-15",
   "heure": "08:30",
   "canaux": [
    "LinkedIn (document/carrousel)"
@@ -3758,7 +3953,7 @@
    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot1/2027-01-15/slide-06.jpg",
    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot1/2027-01-15/slide-07.jpg"
   ],
-  "texte": "Half of january is gone.\n\nIs your 2027 plan on paper?. Your next step: Get the Planner 2027; Fill the year view; Book your next base.\n\n👉 https://koh-nomad.app\n\n#digitalnomad #planner2027 #goals2027 #kohnomad",
+  "texte": "Half of january is gone.\n\nIs your 2027 plan on paper?. Your next step: Get the Planner 2027; Fill the year view; Book your next base.\n\n👉 https://koh-nomad.app\n📰 On Pulse: https://koh-nomad.app/guides/build-log-closing-2026-opening-2027\n\n#digitalnomad #planner2027 #goals2027 #kohnomad",
   "id": "2027-01-15 08:30 Janvier 2027 · lot 1"
  },
  {

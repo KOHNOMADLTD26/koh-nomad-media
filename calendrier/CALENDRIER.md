@@ -267,6 +267,7 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
 | 01:00 | TikTok (photo mode), LinkedIn, Pinterest | (ex-Instagram) Carrousel: café en 5 minutes | `Metricool` | 🟢 |
+| 07:00 | Pulse | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 08:30 | LinkedIn (document/carrousel) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
@@ -278,6 +279,7 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
 | 01:00 | TikTok, YouTube Shorts | (ex-Instagram) Rest is part of the work | `Metricool` | 🟢 |
+| 07:00 | Pulse | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 10:30 | LinkedIn | Post suivant de linkedin/queue.json | `linkedin/queue.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
@@ -288,6 +290,7 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
 | 01:00 | TikTok, YouTube Shorts | (ex-Instagram) Prompt IA nouvelle ville | `Metricool` | 🟢 |
+| 07:00 | Pulse | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 10:30 | LinkedIn | Post suivant de linkedin/queue.json | `linkedin/queue.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
@@ -298,6 +301,7 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
 | 01:00 | TikTok, YouTube Shorts | (ex-Instagram) Solo mum building abroad | `Metricool` | 🟢 |
+| 07:00 | Pulse | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 08:30 | LinkedIn (document/carrousel) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
@@ -307,6 +311,7 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
+| 07:00 | Pulse | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 08:30 | LinkedIn (document/carrousel) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
@@ -317,6 +322,7 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
 | 01:00 | TikTok, YouTube Shorts | (ex-Instagram) 5 free tools | `Metricool` | 🟢 |
+| 07:00 | Pulse | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 08:30 | LinkedIn (document/carrousel) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
@@ -326,6 +332,7 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
+| 07:00 | Pulse | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 08:30 | LinkedIn (document/carrousel) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
@@ -336,6 +343,7 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
 | 01:00 | TikTok, YouTube Shorts | (ex-Instagram) Start an online business with €0 | `Metricool` | 🟢 |
+| 07:00 | Pulse | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 08:30 | LinkedIn (document/carrousel) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
@@ -346,6 +354,7 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
+| 07:00 | Pulse | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 10:30 | LinkedIn | Post suivant de linkedin/queue.json | `linkedin/queue.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
@@ -356,6 +365,7 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
 | 01:00 | TikTok, YouTube Shorts | (ex-Instagram) Test the café wifi | `Metricool` | 🟢 |
+| 07:00 | Pulse | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 10:30 | LinkedIn | Post suivant de linkedin/queue.json | `linkedin/queue.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
@@ -365,6 +375,7 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
+| 07:00 | Pulse | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 08:30 | LinkedIn (document/carrousel) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
@@ -375,6 +386,7 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
 | 01:00 | TikTok, YouTube Shorts | (ex-Instagram) Kuala Lumpur cheat sheet | `Metricool` | 🟢 |
+| 07:00 | Pulse | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 08:30 | LinkedIn (document/carrousel) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
@@ -385,6 +397,7 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
 | 01:00 | TikTok, YouTube Shorts | (ex-Instagram) 3 AI prompts for captions | `Metricool` | 🟢 |
+| 07:00 | Pulse | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 08:30 | LinkedIn (document/carrousel) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
@@ -394,6 +407,7 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
+| 07:00 | Pulse | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 08:30 | LinkedIn (document/carrousel) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
@@ -404,6 +418,7 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
 | 01:00 | TikTok, YouTube Shorts | (ex-Instagram) New city first-week checklist | `Metricool` | 🟢 |
+| 07:00 | Pulse | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 08:30 | LinkedIn (document/carrousel) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |

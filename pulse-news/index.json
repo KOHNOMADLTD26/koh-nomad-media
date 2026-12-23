@@ -1,6 +1,278 @@
 {
- "updated": "2026-12-22T06:00:00Z",
+ "updated": "2026-12-23T06:00:00Z",
  "articles": [
+  {
+   "slug": "news-2026-12-23-claude-opus-sonnet-5-6-3d-builds",
+   "title": "Claude can now build 3D models you can edit and export",
+   "description": "Anthropic updated its Opus and Sonnet models to version 5.6 and added 3D builds. What changed, what stays the same price and how to test it.",
+   "intro": "On 21 December Anthropic released version 5.6 of its Sonnet and Opus models, about three months after 5.5. The eye-catching part is a new kind of output: a 3D model you can edit, share or export.",
+   "image": "https://images.pexels.com/photos/17716911/pexels-photo-17716911.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "sections": [
+    {
+     "heading": "What changed",
+     "paragraphs": [
+      "TechCrunch reports that the new models aim at business work such as coding and legal tasks, with higher benchmark scores than the previous versions. Benchmarks are a starting point, not proof that a model suits your job.",
+      "The new 3D build option lets Claude create a model you can adjust, share or send to a separate CAD program. Pricing stays the same for both models, and safeguards were tightened in areas including cybersecurity and biology."
+     ]
+    },
+    {
+     "heading": "What it means for you",
+     "paragraphs": [
+      "If you sell physical products, plan a small space or prepare a client pitch, a rough 3D draft can help you explain an idea before you pay for a finished one. Treat it as a sketch: sizes, materials and strength need a human check before anything is printed or built."
+     ]
+    }
+   ],
+   "checklist": [
+    "Describe one simple object with exact dimensions",
+    "Check every measurement in the result",
+    "Ask a specialist before you manufacture anything"
+   ],
+   "sources": [
+    {
+     "label": "TechCrunch – Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+     "href": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+    }
+   ],
+   "published": "2026-12-23",
+   "reviewed": "23 December 2026"
+  },
+  {
+   "slug": "news-2026-12-23-vc-deals-faster-smaller-stakes",
+   "title": "Investors now decide in 55 days and settle for smaller stakes",
+   "description": "A survey of 1,234 venture investors shows faster deals, lighter checks and smaller ownership targets than a decade ago. What founders can take from it.",
+   "intro": "Raising money looks different from ten years ago. A new survey led by Stanford's Ilya Strebulaev, repeating one from a decade earlier, finds that venture investors move faster, check less and own less.",
+   "image": "https://images.pexels.com/photos/7693692/pexels-photo-7693692.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "sections": [
+    {
+     "heading": "The numbers",
+     "paragraphs": [
+      "The average deal now closes in 55 days, down from 83. Time spent on due diligence has dropped from 118 hours to 70.",
+      "Ownership targets have moved too. Investors now aim for 13% of a company on average, against 23% in 2016, before later rounds dilute that share. The survey covers 1,234 institutional investors."
+     ]
+    },
+    {
+     "heading": "What it means for you",
+     "paragraphs": [
+      "Averages are not promises: many founders will wait longer, and many businesses never need outside investors. If you do raise, prepare your documents before the first call, because a quick process leaves little time to fix messy accounts. Less checking on their side is also a reason to do more on yours: ask how an investor behaves when things go wrong."
+     ]
+    }
+   ],
+   "checklist": [
+    "Put accounts, contracts and key metrics in one folder",
+    "Decide the largest share you are willing to sell",
+    "Call two founders the investor has already backed"
+   ],
+   "sources": [
+    {
+     "label": "TechCrunch – Less diligence, smaller stakes: how VC has changed in the last decade",
+     "href": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/"
+    }
+   ],
+   "published": "2026-12-23",
+   "reviewed": "23 December 2026"
+  },
+  {
+   "slug": "news-2026-12-23-wall-street-chip-bill-nvidia-nasdaq",
+   "title": "Chip stocks end Wall Street's winning streak before Christmas",
+   "description": "The Nasdaq lost 1.1% on Tuesday after Congress backed tighter limits on AI chip sales to China. The numbers, the reasons and what to keep in mind.",
+   "intro": "US stocks slipped on Tuesday 22 December, led by chipmakers, after Congress approved a bill meant to keep the most advanced American chips out of China.",
+   "image": "https://images.pexels.com/photos/16594725/pexels-photo-16594725.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "sections": [
+    {
+     "heading": "What happened",
+     "paragraphs": [
+      "The S&P 500 fell 0.4% to 7,318.07 and the Nasdaq lost 1.1% to 24,745.98. The Dow was almost flat at 49,781.23. All three are still up for the year, the S&P 500 by 6.9%.",
+      "Nvidia dropped around 4%. S&P Global Ratings also cut the company's credit rating to AA-. The chip bill still needs the president's signature, so it was not law at Tuesday's close."
+     ]
+    },
+    {
+     "heading": "What it means for you",
+     "paragraphs": [
+      "One bad day in one sector says little about a long-term plan. It is a useful reminder, though, that many global funds lean heavily on a few technology companies. Trading can be thin in a holiday week, which can exaggerate moves, and US markets close early on Thursday, at 1 p.m. in New York.",
+      "This is news and context, not financial advice."
+     ]
+    }
+   ],
+   "checklist": [
+    "Check how much of your fund sits in technology",
+    "Keep money you need soon out of volatile assets",
+    "Note the early US close on 24 December"
+   ],
+   "sources": [
+    {
+     "label": "AP via Yahoo Finance – How major US stock indexes fared Tuesday 12/22/2026",
+     "href": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212427266.html"
+    },
+    {
+     "label": "StockTitan – Stock Market Today, December 22, 2026",
+     "href": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+    },
+    {
+     "label": "Eurasia Business News – Stock market today, December 22, 2026",
+     "href": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"
+    }
+   ],
+   "published": "2026-12-23",
+   "reviewed": "23 December 2026"
+  },
+  {
+   "slug": "news-2026-12-23-europe-border-queues-ees-christmas",
+   "title": "Flying to Europe this Christmas? Plan for the border queue",
+   "description": "Airports and airlines warn that Europe's digital border checks can mean waits of 60 to 90 minutes, sometimes over three hours. How to protect your trip.",
+   "intro": "Europe's Entry/Exit System now registers non-EU visitors on short stays with fingerprints and a facial image. Airlines and airports say the queues could make people miss flights over the holidays.",
+   "image": "https://images.pexels.com/photos/38248818/pexels-photo-38248818.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "sections": [
+    {
+     "heading": "What is happening",
+     "paragraphs": [
+      "Industry groups including IATA and ACI Europe say waits often exceed 60 to 90 minutes, and pass three hours at some locations. They blame technical problems and too few border staff.",
+      "About 25,000 flights a day are expected between 21 December and 10 January, 3.5% more than last year. The groups want countries to be able to pause parts of the system when queues get too long."
+     ]
+    },
+    {
+     "heading": "What it means for you",
+     "paragraphs": [
+      "If you hold a non-EU passport and are visiting for a short stay, the risk is highest on a tight connection or on the way home. Holders of qualifying residence permits or long-stay visas are exempt. Ireland and Cyprus do not use the system.",
+      "With separate tickets, a missed connection can be your own cost. A single booking usually gives you more protection, so check the conditions before you pay."
+     ],
+     "links": [
+      {
+       "label": "Also read: strike rules at eight Spanish airports",
+       "href": "/guides/news-2026-12-22-spain-air-traffic-strike-christmas-flights"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Leave a long gap between connecting flights",
+    "Go to passport control as soon as you can",
+    "Keep passport and residence permit in your hand luggage"
+   ],
+   "sources": [
+    {
+     "label": "Aerospace Global News – EU's EES border system risks Christmas travel chaos",
+     "href": "https://aerospaceglobalnews.com/news/eu-ees-travel-chaos-holiday-season/"
+    },
+    {
+     "label": "Gulf Business – European airports warn of Christmas delays and missed flights",
+     "href": "https://gulfbusiness.com/en/2026/aviation/european-airports-warn-of-christmas-delays-and-missed-flights-over-border-checks/"
+    },
+    {
+     "label": "Two Scots Abroad – EES Christmas queues",
+     "href": "https://twoscotsabroad.com/ees-christmas-border-queues/"
+    }
+   ],
+   "published": "2026-12-23",
+   "reviewed": "23 December 2026"
+  },
+  {
+   "slug": "news-2026-12-23-bangkok-airports-new-year-2027-rush",
+   "title": "Bangkok airports at New Year: 3.3 million passengers in ten days",
+   "description": "Suvarnabhumi and Don Mueang expect a very busy New Year. When to arrive, where parking is free and what to check in your cabin bag.",
+   "intro": "Airports of Thailand expects about 4.45 million passengers at its six airports between 26 December and 4 January. Around 3.3 million of them will pass through Bangkok's two airports.",
+   "image": "https://images.pexels.com/photos/23957127/pexels-photo-23957127.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "sections": [
+    {
+     "heading": "The busy days in numbers",
+     "paragraphs": [
+      "Suvarnabhumi expects about 2.28 million passengers and Don Mueang about 1.01 million. Phuket follows with around 583,000 and Chiang Mai with about 388,000.",
+      "Parking will be free in set areas at five airports. In Bangkok that means long-term Zone C at Suvarnabhumi and the Cargo Warehouse 4 car park at Don Mueang, from 31 December. The free period ends around 3 to 4 January depending on the airport."
+     ]
+    },
+    {
+     "heading": "What it means for you",
+     "paragraphs": [
+      "The airport operator asks travellers to arrive two to three hours before a flight. Check which Bangkok airport is on your ticket: they are on different sides of the city, and a mix-up is hard to fix in holiday traffic. Look at the power bank and liquid rules before you pack, not at security."
+     ],
+     "links": [
+      {
+       "label": "Staying in town? Where to count down in Bangkok",
+       "href": "/guides/news-2026-12-22-bangkok-new-year-2027-countdown-guide"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Confirm BKK or DMK on your ticket",
+    "Arrive two to three hours early",
+    "Save the AOT helpline: 1722, open 24 hours"
+   ],
+   "sources": [
+    {
+     "label": "The Nation – Airports of Thailand expects 4.45 million passengers for New Year 2027",
+     "href": "https://www.nationthailand.com/news/general/40074792"
+    },
+    {
+     "label": "The Thaiger – AOT offers free parking at five airports for New Year 2027",
+     "href": "https://thethaiger.com/news/world/aviation/aot-free-parking-5-airports-new-year-2027"
+    }
+   ],
+   "published": "2026-12-23",
+   "reviewed": "23 December 2026"
+  },
+  {
+   "slug": "news-2026-12-23-the-brief",
+   "title": "The Brief, 23 December",
+   "description": "Editable 3D models from Claude, faster startup deals, a chip-stock slide, Europe's border queues and Bangkok's New Year rush.",
+   "intro": "Five stories worth your coffee this Wednesday.",
+   "sections": [
+    {
+     "heading": "Today in 5 links",
+     "paragraphs": [
+      "AI: Claude learns to build in 3D. Startups: investors move faster and own less. Markets: chip stocks slip. Travel: queues at Europe's borders. Asia: Bangkok's airports get ready for New Year."
+     ],
+     "links": [
+      {
+       "label": "Claude can now build 3D models you can edit and export",
+       "href": "/guides/news-2026-12-23-claude-opus-sonnet-5-6-3d-builds"
+      },
+      {
+       "label": "Investors now decide in 55 days and settle for smaller stakes",
+       "href": "/guides/news-2026-12-23-vc-deals-faster-smaller-stakes"
+      },
+      {
+       "label": "Chip stocks end Wall Street's winning streak before Christmas",
+       "href": "/guides/news-2026-12-23-wall-street-chip-bill-nvidia-nasdaq"
+      },
+      {
+       "label": "Flying to Europe this Christmas? Plan for the border queue",
+       "href": "/guides/news-2026-12-23-europe-border-queues-ees-christmas"
+      },
+      {
+       "label": "Bangkok airports at New Year: 3.3 million passengers in ten days",
+       "href": "/guides/news-2026-12-23-bangkok-airports-new-year-2027-rush"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Pick one story and act on its checklist today"
+   ],
+   "sources": [
+    {
+     "label": "TechCrunch – Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+     "href": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+    },
+    {
+     "label": "TechCrunch – Less diligence, smaller stakes: how VC has changed in the last decade",
+     "href": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/"
+    },
+    {
+     "label": "AP via Yahoo Finance – How major US stock indexes fared Tuesday 12/22/2026",
+     "href": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212427266.html"
+    },
+    {
+     "label": "Aerospace Global News – EU's EES border system risks Christmas travel chaos",
+     "href": "https://aerospaceglobalnews.com/news/eu-ees-travel-chaos-holiday-season/"
+    },
+    {
+     "label": "The Nation – Airports of Thailand expects 4.45 million passengers for New Year 2027",
+     "href": "https://www.nationthailand.com/news/general/40074792"
+    }
+   ],
+   "published": "2026-12-23",
+   "reviewed": "23 December 2026"
+  },
   {
    "slug": "news-2026-12-22-gemini-helium-google-cheaper-ai",
    "title": "Google's Gemini Helium promises the same smarts with fewer tokens",

@@ -1,6 +1,86 @@
 {
-  "updated": "2026-12-22T06:00:00Z",
+  "updated": "2026-12-23T06:00:00Z",
   "startups": [
+    {
+      "id": "2026-12-22-honestly",
+      "date": "2026-12-22",
+      "name": "Honestly",
+      "tagline": "Social media reviews next to the product you are viewing",
+      "why": "See what people say about a product on social media before you pay, without leaving the shop. It is a free browser extension.",
+      "url": "https://shop.usehonestly.com/",
+      "domain": "usehonestly.com",
+      "tag": "Shopping",
+      "intent": "Live",
+      "rank": 1,
+      "source": {
+        "label": "Product Hunt · #1 on 22 Dec",
+        "href": "https://www.producthunt.com/products/honestly"
+      }
+    },
+    {
+      "id": "2026-12-22-recupra",
+      "date": "2026-12-22",
+      "name": "Recupra",
+      "tagline": "Helps clinics fill empty appointment slots",
+      "why": "Empty slots are lost income for any clinic. Worth a look if you run one, or if you build services for health businesses.",
+      "url": "https://recupra.com",
+      "domain": "recupra.com",
+      "tag": "Scheduling",
+      "intent": "Grow",
+      "rank": 3,
+      "source": {
+        "label": "Product Hunt · #3 on 22 Dec",
+        "href": "https://www.producthunt.com/products/recupra"
+      }
+    },
+    {
+      "id": "2026-12-22-tinct-ai",
+      "date": "2026-12-22",
+      "name": "Tinct AI",
+      "tagline": "Builds landing pages to match the ads you already run",
+      "why": "If your ads bring clicks but few sales, the page is often the weak point. Tinct works on that page rather than on your ad budget.",
+      "url": "https://www.tinct.ai",
+      "domain": "tinct.ai",
+      "tag": "Marketing",
+      "intent": "Grow",
+      "rank": 4,
+      "source": {
+        "label": "Product Hunt · #4 on 22 Dec",
+        "href": "https://www.producthunt.com/products/tinct-ai"
+      }
+    },
+    {
+      "id": "2026-12-22-motionuikit",
+      "date": "2026-12-22",
+      "name": "MotionUIKit",
+      "tagline": "Design help for websites built with AI agents",
+      "why": "Building your site with an AI tool? This plugs in through a prompt, MCP or one command to give the result a more careful design.",
+      "url": "https://motionuikit.io/",
+      "domain": "motionuikit.io",
+      "tag": "Design",
+      "intent": "Work",
+      "rank": 5,
+      "source": {
+        "label": "Product Hunt · #5 on 22 Dec",
+        "href": "https://www.producthunt.com/products/motionuikit"
+      }
+    },
+    {
+      "id": "2026-12-22-tidy-pane",
+      "date": "2026-12-22",
+      "name": "Tidy Pane",
+      "tagline": "Mac windows that arrange themselves",
+      "why": "Handy when your whole office is one laptop screen: your windows stay organised while you concentrate on the work.",
+      "url": "https://www.tidypane.com",
+      "domain": "tidypane.com",
+      "tag": "Productivity",
+      "intent": "Work",
+      "rank": 11,
+      "source": {
+        "label": "Product Hunt · #11 on 22 Dec",
+        "href": "https://www.producthunt.com/products/tidy-pane"
+      }
+    },
     {
       "id": "2026-12-21-koji",
       "date": "2026-12-21",

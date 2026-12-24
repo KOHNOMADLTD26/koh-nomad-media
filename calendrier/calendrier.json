@@ -2851,41 +2851,6 @@
  },
  {
   "date": "2026-12-31",
-  "heure": "07:00",
-  "canaux": [
-   "Pulse"
-  ],
-  "quoi": "Fêtes 2026 (Noël, Nouvel An)",
-  "source": "calendrier/campagnes/fetes-2026/campagne.json",
-  "statut": "à publier",
-  "par": "Muse",
-  "texte": "Article Pulse : https://koh-nomad.app/guides/news-2026-12-29-new-year-traditions-around-the-world",
-  "id": "2026-12-31 07:00 Fêtes 2026 (Noël, Nouvel An)"
- },
- {
-  "date": "2026-12-31",
-  "heure": "08:30",
-  "canaux": [
-   "LinkedIn (document/carrousel)"
-  ],
-  "quoi": "Fêtes 2026 (Noël, Nouvel An)",
-  "source": "calendrier/campagnes/fetes-2026/campagne.json",
-  "statut": "à publier",
-  "par": "Muse",
-  "media": [
-   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-31/slide-01.jpg",
-   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-31/slide-02.jpg",
-   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-31/slide-03.jpg",
-   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-31/slide-04.jpg",
-   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-31/slide-05.jpg",
-   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-31/slide-06.jpg",
-   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-31/slide-07.jpg"
-  ],
-  "texte": "How the world says hello to 2027 🎆\nSpain: 12 grapes. Japan: 108 bells. Colombia: an empty suitcase. Which one are you trying?\nFull story on Pulse, link in bio.\n#newyear #newyearseve #traditions #digitalnomad #kohnomad",
-  "id": "2026-12-31 08:30 Fêtes 2026 (Noël, Nouvel An)"
- },
- {
-  "date": "2026-12-31",
   "heure": "09:00",
   "canaux": [
    "Pinterest"

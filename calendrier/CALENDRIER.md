@@ -187,25 +187,25 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
 | 01:00 | TikTok, YouTube Shorts | (ex-Instagram) Solo founder Christmas | `Metricool` | 🟢 |
-| 07:00 | Pulse | Fêtes 2026 (Noël, Nouvel An) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
-| 08:30 | LinkedIn (document/carrousel) | Fêtes 2026 (Noël, Nouvel An) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
-| 09:00 | Pinterest | Fêtes 2026 (Noël, Nouvel An) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 07:00 | Pulse | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 08:30 | LinkedIn (document/carrousel) | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 09:00 | Pinterest | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Teaser Next destination ??? (Passport) | `calendrier/campagnes/next-destination/campagne.json` | ⏳ |
-| 12:00 | TikTok (photo mode) | Fêtes 2026 (Noël, Nouvel An) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 12:00 | TikTok (photo mode) | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
 | 15:00 | TikTok (photo mode), LinkedIn, Pinterest | Muse post #13 (place) | `muse-posts/queue.json` | 🟢 |
-| 17:00 | YouTube Shorts, TikTok | Fêtes 2026 (Noël, Nouvel An) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 17:00 | YouTube Shorts, TikTok | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
 | 19:00 | TikTok, YouTube Shorts | City guides « Where to work » | `calendrier/campagnes/city-guides/campagne.json` | 🟢 |
 
 ## ven 25/12/2026
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
-| 07:00 | Pulse | Fêtes 2026 (Noël, Nouvel An) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
-| 08:30 | LinkedIn (document/carrousel) | Fêtes 2026 (Noël, Nouvel An) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
-| 09:00 | Pinterest | Fêtes 2026 (Noël, Nouvel An) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
-| 12:00 | TikTok (photo mode) | Fêtes 2026 (Noël, Nouvel An) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 07:00 | Pulse | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 08:30 | LinkedIn (document/carrousel) | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 09:00 | Pinterest | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 12:00 | TikTok (photo mode) | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
 | 15:00 | TikTok (photo mode), LinkedIn, Pinterest | Muse post #14 (place) | `muse-posts/queue.json` | 🟢 |
-| 17:00 | YouTube Shorts, TikTok | Fêtes 2026 (Noël, Nouvel An) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 17:00 | YouTube Shorts, TikTok | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
 | 17:00 | TikTok | Teaser Next destination ??? (Passport) | `calendrier/campagnes/next-destination/campagne.json` | ⏳ |
 
 ## sam 26/12/2026
@@ -213,20 +213,24 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
 | 01:00 | TikTok, YouTube Shorts | (ex-Instagram) Merry Christmas: everything free | `Metricool` | 🟢 |
+| 07:00 | Pulse | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
 | 08:30 | LinkedIn | Boarding Pass (mini guide d'arrivée) | `calendrier/campagnes/boarding-pass/campagne.json` | 🟢 |
+| 08:30 | LinkedIn (document/carrousel) | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Boarding Pass (mini guide d'arrivée) | `calendrier/campagnes/boarding-pass/campagne.json` | 🟢 |
-| 09:00 | Pinterest | Épingle : Koh Nomad 2026 en chiffres | `calendrier/plan-a-produire.json` | 🛠️ |
-| 12:00 | TikTok (photo mode) | Koh Nomad 2026 en chiffres | `calendrier/plan-a-produire.json` | 🛠️ |
-| 17:00 | TikTok, YouTube Shorts | Réel : Koh Nomad 2026 en chiffres | `calendrier/plan-a-produire.json` | 🛠️ |
+| 09:00 | Pinterest | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 12:00 | TikTok (photo mode) | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 17:00 | YouTube Shorts | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
 | 19:00 | TikTok (photo mode) | Boarding Pass (mini guide d'arrivée) | `calendrier/campagnes/boarding-pass/campagne.json` | 🟢 |
 
 ## dim 27/12/2026
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
-| 09:00 | Pinterest | Épingle : Mind & money : se reposer sans culpabiliser | `calendrier/plan-a-produire.json` | 🛠️ |
-| 10:30 | LinkedIn | Post suivant de linkedin/queue.json | `linkedin/queue.json` | 🟢 |
-| 12:00 | TikTok (photo mode) | Mind & money : se reposer sans culpabiliser | `calendrier/plan-a-produire.json` | 🛠️ |
+| 07:00 | Pulse | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 08:30 | LinkedIn (document/carrousel) | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 09:00 | Pinterest | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 12:00 | TikTok (photo mode) | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 17:00 | YouTube Shorts, TikTok | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
 | 19:00 | TikTok, YouTube Shorts | Boarding Pass (mini guide d'arrivée) | `calendrier/campagnes/boarding-pass/campagne.json` | 🟢 |
 
 ## lun 28/12/2026
@@ -234,39 +238,43 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
 | 01:00 | TikTok, YouTube Shorts | (ex-Instagram) Before, I waited. Now I ship | `Metricool` | 🟢 |
+| 07:00 | Pulse | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
 | 08:30 | LinkedIn | City guides « Where to work » | `calendrier/campagnes/city-guides/campagne.json` | 🟢 |
-| 09:00 | Pinterest | Épingle : Plan 2027 en 5 étapes | `calendrier/plan-a-produire.json` | 🛠️ |
-| 12:00 | TikTok (photo mode) | Plan 2027 en 5 étapes | `calendrier/plan-a-produire.json` | 🛠️ |
-| 17:00 | TikTok, YouTube Shorts | Réel : Plan 2027 en 5 étapes | `calendrier/plan-a-produire.json` | 🛠️ |
+| 08:30 | LinkedIn (document/carrousel) | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 09:00 | Pinterest | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 12:00 | TikTok (photo mode) | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 17:00 | YouTube Shorts | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
 
 ## mar 29/12/2026
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
-| 08:30 | LinkedIn | Post suivant de linkedin/queue.json | `linkedin/queue.json` | 🟢 |
-| 09:00 | Pinterest | Épingle : Where to work in Bangkok : top 3 | `calendrier/plan-a-produire.json` | 🛠️ |
-| 12:00 | TikTok (photo mode) | Where to work in Bangkok : top 3 | `calendrier/plan-a-produire.json` | 🛠️ |
-| 18:00 | YouTube Shorts | Short : carrousel de 12:00 animé | `règle` | 🛠️ |
+| 07:00 | Pulse | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 08:30 | LinkedIn (document/carrousel) | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 09:00 | Pinterest | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 12:00 | TikTok (photo mode) | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 17:00 | YouTube Shorts, TikTok | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
 
 ## mer 30/12/2026
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
 | 01:00 | TikTok, YouTube Shorts | (ex-Instagram) 2027: new cities, same laptop | `Metricool` | 🟢 |
-| 08:30 | LinkedIn | Post suivant de linkedin/queue.json | `linkedin/queue.json` | 🟢 |
-| 09:00 | Pinterest | Épingle : Founding Nomad : derniers jours | `calendrier/plan-a-produire.json` | 🛠️ |
-| 12:00 | TikTok (photo mode) | Founding Nomad : derniers jours | `calendrier/plan-a-produire.json` | 🛠️ |
+| 08:30 | LinkedIn (document/carrousel) | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 09:00 | Pinterest | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 12:00 | TikTok (photo mode) | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 17:00 | YouTube Shorts, TikTok | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
 
 ## jeu 31/12/2026
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
-| 07:00 | Pulse | Fêtes 2026 (Noël, Nouvel An) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
-| 08:30 | LinkedIn (document/carrousel) | Fêtes 2026 (Noël, Nouvel An) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
-| 09:00 | Pinterest | Fêtes 2026 (Noël, Nouvel An) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 07:00 | Pulse | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 08:30 | LinkedIn (document/carrousel) | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 09:00 | Pinterest | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
 | 10:00 | LinkedIn | Founding Nomad (offre de décembre) | `calendrier/campagnes/founding-nomad/campagne.json` | 🟢 |
-| 12:00 | TikTok (photo mode) | Fêtes 2026 (Noël, Nouvel An) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
-| 17:00 | YouTube Shorts, TikTok | Fêtes 2026 (Noël, Nouvel An) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 12:00 | TikTok (photo mode) | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 17:00 | YouTube Shorts, TikTok | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
 
 ## ven 01/01/2027
 

@@ -2,7 +2,7 @@
 D = dict(src="KOH NOMAD", srcpill="KOH NOMAD")
 def P(slug, tag, date, cover, slides, kw, label, cta, url="koh-nomad.app", pill="Free", **kw2):
     d = dict(D, slug=slug, tag=tag, date=date, cover=cover, slides=slides, kw=kw, kw_label=label, cta=cta, url=url, pill=pill); d.update(kw2); return d
-EB = dict(url="koh-nomad.app/the-100", pill="E-book · $9.99")
+EB = dict(url="koh-nomad.app/the-100", pill="Members · $9.99")
 POSTS = [
  P("2027-01-16", "MIND & MONEY", "16 JAN 2027", ("ABUNDANCE *IS A HABIT.*", "Small rituals, every day"),
   [("text", "NOT LUCK. *REPETITION.*", "What you notice every day is what you grow."),
@@ -38,7 +38,7 @@ POSTS = [
    ("text", "COVERED, *FOR REAL.*", "Read what your travel insurance says about remote work before you need it."),
    ("text", "ONE PAGE *FOR EVERYTHING.*", "Visa dates, addresses, bookings: one note on your phone."),
    ("list", "AND *THE DESK.*", ["A café for day one.", "A coworking for calls.", "Both on the KOH NOMAD map."])],
-  "HACKS", "100", "100 Smart Travel Hacks, $9.99. Link in bio.", **EB),
+  "HACKS", "100", "100 Smart Travel Hacks: $19, or $9.99 with your free KOH NOMAD account. Link in bio.", **EB),
  P("2027-01-21", "WHERE TO WORK · KUALA LUMPUR", "21 JAN 2027", ("WHERE TO WORK *IN KL.*", "5 spots from the KOH NOMAD map"),
   [("text", "OLD TOWN *SHOPHOUSE.*", "LOKL Coffee Co: a restored shophouse café with fast wifi and plenty of sockets."),
    ("text", "OFF *CHANGKAT.*", "Feeka Coffee Roasters in Bukit Bintang: reliable wifi, plug points, great coffee."),
@@ -59,7 +59,7 @@ POSTS = [
    ("text", "START *SMALL.*", "One client, one product, one hour a day."),
    ("text", "SELL WHAT *YOU KNOW.*", "A guide, a template, a course: built once, sold many times."),
    ("list", "THIS *WEEK.*", ["List 5 things people ask you.", "Pick one.", "Offer it to one person."])],
-  "EARN", "100 ways", "100 Ways to Earn Money While Traveling, $9.99. Link in bio.", **EB),
+  "EARN", "100 ways", "100 Ways to Earn Money While Traveling: $19, or $9.99 with your free KOH NOMAD account. Link in bio.", **EB),
  P("2027-01-24", "DEBATE", "24 JAN 2027", ("WILL AI *KILL FREELANCING?*", "The 2027 debate"),
   [("list", "TEAM *ADAPT OR LEAVE.*", ["Simple tasks are automated.", "Prices go down.", "Clients do more alone."]),
    ("list", "TEAM *STRONGER.*", ["One person does the work of three.", "New services appear.", "Taste and trust still win."]),
@@ -108,7 +108,7 @@ POSTS = [
    ("text", "ONE A DAY *ADDS UP.*", "Small wins train your brain to say yes."),
    ("text", "COMPARE *WITH LAST MONTH.*", "Not with someone else's highlight reel."),
    ("list", "THIS *WEEK.*", ["Pick one fear.", "Make it smaller.", "Do it before Friday."])],
-  "BRAVE", "Be", "100 Challenges to Build Your Confidence, $9.99. Link in bio.", **EB),
+  "BRAVE", "Be", "100 Challenges to Build Your Confidence: $19, or $9.99 with your free KOH NOMAD account. Link in bio.", **EB),
  P("2027-01-31", "DEBATE", "31 JAN 2027", ("REMOTE JOB *OR OWN BUSINESS?*", "The freedom debate"),
   [("list", "TEAM *REMOTE JOB.*", ["A salary every month.", "Someone else finds clients.", "Your evenings are free."]),
    ("list", "TEAM *OWN BUSINESS.*", ["No ceiling.", "Your rules, your hours.", "Something that is yours."]),

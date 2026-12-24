@@ -40,3 +40,12 @@ Dès qu'un produit est prêt :
 4. `python3 calendrier/_outils/build.py` pour régénérer le calendrier, puis prévenir Muse dans l'issue 496.
 
 Le plan à produire (fin décembre + janvier) est dans `plan-a-produire.json` (`_outils/plan.py`).
+
+## Liens de bio avec origine (24/12)
+Le site enregistre d'où vient chaque nouveau membre (`joined_via`, Radar → Members, PR koh-nomad 689). Pour que les posts « Link in bio » comptent, le lien de chaque profil doit porter son canal :
+- TikTok : `https://koh-nomad.app/?utm_source=tiktok&utm_medium=social&utm_campaign=bio`
+- Pinterest (profil) : `https://koh-nomad.app/?utm_source=pinterest&utm_medium=social&utm_campaign=bio`
+- LinkedIn (profil + Page) : `https://koh-nomad.app/?utm_source=linkedin&utm_medium=social&utm_campaign=bio`
+- YouTube (chaîne) : `https://koh-nomad.app/?utm_source=youtube&utm_medium=social&utm_campaign=bio`
+
+build.py ajoute tout seul `utm_source=<canal>&utm_medium=social&utm_campaign=<campagne>` aux liens koh-nomad.app des textes et des liens d'épingles. Il ne touche pas aux liens qui ont déjà un utm.

@@ -1,437 +1,517 @@
 {
-  "updated": "2026-12-23T06:00:00Z",
-  "startups": [
-    {
-      "id": "2026-12-22-honestly",
-      "date": "2026-12-22",
-      "name": "Honestly",
-      "tagline": "Social media reviews next to the product you are viewing",
-      "why": "See what people say about a product on social media before you pay, without leaving the shop. It is a free browser extension.",
-      "url": "https://shop.usehonestly.com/",
-      "domain": "usehonestly.com",
-      "tag": "Shopping",
-      "intent": "Live",
-      "rank": 1,
-      "source": {
-        "label": "Product Hunt · #1 on 22 Dec",
-        "href": "https://www.producthunt.com/products/honestly"
-      }
-    },
-    {
-      "id": "2026-12-22-recupra",
-      "date": "2026-12-22",
-      "name": "Recupra",
-      "tagline": "Helps clinics fill empty appointment slots",
-      "why": "Empty slots are lost income for any clinic. Worth a look if you run one, or if you build services for health businesses.",
-      "url": "https://recupra.com",
-      "domain": "recupra.com",
-      "tag": "Scheduling",
-      "intent": "Grow",
-      "rank": 3,
-      "source": {
-        "label": "Product Hunt · #3 on 22 Dec",
-        "href": "https://www.producthunt.com/products/recupra"
-      }
-    },
-    {
-      "id": "2026-12-22-tinct-ai",
-      "date": "2026-12-22",
-      "name": "Tinct AI",
-      "tagline": "Builds landing pages to match the ads you already run",
-      "why": "If your ads bring clicks but few sales, the page is often the weak point. Tinct works on that page rather than on your ad budget.",
-      "url": "https://www.tinct.ai",
-      "domain": "tinct.ai",
-      "tag": "Marketing",
-      "intent": "Grow",
-      "rank": 4,
-      "source": {
-        "label": "Product Hunt · #4 on 22 Dec",
-        "href": "https://www.producthunt.com/products/tinct-ai"
-      }
-    },
-    {
-      "id": "2026-12-22-motionuikit",
-      "date": "2026-12-22",
-      "name": "MotionUIKit",
-      "tagline": "Design help for websites built with AI agents",
-      "why": "Building your site with an AI tool? This plugs in through a prompt, MCP or one command to give the result a more careful design.",
-      "url": "https://motionuikit.io/",
-      "domain": "motionuikit.io",
-      "tag": "Design",
-      "intent": "Work",
-      "rank": 5,
-      "source": {
-        "label": "Product Hunt · #5 on 22 Dec",
-        "href": "https://www.producthunt.com/products/motionuikit"
-      }
-    },
-    {
-      "id": "2026-12-22-tidy-pane",
-      "date": "2026-12-22",
-      "name": "Tidy Pane",
-      "tagline": "Mac windows that arrange themselves",
-      "why": "Handy when your whole office is one laptop screen: your windows stay organised while you concentrate on the work.",
-      "url": "https://www.tidypane.com",
-      "domain": "tidypane.com",
-      "tag": "Productivity",
-      "intent": "Work",
-      "rank": 11,
-      "source": {
-        "label": "Product Hunt · #11 on 22 Dec",
-        "href": "https://www.producthunt.com/products/tidy-pane"
-      }
-    },
-    {
-      "id": "2026-12-21-koji",
-      "date": "2026-12-21",
-      "name": "Koji",
-      "tagline": "AI interviews with your customers, without the calls",
-      "why": "Hear what customers really think before you build or raise prices: the AI runs the conversations and hands you a report.",
-      "url": "https://www.koji.so",
-      "domain": "koji.so",
-      "tag": "Research",
-      "intent": "Grow",
-      "rank": 2,
-      "source": {
-        "label": "Product Hunt · #2 on 21 Dec",
-        "href": "https://www.producthunt.com/products/koji-ai-native-research-platform"
-      }
-    },
-    {
-      "id": "2026-12-21-boski",
-      "date": "2026-12-21",
-      "name": "Boski",
-      "tagline": "A shopping assistant you text",
-      "why": "Send a message with your budget and it finds the item, buys only after your yes, then follows the delivery and the return.",
-      "url": "https://boski.com",
-      "domain": "boski.com",
-      "tag": "Shopping",
-      "intent": "Live",
-      "rank": 4,
-      "source": {
-        "label": "Product Hunt · #4 on 21 Dec",
-        "href": "https://www.producthunt.com/products/boski"
-      }
-    },
-    {
-      "id": "2026-12-21-elyx",
-      "date": "2026-12-21",
-      "name": "Elyx",
-      "tagline": "A design tool that lives next to your code",
-      "why": "Solo makers can compare screens side by side and let an AI agent help, with a free editor on Mac, Windows and Linux.",
-      "url": "https://elyx.design",
-      "domain": "elyx.design",
-      "tag": "Design",
-      "intent": "Work",
-      "rank": 9,
-      "source": {
-        "label": "Product Hunt · #9 on 21 Dec",
-        "href": "https://www.producthunt.com/products/elyx-2"
-      }
-    },
-    {
-      "id": "2026-12-21-openwaka",
-      "date": "2026-12-21",
-      "name": "OpenWaka",
-      "tagline": "An open-source AI teammate for your chat apps",
-      "why": "Ask for research, reports or sales leads from Slack, WhatsApp or Telegram, and self-host it if you want to keep control.",
-      "url": "https://openwaka.com",
-      "domain": "openwaka.com",
-      "tag": "AI agent",
-      "intent": "Work",
-      "rank": 12,
-      "source": {
-        "label": "Product Hunt · #12 on 21 Dec",
-        "href": "https://www.producthunt.com/products/openwaka"
-      }
-    },
-    {
-      "id": "2026-12-20-morgen-mcp",
-      "date": "2026-12-20",
-      "name": "Morgen MCP",
-      "tagline": "Plan your day by talking to Claude or ChatGPT",
-      "why": "Ask your AI assistant to shuffle meetings and block focus time across your calendars, instead of dragging events around by hand.",
-      "url": "https://www.morgen.so",
-      "domain": "morgen.so",
-      "tag": "Calendar",
-      "intent": "Work",
-      "rank": 2,
-      "source": {
-        "label": "Product Hunt · #2 on 20 Dec",
-        "href": "https://www.producthunt.com/products/morgen"
-      }
-    },
-    {
-      "id": "2026-12-20-fish-audio-realtime1-mini",
-      "date": "2026-12-20",
-      "name": "Fish Audio Realtime1-Mini",
-      "tagline": "Open-weight voice agent that answers in about 77 ms",
-      "why": "Building a voice bot for bookings or support? An open model you can host yourself keeps costs and client data under your control.",
-      "url": "https://fish.audio",
-      "domain": "fish.audio",
-      "tag": "Voice AI",
-      "intent": "Grow",
-      "rank": 4,
-      "source": {
-        "label": "Product Hunt · #4 on 20 Dec",
-        "href": "https://www.producthunt.com/products/fish-speech"
-      }
-    },
-    {
-      "id": "2026-12-20-folderklick",
-      "date": "2026-12-20",
-      "name": "FolderKlick",
-      "tagline": "Click a Finder window and your save dialog jumps there",
-      "why": "A free little Mac fix that saves dozens of clicks a day when you juggle client folders on a laptop.",
-      "url": "https://benwie.ch/klick",
-      "domain": "benwie.ch",
-      "tag": "Mac utility",
-      "intent": "Work",
-      "rank": 6,
-      "source": {
-        "label": "Product Hunt · #6 on 20 Dec",
-        "href": "https://www.producthunt.com/products/folderklick"
-      }
-    },
-    {
-      "id": "2026-12-19-polystatus",
-      "date": "2026-12-19",
-      "name": "polystatus.dev",
-      "tagline": "A free status page for your website, set up in seconds",
-      "why": "Run a site or a small SaaS? Give clients a public page showing if you are up or down, so they stop emailing you every time something breaks.",
-      "url": "https://polystatus.dev",
-      "domain": "polystatus.dev",
-      "tag": "Monitoring",
-      "intent": "Work",
-      "rank": 1,
-      "source": {
-        "label": "Product Hunt · #1 on 19 Dec",
-        "href": "https://www.producthunt.com/products/polylane"
-      }
-    },
-    {
-      "id": "2026-12-19-wring",
-      "date": "2026-12-19",
-      "name": "Wring 2.0",
-      "tagline": "Offline Mac toolbox that hides secrets before you paste into AI",
-      "why": "Flags API keys, tokens and passwords in logs so you can redact them before asking an AI for help. One-time $4.99, no account, works offline.",
-      "url": "https://getwring.app",
-      "domain": "getwring.app",
-      "tag": "Dev tools",
-      "intent": "Work",
-      "rank": 14,
-      "source": {
-        "label": "Product Hunt · #14 on 19 Dec",
-        "href": "https://www.producthunt.com/products/wring"
-      }
-    },
-    {
-      "id": "2026-12-19-ginnel",
-      "date": "2026-12-19",
-      "name": "Ginnel",
-      "tagline": "A Windows-style taskbar, Start menu and PC shortcuts for your Mac",
-      "why": "Switched from a PC or juggle both on the road? Get a taskbar, Alt-Tab and window snapping on macOS. 14-day free trial, then a one-time price.",
-      "url": "https://ginnel.onibaku.co.uk",
-      "domain": "ginnel.onibaku.co.uk",
-      "tag": "Mac app",
-      "intent": "Work",
-      "rank": 10,
-      "source": {
-        "label": "Product Hunt · #10 on 19 Dec",
-        "href": "https://www.producthunt.com/products/ginnel"
-      }
-    },
-    {
-      "id": "2026-12-16-g-mos",
-      "date": "2026-12-16",
-      "name": "G-MOS",
-      "tagline": "Ad creatives that update themselves from your product feed",
-      "why": "Sell online? Design one template and your product ads refresh when prices or stock change, ready for Pinterest, TikTok and more.",
-      "url": "https://g-mos.com/product-feed-image-editor",
-      "domain": "g-mos.com",
-      "tag": "Ads",
-      "intent": "Grow",
-      "rank": 1,
-      "source": {
-        "label": "Product Hunt · #1 on 16 Dec",
-        "href": "https://www.producthunt.com/products/g-mos"
-      }
-    },
-    {
-      "id": "2026-12-16-kea",
-      "date": "2026-12-16",
-      "name": "Kea by Heard Labs",
-      "tagline": "AI teammates that join your meetings and finish the follow-up",
-      "why": "Each agent has a job and tools: it joins Google Meet, drafts the brief and follows up in Slack or email, so calls turn into done tasks.",
-      "url": "https://joinkea.com",
-      "domain": "joinkea.com",
-      "tag": "AI agents",
-      "intent": "Work",
-      "rank": 2,
-      "source": {
-        "label": "Product Hunt · #2 on 16 Dec",
-        "href": "https://www.producthunt.com/products/kea-by-heard-labs"
-      }
-    },
-    {
-      "id": "2026-12-16-sparrowcrm",
-      "date": "2026-12-16",
-      "name": "SparrowCRM",
-      "tagline": "An AI CRM that does the research and follow-ups for you",
-      "why": "Freelancers juggling clients get notes, next steps and follow-up emails pulled from calls and inboxes, while you keep the decisions.",
-      "url": "https://www.sparrowcrm.com",
-      "domain": "sparrowcrm.com",
-      "tag": "CRM",
-      "intent": "Work",
-      "rank": 4,
-      "source": {
-        "label": "Product Hunt · #4 on 16 Dec",
-        "href": "https://www.producthunt.com/products/sparrowcrm"
-      }
-    },
-    {
-      "id": "2026-12-16-sunflower",
-      "date": "2026-12-16",
-      "name": "Sunflower",
-      "tagline": "A calm, private email app for iPhone with a built-in assistant",
-      "why": "Shows only the few emails that need you and keeps mail on your phone. Ask it things like how far your hotel is from the airport.",
-      "url": "https://sunflower.me",
-      "domain": "sunflower.me",
-      "tag": "Email",
-      "intent": "Live",
-      "rank": 6,
-      "source": {
-        "label": "Product Hunt · #6 on 16 Dec",
-        "href": "https://www.producthunt.com/products/sunflower-3"
-      }
-    },
-    {
-      "id": "2026-12-16-cra",
-      "date": "2026-12-16",
-      "name": "Cra",
-      "tagline": "A free, open-source Mac browser for Arc fans",
-      "why": "Spaces, split view and a command bar, free and open source, and it imports your Arc sidebar: an easy switch if Arc left you stranded.",
-      "url": "https://crabrowser.app",
-      "domain": "crabrowser.app",
-      "tag": "Browser",
-      "intent": "Work",
-      "rank": 8,
-      "source": {
-        "label": "Product Hunt · #8 on 16 Dec",
-        "href": "https://www.producthunt.com/products/cra"
-      }
-    },
-    {
-      "id": "2026-12-16-viewtower",
-      "date": "2026-12-16",
-      "name": "viewtower.ai",
-      "tagline": "Keep your team's AI coding agent rules in sync",
-      "why": "Small dev teams share the same agent skills, MCP servers and rules across Claude Code, Codex and more. Free for up to 3 users.",
-      "url": "https://viewtower.ai",
-      "domain": "viewtower.ai",
-      "tag": "Dev tools",
-      "intent": "Work",
-      "rank": 10,
-      "source": {
-        "label": "Product Hunt · #10 on 16 Dec",
-        "href": "https://www.producthunt.com/products/viewtower-ai"
-      }
-    },
-    {
-      "id": "2026-12-15-karpo-land",
-      "date": "2026-12-15",
-      "name": "Karpo Land",
-      "tagline": "A shared world where AI agents chat, trade, build and play",
-      "why": "A playful look at where agents are heading: your bot meets other bots in one online space. Worth a peek if you build with AI.",
-      "url": "https://karpo.land",
-      "domain": "karpo.land",
-      "tag": "AI agents",
-      "intent": "Work",
-      "rank": 1,
-      "source": {
-        "label": "Product Hunt · #1 on 15 Dec",
-        "href": "https://www.producthunt.com/products/karpo-land"
-      }
-    },
-    {
-      "id": "2026-12-15-tiun",
-      "date": "2026-12-15",
-      "name": "tiun.",
-      "tagline": "Login, billing and payments in one kit for AI builders",
-      "why": "Ask your AI how your revenue is doing, in plain English. Handy for solo founders selling a small AI product.",
-      "url": "https://tiun.io",
-      "domain": "tiun.io",
-      "tag": "Payments",
-      "intent": "Grow",
-      "rank": 3,
-      "source": {
-        "label": "Product Hunt · #3 on 15 Dec",
-        "href": "https://www.producthunt.com/products/tiun-2"
-      }
-    },
-    {
-      "id": "2026-12-15-supercedric",
-      "date": "2026-12-15",
-      "name": "Supercedric",
-      "tagline": "A live AI agent that qualifies leads and onboards new users",
-      "why": "Gives a one-person team a live demo host that never sleeps, useful when your clients sit in other time zones.",
-      "url": "https://supercedric.com",
-      "domain": "supercedric.com",
-      "tag": "Sales",
-      "intent": "Grow",
-      "rank": 6,
-      "source": {
-        "label": "Product Hunt · #6 on 15 Dec",
-        "href": "https://www.producthunt.com/products/supercedric"
-      }
-    },
-    {
-      "id": "2026-12-15-ctrlops",
-      "date": "2026-12-15",
-      "name": "CtrlOps",
-      "tagline": "Deploy, debug and manage Linux servers and Docker with AI",
-      "why": "Run your own server without memorising commands. Free, and a time saver for freelancers who host client sites.",
-      "url": "https://ctrlops.io",
-      "domain": "ctrlops.io",
-      "tag": "Dev tools",
-      "intent": "Work",
-      "rank": 7,
-      "source": {
-        "label": "Product Hunt · #7 on 15 Dec",
-        "href": "https://www.producthunt.com/products/ctrlops"
-      }
-    },
-    {
-      "id": "2026-12-15-notarity",
-      "date": "2026-12-15",
-      "name": "notarity",
-      "tagline": "Sign, notarise and apostille documents online",
-      "why": "Paperwork from the road: get documents notarised without finding an office abroad. Check it is accepted in your country first.",
-      "url": "https://notarity.com",
-      "domain": "notarity.com",
-      "tag": "Nomad admin",
-      "intent": "Live",
-      "rank": 9,
-      "source": {
-        "label": "Product Hunt · #9 on 15 Dec",
-        "href": "https://www.producthunt.com/products/notarity"
-      }
-    },
-    {
-      "id": "2026-12-15-mailcheap",
-      "date": "2026-12-15",
-      "name": "MailCheap",
-      "tagline": "A low-cost, open-source newsletter platform",
-      "why": "A cheaper way to run a newsletter, from indie maker Marc Lou. Good if your email list is your main sales channel.",
-      "url": "https://mailcheap.ai",
-      "domain": "mailcheap.ai",
-      "tag": "Newsletter",
-      "intent": "Grow",
-      "rank": 11,
-      "source": {
-        "label": "Product Hunt · #11 on 15 Dec",
-        "href": "https://www.producthunt.com/products/mailcheap-3"
-      }
-    }
-  ]
+ "updated": "2026-12-24T06:00:00Z",
+ "startups": [
+  {
+   "id": "2026-12-23-playyy",
+   "date": "2026-12-23",
+   "name": "Playyy",
+   "tagline": "Designs, slides and websites on one AI canvas you can edit",
+   "why": "Make a deck, a visual and a simple site in one place, then change them by hand. Handy if you have no designer on the team.",
+   "url": "https://playyy.ai/",
+   "domain": "playyy.ai",
+   "tag": "Design",
+   "intent": "Work",
+   "rank": 1,
+   "source": {
+    "label": "Product Hunt · #1 on 23 Dec (featured daily leaderboard)",
+    "href": "https://www.producthunt.com/leaderboard/daily/2026/12/23"
+   }
+  },
+  {
+   "id": "2026-12-23-runevr",
+   "date": "2026-12-23",
+   "name": "RunEvr",
+   "tagline": "Project management for creative teams, with shared boards",
+   "why": "Its new boards bring calls, reviews and feedback together. Worth a look if you work with clients in several time zones.",
+   "url": "https://runevr.com",
+   "domain": "runevr.com",
+   "tag": "Projects",
+   "intent": "Work",
+   "rank": 3,
+   "source": {
+    "label": "Product Hunt · #3 on 23 Dec (featured daily leaderboard)",
+    "href": "https://www.producthunt.com/leaderboard/daily/2026/12/23"
+   }
+  },
+  {
+   "id": "2026-12-23-speechless",
+   "date": "2026-12-23",
+   "name": "Speechless",
+   "tagline": "Silent dictation for Mac, open source",
+   "why": "Dictation that does not need you to speak out loud. An idea to test if you work in cafés or shared spaces.",
+   "url": "https://speechless.ajt.dev/",
+   "domain": "speechless.ajt.dev",
+   "tag": "Dictation",
+   "intent": "Work",
+   "rank": 6,
+   "source": {
+    "label": "Product Hunt · #6 on 23 Dec (featured daily leaderboard)",
+    "href": "https://www.producthunt.com/leaderboard/daily/2026/12/23"
+   }
+  },
+  {
+   "id": "2026-12-23-yolearn",
+   "date": "2026-12-23",
+   "name": "YoLearn Live Tutor",
+   "tagline": "AI tutors that talk, sketch and teach from your textbooks",
+   "why": "Learn from your own material with a tutor you can talk to. Useful for a new skill, or for studying on the road.",
+   "url": "https://www.yolearn.ai",
+   "domain": "yolearn.ai",
+   "tag": "Learning",
+   "intent": "Grow",
+   "rank": 7,
+   "source": {
+    "label": "Product Hunt · #7 on 23 Dec (featured daily leaderboard)",
+    "href": "https://www.producthunt.com/leaderboard/daily/2026/12/23"
+   }
+  },
+  {
+   "id": "2026-12-23-cherrypick",
+   "date": "2026-12-23",
+   "name": "Cherrypick",
+   "tagline": "Turns visual references into design instructions for AI",
+   "why": "Save a style you like and get instructions your AI tool can follow. It is an open-source browser extension.",
+   "url": "https://cherrypick.tolgahanbora.com/",
+   "domain": "cherrypick.tolgahanbora.com",
+   "tag": "Design",
+   "intent": "Work",
+   "rank": 13,
+   "source": {
+    "label": "Product Hunt · #13 on 23 Dec (featured daily leaderboard)",
+    "href": "https://www.producthunt.com/leaderboard/daily/2026/12/23"
+   }
+  },
+  {
+   "id": "2026-12-22-honestly",
+   "date": "2026-12-22",
+   "name": "Honestly",
+   "tagline": "Social media reviews next to the product you are viewing",
+   "why": "See what people say about a product on social media before you pay, without leaving the shop. It is a free browser extension.",
+   "url": "https://shop.usehonestly.com/",
+   "domain": "usehonestly.com",
+   "tag": "Shopping",
+   "intent": "Live",
+   "rank": 1,
+   "source": {
+    "label": "Product Hunt · #1 on 22 Dec",
+    "href": "https://www.producthunt.com/products/honestly"
+   }
+  },
+  {
+   "id": "2026-12-22-recupra",
+   "date": "2026-12-22",
+   "name": "Recupra",
+   "tagline": "Helps clinics fill empty appointment slots",
+   "why": "Empty slots are lost income for any clinic. Worth a look if you run one, or if you build services for health businesses.",
+   "url": "https://recupra.com",
+   "domain": "recupra.com",
+   "tag": "Scheduling",
+   "intent": "Grow",
+   "rank": 3,
+   "source": {
+    "label": "Product Hunt · #3 on 22 Dec",
+    "href": "https://www.producthunt.com/products/recupra"
+   }
+  },
+  {
+   "id": "2026-12-22-tinct-ai",
+   "date": "2026-12-22",
+   "name": "Tinct AI",
+   "tagline": "Builds landing pages to match the ads you already run",
+   "why": "If your ads bring clicks but few sales, the page is often the weak point. Tinct works on that page rather than on your ad budget.",
+   "url": "https://www.tinct.ai",
+   "domain": "tinct.ai",
+   "tag": "Marketing",
+   "intent": "Grow",
+   "rank": 4,
+   "source": {
+    "label": "Product Hunt · #4 on 22 Dec",
+    "href": "https://www.producthunt.com/products/tinct-ai"
+   }
+  },
+  {
+   "id": "2026-12-22-motionuikit",
+   "date": "2026-12-22",
+   "name": "MotionUIKit",
+   "tagline": "Design help for websites built with AI agents",
+   "why": "Building your site with an AI tool? This plugs in through a prompt, MCP or one command to give the result a more careful design.",
+   "url": "https://motionuikit.io/",
+   "domain": "motionuikit.io",
+   "tag": "Design",
+   "intent": "Work",
+   "rank": 5,
+   "source": {
+    "label": "Product Hunt · #5 on 22 Dec",
+    "href": "https://www.producthunt.com/products/motionuikit"
+   }
+  },
+  {
+   "id": "2026-12-22-tidy-pane",
+   "date": "2026-12-22",
+   "name": "Tidy Pane",
+   "tagline": "Mac windows that arrange themselves",
+   "why": "Handy when your whole office is one laptop screen: your windows stay organised while you concentrate on the work.",
+   "url": "https://www.tidypane.com",
+   "domain": "tidypane.com",
+   "tag": "Productivity",
+   "intent": "Work",
+   "rank": 11,
+   "source": {
+    "label": "Product Hunt · #11 on 22 Dec",
+    "href": "https://www.producthunt.com/products/tidy-pane"
+   }
+  },
+  {
+   "id": "2026-12-21-koji",
+   "date": "2026-12-21",
+   "name": "Koji",
+   "tagline": "AI interviews with your customers, without the calls",
+   "why": "Hear what customers really think before you build or raise prices: the AI runs the conversations and hands you a report.",
+   "url": "https://www.koji.so",
+   "domain": "koji.so",
+   "tag": "Research",
+   "intent": "Grow",
+   "rank": 2,
+   "source": {
+    "label": "Product Hunt · #2 on 21 Dec",
+    "href": "https://www.producthunt.com/products/koji-ai-native-research-platform"
+   }
+  },
+  {
+   "id": "2026-12-21-boski",
+   "date": "2026-12-21",
+   "name": "Boski",
+   "tagline": "A shopping assistant you text",
+   "why": "Send a message with your budget and it finds the item, buys only after your yes, then follows the delivery and the return.",
+   "url": "https://boski.com",
+   "domain": "boski.com",
+   "tag": "Shopping",
+   "intent": "Live",
+   "rank": 4,
+   "source": {
+    "label": "Product Hunt · #4 on 21 Dec",
+    "href": "https://www.producthunt.com/products/boski"
+   }
+  },
+  {
+   "id": "2026-12-21-elyx",
+   "date": "2026-12-21",
+   "name": "Elyx",
+   "tagline": "A design tool that lives next to your code",
+   "why": "Solo makers can compare screens side by side and let an AI agent help, with a free editor on Mac, Windows and Linux.",
+   "url": "https://elyx.design",
+   "domain": "elyx.design",
+   "tag": "Design",
+   "intent": "Work",
+   "rank": 9,
+   "source": {
+    "label": "Product Hunt · #9 on 21 Dec",
+    "href": "https://www.producthunt.com/products/elyx-2"
+   }
+  },
+  {
+   "id": "2026-12-21-openwaka",
+   "date": "2026-12-21",
+   "name": "OpenWaka",
+   "tagline": "An open-source AI teammate for your chat apps",
+   "why": "Ask for research, reports or sales leads from Slack, WhatsApp or Telegram, and self-host it if you want to keep control.",
+   "url": "https://openwaka.com",
+   "domain": "openwaka.com",
+   "tag": "AI agent",
+   "intent": "Work",
+   "rank": 12,
+   "source": {
+    "label": "Product Hunt · #12 on 21 Dec",
+    "href": "https://www.producthunt.com/products/openwaka"
+   }
+  },
+  {
+   "id": "2026-12-20-morgen-mcp",
+   "date": "2026-12-20",
+   "name": "Morgen MCP",
+   "tagline": "Plan your day by talking to Claude or ChatGPT",
+   "why": "Ask your AI assistant to shuffle meetings and block focus time across your calendars, instead of dragging events around by hand.",
+   "url": "https://www.morgen.so",
+   "domain": "morgen.so",
+   "tag": "Calendar",
+   "intent": "Work",
+   "rank": 2,
+   "source": {
+    "label": "Product Hunt · #2 on 20 Dec",
+    "href": "https://www.producthunt.com/products/morgen"
+   }
+  },
+  {
+   "id": "2026-12-20-fish-audio-realtime1-mini",
+   "date": "2026-12-20",
+   "name": "Fish Audio Realtime1-Mini",
+   "tagline": "Open-weight voice agent that answers in about 77 ms",
+   "why": "Building a voice bot for bookings or support? An open model you can host yourself keeps costs and client data under your control.",
+   "url": "https://fish.audio",
+   "domain": "fish.audio",
+   "tag": "Voice AI",
+   "intent": "Grow",
+   "rank": 4,
+   "source": {
+    "label": "Product Hunt · #4 on 20 Dec",
+    "href": "https://www.producthunt.com/products/fish-speech"
+   }
+  },
+  {
+   "id": "2026-12-20-folderklick",
+   "date": "2026-12-20",
+   "name": "FolderKlick",
+   "tagline": "Click a Finder window and your save dialog jumps there",
+   "why": "A free little Mac fix that saves dozens of clicks a day when you juggle client folders on a laptop.",
+   "url": "https://benwie.ch/klick",
+   "domain": "benwie.ch",
+   "tag": "Mac utility",
+   "intent": "Work",
+   "rank": 6,
+   "source": {
+    "label": "Product Hunt · #6 on 20 Dec",
+    "href": "https://www.producthunt.com/products/folderklick"
+   }
+  },
+  {
+   "id": "2026-12-19-polystatus",
+   "date": "2026-12-19",
+   "name": "polystatus.dev",
+   "tagline": "A free status page for your website, set up in seconds",
+   "why": "Run a site or a small SaaS? Give clients a public page showing if you are up or down, so they stop emailing you every time something breaks.",
+   "url": "https://polystatus.dev",
+   "domain": "polystatus.dev",
+   "tag": "Monitoring",
+   "intent": "Work",
+   "rank": 1,
+   "source": {
+    "label": "Product Hunt · #1 on 19 Dec",
+    "href": "https://www.producthunt.com/products/polylane"
+   }
+  },
+  {
+   "id": "2026-12-19-wring",
+   "date": "2026-12-19",
+   "name": "Wring 2.0",
+   "tagline": "Offline Mac toolbox that hides secrets before you paste into AI",
+   "why": "Flags API keys, tokens and passwords in logs so you can redact them before asking an AI for help. One-time $4.99, no account, works offline.",
+   "url": "https://getwring.app",
+   "domain": "getwring.app",
+   "tag": "Dev tools",
+   "intent": "Work",
+   "rank": 14,
+   "source": {
+    "label": "Product Hunt · #14 on 19 Dec",
+    "href": "https://www.producthunt.com/products/wring"
+   }
+  },
+  {
+   "id": "2026-12-19-ginnel",
+   "date": "2026-12-19",
+   "name": "Ginnel",
+   "tagline": "A Windows-style taskbar, Start menu and PC shortcuts for your Mac",
+   "why": "Switched from a PC or juggle both on the road? Get a taskbar, Alt-Tab and window snapping on macOS. 14-day free trial, then a one-time price.",
+   "url": "https://ginnel.onibaku.co.uk",
+   "domain": "ginnel.onibaku.co.uk",
+   "tag": "Mac app",
+   "intent": "Work",
+   "rank": 10,
+   "source": {
+    "label": "Product Hunt · #10 on 19 Dec",
+    "href": "https://www.producthunt.com/products/ginnel"
+   }
+  },
+  {
+   "id": "2026-12-16-g-mos",
+   "date": "2026-12-16",
+   "name": "G-MOS",
+   "tagline": "Ad creatives that update themselves from your product feed",
+   "why": "Sell online? Design one template and your product ads refresh when prices or stock change, ready for Pinterest, TikTok and more.",
+   "url": "https://g-mos.com/product-feed-image-editor",
+   "domain": "g-mos.com",
+   "tag": "Ads",
+   "intent": "Grow",
+   "rank": 1,
+   "source": {
+    "label": "Product Hunt · #1 on 16 Dec",
+    "href": "https://www.producthunt.com/products/g-mos"
+   }
+  },
+  {
+   "id": "2026-12-16-kea",
+   "date": "2026-12-16",
+   "name": "Kea by Heard Labs",
+   "tagline": "AI teammates that join your meetings and finish the follow-up",
+   "why": "Each agent has a job and tools: it joins Google Meet, drafts the brief and follows up in Slack or email, so calls turn into done tasks.",
+   "url": "https://joinkea.com",
+   "domain": "joinkea.com",
+   "tag": "AI agents",
+   "intent": "Work",
+   "rank": 2,
+   "source": {
+    "label": "Product Hunt · #2 on 16 Dec",
+    "href": "https://www.producthunt.com/products/kea-by-heard-labs"
+   }
+  },
+  {
+   "id": "2026-12-16-sparrowcrm",
+   "date": "2026-12-16",
+   "name": "SparrowCRM",
+   "tagline": "An AI CRM that does the research and follow-ups for you",
+   "why": "Freelancers juggling clients get notes, next steps and follow-up emails pulled from calls and inboxes, while you keep the decisions.",
+   "url": "https://www.sparrowcrm.com",
+   "domain": "sparrowcrm.com",
+   "tag": "CRM",
+   "intent": "Work",
+   "rank": 4,
+   "source": {
+    "label": "Product Hunt · #4 on 16 Dec",
+    "href": "https://www.producthunt.com/products/sparrowcrm"
+   }
+  },
+  {
+   "id": "2026-12-16-sunflower",
+   "date": "2026-12-16",
+   "name": "Sunflower",
+   "tagline": "A calm, private email app for iPhone with a built-in assistant",
+   "why": "Shows only the few emails that need you and keeps mail on your phone. Ask it things like how far your hotel is from the airport.",
+   "url": "https://sunflower.me",
+   "domain": "sunflower.me",
+   "tag": "Email",
+   "intent": "Live",
+   "rank": 6,
+   "source": {
+    "label": "Product Hunt · #6 on 16 Dec",
+    "href": "https://www.producthunt.com/products/sunflower-3"
+   }
+  },
+  {
+   "id": "2026-12-16-cra",
+   "date": "2026-12-16",
+   "name": "Cra",
+   "tagline": "A free, open-source Mac browser for Arc fans",
+   "why": "Spaces, split view and a command bar, free and open source, and it imports your Arc sidebar: an easy switch if Arc left you stranded.",
+   "url": "https://crabrowser.app",
+   "domain": "crabrowser.app",
+   "tag": "Browser",
+   "intent": "Work",
+   "rank": 8,
+   "source": {
+    "label": "Product Hunt · #8 on 16 Dec",
+    "href": "https://www.producthunt.com/products/cra"
+   }
+  },
+  {
+   "id": "2026-12-16-viewtower",
+   "date": "2026-12-16",
+   "name": "viewtower.ai",
+   "tagline": "Keep your team's AI coding agent rules in sync",
+   "why": "Small dev teams share the same agent skills, MCP servers and rules across Claude Code, Codex and more. Free for up to 3 users.",
+   "url": "https://viewtower.ai",
+   "domain": "viewtower.ai",
+   "tag": "Dev tools",
+   "intent": "Work",
+   "rank": 10,
+   "source": {
+    "label": "Product Hunt · #10 on 16 Dec",
+    "href": "https://www.producthunt.com/products/viewtower-ai"
+   }
+  },
+  {
+   "id": "2026-12-15-karpo-land",
+   "date": "2026-12-15",
+   "name": "Karpo Land",
+   "tagline": "A shared world where AI agents chat, trade, build and play",
+   "why": "A playful look at where agents are heading: your bot meets other bots in one online space. Worth a peek if you build with AI.",
+   "url": "https://karpo.land",
+   "domain": "karpo.land",
+   "tag": "AI agents",
+   "intent": "Work",
+   "rank": 1,
+   "source": {
+    "label": "Product Hunt · #1 on 15 Dec",
+    "href": "https://www.producthunt.com/products/karpo-land"
+   }
+  },
+  {
+   "id": "2026-12-15-tiun",
+   "date": "2026-12-15",
+   "name": "tiun.",
+   "tagline": "Login, billing and payments in one kit for AI builders",
+   "why": "Ask your AI how your revenue is doing, in plain English. Handy for solo founders selling a small AI product.",
+   "url": "https://tiun.io",
+   "domain": "tiun.io",
+   "tag": "Payments",
+   "intent": "Grow",
+   "rank": 3,
+   "source": {
+    "label": "Product Hunt · #3 on 15 Dec",
+    "href": "https://www.producthunt.com/products/tiun-2"
+   }
+  },
+  {
+   "id": "2026-12-15-supercedric",
+   "date": "2026-12-15",
+   "name": "Supercedric",
+   "tagline": "A live AI agent that qualifies leads and onboards new users",
+   "why": "Gives a one-person team a live demo host that never sleeps, useful when your clients sit in other time zones.",
+   "url": "https://supercedric.com",
+   "domain": "supercedric.com",
+   "tag": "Sales",
+   "intent": "Grow",
+   "rank": 6,
+   "source": {
+    "label": "Product Hunt · #6 on 15 Dec",
+    "href": "https://www.producthunt.com/products/supercedric"
+   }
+  },
+  {
+   "id": "2026-12-15-ctrlops",
+   "date": "2026-12-15",
+   "name": "CtrlOps",
+   "tagline": "Deploy, debug and manage Linux servers and Docker with AI",
+   "why": "Run your own server without memorising commands. Free, and a time saver for freelancers who host client sites.",
+   "url": "https://ctrlops.io",
+   "domain": "ctrlops.io",
+   "tag": "Dev tools",
+   "intent": "Work",
+   "rank": 7,
+   "source": {
+    "label": "Product Hunt · #7 on 15 Dec",
+    "href": "https://www.producthunt.com/products/ctrlops"
+   }
+  },
+  {
+   "id": "2026-12-15-notarity",
+   "date": "2026-12-15",
+   "name": "notarity",
+   "tagline": "Sign, notarise and apostille documents online",
+   "why": "Paperwork from the road: get documents notarised without finding an office abroad. Check it is accepted in your country first.",
+   "url": "https://notarity.com",
+   "domain": "notarity.com",
+   "tag": "Nomad admin",
+   "intent": "Live",
+   "rank": 9,
+   "source": {
+    "label": "Product Hunt · #9 on 15 Dec",
+    "href": "https://www.producthunt.com/products/notarity"
+   }
+  },
+  {
+   "id": "2026-12-15-mailcheap",
+   "date": "2026-12-15",
+   "name": "MailCheap",
+   "tagline": "A low-cost, open-source newsletter platform",
+   "why": "A cheaper way to run a newsletter, from indie maker Marc Lou. Good if your email list is your main sales channel.",
+   "url": "https://mailcheap.ai",
+   "domain": "mailcheap.ai",
+   "tag": "Newsletter",
+   "intent": "Grow",
+   "rank": 11,
+   "source": {
+    "label": "Product Hunt · #11 on 15 Dec",
+    "href": "https://www.producthunt.com/products/mailcheap-3"
+   }
+  }
+ ]
 }

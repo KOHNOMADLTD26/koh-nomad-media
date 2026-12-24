@@ -35,7 +35,30 @@ def add(date, heure, canaux, quoi, source, statut, par="Muse", media=None, texte
     if media: e["media"] = media
     if texte: e["texte"] = texte
     if extra: e.update(extra)
+    tag_links(e)
+    if e.get("note") and e.get("texte") and "Pinterest" in e["canaux"]:
+        e["texte"] += "\n\n🔗 " + e["note"]  # le lien de l'épingle doit être visible dans Radar
     ev.append(e)
+
+# Origine des inscriptions (24/12) : chaque lien cliquable vers le site porte son canal et sa campagne,
+# lus par src/lib/member-origin.ts (joined_via). Les liens qui ont déjà un utm ne bougent pas.
+import re as _re
+UTM_SRC = (("LinkedIn", "linkedin"), ("Pinterest", "pinterest"), ("TikTok", "tiktok"), ("YouTube", "youtube"))
+def tag_links(e):
+    src = next((v for k, v in UTM_SRC if k in " ".join(e["canaux"])), None)
+    if not src: return
+    m = _re.search(r"campagnes/([a-z0-9-]+)/", e.get("source", ""))
+    camp = m.group(1) if m else _re.sub(r"[^a-z0-9]+", "-", e.get("source", "calendrier").lower()).strip("-")[:40]
+    def fix(u):
+        u = u.group(0); tail = _re.search(r"[.,;:)]+$", u); end = tail.group(0) if tail else ""
+        u = u[:len(u) - len(end)]
+        if "utm_" in u: return u + end
+        base, _, frag = u.partition("#")
+        sep = "&" if "?" in base else "?"
+        return f"{base}{sep}utm_source={src}&utm_medium=social&utm_campaign={camp}" + (f"#{frag}" if frag else "") + end
+    for k, v in list(e.items()):
+        if k in ("texte", "note", "lien", "brief") and isinstance(v, str):
+            e[k] = _re.sub(r"https://(?:www\.)?koh-nomad\.app[^\s\"'<>]*", fix, v)
 
 # 1. Metricool (publie seul, ne rien faire)
 for m in J("calendrier/sources/metricool.json"):
@@ -82,7 +105,7 @@ for f in sorted(glob.glob(os.path.join(C, "campagnes", "*", "campagne.json"))):
     for p in c["posts"]:
         d = D.fromisoformat(base) + dt.timedelta(days=p["j"])
         add(d, p["heure"], p["canaux"], f"{c['produit']}", f"calendrier/campagnes/{slug}/campagne.json", statut,
-            media=p.get("media"), texte=p["texte"].replace("{lien}", lien), extra={k: p[k] for k in ("mot_cle_dm", "musique") if k in p})
+            media=p.get("media"), texte=p["texte"].replace("{lien}", lien), extra={k: p[k] for k in ("mot_cle_dm", "musique", "note") if k in p})
 
 # 6. Créneaux récurrents (remplis chaque jour par Muse depuis les files)
 d = DEBUT

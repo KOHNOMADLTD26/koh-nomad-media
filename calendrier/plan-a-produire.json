@@ -42,60 +42,6 @@
   "brief": "Couverture du carrousel du jour, lien Pulse ou produit."
  },
  {
-  "date": "2026-12-24",
-  "heure": "12:00",
-  "canaux": [
-   "Instagram carrousel",
-   "Facebook page",
-   "TikTok (photo mode)",
-   "Threads"
-  ],
-  "quoi": "Gift guide nomade",
-  "brief": "Idées cadeaux : Planner 2027 (19 €), e-books 9,99 €, Founding Nomad. Prix réels du site seulement."
- },
- {
-  "date": "2026-12-24",
-  "heure": "09:00",
-  "canaux": [
-   "Pinterest"
-  ],
-  "quoi": "Épingle : Gift guide nomade",
-  "brief": "Couverture du carrousel du jour, lien Pulse ou produit."
- },
- {
-  "date": "2026-12-24",
-  "heure": "17:00",
-  "canaux": [
-   "Instagram Reel",
-   "TikTok",
-   "Facebook Reel",
-   "YouTube Shorts"
-  ],
-  "quoi": "Réel : Gift guide nomade",
-  "brief": "Carrousel du jour animé, son tendance ajouté par Muse."
- },
- {
-  "date": "2026-12-25",
-  "heure": "12:00",
-  "canaux": [
-   "Instagram carrousel",
-   "Facebook page",
-   "TikTok (photo mode)",
-   "Threads"
-  ],
-  "quoi": "Merry Christmas : tout ce qui est gratuit",
-  "brief": "Passport gratuit, top 10 city guides gratuits, carte des cafés, cours gratuits."
- },
- {
-  "date": "2026-12-25",
-  "heure": "09:00",
-  "canaux": [
-   "Pinterest"
-  ],
-  "quoi": "Épingle : Merry Christmas : tout ce qui est gratuit",
-  "brief": "Couverture du carrousel du jour, lien Pulse ou produit."
- },
- {
   "date": "2026-12-26",
   "heure": "12:00",
   "canaux": [
@@ -223,39 +169,6 @@
   ],
   "quoi": "Épingle : Founding Nomad : derniers jours",
   "brief": "Couverture du carrousel du jour, lien Pulse ou produit."
- },
- {
-  "date": "2026-12-31",
-  "heure": "12:00",
-  "canaux": [
-   "Instagram carrousel",
-   "Facebook page",
-   "TikTok (photo mode)",
-   "Threads"
-  ],
-  "quoi": "Departures 2027",
-  "brief": "Tableau d'aéroport : Siem Reap 4/01, Phnom Penh 12/01, Da Nang ON TIME."
- },
- {
-  "date": "2026-12-31",
-  "heure": "09:00",
-  "canaux": [
-   "Pinterest"
-  ],
-  "quoi": "Épingle : Departures 2027",
-  "brief": "Couverture du carrousel du jour, lien Pulse ou produit."
- },
- {
-  "date": "2026-12-31",
-  "heure": "17:00",
-  "canaux": [
-   "Instagram Reel",
-   "TikTok",
-   "Facebook Reel",
-   "YouTube Shorts"
-  ],
-  "quoi": "Réel : Departures 2027",
-  "brief": "Carrousel du jour animé, son tendance ajouté par Muse."
  },
  {
   "date": "2027-01-16",

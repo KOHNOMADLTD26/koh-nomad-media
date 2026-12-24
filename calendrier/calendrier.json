@@ -1981,6 +1981,57 @@
  },
  {
   "date": "2026-12-24",
+  "heure": "07:00",
+  "canaux": [
+   "Pulse"
+  ],
+  "quoi": "Fêtes 2026 (Noël, Nouvel An)",
+  "source": "calendrier/campagnes/fetes-2026/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "texte": "Article Pulse : https://koh-nomad.app/guides/news-2026-12-24-christmas-on-the-road-free-on-koh-nomad",
+  "id": "2026-12-24 07:00 Fêtes 2026 (Noël, Nouvel An)"
+ },
+ {
+  "date": "2026-12-24",
+  "heure": "08:30",
+  "canaux": [
+   "LinkedIn (document/carrousel)"
+  ],
+  "quoi": "Fêtes 2026 (Noël, Nouvel An)",
+  "source": "calendrier/campagnes/fetes-2026/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-24/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-24/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-24/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-24/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-24/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-24/slide-06.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-24/slide-07.jpg"
+  ],
+  "texte": "Gifts for nomads: zero luggage 🎁\nBoarding Pass €0.99 · City guide €3.99 · E-books €9.99 · Planner 2027 €19.\nInstant download, nothing to pack. 👉 https://koh-nomad.app/guides/news-2026-12-24-christmas-on-the-road-free-on-koh-nomad\n#digitalnomad #giftguide #remotework #kohnomad",
+  "id": "2026-12-24 08:30 Fêtes 2026 (Noël, Nouvel An)"
+ },
+ {
+  "date": "2026-12-24",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Fêtes 2026 (Noël, Nouvel An)",
+  "source": "calendrier/campagnes/fetes-2026/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-24/slide-01.jpg"
+  ],
+  "texte": "Gifts for nomads: zero luggage 🎁",
+  "id": "2026-12-24 09:00 Fêtes 2026 (Noël, Nouvel An)"
+ },
+ {
+  "date": "2026-12-24",
   "heure": "09:00",
   "canaux": [
    "Pinterest"
@@ -1997,29 +2048,25 @@
  },
  {
   "date": "2026-12-24",
-  "heure": "09:00",
-  "canaux": [
-   "Pinterest"
-  ],
-  "quoi": "Épingle : Gift guide nomade",
-  "source": "calendrier/plan-a-produire.json",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "texte": "Couverture du carrousel du jour, lien Pulse ou produit.",
-  "id": "2026-12-24 09:00 Épingle : Gift guide nomade"
- },
- {
-  "date": "2026-12-24",
   "heure": "12:00",
   "canaux": [
    "TikTok (photo mode)"
   ],
-  "quoi": "Gift guide nomade",
-  "source": "calendrier/plan-a-produire.json",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "texte": "Idées cadeaux : Planner 2027 (19 €), e-books 9,99 €, Founding Nomad. Prix réels du site seulement.",
-  "id": "2026-12-24 12:00 Gift guide nomade"
+  "quoi": "Fêtes 2026 (Noël, Nouvel An)",
+  "source": "calendrier/campagnes/fetes-2026/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-24/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-24/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-24/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-24/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-24/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-24/slide-06.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-24/slide-07.jpg"
+  ],
+  "texte": "Gifts for nomads: zero luggage 🎁\nBoarding Pass €0.99 · City guide €3.99 · E-books €9.99 · Planner 2027 €19.\nInstant download, nothing to pack. Link in bio.\n#digitalnomad #giftguide #remotework #kohnomad",
+  "id": "2026-12-24 12:00 Fêtes 2026 (Noël, Nouvel An)"
  },
  {
   "date": "2026-12-24",
@@ -2043,15 +2090,19 @@
   "date": "2026-12-24",
   "heure": "17:00",
   "canaux": [
-   "TikTok",
-   "YouTube Shorts"
+   "YouTube Shorts",
+   "TikTok"
   ],
-  "quoi": "Réel : Gift guide nomade",
-  "source": "calendrier/plan-a-produire.json",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "texte": "Carrousel du jour animé, son tendance ajouté par Muse.",
-  "id": "2026-12-24 17:00 Réel : Gift guide nomade"
+  "quoi": "Fêtes 2026 (Noël, Nouvel An)",
+  "source": "calendrier/campagnes/fetes-2026/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-24/reel.mp4"
+  ],
+  "texte": "Gifts for nomads: zero luggage 🎁\nBoarding Pass €0.99 · City guide €3.99 · E-books €9.99 · Planner 2027 €19.\nInstant download, nothing to pack. Link in bio.\n#digitalnomad #giftguide #remotework #kohnomad",
+  "musique": "Ajouter un son de fête tendance (fichier muet)",
+  "id": "2026-12-24 17:00 Fêtes 2026 (Noël, Nouvel An)"
  },
  {
   "date": "2026-12-24",
@@ -2073,16 +2124,54 @@
  },
  {
   "date": "2026-12-25",
+  "heure": "07:00",
+  "canaux": [
+   "Pulse"
+  ],
+  "quoi": "Fêtes 2026 (Noël, Nouvel An)",
+  "source": "calendrier/campagnes/fetes-2026/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "texte": "Article Pulse : https://koh-nomad.app/guides/news-2026-12-24-christmas-on-the-road-free-on-koh-nomad",
+  "id": "2026-12-25 07:00 Fêtes 2026 (Noël, Nouvel An)"
+ },
+ {
+  "date": "2026-12-25",
+  "heure": "08:30",
+  "canaux": [
+   "LinkedIn (document/carrousel)"
+  ],
+  "quoi": "Fêtes 2026 (Noël, Nouvel An)",
+  "source": "calendrier/campagnes/fetes-2026/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-25/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-25/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-25/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-25/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-25/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-25/slide-06.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-25/slide-07.jpg"
+  ],
+  "texte": "Merry Christmas from the KOH NOMAD crew 🎄\nOur gift: the basics stay free. Passport, Top 10 of every city, Pulse.\n👉 https://koh-nomad.app/guides/news-2026-12-24-christmas-on-the-road-free-on-koh-nomad\n#merrychristmas #digitalnomad #christmasabroad #kohnomad",
+  "id": "2026-12-25 08:30 Fêtes 2026 (Noël, Nouvel An)"
+ },
+ {
+  "date": "2026-12-25",
   "heure": "09:00",
   "canaux": [
    "Pinterest"
   ],
-  "quoi": "Épingle : Merry Christmas : tout ce qui est gratuit",
-  "source": "calendrier/plan-a-produire.json",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "texte": "Couverture du carrousel du jour, lien Pulse ou produit.",
-  "id": "2026-12-25 09:00 Épingle : Merry Christmas : tout ce qui est gratuit"
+  "quoi": "Fêtes 2026 (Noël, Nouvel An)",
+  "source": "calendrier/campagnes/fetes-2026/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-25/slide-01.jpg"
+  ],
+  "texte": "Merry Christmas from the KOH NOMAD crew 🎄",
+  "id": "2026-12-25 09:00 Fêtes 2026 (Noël, Nouvel An)"
  },
  {
   "date": "2026-12-25",
@@ -2090,12 +2179,21 @@
   "canaux": [
    "TikTok (photo mode)"
   ],
-  "quoi": "Merry Christmas : tout ce qui est gratuit",
-  "source": "calendrier/plan-a-produire.json",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "texte": "Passport gratuit, top 10 city guides gratuits, carte des cafés, cours gratuits.",
-  "id": "2026-12-25 12:00 Merry Christmas : tout ce qui est gratuit"
+  "quoi": "Fêtes 2026 (Noël, Nouvel An)",
+  "source": "calendrier/campagnes/fetes-2026/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-25/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-25/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-25/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-25/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-25/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-25/slide-06.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-25/slide-07.jpg"
+  ],
+  "texte": "Merry Christmas from the KOH NOMAD crew 🎄\nOur gift: the basics stay free. Passport, Top 10 of every city, Pulse.\nLink in bio.\n#merrychristmas #digitalnomad #christmasabroad #kohnomad",
+  "id": "2026-12-25 12:00 Fêtes 2026 (Noël, Nouvel An)"
  },
  {
   "date": "2026-12-25",
@@ -2119,6 +2217,24 @@
   "date": "2026-12-25",
   "heure": "17:00",
   "canaux": [
+   "YouTube Shorts",
+   "TikTok"
+  ],
+  "quoi": "Fêtes 2026 (Noël, Nouvel An)",
+  "source": "calendrier/campagnes/fetes-2026/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-25/reel.mp4"
+  ],
+  "texte": "Merry Christmas from the KOH NOMAD crew 🎄\nOur gift: the basics stay free. Passport, Top 10 of every city, Pulse.\nLink in bio.\n#merrychristmas #digitalnomad #christmasabroad #kohnomad",
+  "musique": "Ajouter un son de fête tendance (fichier muet)",
+  "id": "2026-12-25 17:00 Fêtes 2026 (Noël, Nouvel An)"
+ },
+ {
+  "date": "2026-12-25",
+  "heure": "17:00",
+  "canaux": [
    "TikTok"
   ],
   "quoi": "Teaser Next destination ??? (Passport)",
@@ -2130,18 +2246,6 @@
   ],
   "texte": "Clue 01: sea on one side, mountains on the other 🌊⛰️ Your guess? 👇 #digitalnomad #remotework #southeastasia #travel2027 #kohnomad",
   "id": "2026-12-25 17:00 Teaser Next destination ??? (Passport)"
- },
- {
-  "date": "2026-12-25",
-  "heure": "18:00",
-  "canaux": [
-   "YouTube Shorts"
-  ],
-  "quoi": "Short : carrousel de 12:00 animé",
-  "source": "règle",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "id": "2026-12-25 18:00 Short : carrousel de 12:00 animé"
  },
  {
   "date": "2026-12-26",
@@ -2478,16 +2582,54 @@
  },
  {
   "date": "2026-12-31",
+  "heure": "07:00",
+  "canaux": [
+   "Pulse"
+  ],
+  "quoi": "Fêtes 2026 (Noël, Nouvel An)",
+  "source": "calendrier/campagnes/fetes-2026/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "texte": "Article Pulse : https://koh-nomad.app/guides/news-2026-12-29-new-year-traditions-around-the-world",
+  "id": "2026-12-31 07:00 Fêtes 2026 (Noël, Nouvel An)"
+ },
+ {
+  "date": "2026-12-31",
+  "heure": "08:30",
+  "canaux": [
+   "LinkedIn (document/carrousel)"
+  ],
+  "quoi": "Fêtes 2026 (Noël, Nouvel An)",
+  "source": "calendrier/campagnes/fetes-2026/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-31/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-31/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-31/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-31/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-31/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-31/slide-06.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-31/slide-07.jpg"
+  ],
+  "texte": "How the world says hello to 2027 🎆\nSpain: 12 grapes. Japan: 108 bells. Colombia: an empty suitcase. Which one are you trying?\nFull story on Pulse, link in bio.\n#newyear #newyearseve #traditions #digitalnomad #kohnomad",
+  "id": "2026-12-31 08:30 Fêtes 2026 (Noël, Nouvel An)"
+ },
+ {
+  "date": "2026-12-31",
   "heure": "09:00",
   "canaux": [
    "Pinterest"
   ],
-  "quoi": "Épingle : Departures 2027",
-  "source": "calendrier/plan-a-produire.json",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "texte": "Couverture du carrousel du jour, lien Pulse ou produit.",
-  "id": "2026-12-31 09:00 Épingle : Departures 2027"
+  "quoi": "Fêtes 2026 (Noël, Nouvel An)",
+  "source": "calendrier/campagnes/fetes-2026/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-31/slide-01.jpg"
+  ],
+  "texte": "How the world says hello to 2027 🎆",
+  "id": "2026-12-31 09:00 Fêtes 2026 (Noël, Nouvel An)"
  },
  {
   "date": "2026-12-31",
@@ -2511,26 +2653,39 @@
   "canaux": [
    "TikTok (photo mode)"
   ],
-  "quoi": "Departures 2027",
-  "source": "calendrier/plan-a-produire.json",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "texte": "Tableau d'aéroport : Siem Reap 4/01, Phnom Penh 12/01, Da Nang ON TIME.",
-  "id": "2026-12-31 12:00 Departures 2027"
+  "quoi": "Fêtes 2026 (Noël, Nouvel An)",
+  "source": "calendrier/campagnes/fetes-2026/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-31/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-31/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-31/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-31/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-31/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-31/slide-06.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-31/slide-07.jpg"
+  ],
+  "texte": "How the world says hello to 2027 🎆\nSpain: 12 grapes. Japan: 108 bells. Colombia: an empty suitcase. Which one are you trying?\nFull story on Pulse, link in bio.\n#newyear #newyearseve #traditions #digitalnomad #kohnomad",
+  "id": "2026-12-31 12:00 Fêtes 2026 (Noël, Nouvel An)"
  },
  {
   "date": "2026-12-31",
   "heure": "17:00",
   "canaux": [
-   "TikTok",
-   "YouTube Shorts"
+   "YouTube Shorts",
+   "TikTok"
   ],
-  "quoi": "Réel : Departures 2027",
-  "source": "calendrier/plan-a-produire.json",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "texte": "Carrousel du jour animé, son tendance ajouté par Muse.",
-  "id": "2026-12-31 17:00 Réel : Departures 2027"
+  "quoi": "Fêtes 2026 (Noël, Nouvel An)",
+  "source": "calendrier/campagnes/fetes-2026/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-31/reel.mp4"
+  ],
+  "texte": "How the world says hello to 2027 🎆\nSpain: 12 grapes. Japan: 108 bells. Colombia: an empty suitcase. Which one are you trying?\nFull story on Pulse, link in bio.\n#newyear #newyearseve #traditions #digitalnomad #kohnomad",
+  "musique": "Ajouter un son de fête tendance (fichier muet)",
+  "id": "2026-12-31 17:00 Fêtes 2026 (Noël, Nouvel An)"
  },
  {
   "date": "2027-01-01",

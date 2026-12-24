@@ -1,0 +1,278 @@
+{
+  "version": 1,
+  "command": "social_saved_sync",
+  "requestedBy": "Founder",
+  "generatedAt": "2026-12-24T01:00:00.000Z",
+  "items": [
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.mintworklounge.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Mint Worklounge Serviced Office Thonglor Soi 13",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "เขตวัฒนา",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "283/39,41 ซอยสุขุมวิท 55, เขตวัฒนา, กรุงเทพมหานคร, 10110",
+        "latitude": 13.7335349,
+        "longitude": 100.5820929,
+        "verificationUrl": "https://www.mintworklounge.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/10685524664",
+        "website": "https://www.mintworklounge.com",
+        "officialInstagram": null,
+        "email": "info@mintbangkok.com",
+        "description": "Coworking space in เขตวัฒนา, mapped on OpenStreetMap.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://tloftbkk.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "TLoft",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "เขตบางรัก",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "1233 ถนนเจริญกรุง, เขตบางรัก, กรุงเทพมหานคร, 10500",
+        "latitude": 13.7242944,
+        "longitude": 100.5165946,
+        "verificationUrl": "https://tloftbkk.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1232561059",
+        "website": "https://tloftbkk.com",
+        "officialInstagram": null,
+        "email": "info@tloftbkk.com",
+        "description": "Coworking space in เขตบางรัก, mapped on OpenStreetMap.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://philscoffeecompany.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Phil Coffee",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "เขตวัฒนา",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "21 ซอยสุขุมวิท 61, เขตวัฒนา, กรุงเทพมหานคร, 10110",
+        "latitude": 13.7245132,
+        "longitude": 100.5827315,
+        "verificationUrl": "https://philscoffeecompany.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4584070590",
+        "website": "https://philscoffeecompany.com",
+        "officialInstagram": null,
+        "email": "info@philscoffeecompany.com",
+        "description": "Café with Wi-Fi in เขตวัฒนา, mapped on OpenStreetMap.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://brickhouse.my/outlets/ginger-kl/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Ginger KL Cafe",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Batu",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "P05 To management office, Batu, Kuala Lumpur, 51200",
+        "latitude": 3.1938127,
+        "longitude": 101.6735631,
+        "verificationUrl": "https://brickhouse.my/outlets/ginger-kl/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/9808423859",
+        "website": "https://brickhouse.my/outlets/ginger-kl/",
+        "officialInstagram": null,
+        "email": "hello@brickhouse.my",
+        "description": "Café with Wi-Fi in Batu, mapped on OpenStreetMap.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://ra-ft.com/about-us",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Ra-Ft Café/Bistro",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Kampung Datuk Keramat",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Unit G1 Lorong Binjai, Kampung Datuk Keramat, Kuala Lumpur, 50450",
+        "latitude": 3.1587416,
+        "longitude": 101.7174746,
+        "verificationUrl": "https://ra-ft.com/about-us",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6095219214",
+        "website": "https://ra-ft.com/",
+        "officialInstagram": null,
+        "email": "ask@ra-ft.com",
+        "description": "Café with Wi-Fi in Kampung Datuk Keramat, mapped on OpenStreetMap.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://brewnbread.com/brew-n-bread-contact-us/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Brew & Bread",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Taman Desa",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Jalan Desa Utama, Taman Desa, Kuala Lumpur, 58100",
+        "latitude": 3.1031578,
+        "longitude": 101.6824395,
+        "verificationUrl": "https://brewnbread.com/brew-n-bread-contact-us/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12189879032",
+        "website": "https://brewnbread.com/",
+        "officialInstagram": null,
+        "email": "info@brewnbread.com",
+        "description": "Café in Taman Desa, mapped on OpenStreetMap.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Siem Reap",
+        "url": "https://www.watchocolate.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Wat Chocolate",
+        "aliases": [],
+        "city": "Siem Reap",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": null,
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "ផ្លូវ ព្រះសង្ឃរាជ ទេព វង្ស, ក្រុងសៀមរាប, 123456",
+        "latitude": 13.3581737,
+        "longitude": 103.8549636,
+        "verificationUrl": "https://www.watchocolate.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13786437018",
+        "website": "https://www.watchocolate.com/",
+        "officialInstagram": null,
+        "email": "info@watchocolate.com",
+        "description": "Café with Wi-Fi in Siem Reap, mapped on OpenStreetMap.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Siem Reap",
+        "url": "https://newleafeatery.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "New Leaf Book Cafe",
+        "aliases": [],
+        "city": "Siem Reap",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": null,
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "ផ្លូវ ៩, ក្រុងសៀមរាប, 171000",
+        "latitude": 13.3545012,
+        "longitude": 103.8562571,
+        "verificationUrl": "https://newleafeatery.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/2841140522",
+        "website": "https://newleafeatery.com/",
+        "officialInstagram": null,
+        "email": "hello@newleafeatery.com",
+        "description": "Café with Wi-Fi in Siem Reap, mapped on OpenStreetMap.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Siem Reap",
+        "url": "https://www.globalteer.org/theglobalhub",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "the Globalhub",
+        "aliases": [],
+        "city": "Siem Reap",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": null,
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "P3 ផ្លូវ ផ្សារកណ្តាល, ក្រុងសៀមរាប, 123456",
+        "latitude": 13.3572211,
+        "longitude": 103.8556033,
+        "verificationUrl": "https://www.globalteer.org/theglobalhub",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6585796828",
+        "website": "https://www.globalteer.org/theglobalhub",
+        "officialInstagram": null,
+        "email": "helping.hands@globalteer.org",
+        "description": "Café with Wi-Fi in Siem Reap, mapped on OpenStreetMap.",
+        "confidence": "HIGH"
+      }
+    }
+  ]
+}

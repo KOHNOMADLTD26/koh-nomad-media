@@ -1,6 +1,275 @@
 {
- "updated": "2026-12-23T06:00:00Z",
+ "updated": "2026-12-24T06:00:00Z",
  "articles": [
+  {
+   "slug": "news-2026-12-24-openai-gpt-ada-voyager-gpt-6-2-cyber",
+   "published": "2026-12-24",
+   "reviewed": "24 December 2026",
+   "title": "OpenAI's new GPT-Ada is real, but you probably can't use it yet",
+   "description": "OpenAI has shown GPT-Ada and GPT-6.2 Cyber, two specialist models open only to selected customers. Here is what that means for small teams.",
+   "intro": "OpenAI ended the year with two more models. The twist is who gets them: a short list of companies and research groups, not everyone with a ChatGPT account.",
+   "image": "https://images.pexels.com/photos/6755089/pexels-photo-6755089.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "sections": [
+    {
+     "heading": "What was announced",
+     "paragraphs": [
+      "GPT-Ada, named after the mathematician Ada Lovelace, is the first model in a new programme called Voyager. OpenAI has tested it on specialist work such as chip design, software engineering, animation, game development and forecasting. It is starting with a small group of companies and research organisations, and has not published a price.",
+      "GPT-6.2 Cyber is built to find security flaws and help fix them. Access is by application, for customers in OpenAI's most selective security programme, and through Amazon Bedrock."
+     ]
+    },
+    {
+     "heading": "What it means for you",
+     "paragraphs": [
+      "The most specialised AI is moving behind an application form. For a freelancer or a small team, nothing changes today: the general models you already use are still the ones to build on.",
+      "If your work really is specialist, Voyager has a sign-up form. Otherwise, be careful with any site that sells instant GPT-Ada access."
+     ],
+     "links": [
+      {
+       "label": "Yesterday in AI: Claude and 3D builds",
+       "href": "/guides/news-2026-12-23-claude-opus-sonnet-5-6-3d-builds"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Keep building on the models you can use today",
+    "Apply to Voyager only if you have a clear specialist project",
+    "Ignore offers of instant GPT-Ada access"
+   ],
+   "sources": [
+    {
+     "label": "Fortune – OpenAI debuts GPT-6.2 Cyber and GPT-Ada",
+     "href": "https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year/"
+    }
+   ]
+  },
+  {
+   "slug": "news-2026-12-24-pickle-73m-personal-ai-agent",
+   "published": "2026-12-24",
+   "reviewed": "24 December 2026",
+   "title": "Pickle raises $73M for an AI that makes your phone calls",
+   "description": "The Korean-founded startup says its personal AI agent reached a million users in about two months. What founders can learn from it.",
+   "intro": "Calling a restaurant, booking an appointment, buying the thing you keep forgetting: Pickle wants an AI agent to do it for you, and investors have just put $73 million behind the idea.",
+   "image": "https://images.pexels.com/photos/5077054/pexels-photo-5077054.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "sections": [
+    {
+     "heading": "The round",
+     "paragraphs": [
+      "Pickle announced a $73 million Series A on 22 December. Altos Ventures is among the investors, with HongShan and DSC Investment, and earlier backers Y Combinator and NFX have put in more.",
+      "The app moves through websites and other apps to make calls, book and shop. It launched in beta in South Korea in October. The company says it now has a million users there. That figure is its own and has not been checked by an outside party."
+     ]
+    },
+    {
+     "heading": "What it means for you",
+     "paragraphs": [
+      "Agents that act, not just answer, are becoming a consumer product. If you run a café, a studio or a shop, some of your next bookings may come from software calling or browsing for a customer. Clear opening hours, prices and booking pages help both people and agents.",
+      "Pickle also plans controls that tell users before the agent acts and let them step in. If you build with AI, plan that approval step early."
+     ],
+     "links": [
+      {
+       "label": "How fast investors decide now",
+       "href": "/guides/news-2026-12-23-vc-deals-faster-smaller-stakes"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Check that your hours, prices and booking link are up to date",
+    "Ask for approval before an agent spends money",
+    "Treat company user numbers as claims until they are verified"
+   ],
+   "sources": [
+    {
+     "label": "The Herald Business – Pickle raises $73 million",
+     "href": "https://biz.heraldcorp.com/article/10977613"
+    },
+    {
+     "label": "Ventureburn – Pickle Raises $73M Series A to Expand Its AI Agent Platform",
+     "href": "https://ventureburn.com/pickle-raises-73m-series-a-ai-agent/"
+    }
+   ]
+  },
+  {
+   "slug": "news-2026-12-24-apple-ios-27-3-1-zero-day-update",
+   "published": "2026-12-24",
+   "reviewed": "24 December 2026",
+   "title": "Update your iPhone today: Apple fixes a flaw that may have been used in attacks",
+   "description": "iOS 27.3.1 closes a security hole Apple says may have been exploited against targeted people. Which version you need, and what to do.",
+   "intro": "Before you hand your phone to a cousin for Christmas photos, install the update waiting in Settings. Apple released it on 21 December, and this one matters.",
+   "image": "https://images.pexels.com/photos/17789078/pexels-photo-17789078.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "sections": [
+    {
+     "heading": "What happened",
+     "paragraphs": [
+      "The flaw, CVE-2026-145459, sits in the part of the system that handles backups. A specially made file could let an attacker run code on the device. Apple says it is aware of a report that it may have been used in an extremely sophisticated attack against specific people.",
+      "It was reported by researchers from OpenAI and The Citizen Lab. The US cyber agency CISA has added it to its list of exploited flaws and told federal agencies to patch by 25 December."
+     ]
+    },
+    {
+     "heading": "What it means for you",
+     "paragraphs": [
+      "Most people were not the target, but the fix is now public and the update is free. On iPhone 11 and later, look for iOS 27.3.1. On iPhone XS, XS Max and XR, it is iOS 18.7.13. Apple also released updates for iPad, Mac, Apple Watch, Apple TV and Vision Pro.",
+      "If you travel with one phone for banking, tickets and work, do it on Wi-Fi you trust, with the charger plugged in."
+     ]
+    }
+   ],
+   "checklist": [
+    "Open Settings, General, Software Update",
+    "Update your Mac, iPad and watch too",
+    "Turn on automatic updates"
+   ],
+   "sources": [
+    {
+     "label": "Apple – Apple security releases",
+     "href": "https://support.apple.com/en-us/100100"
+    },
+    {
+     "label": "The Hacker News – Apple Patches iPhone Zero-Day Vulnerability",
+     "href": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
+    }
+   ]
+  },
+  {
+   "slug": "news-2026-12-24-us-christmas-storm-flight-delays",
+   "published": "2026-12-24",
+   "reviewed": "24 December 2026",
+   "title": "Christmas storm slows US flights: your options if you are stuck",
+   "description": "More than 5,400 flights were delayed by Wednesday afternoon. When you can rebook for free, and when you can ask for your money back.",
+   "intro": "A storm system more than 1,000 miles wide hit the United States on one of the busiest travel days of the year. If you are flying to, from or through the US today, check your flight before you leave.",
+   "image": "https://images.pexels.com/photos/14758887/pexels-photo-14758887.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "sections": [
+    {
+     "heading": "What is happening",
+     "paragraphs": [
+      "By 2:30 p.m. Eastern time on 23 December, more than 5,400 flights into and out of the US had been delayed, Forbes reported. Dallas-Fort Worth had the most delays, and Minneapolis the most cancellations that morning. Snow hit the Midwest while severe storms crossed the South and East Coast.",
+      "Delta, American and Southwest are among the airlines with travel waivers, some covering flights through Christmas Eve. A waiver usually lets you move to another flight without paying the fare difference."
+     ]
+    },
+    {
+     "heading": "What it means for you",
+     "paragraphs": [
+      "If your US flight is cancelled or significantly delayed and you choose not to travel, the airline must refund you in money, not only in miles or a voucher. That applies in bad weather too. If you accept a later flight, you give up that refund.",
+      "Hotels and meals are usually not covered when weather is the cause. Keep your receipts and check your travel insurance or bank card."
+     ],
+     "links": [
+      {
+       "label": "Flying into Europe? Border queues explained",
+       "href": "/guides/news-2026-12-23-europe-border-queues-ees-christmas"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Check your airline's waiver page before you leave",
+    "Decide between refund and rebooking before you accept",
+    "Keep every receipt"
+   ],
+   "sources": [
+    {
+     "label": "Forbes – Flight Delays Nationwide On Year's Busiest Travel Day",
+     "href": "https://forbes.com/sites/maryroeloffs/2026/12/23/nationwide-flight-delays-snarl-holiday-travel"
+    },
+    {
+     "label": "The Points Guy – Airlines issue travel waivers ahead of Christmas week storms",
+     "href": "https://thepointsguy.com/news/holiday-travel-bad-weather-airlines-issue-flexible-waivers"
+    }
+   ]
+  },
+  {
+   "slug": "news-2026-12-24-thailand-new-year-agoda-searches",
+   "published": "2026-12-24",
+   "reviewed": "24 December 2026",
+   "title": "Where everyone is going in Thailand this New Year",
+   "description": "Bangkok leads searches from abroad, Pattaya leads at home and Koh Samui makes the top 10. How to use the list to plan a calmer week.",
+   "intro": "Thailand has a four-day New Year break, from Thursday 31 December to Sunday 3 January. New Agoda search data shows where people want to spend it.",
+   "image": "https://images.pexels.com/photos/37391280/pexels-photo-37391280.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "sections": [
+    {
+     "heading": "The list",
+     "paragraphs": [
+      "For travellers coming from abroad, the ten most searched places are Bangkok, Phuket, Pattaya, Chiang Mai, Krabi, Hat Yai, Koh Samui, Koh Phangan, Hua Hin and Cha-am, and Koh Phi Phi.",
+      "Thai travellers search most for Pattaya, then Chiang Mai and Khao Yai. Hua Hin and Cha-am grew fastest, with searches up 36% on last year. The data covers searches made from 1 October to 9 December for stays on 30 and 31 December."
+     ]
+    },
+    {
+     "heading": "What it means for you",
+     "paragraphs": [
+      "Searches are not bookings, but they are a good hint of where rooms and transport will be tight. If you need to work that week, book your room and your work spot now, and move on a quieter day than 31 December or 3 January.",
+      "In Bangkok, ICONSIAM hosts its countdown from 27 to 31 December, with fireworks on the river. Stay near a train line if you plan to go."
+     ],
+     "links": [
+      {
+       "label": "Bangkok countdown guide",
+       "href": "/guides/news-2026-12-22-bangkok-new-year-2027-countdown-guide"
+      },
+      {
+       "label": "Find a work spot",
+       "href": "/explore"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Book your room and transport now",
+    "Avoid moving on 31 December and 3 January",
+    "Check holiday hours before you go to a café"
+   ],
+   "sources": [
+    {
+     "label": "The Nation – Pattaya and Japan lead Thai travellers' New Year holiday searches",
+     "href": "https://www.nationthailand.com/news/tourism/40075009"
+    }
+   ]
+  },
+  {
+   "slug": "news-2026-12-24-the-brief",
+   "published": "2026-12-24",
+   "reviewed": "24 December 2026",
+   "title": "The Brief, 24 December",
+   "description": "A members-only AI, an agent that makes your calls, an urgent iPhone update, a US storm and Thailand's New Year favourites.",
+   "intro": "Five stories to read before Christmas Eve dinner.",
+   "sections": [
+    {
+     "heading": "Today in 5 links",
+     "paragraphs": [
+      "AI: OpenAI keeps its newest model for a few. Startups: Pickle raises $73M. Security: update your iPhone. Travel: storms slow US flights. Asia: where Thailand's visitors are heading."
+     ],
+     "links": [
+      {
+       "label": "OpenAI and GPT-Ada",
+       "href": "/guides/news-2026-12-24-openai-gpt-ada-voyager-gpt-6-2-cyber"
+      },
+      {
+       "label": "Pickle raises $73M",
+       "href": "/guides/news-2026-12-24-pickle-73m-personal-ai-agent"
+      },
+      {
+       "label": "Update your iPhone",
+       "href": "/guides/news-2026-12-24-apple-ios-27-3-1-zero-day-update"
+      },
+      {
+       "label": "US Christmas storm",
+       "href": "/guides/news-2026-12-24-us-christmas-storm-flight-delays"
+      },
+      {
+       "label": "Thailand at New Year",
+       "href": "/guides/news-2026-12-24-thailand-new-year-agoda-searches"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Update your phone",
+    "Check your flight",
+    "Then close the laptop"
+   ],
+   "sources": [
+    {
+     "label": "KOH NOMAD – Pulse",
+     "href": "https://koh-nomad.app/guides"
+    }
+   ]
+  },
   {
    "slug": "news-2026-12-29-new-year-traditions-around-the-world",
    "published": "2026-12-29",

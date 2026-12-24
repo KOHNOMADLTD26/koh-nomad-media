@@ -2,6 +2,136 @@
  "updated": "2026-12-23T06:00:00Z",
  "articles": [
   {
+   "slug": "news-2026-12-29-new-year-traditions-around-the-world",
+   "published": "2026-12-29",
+   "reviewed": "29 December 2026",
+   "title": "New Year around the world: 9 traditions to try wherever you are",
+   "description": "Grapes in Spain, 108 bells in Japan, an empty suitcase in Colombia: how the world says hello to 2027, and when our cities celebrate again.",
+   "intro": "KOH NOMAD lives in Southeast Asia, but the people who use it come from everywhere. Here is how different countries welcome the new year, so you can borrow a ritual wherever you count down.",
+   "image": "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-31/slide-01.jpg",
+   "sections": [
+    {
+     "heading": "At midnight",
+     "paragraphs": [
+      "In Spain, people eat 12 grapes, one for each chime and each month of the year. In Colombia, some walk around the block with an empty suitcase to call in a year of travel. In Denmark, people jump off a chair or sofa at midnight for good luck."
+     ]
+    },
+    {
+     "heading": "108 bells in Japan",
+     "paragraphs": [
+      "Buddhist temples in Japan ring their bells 108 times around midnight, a purification ritual to leave the old year behind."
+     ]
+    },
+    {
+     "heading": "For luck",
+     "paragraphs": [
+      "In the Philippines, families eat 12 or 13 round fruits and wear round shapes for prosperity. In Brazil, many dress in white and jump seven waves. In Greece, a pomegranate is smashed on the door: the more seeds, the more luck."
+     ]
+    },
+    {
+     "heading": "Two countdowns in one night",
+     "paragraphs": [
+      "Samoa and American Samoa sit on different sides of the date line, so you can count down in one and again 24 hours later in the other."
+     ]
+    },
+    {
+     "heading": "Our cities celebrate again",
+     "paragraphs": [
+      "Thailand celebrates Songkran and Cambodia celebrates Khmer New Year in mid-April. Lunar New Year falls on 6 February 2027. Working from Bangkok, Siem Reap or Phnom Penh means more than one fresh start a year."
+     ],
+     "links": [
+      {
+       "label": "Siem Reap is next: your first week",
+       "href": "/guides/siem-reap-digital-nomads-first-week-plan"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Pick one ritual to borrow",
+    "Write three goals for 2027",
+    "Find a work spot for 2 January"
+   ],
+   "sources": [
+    {
+     "label": "National Geographic – New Year's traditions around the world",
+     "href": "https://www.nationalgeographic.com/travel/article/new-years-around-the-world"
+    },
+    {
+     "label": "AFAR – New Year's traditions from around the world",
+     "href": "https://www.afar.com/magazine/new-years-traditions-from-around-the-world"
+    }
+   ]
+  },
+  {
+   "slug": "news-2026-12-24-christmas-on-the-road-free-on-koh-nomad",
+   "published": "2026-12-24",
+   "reviewed": "24 December 2026",
+   "title": "Christmas on the road: what stays free on KOH NOMAD",
+   "description": "Far from home this Christmas? The basics of KOH NOMAD are free: your Passport, the Top 10 work spots of every city, and Pulse.",
+   "intro": "Not everyone spends Christmas at home. If you are working from Bangkok, Kuala Lumpur, Koh Samui or getting ready for Cambodia, here is what you can use for free, today and every day, without a trial or a card.",
+   "image": "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-25/slide-01.jpg",
+   "sections": [
+    {
+     "heading": "Free, for good",
+     "paragraphs": [
+      "Your KOH NOMAD Passport puts all your links on one page and keeps a stamp for every city you work from. Every city guide opens its Top 10 work spots for free with an account. Pulse brings the news that matters to people who work from anywhere, every morning."
+     ],
+     "links": [
+      {
+       "label": "Create your free Passport",
+       "href": "/member/passport"
+      },
+      {
+       "label": "City guides: Top 10 free",
+       "href": "/city-guides"
+      }
+     ]
+    },
+    {
+     "heading": "Working on the 25th?",
+     "paragraphs": [
+      "No judgement. The map shows cafés and coworkings checked for laptop days. Opening hours can change over the holidays: check the place page before you go."
+     ],
+     "links": [
+      {
+       "label": "Open the map",
+       "href": "/explore"
+      }
+     ]
+    },
+    {
+     "heading": "Or log off",
+     "paragraphs": [
+      "The best gift for a founder can be one full day without notifications. The work will still be there on the 26th."
+     ]
+    },
+    {
+     "heading": "Treat yourself, zero luggage",
+     "paragraphs": [
+      "If you want a small gift for yourself: the Boarding Pass mini guides are €0.99, the full Where to work city guides €3.99, The 100 Essentials e-books €9.99 and The Digital Nomad Planner 2027 €19. Everything is a download, nothing to pack."
+     ],
+     "links": [
+      {
+       "label": "The 100 Essentials",
+       "href": "/the-100"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Create your free Passport",
+    "Save three work spots for next week",
+    "Plan one day fully offline"
+   ],
+   "sources": [
+    {
+     "label": "KOH NOMAD – public catalogue (prices on 24 December 2026)",
+     "href": "https://koh-nomad.app/the-100"
+    }
+   ]
+  },
+  {
    "slug": "news-2027-01-12-phnom-penh-is-live",
    "published": "2027-01-12",
    "reviewed": "12 January 2027",

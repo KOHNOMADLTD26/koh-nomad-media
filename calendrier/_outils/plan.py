@@ -16,6 +16,7 @@ DEC={22:("Siem Reap J-13","Compte à rebours Cambodge : pourquoi Siem Reap, e-vi
  29:("Where to work in Bangkok : top 3","3 lieux du top 10 Bangkok (vrais lieux de la plateforme), CTA top 10 gratuit."),
  30:("Founding Nomad : derniers jours","Variante du carrousel Founding Nomad, offre close le 31/12."),
  31:("Departures 2027","Tableau d'aéroport : Siem Reap 4/01, Phnom Penh 12/01, Da Nang ON TIME.")}
+for k in (24,25,31): DEC.pop(k)  # produits : campagnes/fetes
 for day,(q,b) in DEC.items():
     d=D(2026,12,day); add(d,"12:00",IG12,q,b); add(d,"09:00",["Pinterest"],f"Épingle : {q}","Couverture du carrousel du jour, lien Pulse ou produit.")
     if day in (24,26,28,31): add(d,"17:00",REEL,f"Réel : {q}","Carrousel du jour animé, son tendance ajouté par Muse.")

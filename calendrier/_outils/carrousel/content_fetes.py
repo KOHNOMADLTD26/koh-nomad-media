@@ -5,12 +5,12 @@ def P(slug, tag, date, cover, slides, kw, label, cta, url="koh-nomad.app", pill=
 
 POSTS = [
  P("2026-12-24", "GIFT GUIDE", "24 DEC 2026", ("TREAT YOURSELF. *ZERO LUGGAGE.*", "Last-minute gifts for people who work from anywhere"),
-  [("stat", "€0.99", "BOARDING PASS", "Day one in a new city, sorted.", "Bangkok, Kuala Lumpur, Koh Samui. Phone-sized PDF."),
-   ("stat", "€3.99", "CITY GUIDE", "Where to work, the full list.", "Bangkok, KL, Koh Samui, Siem Reap, Phnom Penh."),
-   ("stat", "€9.99", "THE 100 ESSENTIALS", "One e-book, 100 actions.", "Wealth, travel, freelancing, AI ideas and more."),
-   ("stat", "€19", "PLANNER 2027", "Your year on paper.", "The Digital Nomad Planner 2027."),
+  [("stat", "$0.99", "BOARDING PASS", "Day one in a new city, sorted.", "Bangkok, Kuala Lumpur, Koh Samui. Phone-sized PDF."),
+   ("stat", "$3.99", "CITY GUIDE", "Where to work, the full list.", "Bangkok, KL, Koh Samui, Siem Reap, Phnom Penh."),
+   ("stat", "$9.99", "THE 100 ESSENTIALS", "One e-book, 100 actions.", "Wealth, travel, freelancing, AI ideas and more."),
+   ("stat", "$19", "PLANNER 2027", "Your year on paper.", "The Digital Nomad Planner 2027."),
    ("list", "AND *FREE.*", ["Your KOH NOMAD Passport.", "The Top 10 of every city.", "Pulse, every morning."])],
-  "0 KG", "Weight", "Instant download, nothing to pack. Link in bio.", url="koh-nomad.app/the-100", pill="From €0.99"),
+  "0 KG", "Weight", "Instant download, nothing to pack. Link in bio.", url="koh-nomad.app/the-100", pill="From $0.99"),
  P("2026-12-25", "MERRY CHRISTMAS", "25 DEC 2026", ("MERRY *CHRISTMAS.*", "From the KOH NOMAD crew, wherever you are"),
   [("text", "OUR GIFT: *IT'S FREE.*", "No trial, no card. The basics of KOH NOMAD stay free, today and every day."),
    ("list", "YOURS *FOR FREE.*", ["A Passport: all your links, one page.", "The Top 10 work spots of every city.", "Pulse: the news that matters."]),

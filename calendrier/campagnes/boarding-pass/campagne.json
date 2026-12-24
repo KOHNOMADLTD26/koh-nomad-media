@@ -1,9 +1,9 @@
 {
  "produit": "Boarding Pass (mini guide d'arrivée)",
- "prix": "0,99 € par ville",
+ "prix": "$0.99 par ville",
  "lancement": "2026-12-26",
  "lancement_prevu": "2026-12-18",
- "condition": "0,99 € en ligne (vérifié le 22/12 via le catalogue public).",
+ "condition": "$0.99 en ligne (vérifié le 22/12 via le catalogue public).",
  "liens": {
   "lien": "https://koh-nomad.app/shop?collection=BANGKOK_001_BOARDING_PASS#mini-city-guide"
  },
@@ -27,7 +27,7 @@
     "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/boarding-pass/slide-06.jpg",
     "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/boarding-pass/slide-07.jpg"
    ],
-   "texte": "Land like a local for €0.99 ✈️\nVisa basics, money, SIM, getting out of the airport, nomad tips and a small map: one phone-sized guide instead of 40 tabs. Bangkok, Kuala Lumpur, Koh Samui.\nLink in bio 👆\n#travelhacks #digitalnomad #bangkok #kualalumpur #kohnomad"
+   "texte": "Land like a local for $0.99 ✈️\nVisa basics, money, SIM, getting out of the airport, nomad tips and a small map: one phone-sized guide instead of 40 tabs. Bangkok, Kuala Lumpur, Koh Samui.\nLink in bio 👆\n#travelhacks #digitalnomad #bangkok #kualalumpur #kohnomad"
   },
   {
    "j": 0,
@@ -38,7 +38,7 @@
    "media": [
     "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/boarding-pass/slide-01.jpg"
    ],
-   "texte": "Less than a coffee: €0.99 for a Boarding Pass, our mini guide for your first day in a new city. Visa basics, money, SIM, transport, nomad tips and a map, offline on your phone.\n\nBangkok, Kuala Lumpur, Koh Samui. With the city's work guide, both are €4.49.\n\n👉 {lien}\n\n#travel #digitalnomad #remotework #kohnomad"
+   "texte": "Less than a coffee: $0.99 for a Boarding Pass, our mini guide for your first day in a new city. Visa basics, money, SIM, transport, nomad tips and a map, offline on your phone.\n\nBangkok, Kuala Lumpur, Koh Samui.\n\n👉 {lien}\n\n#travel #digitalnomad #remotework #kohnomad"
   },
   {
    "j": 0,
@@ -49,7 +49,7 @@
    "media": [
     "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/boarding-pass/slide-01.jpg"
    ],
-   "texte": "Land like a local in Bangkok, KL or Koh Samui: Boarding Pass mini guide, €0.99",
+   "texte": "Land like a local in Bangkok, KL or Koh Samui: Boarding Pass mini guide, $0.99",
    "note": "Tableau Southeast Asia, lien = {lien}"
   },
   {
@@ -63,7 +63,7 @@
     "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/boarding-pass/reel.mp4"
    ],
    "musique": "Ajouter un son tendance (fichier muet)",
-   "texte": "Day one in a new city, sorted for €0.99 ✈️ Link in bio.\n#travelhacks #digitalnomad #kohnomad"
+   "texte": "Day one in a new city, sorted for $0.99 ✈️ Link in bio.\n#travelhacks #digitalnomad #kohnomad"
   }
  ]
 }

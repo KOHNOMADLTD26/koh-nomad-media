@@ -1,9 +1,9 @@
 {
  "produit": "City guides « Where to work »",
- "prix": "Top 10 gratuit (inscription) · guide complet vivant 3,99 €",
+ "prix": "Top 10 gratuit (inscription) · guide complet vivant $3.99",
  "lancement": "2026-12-23",
  "lancement_prevu": "2026-12-16",
- "condition": "OK : les 5 guides complets à 3,99 € sont dans le catalogue public (vérifié le 24/12). Si le post du 23/12 n'est pas parti, le publier aujourd'hui.",
+ "condition": "OK : les 5 guides complets à $3.99 sont dans le catalogue public (vérifié le 24/12). Si le post du 23/12 n'est pas parti, le publier aujourd'hui.",
  "liens": {
   "lien": "https://koh-nomad.app/city-guides"
  },
@@ -28,7 +28,7 @@
     "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/city-guides/slide-07.jpg"
    ],
    "mot_cle_dm": "GUIDE",
-   "texte": "Where to work in 5 cities, without 40 Google tabs 💻\nKuala Lumpur, Bangkok, Koh Samui, Siem Reap, Phnom Penh: cafés, coworkings and work-friendly hotels. The Top 10 of each city is free with an account, the full live guide is €3.99 with a new PDF every month.\nLink in bio 👆\n#digitalnomad #remotework #coworking #kohnomad"
+   "texte": "Where to work in 5 cities, without 40 Google tabs 💻\nKuala Lumpur, Bangkok, Koh Samui, Siem Reap, Phnom Penh: cafés, coworkings and work-friendly hotels. The Top 10 of each city is free with an account, the full live guide is $3.99 with a new PDF every month.\nLink in bio 👆\n#digitalnomad #remotework #coworking #kohnomad"
   },
   {
    "j": 0,
@@ -39,7 +39,7 @@
    "media": [
     "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/city-guides/slide-01.jpg"
    ],
-   "texte": "Our city guides are live.\n\nOne question only: where can I work today? Cafés, coworkings and work-friendly hotels in Kuala Lumpur, Bangkok, Koh Samui, Siem Reap and Phnom Penh, kept up to date by KOH NOMAD.\n\nThe Top 10 of each city is free with an account. The full live guide is €3.99, with a new PDF every month.\n\n👉 {lien}\n\n#remotework #digitalnomad #coworking #kohnomad"
+   "texte": "Our city guides are live.\n\nOne question only: where can I work today? Cafés, coworkings and work-friendly hotels in Kuala Lumpur, Bangkok, Koh Samui, Siem Reap and Phnom Penh, kept up to date by KOH NOMAD.\n\nThe Top 10 of each city is free with an account. The full live guide is $3.99, with a new PDF every month.\n\n👉 {lien}\n\n#remotework #digitalnomad #coworking #kohnomad"
   },
   {
    "j": 0,

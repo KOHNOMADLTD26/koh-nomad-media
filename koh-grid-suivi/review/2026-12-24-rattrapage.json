@@ -1,0 +1,38 @@
+{
+ "version": 1,
+ "command": "social_saved_sync",
+ "requestedBy": "Founder",
+ "generatedAt": "2026-12-24T00:56:34Z",
+ "items": [
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://thebeanembassy.com/contact/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "The Bean Embassy",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Wat Damnak",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "52 Chocolate Road, off Sala Kamreuk Market, Wat Damnak Village, Siem Reap, Cambodia",
+    "latitude": 13.3497576,
+    "longitude": 103.8609396,
+    "verificationUrl": "https://thebeanembassy.com/contact/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11951304569",
+    "website": "https://thebeanembassy.com/",
+    "officialInstagram": null,
+    "description": "A specialty coffee roaster on Chocolate Road with Wi-Fi and power outlets. Only a few seats are suitable for laptop work.",
+    "confidence": "HIGH",
+    "email": "orders@thebeanembassy.com"
+   }
+  }
+ ]
+}

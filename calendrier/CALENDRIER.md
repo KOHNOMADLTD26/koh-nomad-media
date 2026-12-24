@@ -443,148 +443,164 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
-| 09:00 | Pinterest | Épingle : Mind & money | `calendrier/plan-a-produire.json` | 🛠️ |
+| 07:00 | Pulse | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 09:00 | Pinterest | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 10:30 | LinkedIn | Post suivant de linkedin/queue.json | `linkedin/queue.json` | 🟢 |
-| 12:00 | TikTok (photo mode) | Mind & money | `calendrier/plan-a-produire.json` | 🛠️ |
-| 18:00 | YouTube Shorts | Short : carrousel de 12:00 animé | `règle` | 🛠️ |
+| 12:00 | TikTok (photo mode) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 17:00 | YouTube Shorts | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 
 ## dim 17/01/2027
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
 | 01:00 | TikTok, YouTube Shorts | (ex-Instagram) 5 mistakes building alone | `Metricool` | 🟢 |
-| 09:00 | Pinterest | Épingle : Pulse Debate | `calendrier/plan-a-produire.json` | 🛠️ |
+| 09:00 | Pinterest | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 10:30 | LinkedIn | Post suivant de linkedin/queue.json | `linkedin/queue.json` | 🟢 |
-| 12:00 | TikTok (photo mode) | Pulse Debate | `calendrier/plan-a-produire.json` | 🛠️ |
+| 12:00 | TikTok (photo mode) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 17:00 | YouTube Shorts | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 
 ## lun 18/01/2027
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
 | 01:00 | TikTok, YouTube Shorts | (ex-Instagram) Business in one sentence | `Metricool` | 🟢 |
-| 08:30 | LinkedIn | Post suivant de linkedin/queue.json | `linkedin/queue.json` | 🟢 |
-| 09:00 | Pinterest | Épingle : City Pulse : Phnom Penh | `calendrier/plan-a-produire.json` | 🛠️ |
-| 12:00 | TikTok (photo mode) | City Pulse : Phnom Penh | `calendrier/plan-a-produire.json` | 🛠️ |
-| 17:00 | TikTok, YouTube Shorts | Réel : City Pulse : Phnom Penh | `calendrier/plan-a-produire.json` | 🛠️ |
+| 07:00 | Pulse | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 08:30 | LinkedIn (document/carrousel) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 09:00 | Pinterest | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 12:00 | TikTok (photo mode) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 17:00 | YouTube Shorts, TikTok | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 
 ## mar 19/01/2027
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
-| 08:30 | LinkedIn | Post suivant de linkedin/queue.json | `linkedin/queue.json` | 🟢 |
-| 09:00 | Pinterest | Épingle : Pulse news de la semaine | `calendrier/plan-a-produire.json` | 🛠️ |
-| 12:00 | TikTok (photo mode) | Pulse news de la semaine | `calendrier/plan-a-produire.json` | 🛠️ |
-| 18:00 | YouTube Shorts | Short : carrousel de 12:00 animé | `règle` | 🛠️ |
+| 07:00 | Pulse | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 08:30 | LinkedIn (document/carrousel) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 09:00 | Pinterest | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 12:00 | TikTok (photo mode) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 17:00 | YouTube Shorts | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 
 ## mer 20/01/2027
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
 | 01:00 | TikTok, YouTube Shorts | (ex-Instagram) Bangkok areas | `Metricool` | 🟢 |
-| 08:30 | LinkedIn | Post suivant de linkedin/queue.json | `linkedin/queue.json` | 🟢 |
-| 09:00 | Pinterest | Épingle : Where to work in Bangkok : top 3 | `calendrier/plan-a-produire.json` | 🛠️ |
-| 12:00 | TikTok (photo mode) | Where to work in Bangkok : top 3 | `calendrier/plan-a-produire.json` | 🛠️ |
-| 17:00 | TikTok, YouTube Shorts | Réel : Where to work in Bangkok : top 3 | `calendrier/plan-a-produire.json` | 🛠️ |
+| 07:00 | Pulse | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 08:30 | LinkedIn (document/carrousel) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 09:00 | Pinterest | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 12:00 | TikTok (photo mode) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 17:00 | YouTube Shorts, TikTok | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 
 ## jeu 21/01/2027
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
-| 08:30 | LinkedIn | Post suivant de linkedin/queue.json | `linkedin/queue.json` | 🟢 |
-| 09:00 | Pinterest | Épingle : Lieu certifié de la semaine (Kuala Lumpur) | `calendrier/plan-a-produire.json` | 🛠️ |
-| 12:00 | TikTok (photo mode) | Lieu certifié de la semaine (Kuala Lumpur) | `calendrier/plan-a-produire.json` | 🛠️ |
-| 18:00 | YouTube Shorts | Short : carrousel de 12:00 animé | `règle` | 🛠️ |
+| 07:00 | Pulse | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 08:30 | LinkedIn (document/carrousel) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 09:00 | Pinterest | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 12:00 | TikTok (photo mode) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 17:00 | YouTube Shorts | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 
 ## ven 22/01/2027
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
 | 01:00 | TikTok, YouTube Shorts | (ex-Instagram) Voice note into a post | `Metricool` | 🟢 |
-| 08:30 | LinkedIn | Post suivant de linkedin/queue.json | `linkedin/queue.json` | 🟢 |
+| 08:30 | LinkedIn (document/carrousel) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 09:00 | Pinterest | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Teaser Next destination ??? (Passport) | `calendrier/campagnes/next-destination/campagne.json` | ⏳ |
-| 09:00 | Pinterest | Épingle : Passport : fonction de la semaine | `calendrier/plan-a-produire.json` | 🛠️ |
-| 12:00 | TikTok (photo mode) | Passport : fonction de la semaine | `calendrier/plan-a-produire.json` | 🛠️ |
-| 17:00 | TikTok, YouTube Shorts | Réel : Passport : fonction de la semaine | `calendrier/plan-a-produire.json` | 🛠️ |
+| 12:00 | TikTok (photo mode) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 17:00 | YouTube Shorts, TikTok | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 
 ## sam 23/01/2027
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
-| 09:00 | Pinterest | Épingle : Mind & money | `calendrier/plan-a-produire.json` | 🛠️ |
+| 07:00 | Pulse | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 09:00 | Pinterest | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 10:30 | LinkedIn | Post suivant de linkedin/queue.json | `linkedin/queue.json` | 🟢 |
-| 12:00 | TikTok (photo mode) | Mind & money | `calendrier/plan-a-produire.json` | 🛠️ |
-| 18:00 | YouTube Shorts | Short : carrousel de 12:00 animé | `règle` | 🛠️ |
+| 12:00 | TikTok (photo mode) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 17:00 | YouTube Shorts | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 
 ## dim 24/01/2027
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
 | 01:00 | TikTok, YouTube Shorts | (ex-Instagram) 6-line budget | `Metricool` | 🟢 |
-| 09:00 | Pinterest | Épingle : Pulse Debate | `calendrier/plan-a-produire.json` | 🛠️ |
+| 09:00 | Pinterest | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 10:30 | LinkedIn | Post suivant de linkedin/queue.json | `linkedin/queue.json` | 🟢 |
-| 12:00 | TikTok (photo mode) | Pulse Debate | `calendrier/plan-a-produire.json` | 🛠️ |
+| 12:00 | TikTok (photo mode) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 17:00 | YouTube Shorts | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 
 ## lun 25/01/2027
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
-| 08:30 | LinkedIn | Post suivant de linkedin/queue.json | `linkedin/queue.json` | 🟢 |
-| 09:00 | Pinterest | Épingle : City Pulse : Bangkok | `calendrier/plan-a-produire.json` | 🛠️ |
-| 12:00 | TikTok (photo mode) | City Pulse : Bangkok | `calendrier/plan-a-produire.json` | 🛠️ |
-| 17:00 | TikTok, YouTube Shorts | Réel : City Pulse : Bangkok | `calendrier/plan-a-produire.json` | 🛠️ |
+| 07:00 | Pulse | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 08:30 | LinkedIn (document/carrousel) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 09:00 | Pinterest | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 12:00 | TikTok (photo mode) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 17:00 | YouTube Shorts, TikTok | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 
 ## mar 26/01/2027
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
 | 01:00 | TikTok, YouTube Shorts | (ex-Instagram) One month per city | `Metricool` | 🟢 |
-| 08:30 | LinkedIn | Post suivant de linkedin/queue.json | `linkedin/queue.json` | 🟢 |
-| 09:00 | Pinterest | Épingle : Pulse news de la semaine | `calendrier/plan-a-produire.json` | 🛠️ |
-| 12:00 | TikTok (photo mode) | Pulse news de la semaine | `calendrier/plan-a-produire.json` | 🛠️ |
+| 08:30 | LinkedIn (document/carrousel) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 09:00 | Pinterest | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 12:00 | TikTok (photo mode) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 17:00 | YouTube Shorts | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 
 ## mer 27/01/2027
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
 | 01:00 | TikTok, YouTube Shorts | (ex-Instagram) Meet people abroad | `Metricool` | 🟢 |
-| 08:30 | LinkedIn | Post suivant de linkedin/queue.json | `linkedin/queue.json` | 🟢 |
-| 09:00 | Pinterest | Épingle : Where to work in Koh Samui : top 3 | `calendrier/plan-a-produire.json` | 🛠️ |
-| 12:00 | TikTok (photo mode) | Where to work in Koh Samui : top 3 | `calendrier/plan-a-produire.json` | 🛠️ |
-| 17:00 | TikTok, YouTube Shorts | Réel : Where to work in Koh Samui : top 3 | `calendrier/plan-a-produire.json` | 🛠️ |
+| 07:00 | Pulse | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 08:30 | LinkedIn (document/carrousel) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 09:00 | Pinterest | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 12:00 | TikTok (photo mode) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 17:00 | YouTube Shorts, TikTok | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 
 ## jeu 28/01/2027
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
-| 08:30 | LinkedIn | Post suivant de linkedin/queue.json | `linkedin/queue.json` | 🟢 |
-| 09:00 | Pinterest | Épingle : Lieu certifié de la semaine (Koh Samui) | `calendrier/plan-a-produire.json` | 🛠️ |
-| 12:00 | TikTok (photo mode) | Lieu certifié de la semaine (Koh Samui) | `calendrier/plan-a-produire.json` | 🛠️ |
-| 18:00 | YouTube Shorts | Short : carrousel de 12:00 animé | `règle` | 🛠️ |
+| 07:00 | Pulse | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 08:30 | LinkedIn (document/carrousel) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 09:00 | Pinterest | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 12:00 | TikTok (photo mode) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 17:00 | YouTube Shorts | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 
 ## ven 29/01/2027
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
 | 01:00 | TikTok, YouTube Shorts | (ex-Instagram) Koh Samui for remote workers | `Metricool` | 🟢 |
-| 08:30 | LinkedIn | Post suivant de linkedin/queue.json | `linkedin/queue.json` | 🟢 |
-| 09:00 | Pinterest | Épingle : Passport : fonction de la semaine | `calendrier/plan-a-produire.json` | 🛠️ |
-| 12:00 | TikTok (photo mode) | Passport : fonction de la semaine | `calendrier/plan-a-produire.json` | 🛠️ |
-| 17:00 | TikTok, YouTube Shorts | Réel : Passport : fonction de la semaine | `calendrier/plan-a-produire.json` | 🛠️ |
+| 08:30 | LinkedIn (document/carrousel) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 09:00 | Pinterest | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 12:00 | TikTok (photo mode) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 17:00 | YouTube Shorts, TikTok | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 
 ## sam 30/01/2027
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
 | 01:00 | TikTok, YouTube Shorts | (ex-Instagram) AI prompt: business idea | `Metricool` | 🟢 |
-| 09:00 | Pinterest | Épingle : Mind & money | `calendrier/plan-a-produire.json` | 🛠️ |
+| 07:00 | Pulse | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 09:00 | Pinterest | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 10:30 | LinkedIn | Post suivant de linkedin/queue.json | `linkedin/queue.json` | 🟢 |
-| 12:00 | TikTok (photo mode) | Mind & money | `calendrier/plan-a-produire.json` | 🛠️ |
+| 12:00 | TikTok (photo mode) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 17:00 | YouTube Shorts | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 
 ## dim 31/01/2027
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
 | 01:00 | TikTok, YouTube Shorts | (ex-Instagram) Why I'm building Koh Nomad | `Metricool` | 🟢 |
-| 09:00 | Pinterest | Épingle : Pulse Debate | `calendrier/plan-a-produire.json` | 🛠️ |
+| 07:00 | Pulse | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 09:00 | Pinterest | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 10:30 | LinkedIn | Post suivant de linkedin/queue.json | `linkedin/queue.json` | 🟢 |
-| 12:00 | TikTok (photo mode) | Pulse Debate | `calendrier/plan-a-produire.json` | 🛠️ |
+| 12:00 | TikTok (photo mode) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 17:00 | YouTube Shorts | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |

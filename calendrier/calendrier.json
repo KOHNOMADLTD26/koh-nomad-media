@@ -4420,16 +4420,32 @@
  },
  {
   "date": "2027-01-16",
+  "heure": "07:00",
+  "canaux": [
+   "Pulse"
+  ],
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "texte": "Article Pulse (déjà en ligne) : https://koh-nomad.app/guides/money-anxiety-solo-founders",
+  "id": "2027-01-16 07:00 Janvier 2027 · lot 2"
+ },
+ {
+  "date": "2027-01-16",
   "heure": "09:00",
   "canaux": [
    "Pinterest"
   ],
-  "quoi": "Épingle : Mind & money",
-  "source": "calendrier/plan-a-produire.json",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "texte": "Couverture du carrousel du jour.",
-  "id": "2027-01-16 09:00 Épingle : Mind & money"
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-16/slide-01.jpg"
+  ],
+  "texte": "Abundance is a habit. · Small rituals, every day",
+  "id": "2027-01-16 09:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-16",
@@ -4449,24 +4465,38 @@
   "canaux": [
    "TikTok (photo mode)"
   ],
-  "quoi": "Mind & money",
-  "source": "calendrier/plan-a-produire.json",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "texte": "Santé mentale / santé financière des entrepreneurs, CTA e-book lié.",
-  "id": "2027-01-16 12:00 Mind & money"
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-16/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-16/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-16/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-16/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-16/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-16/slide-06.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-16/slide-07.jpg"
+  ],
+  "texte": "Abundance is a habit. Small rituals, every day.\n100 Abundance Rituals · Workbook, €9.99. Link in bio. 👆\n#digitalnomad #mindset #solofounder #kohnomad",
+  "id": "2027-01-16 12:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-16",
-  "heure": "18:00",
+  "heure": "17:00",
   "canaux": [
    "YouTube Shorts"
   ],
-  "quoi": "Short : carrousel de 12:00 animé",
-  "source": "règle",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "id": "2027-01-16 18:00 Short : carrousel de 12:00 animé"
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-16/reel.mp4"
+  ],
+  "texte": "Abundance is a habit. Small rituals, every day.\n100 Abundance Rituals · Workbook, €9.99. Link in bio. 👆\n#digitalnomad #mindset #solofounder #kohnomad",
+  "musique": "Ajouter un son tendance (fichier muet)",
+  "id": "2027-01-16 17:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-17",
@@ -4487,12 +4517,15 @@
   "canaux": [
    "Pinterest"
   ],
-  "quoi": "Épingle : Pulse Debate",
-  "source": "calendrier/plan-a-produire.json",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "texte": "Couverture du carrousel du jour.",
-  "id": "2027-01-17 09:00 Épingle : Pulse Debate"
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-17/slide-01.jpg"
+  ],
+  "texte": "One city a month or a week? · The nomad rhythm debate",
+  "id": "2027-01-17 09:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-17",
@@ -4512,12 +4545,38 @@
   "canaux": [
    "TikTok (photo mode)"
   ],
-  "quoi": "Pulse Debate",
-  "source": "calendrier/plan-a-produire.json",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "texte": "Question à 2 camps tirée de src/lib/pulse-debates.ts, CTA voter sur Pulse.",
-  "id": "2027-01-17 12:00 Pulse Debate"
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-17/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-17/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-17/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-17/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-17/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-17/slide-06.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-17/slide-07.jpg"
+  ],
+  "texte": "One city a month or a week? The nomad rhythm debate.\nOne city a month or a week? Vote on Pulse, link in bio. 👆\n#digitalnomad #remotework #debate #kohnomad",
+  "id": "2027-01-17 12:00 Janvier 2027 · lot 2"
+ },
+ {
+  "date": "2027-01-17",
+  "heure": "17:00",
+  "canaux": [
+   "YouTube Shorts"
+  ],
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-17/reel.mp4"
+  ],
+  "texte": "One city a month or a week? The nomad rhythm debate.\nOne city a month or a week? Vote on Pulse, link in bio. 👆\n#digitalnomad #remotework #debate #kohnomad",
+  "musique": "Ajouter un son tendance (fichier muet)",
+  "id": "2027-01-17 17:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-18",
@@ -4534,15 +4593,38 @@
  },
  {
   "date": "2027-01-18",
-  "heure": "08:30",
+  "heure": "07:00",
   "canaux": [
-   "LinkedIn"
+   "Pulse"
   ],
-  "quoi": "Post suivant de linkedin/queue.json",
-  "source": "linkedin/queue.json",
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
   "statut": "à publier",
   "par": "Muse",
-  "id": "2027-01-18 08:30 Post suivant de linkedin/queue.json"
+  "texte": "Article Pulse (déjà en ligne) : https://koh-nomad.app/guides/phnom-penh-two-months-building-from-cambodia",
+  "id": "2027-01-18 07:00 Janvier 2027 · lot 2"
+ },
+ {
+  "date": "2027-01-18",
+  "heure": "08:30",
+  "canaux": [
+   "LinkedIn (document/carrousel)"
+  ],
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-18/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-18/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-18/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-18/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-18/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-18/slide-06.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-18/slide-07.jpg"
+  ],
+  "texte": "Why stay two months?\n\nPhnom Penh is live until March. Your plan.: Open the Phnom Penh guide; Test 3 spots in week one; Pick your base for the month.\n\n👉 https://koh-nomad.app/city-guides\n📰 On Pulse: https://koh-nomad.app/guides/phnom-penh-two-months-building-from-cambodia\n\n#digitalnomad #phnompenh #cambodia #kohnomad",
+  "id": "2027-01-18 08:30 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-18",
@@ -4550,12 +4632,15 @@
   "canaux": [
    "Pinterest"
   ],
-  "quoi": "Épingle : City Pulse : Phnom Penh",
-  "source": "calendrier/plan-a-produire.json",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "texte": "Couverture du carrousel du jour.",
-  "id": "2027-01-18 09:00 Épingle : City Pulse : Phnom Penh"
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-18/slide-01.jpg"
+  ],
+  "texte": "Why stay two months? · Phnom Penh is live until March",
+  "id": "2027-01-18 09:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-18",
@@ -4563,38 +4648,74 @@
   "canaux": [
    "TikTok (photo mode)"
   ],
-  "quoi": "City Pulse : Phnom Penh",
-  "source": "calendrier/plan-a-produire.json",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "texte": "Visa, coût de vie, quartiers pour travailler à Phnom Penh (sources officielles citées).",
-  "id": "2027-01-18 12:00 City Pulse : Phnom Penh"
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-18/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-18/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-18/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-18/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-18/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-18/slide-06.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-18/slide-07.jpg"
+  ],
+  "texte": "Why stay two months? Phnom Penh is live until March.\nThe Phnom Penh Top 10 is free with an account. Link in bio. 👆\n#digitalnomad #phnompenh #cambodia #kohnomad",
+  "id": "2027-01-18 12:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-18",
   "heure": "17:00",
   "canaux": [
-   "TikTok",
-   "YouTube Shorts"
+   "YouTube Shorts",
+   "TikTok"
   ],
-  "quoi": "Réel : City Pulse : Phnom Penh",
-  "source": "calendrier/plan-a-produire.json",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "texte": "Carrousel du jour animé (ffmpeg), son tendance ajouté par Muse.",
-  "id": "2027-01-18 17:00 Réel : City Pulse : Phnom Penh"
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-18/reel.mp4"
+  ],
+  "texte": "Why stay two months? Phnom Penh is live until March.\nThe Phnom Penh Top 10 is free with an account. Link in bio. 👆\n#digitalnomad #phnompenh #cambodia #kohnomad",
+  "musique": "Ajouter un son tendance (fichier muet)",
+  "id": "2027-01-18 17:00 Janvier 2027 · lot 2"
+ },
+ {
+  "date": "2027-01-19",
+  "heure": "07:00",
+  "canaux": [
+   "Pulse"
+  ],
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "texte": "Article Pulse (déjà en ligne) : https://koh-nomad.app/guides/best-coworking-spaces-bangkok-by-neighbourhood",
+  "id": "2027-01-19 07:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-19",
   "heure": "08:30",
   "canaux": [
-   "LinkedIn"
+   "LinkedIn (document/carrousel)"
   ],
-  "quoi": "Post suivant de linkedin/queue.json",
-  "source": "linkedin/queue.json",
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
   "statut": "à publier",
   "par": "Muse",
-  "id": "2027-01-19 08:30 Post suivant de linkedin/queue.json"
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-19/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-19/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-19/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-19/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-19/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-19/slide-06.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-19/slide-07.jpg"
+  ],
+  "texte": "Bangkok for deep work.\n\nCoworkings from the KOH NOMAD map. Before you go.: Check access on the place page; Ask for a day pass; Save it to your Passport.\n\n👉 https://koh-nomad.app/city-guides\n📰 On Pulse: https://koh-nomad.app/guides/best-coworking-spaces-bangkok-by-neighbourhood\n\n#digitalnomad #bangkok #coworking #kohnomad",
+  "id": "2027-01-19 08:30 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-19",
@@ -4602,12 +4723,15 @@
   "canaux": [
    "Pinterest"
   ],
-  "quoi": "Épingle : Pulse news de la semaine",
-  "source": "calendrier/plan-a-produire.json",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "texte": "Couverture du carrousel du jour.",
-  "id": "2027-01-19 09:00 Épingle : Pulse news de la semaine"
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-19/slide-01.jpg"
+  ],
+  "texte": "Bangkok for deep work. · Coworkings from the KOH NOMAD map",
+  "id": "2027-01-19 09:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-19",
@@ -4615,24 +4739,38 @@
   "canaux": [
    "TikTok (photo mode)"
   ],
-  "quoi": "Pulse news de la semaine",
-  "source": "calendrier/plan-a-produire.json",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "texte": "Actu de la semaine (IA, startups, voyage, nomades), sources citées.",
-  "id": "2027-01-19 12:00 Pulse news de la semaine"
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-19/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-19/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-19/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-19/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-19/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-19/slide-06.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-19/slide-07.jpg"
+  ],
+  "texte": "Bangkok for deep work. Coworkings from the KOH NOMAD map.\nTop 10 free, full Bangkok guide €3.99. Link in bio. 👆\n#digitalnomad #bangkok #coworking #kohnomad",
+  "id": "2027-01-19 12:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-19",
-  "heure": "18:00",
+  "heure": "17:00",
   "canaux": [
    "YouTube Shorts"
   ],
-  "quoi": "Short : carrousel de 12:00 animé",
-  "source": "règle",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "id": "2027-01-19 18:00 Short : carrousel de 12:00 animé"
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-19/reel.mp4"
+  ],
+  "texte": "Bangkok for deep work. Coworkings from the KOH NOMAD map.\nTop 10 free, full Bangkok guide €3.99. Link in bio. 👆\n#digitalnomad #bangkok #coworking #kohnomad",
+  "musique": "Ajouter un son tendance (fichier muet)",
+  "id": "2027-01-19 17:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-20",
@@ -4649,15 +4787,38 @@
  },
  {
   "date": "2027-01-20",
-  "heure": "08:30",
+  "heure": "07:00",
   "canaux": [
-   "LinkedIn"
+   "Pulse"
   ],
-  "quoi": "Post suivant de linkedin/queue.json",
-  "source": "linkedin/queue.json",
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
   "statut": "à publier",
   "par": "Muse",
-  "id": "2027-01-20 08:30 Post suivant de linkedin/queue.json"
+  "texte": "Article Pulse (déjà en ligne) : https://koh-nomad.app/guides/multi-currency-money-setup-nomads",
+  "id": "2027-01-20 07:00 Janvier 2027 · lot 2"
+ },
+ {
+  "date": "2027-01-20",
+  "heure": "08:30",
+  "canaux": [
+   "LinkedIn (document/carrousel)"
+  ],
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-20/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-20/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-20/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-20/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-20/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-20/slide-06.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-20/slide-07.jpg"
+  ],
+  "texte": "Your remote work kit.\n\n5 things to sort before you fly. And the desk.: A café for day one; A coworking for calls; Both on the KOH NOMAD map.\n\n👉 https://koh-nomad.app/the-100\n📰 On Pulse: https://koh-nomad.app/guides/multi-currency-money-setup-nomads\n\n#digitalnomad #travelhacks #esim #kohnomad",
+  "id": "2027-01-20 08:30 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-20",
@@ -4665,12 +4826,15 @@
   "canaux": [
    "Pinterest"
   ],
-  "quoi": "Épingle : Where to work in Bangkok : top 3",
-  "source": "calendrier/plan-a-produire.json",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "texte": "Couverture du carrousel du jour.",
-  "id": "2027-01-20 09:00 Épingle : Where to work in Bangkok : top 3"
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-20/slide-01.jpg"
+  ],
+  "texte": "Your remote work kit. · 5 things to sort before you fly",
+  "id": "2027-01-20 09:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-20",
@@ -4678,38 +4842,74 @@
   "canaux": [
    "TikTok (photo mode)"
   ],
-  "quoi": "Where to work in Bangkok : top 3",
-  "source": "calendrier/plan-a-produire.json",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "texte": "3 lieux du top 10 de Bangkok (vrais lieux), CTA top 10 gratuit / guide complet 3,99 €.",
-  "id": "2027-01-20 12:00 Where to work in Bangkok : top 3"
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-20/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-20/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-20/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-20/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-20/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-20/slide-06.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-20/slide-07.jpg"
+  ],
+  "texte": "Your remote work kit. 5 things to sort before you fly.\n100 Smart Travel Hacks, €9.99. Link in bio. 👆\n#digitalnomad #travelhacks #esim #kohnomad",
+  "id": "2027-01-20 12:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-20",
   "heure": "17:00",
   "canaux": [
-   "TikTok",
-   "YouTube Shorts"
+   "YouTube Shorts",
+   "TikTok"
   ],
-  "quoi": "Réel : Where to work in Bangkok : top 3",
-  "source": "calendrier/plan-a-produire.json",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "texte": "Carrousel du jour animé (ffmpeg), son tendance ajouté par Muse.",
-  "id": "2027-01-20 17:00 Réel : Where to work in Bangkok : top 3"
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-20/reel.mp4"
+  ],
+  "texte": "Your remote work kit. 5 things to sort before you fly.\n100 Smart Travel Hacks, €9.99. Link in bio. 👆\n#digitalnomad #travelhacks #esim #kohnomad",
+  "musique": "Ajouter un son tendance (fichier muet)",
+  "id": "2027-01-20 17:00 Janvier 2027 · lot 2"
+ },
+ {
+  "date": "2027-01-21",
+  "heure": "07:00",
+  "canaux": [
+   "Pulse"
+  ],
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "texte": "Article Pulse (déjà en ligne) : https://koh-nomad.app/guides/kuala-lumpur-coworking-kl-sentral-golden-triangle",
+  "id": "2027-01-21 07:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-21",
   "heure": "08:30",
   "canaux": [
-   "LinkedIn"
+   "LinkedIn (document/carrousel)"
   ],
-  "quoi": "Post suivant de linkedin/queue.json",
-  "source": "linkedin/queue.json",
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
   "statut": "à publier",
   "par": "Muse",
-  "id": "2027-01-21 08:30 Post suivant de linkedin/queue.json"
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-21/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-21/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-21/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-21/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-21/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-21/slide-06.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-21/slide-07.jpg"
+  ],
+  "texte": "Where to work in kl.\n\n5 spots from the KOH NOMAD map. And more.: Bean Brothers KL, Ampang Park; Transparent Coffee, Kampung Attap; 78 work spots on the map.\n\n👉 https://koh-nomad.app/city-guides\n📰 On Pulse: https://koh-nomad.app/guides/kuala-lumpur-coworking-kl-sentral-golden-triangle\n\n#digitalnomad #kualalumpur #coworking #kohnomad",
+  "id": "2027-01-21 08:30 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-21",
@@ -4717,12 +4917,15 @@
   "canaux": [
    "Pinterest"
   ],
-  "quoi": "Épingle : Lieu certifié de la semaine (Kuala Lumpur)",
-  "source": "calendrier/plan-a-produire.json",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "texte": "Couverture du carrousel du jour.",
-  "id": "2027-01-21 09:00 Épingle : Lieu certifié de la semaine (Kuala Lumpur)"
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-21/slide-01.jpg"
+  ],
+  "texte": "Where to work in kl. · 5 spots from the KOH NOMAD map",
+  "id": "2027-01-21 09:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-21",
@@ -4730,24 +4933,38 @@
   "canaux": [
    "TikTok (photo mode)"
   ],
-  "quoi": "Lieu certifié de la semaine (Kuala Lumpur)",
-  "source": "calendrier/plan-a-produire.json",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "texte": "Un vrai lieu certifié de la plateforme : photo, wifi, prises, offre Koh Nomad si elle existe.",
-  "id": "2027-01-21 12:00 Lieu certifié de la semaine (Kuala Lumpur)"
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-21/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-21/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-21/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-21/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-21/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-21/slide-06.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-21/slide-07.jpg"
+  ],
+  "texte": "Where to work in kl. 5 spots from the KOH NOMAD map.\nTop 10 free, full KL guide €3.99. Link in bio. 👆\n#digitalnomad #kualalumpur #coworking #kohnomad",
+  "id": "2027-01-21 12:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-21",
-  "heure": "18:00",
+  "heure": "17:00",
   "canaux": [
    "YouTube Shorts"
   ],
-  "quoi": "Short : carrousel de 12:00 animé",
-  "source": "règle",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "id": "2027-01-21 18:00 Short : carrousel de 12:00 animé"
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-21/reel.mp4"
+  ],
+  "texte": "Where to work in kl. 5 spots from the KOH NOMAD map.\nTop 10 free, full KL guide €3.99. Link in bio. 👆\n#digitalnomad #kualalumpur #coworking #kohnomad",
+  "musique": "Ajouter un son tendance (fichier muet)",
+  "id": "2027-01-21 17:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-22",
@@ -4766,13 +4983,39 @@
   "date": "2027-01-22",
   "heure": "08:30",
   "canaux": [
-   "LinkedIn"
+   "LinkedIn (document/carrousel)"
   ],
-  "quoi": "Post suivant de linkedin/queue.json",
-  "source": "linkedin/queue.json",
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
   "statut": "à publier",
   "par": "Muse",
-  "id": "2027-01-22 08:30 Post suivant de linkedin/queue.json"
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-22/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-22/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-22/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-22/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-22/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-22/slide-06.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-22/slide-07.jpg"
+  ],
+  "texte": "Your own departures board.\n\nA KOH NOMAD Passport feature. Start today.: Create your free account; Add your first city; Share your Passport.\n\n👉 https://koh-nomad.app/member/passport\n\n#digitalnomad #linkinbio #passport #kohnomad",
+  "id": "2027-01-22 08:30 Janvier 2027 · lot 2"
+ },
+ {
+  "date": "2027-01-22",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-22/slide-01.jpg"
+  ],
+  "texte": "Your own departures board. · A KOH NOMAD Passport feature",
+  "id": "2027-01-22 09:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-22",
@@ -4792,43 +5035,56 @@
  },
  {
   "date": "2027-01-22",
-  "heure": "09:00",
-  "canaux": [
-   "Pinterest"
-  ],
-  "quoi": "Épingle : Passport : fonction de la semaine",
-  "source": "calendrier/plan-a-produire.json",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "texte": "Couverture du carrousel du jour.",
-  "id": "2027-01-22 09:00 Épingle : Passport : fonction de la semaine"
- },
- {
-  "date": "2027-01-22",
   "heure": "12:00",
   "canaux": [
    "TikTok (photo mode)"
   ],
-  "quoi": "Passport : fonction de la semaine",
-  "source": "calendrier/plan-a-produire.json",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "texte": "Une fonction du Passport gratuit (tampons, tableau des départs, liens), CTA PASSPORT.",
-  "id": "2027-01-22 12:00 Passport : fonction de la semaine"
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-22/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-22/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-22/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-22/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-22/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-22/slide-06.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-22/slide-07.jpg"
+  ],
+  "texte": "Your own departures board. A KOH NOMAD Passport feature.\nCreate your free Passport in 30 seconds. Link in bio. 👆\n#digitalnomad #linkinbio #passport #kohnomad",
+  "id": "2027-01-22 12:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-22",
   "heure": "17:00",
   "canaux": [
-   "TikTok",
-   "YouTube Shorts"
+   "YouTube Shorts",
+   "TikTok"
   ],
-  "quoi": "Réel : Passport : fonction de la semaine",
-  "source": "calendrier/plan-a-produire.json",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "texte": "Carrousel du jour animé (ffmpeg), son tendance ajouté par Muse.",
-  "id": "2027-01-22 17:00 Réel : Passport : fonction de la semaine"
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-22/reel.mp4"
+  ],
+  "texte": "Your own departures board. A KOH NOMAD Passport feature.\nCreate your free Passport in 30 seconds. Link in bio. 👆\n#digitalnomad #linkinbio #passport #kohnomad",
+  "musique": "Ajouter un son tendance (fichier muet)",
+  "id": "2027-01-22 17:00 Janvier 2027 · lot 2"
+ },
+ {
+  "date": "2027-01-23",
+  "heure": "07:00",
+  "canaux": [
+   "Pulse"
+  ],
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "texte": "Article Pulse (déjà en ligne) : https://koh-nomad.app/guides/money-anxiety-solo-founders",
+  "id": "2027-01-23 07:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-23",
@@ -4836,12 +5092,15 @@
   "canaux": [
    "Pinterest"
   ],
-  "quoi": "Épingle : Mind & money",
-  "source": "calendrier/plan-a-produire.json",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "texte": "Couverture du carrousel du jour.",
-  "id": "2027-01-23 09:00 Épingle : Mind & money"
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-23/slide-01.jpg"
+  ],
+  "texte": "Earn while you travel. · Income that moves with you",
+  "id": "2027-01-23 09:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-23",
@@ -4861,24 +5120,38 @@
   "canaux": [
    "TikTok (photo mode)"
   ],
-  "quoi": "Mind & money",
-  "source": "calendrier/plan-a-produire.json",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "texte": "Santé mentale / santé financière des entrepreneurs, CTA e-book lié.",
-  "id": "2027-01-23 12:00 Mind & money"
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-23/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-23/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-23/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-23/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-23/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-23/slide-06.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-23/slide-07.jpg"
+  ],
+  "texte": "Earn while you travel. Income that moves with you.\n100 Ways to Earn Money While Traveling, €9.99. Link in bio. 👆\n#digitalnomad #mindset #solofounder #kohnomad",
+  "id": "2027-01-23 12:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-23",
-  "heure": "18:00",
+  "heure": "17:00",
   "canaux": [
    "YouTube Shorts"
   ],
-  "quoi": "Short : carrousel de 12:00 animé",
-  "source": "règle",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "id": "2027-01-23 18:00 Short : carrousel de 12:00 animé"
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-23/reel.mp4"
+  ],
+  "texte": "Earn while you travel. Income that moves with you.\n100 Ways to Earn Money While Traveling, €9.99. Link in bio. 👆\n#digitalnomad #mindset #solofounder #kohnomad",
+  "musique": "Ajouter un son tendance (fichier muet)",
+  "id": "2027-01-23 17:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-24",
@@ -4899,12 +5172,15 @@
   "canaux": [
    "Pinterest"
   ],
-  "quoi": "Épingle : Pulse Debate",
-  "source": "calendrier/plan-a-produire.json",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "texte": "Couverture du carrousel du jour.",
-  "id": "2027-01-24 09:00 Épingle : Pulse Debate"
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-24/slide-01.jpg"
+  ],
+  "texte": "Will ai kill freelancing? · The 2027 debate",
+  "id": "2027-01-24 09:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-24",
@@ -4924,24 +5200,73 @@
   "canaux": [
    "TikTok (photo mode)"
   ],
-  "quoi": "Pulse Debate",
-  "source": "calendrier/plan-a-produire.json",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "texte": "Question à 2 camps tirée de src/lib/pulse-debates.ts, CTA voter sur Pulse.",
-  "id": "2027-01-24 12:00 Pulse Debate"
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-24/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-24/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-24/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-24/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-24/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-24/slide-06.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-24/slide-07.jpg"
+  ],
+  "texte": "Will ai kill freelancing? The 2027 debate.\nAI and freelancing: which side are you on? Vote on Pulse, link in bio. 👆\n#digitalnomad #remotework #debate #kohnomad",
+  "id": "2027-01-24 12:00 Janvier 2027 · lot 2"
+ },
+ {
+  "date": "2027-01-24",
+  "heure": "17:00",
+  "canaux": [
+   "YouTube Shorts"
+  ],
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-24/reel.mp4"
+  ],
+  "texte": "Will ai kill freelancing? The 2027 debate.\nAI and freelancing: which side are you on? Vote on Pulse, link in bio. 👆\n#digitalnomad #remotework #debate #kohnomad",
+  "musique": "Ajouter un son tendance (fichier muet)",
+  "id": "2027-01-24 17:00 Janvier 2027 · lot 2"
+ },
+ {
+  "date": "2027-01-25",
+  "heure": "07:00",
+  "canaux": [
+   "Pulse"
+  ],
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "texte": "Article Pulse (déjà en ligne) : https://koh-nomad.app/guides/cost-of-living-bangkok-digital-nomad-budget",
+  "id": "2027-01-25 07:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-25",
   "heure": "08:30",
   "canaux": [
-   "LinkedIn"
+   "LinkedIn (document/carrousel)"
   ],
-  "quoi": "Post suivant de linkedin/queue.json",
-  "source": "linkedin/queue.json",
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
   "statut": "à publier",
   "par": "Muse",
-  "id": "2027-01-25 08:30 Post suivant de linkedin/queue.json"
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-25/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-25/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-25/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-25/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-25/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-25/slide-06.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-25/slide-07.jpg"
+  ],
+  "texte": "Bangkok or kl?\n\nTwo capitals, one laptop. On the app.: Bangkok Top 10, free; KL Top 10, free; Full guides at €3.99.\n\n👉 https://koh-nomad.app/city-guides\n📰 On Pulse: https://koh-nomad.app/guides/cost-of-living-bangkok-digital-nomad-budget\n\n#digitalnomad #bangkok #kualalumpur #kohnomad",
+  "id": "2027-01-25 08:30 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-25",
@@ -4949,12 +5274,15 @@
   "canaux": [
    "Pinterest"
   ],
-  "quoi": "Épingle : City Pulse : Bangkok",
-  "source": "calendrier/plan-a-produire.json",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "texte": "Couverture du carrousel du jour.",
-  "id": "2027-01-25 09:00 Épingle : City Pulse : Bangkok"
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-25/slide-01.jpg"
+  ],
+  "texte": "Bangkok or kl? · Two capitals, one laptop",
+  "id": "2027-01-25 09:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-25",
@@ -4962,26 +5290,39 @@
   "canaux": [
    "TikTok (photo mode)"
   ],
-  "quoi": "City Pulse : Bangkok",
-  "source": "calendrier/plan-a-produire.json",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "texte": "Visa, coût de vie, quartiers pour travailler à Bangkok (sources officielles citées).",
-  "id": "2027-01-25 12:00 City Pulse : Bangkok"
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-25/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-25/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-25/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-25/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-25/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-25/slide-06.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-25/slide-07.jpg"
+  ],
+  "texte": "Bangkok or kl? Two capitals, one laptop.\nBangkok or KL? Tell us in the comments. 👆\n#digitalnomad #bangkok #kualalumpur #kohnomad",
+  "id": "2027-01-25 12:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-25",
   "heure": "17:00",
   "canaux": [
-   "TikTok",
-   "YouTube Shorts"
+   "YouTube Shorts",
+   "TikTok"
   ],
-  "quoi": "Réel : City Pulse : Bangkok",
-  "source": "calendrier/plan-a-produire.json",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "texte": "Carrousel du jour animé (ffmpeg), son tendance ajouté par Muse.",
-  "id": "2027-01-25 17:00 Réel : City Pulse : Bangkok"
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-25/reel.mp4"
+  ],
+  "texte": "Bangkok or kl? Two capitals, one laptop.\nBangkok or KL? Tell us in the comments. 👆\n#digitalnomad #bangkok #kualalumpur #kohnomad",
+  "musique": "Ajouter un son tendance (fichier muet)",
+  "id": "2027-01-25 17:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-26",
@@ -5000,13 +5341,23 @@
   "date": "2027-01-26",
   "heure": "08:30",
   "canaux": [
-   "LinkedIn"
+   "LinkedIn (document/carrousel)"
   ],
-  "quoi": "Post suivant de linkedin/queue.json",
-  "source": "linkedin/queue.json",
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
   "statut": "à publier",
   "par": "Muse",
-  "id": "2027-01-26 08:30 Post suivant de linkedin/queue.json"
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-26/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-26/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-26/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-26/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-26/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-26/slide-06.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-26/slide-07.jpg"
+  ],
+  "texte": "Next stop: koh samui?\n\nDay one, sorted for €0.99. Available now.: Koh Samui; Bangkok; Kuala Lumpur.\n\n👉 https://koh-nomad.app/shop\n\n#digitalnomad #kohsamui #travelhacks #kohnomad",
+  "id": "2027-01-26 08:30 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-26",
@@ -5014,12 +5365,15 @@
   "canaux": [
    "Pinterest"
   ],
-  "quoi": "Épingle : Pulse news de la semaine",
-  "source": "calendrier/plan-a-produire.json",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "texte": "Couverture du carrousel du jour.",
-  "id": "2027-01-26 09:00 Épingle : Pulse news de la semaine"
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-26/slide-01.jpg"
+  ],
+  "texte": "Next stop: koh samui? · Day one, sorted for €0.99",
+  "id": "2027-01-26 09:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-26",
@@ -5027,12 +5381,38 @@
   "canaux": [
    "TikTok (photo mode)"
   ],
-  "quoi": "Pulse news de la semaine",
-  "source": "calendrier/plan-a-produire.json",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "texte": "Actu de la semaine (IA, startups, voyage, nomades), sources citées.",
-  "id": "2027-01-26 12:00 Pulse news de la semaine"
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-26/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-26/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-26/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-26/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-26/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-26/slide-06.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-26/slide-07.jpg"
+  ],
+  "texte": "Next stop: koh samui? Day one, sorted for €0.99.\nBoarding Pass Koh Samui, €0.99. Link in bio. 👆\n#digitalnomad #kohsamui #travelhacks #kohnomad",
+  "id": "2027-01-26 12:00 Janvier 2027 · lot 2"
+ },
+ {
+  "date": "2027-01-26",
+  "heure": "17:00",
+  "canaux": [
+   "YouTube Shorts"
+  ],
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-26/reel.mp4"
+  ],
+  "texte": "Next stop: koh samui? Day one, sorted for €0.99.\nBoarding Pass Koh Samui, €0.99. Link in bio. 👆\n#digitalnomad #kohsamui #travelhacks #kohnomad",
+  "musique": "Ajouter un son tendance (fichier muet)",
+  "id": "2027-01-26 17:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-27",
@@ -5049,15 +5429,38 @@
  },
  {
   "date": "2027-01-27",
-  "heure": "08:30",
+  "heure": "07:00",
   "canaux": [
-   "LinkedIn"
+   "Pulse"
   ],
-  "quoi": "Post suivant de linkedin/queue.json",
-  "source": "linkedin/queue.json",
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
   "statut": "à publier",
   "par": "Muse",
-  "id": "2027-01-27 08:30 Post suivant de linkedin/queue.json"
+  "texte": "Article Pulse (déjà en ligne) : https://koh-nomad.app/guides/koh-samui-coworking-spaces-guide",
+  "id": "2027-01-27 07:00 Janvier 2027 · lot 2"
+ },
+ {
+  "date": "2027-01-27",
+  "heure": "08:30",
+  "canaux": [
+   "LinkedIn (document/carrousel)"
+  ],
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-27/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-27/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-27/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-27/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-27/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-27/slide-06.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-27/slide-07.jpg"
+  ],
+  "texte": "Where to work on samui.\n\n5 spots from the KOH NOMAD map. And more.: Garrya Tongsai Bay lobby coworking; Wonderwall Cafe, Nathon; 79 work spots on the map.\n\n👉 https://koh-nomad.app/city-guides\n📰 On Pulse: https://koh-nomad.app/guides/koh-samui-coworking-spaces-guide\n\n#digitalnomad #kohsamui #islandlife #kohnomad",
+  "id": "2027-01-27 08:30 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-27",
@@ -5065,12 +5468,15 @@
   "canaux": [
    "Pinterest"
   ],
-  "quoi": "Épingle : Where to work in Koh Samui : top 3",
-  "source": "calendrier/plan-a-produire.json",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "texte": "Couverture du carrousel du jour.",
-  "id": "2027-01-27 09:00 Épingle : Where to work in Koh Samui : top 3"
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-27/slide-01.jpg"
+  ],
+  "texte": "Where to work on samui. · 5 spots from the KOH NOMAD map",
+  "id": "2027-01-27 09:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-27",
@@ -5078,38 +5484,74 @@
   "canaux": [
    "TikTok (photo mode)"
   ],
-  "quoi": "Where to work in Koh Samui : top 3",
-  "source": "calendrier/plan-a-produire.json",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "texte": "3 lieux du top 10 de Koh Samui (vrais lieux), CTA top 10 gratuit / guide complet 3,99 €.",
-  "id": "2027-01-27 12:00 Where to work in Koh Samui : top 3"
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-27/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-27/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-27/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-27/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-27/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-27/slide-06.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-27/slide-07.jpg"
+  ],
+  "texte": "Where to work on samui. 5 spots from the KOH NOMAD map.\nTop 10 free, full Koh Samui guide €3.99. Link in bio. 👆\n#digitalnomad #kohsamui #islandlife #kohnomad",
+  "id": "2027-01-27 12:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-27",
   "heure": "17:00",
   "canaux": [
-   "TikTok",
-   "YouTube Shorts"
+   "YouTube Shorts",
+   "TikTok"
   ],
-  "quoi": "Réel : Where to work in Koh Samui : top 3",
-  "source": "calendrier/plan-a-produire.json",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "texte": "Carrousel du jour animé (ffmpeg), son tendance ajouté par Muse.",
-  "id": "2027-01-27 17:00 Réel : Where to work in Koh Samui : top 3"
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-27/reel.mp4"
+  ],
+  "texte": "Where to work on samui. 5 spots from the KOH NOMAD map.\nTop 10 free, full Koh Samui guide €3.99. Link in bio. 👆\n#digitalnomad #kohsamui #islandlife #kohnomad",
+  "musique": "Ajouter un son tendance (fichier muet)",
+  "id": "2027-01-27 17:00 Janvier 2027 · lot 2"
+ },
+ {
+  "date": "2027-01-28",
+  "heure": "07:00",
+  "canaux": [
+   "Pulse"
+  ],
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "texte": "Article Pulse (déjà en ligne) : https://koh-nomad.app/guides/koh-samui-coworking-spaces-guide",
+  "id": "2027-01-28 07:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-28",
   "heure": "08:30",
   "canaux": [
-   "LinkedIn"
+   "LinkedIn (document/carrousel)"
   ],
-  "quoi": "Post suivant de linkedin/queue.json",
-  "source": "linkedin/queue.json",
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
   "statut": "à publier",
   "par": "Muse",
-  "id": "2027-01-28 08:30 Post suivant de linkedin/queue.json"
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-28/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-28/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-28/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-28/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-28/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-28/slide-06.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-28/slide-07.jpg"
+  ],
+  "texte": "A clifftop café.\n\nA KOH NOMAD certified spot on Koh Samui. Before you go.: Check hours on the place page; Go early for the best table; Save it to your Passport.\n\n👉 https://koh-nomad.app/explore\n📰 On Pulse: https://koh-nomad.app/guides/koh-samui-coworking-spaces-guide\n\n#digitalnomad #kohsamui #cafe #kohnomad",
+  "id": "2027-01-28 08:30 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-28",
@@ -5117,12 +5559,15 @@
   "canaux": [
    "Pinterest"
   ],
-  "quoi": "Épingle : Lieu certifié de la semaine (Koh Samui)",
-  "source": "calendrier/plan-a-produire.json",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "texte": "Couverture du carrousel du jour.",
-  "id": "2027-01-28 09:00 Épingle : Lieu certifié de la semaine (Koh Samui)"
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-28/slide-01.jpg"
+  ],
+  "texte": "A clifftop café. · A KOH NOMAD certified spot on Koh Samui",
+  "id": "2027-01-28 09:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-28",
@@ -5130,24 +5575,38 @@
   "canaux": [
    "TikTok (photo mode)"
   ],
-  "quoi": "Lieu certifié de la semaine (Koh Samui)",
-  "source": "calendrier/plan-a-produire.json",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "texte": "Un vrai lieu certifié de la plateforme : photo, wifi, prises, offre Koh Nomad si elle existe.",
-  "id": "2027-01-28 12:00 Lieu certifié de la semaine (Koh Samui)"
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-28/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-28/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-28/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-28/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-28/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-28/slide-06.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-28/slide-07.jpg"
+  ],
+  "texte": "A clifftop café. A KOH NOMAD certified spot on Koh Samui.\nFind Vikasa Life Cafe and more on the free map. Link in bio. 👆\n#digitalnomad #kohsamui #cafe #kohnomad",
+  "id": "2027-01-28 12:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-28",
-  "heure": "18:00",
+  "heure": "17:00",
   "canaux": [
    "YouTube Shorts"
   ],
-  "quoi": "Short : carrousel de 12:00 animé",
-  "source": "règle",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "id": "2027-01-28 18:00 Short : carrousel de 12:00 animé"
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-28/reel.mp4"
+  ],
+  "texte": "A clifftop café. A KOH NOMAD certified spot on Koh Samui.\nFind Vikasa Life Cafe and more on the free map. Link in bio. 👆\n#digitalnomad #kohsamui #cafe #kohnomad",
+  "musique": "Ajouter un son tendance (fichier muet)",
+  "id": "2027-01-28 17:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-29",
@@ -5166,13 +5625,23 @@
   "date": "2027-01-29",
   "heure": "08:30",
   "canaux": [
-   "LinkedIn"
+   "LinkedIn (document/carrousel)"
   ],
-  "quoi": "Post suivant de linkedin/queue.json",
-  "source": "linkedin/queue.json",
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
   "statut": "à publier",
   "par": "Muse",
-  "id": "2027-01-29 08:30 Post suivant de linkedin/queue.json"
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-29/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-29/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-29/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-29/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-29/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-29/slide-06.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-29/slide-07.jpg"
+  ],
+  "texte": "Write for pulse.\n\nYour story, read by people on the move. Start now.: Create your free Passport; Open Write for Pulse; Send your first piece.\n\n👉 https://koh-nomad.app/member/passport\n\n#digitalnomad #writing #community #kohnomad",
+  "id": "2027-01-29 08:30 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-29",
@@ -5180,12 +5649,15 @@
   "canaux": [
    "Pinterest"
   ],
-  "quoi": "Épingle : Passport : fonction de la semaine",
-  "source": "calendrier/plan-a-produire.json",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "texte": "Couverture du carrousel du jour.",
-  "id": "2027-01-29 09:00 Épingle : Passport : fonction de la semaine"
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-29/slide-01.jpg"
+  ],
+  "texte": "Write for pulse. · Your story, read by people on the move",
+  "id": "2027-01-29 09:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-29",
@@ -5193,26 +5665,39 @@
   "canaux": [
    "TikTok (photo mode)"
   ],
-  "quoi": "Passport : fonction de la semaine",
-  "source": "calendrier/plan-a-produire.json",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "texte": "Une fonction du Passport gratuit (tampons, tableau des départs, liens), CTA PASSPORT.",
-  "id": "2027-01-29 12:00 Passport : fonction de la semaine"
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-29/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-29/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-29/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-29/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-29/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-29/slide-06.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-29/slide-07.jpg"
+  ],
+  "texte": "Write for pulse. Your story, read by people on the move.\nCreate your free Passport and write for Pulse. Link in bio. 👆\n#digitalnomad #writing #community #kohnomad",
+  "id": "2027-01-29 12:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-29",
   "heure": "17:00",
   "canaux": [
-   "TikTok",
-   "YouTube Shorts"
+   "YouTube Shorts",
+   "TikTok"
   ],
-  "quoi": "Réel : Passport : fonction de la semaine",
-  "source": "calendrier/plan-a-produire.json",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "texte": "Carrousel du jour animé (ffmpeg), son tendance ajouté par Muse.",
-  "id": "2027-01-29 17:00 Réel : Passport : fonction de la semaine"
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-29/reel.mp4"
+  ],
+  "texte": "Write for pulse. Your story, read by people on the move.\nCreate your free Passport and write for Pulse. Link in bio. 👆\n#digitalnomad #writing #community #kohnomad",
+  "musique": "Ajouter un son tendance (fichier muet)",
+  "id": "2027-01-29 17:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-30",
@@ -5229,16 +5714,32 @@
  },
  {
   "date": "2027-01-30",
+  "heure": "07:00",
+  "canaux": [
+   "Pulse"
+  ],
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "texte": "Article Pulse (déjà en ligne) : https://koh-nomad.app/guides/money-anxiety-solo-founders",
+  "id": "2027-01-30 07:00 Janvier 2027 · lot 2"
+ },
+ {
+  "date": "2027-01-30",
   "heure": "09:00",
   "canaux": [
    "Pinterest"
   ],
-  "quoi": "Épingle : Mind & money",
-  "source": "calendrier/plan-a-produire.json",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "texte": "Couverture du carrousel du jour.",
-  "id": "2027-01-30 09:00 Épingle : Mind & money"
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-30/slide-01.jpg"
+  ],
+  "texte": "Confidence is trained. · Not a gift, a practice",
+  "id": "2027-01-30 09:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-30",
@@ -5258,12 +5759,38 @@
   "canaux": [
    "TikTok (photo mode)"
   ],
-  "quoi": "Mind & money",
-  "source": "calendrier/plan-a-produire.json",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "texte": "Santé mentale / santé financière des entrepreneurs, CTA e-book lié.",
-  "id": "2027-01-30 12:00 Mind & money"
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-30/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-30/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-30/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-30/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-30/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-30/slide-06.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-30/slide-07.jpg"
+  ],
+  "texte": "Confidence is trained. Not a gift, a practice.\n100 Challenges to Build Your Confidence, €9.99. Link in bio. 👆\n#digitalnomad #mindset #solofounder #kohnomad",
+  "id": "2027-01-30 12:00 Janvier 2027 · lot 2"
+ },
+ {
+  "date": "2027-01-30",
+  "heure": "17:00",
+  "canaux": [
+   "YouTube Shorts"
+  ],
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-30/reel.mp4"
+  ],
+  "texte": "Confidence is trained. Not a gift, a practice.\n100 Challenges to Build Your Confidence, €9.99. Link in bio. 👆\n#digitalnomad #mindset #solofounder #kohnomad",
+  "musique": "Ajouter un son tendance (fichier muet)",
+  "id": "2027-01-30 17:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-31",
@@ -5280,16 +5807,32 @@
  },
  {
   "date": "2027-01-31",
+  "heure": "07:00",
+  "canaux": [
+   "Pulse"
+  ],
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "texte": "Article Pulse (déjà en ligne) : https://koh-nomad.app/guides/plan-2027-location-independent",
+  "id": "2027-01-31 07:00 Janvier 2027 · lot 2"
+ },
+ {
+  "date": "2027-01-31",
   "heure": "09:00",
   "canaux": [
    "Pinterest"
   ],
-  "quoi": "Épingle : Pulse Debate",
-  "source": "calendrier/plan-a-produire.json",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "texte": "Couverture du carrousel du jour.",
-  "id": "2027-01-31 09:00 Épingle : Pulse Debate"
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-31/slide-01.jpg"
+  ],
+  "texte": "Remote job or own business? · The freedom debate",
+  "id": "2027-01-31 09:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-31",
@@ -5309,11 +5852,37 @@
   "canaux": [
    "TikTok (photo mode)"
   ],
-  "quoi": "Pulse Debate",
-  "source": "calendrier/plan-a-produire.json",
-  "statut": "à produire (Claude)",
-  "par": "Claude → Muse",
-  "texte": "Question à 2 camps tirée de src/lib/pulse-debates.ts, CTA voter sur Pulse.",
-  "id": "2027-01-31 12:00 Pulse Debate"
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-31/slide-01.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-31/slide-02.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-31/slide-03.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-31/slide-04.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-31/slide-05.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-31/slide-06.jpg",
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-31/slide-07.jpg"
+  ],
+  "texte": "Remote job or own business? The freedom debate.\nRemote job or own business? Vote on Pulse, link in bio. 👆\n#digitalnomad #remotework #debate #kohnomad",
+  "id": "2027-01-31 12:00 Janvier 2027 · lot 2"
+ },
+ {
+  "date": "2027-01-31",
+  "heure": "17:00",
+  "canaux": [
+   "YouTube Shorts"
+  ],
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/janvier-lot2/2027-01-31/reel.mp4"
+  ],
+  "texte": "Remote job or own business? The freedom debate.\nRemote job or own business? Vote on Pulse, link in bio. 👆\n#digitalnomad #remotework #debate #kohnomad",
+  "musique": "Ajouter un son tendance (fichier muet)",
+  "id": "2027-01-31 17:00 Janvier 2027 · lot 2"
  }
 ]

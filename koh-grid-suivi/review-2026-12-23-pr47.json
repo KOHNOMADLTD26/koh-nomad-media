@@ -43,6 +43,13 @@
           "description": "This gallery hotel near Pub Street handles group stays and meeting requests through its sales team.",
           "confidence": "HIGH"
         }
+      },
+      "emailSeenOnOfficialPages": true,
+      "osmCheck": {
+        "label": "Loan SiemReap",
+        "latitude": 13.3624176,
+        "longitude": 103.854057,
+        "matchesDraft": false
       }
     },
     {
@@ -83,15 +90,16 @@
           "description": "The Grange offers air-conditioned rooms with high-speed Wi-Fi on Bakheng Road.",
           "confidence": "HIGH"
         }
-      }
+      },
+      "emailSeenOnOfficialPages": true
     },
     {
       "name": "King Rock Boutique Hotel",
       "contact": "https://www.kingrockboutique.com/contact.html",
       "osm": "https://www.openstreetmap.org/way/504916458",
       "geometry": "bbox center",
-      "workChecked": "https://www.kingrockboutique.com/facilities.html",
-      "decision": "Hotel and SPA vs Boutique, identité et WORK à vérifier",
+      "workChecked": "https://www.kingrockresidence.com/facilities/meeting-event.html",
+      "decision": "Salle confirmée pour le complexe Boutique Hotel & Residence. Le bâtiment OSM désigne Hotel and SPA. Confirmer le bâtiment exact avant activation.",
       "deferred": {
         "source": {
           "platform": "other",
@@ -113,14 +121,21 @@
           "address": "Wat Damnak Road, Sala Kamreuk Commune, Siem Reap, Cambodia",
           "latitude": null,
           "longitude": null,
-          "verificationUrl": "https://www.kingrockboutique.com/contact.html",
+          "verificationUrl": "https://www.kingrockresidence.com/facilities/meeting-event.html",
           "coordinatesSourceUrl": null,
           "website": "https://www.kingrockboutique.com/",
           "officialInstagram": null,
           "email": "info@kingrockboutique.com",
-          "description": "This hotel on Wat Damnak Road has a pool and an on-site restaurant called The Rock.",
+          "description": "The King Rock complex on Wat Damnak Road offers meeting facilities for groups of 35 to 40 people.",
           "confidence": "HIGH"
         }
+      },
+      "emailSeenOnOfficialPages": true,
+      "osmCheck": {
+        "label": "King Rock Hotel and SPA",
+        "latitude": 13.35079215,
+        "longitude": 103.85609695,
+        "matchesDraft": false
       }
     },
     {
@@ -161,7 +176,8 @@
           "description": "A boutique hotel with a swimming pool on 10 Makara Street in the Chun Lung area.",
           "confidence": "HIGH"
         }
-      }
+      },
+      "emailSeenOnOfficialPages": true
     },
     {
       "name": "Palace Gate Hotel & Residence by EHM",
@@ -169,7 +185,14 @@
       "osm": "https://www.openstreetmap.org/node/5453788624",
       "geometry": "node",
       "workChecked": "https://palacegateapp.com/meeting-space/",
-      "decision": "GPS + WORK, contrôles Radar en attente"
+      "decision": "GPS + WORK, contrôles Radar en attente",
+      "emailSeenOnOfficialPages": true,
+      "osmCheck": {
+        "label": "Palace Gate Hotel & Residence",
+        "latitude": 11.5584437,
+        "longitude": 104.9315412,
+        "matchesDraft": true
+      }
     },
     {
       "name": "Patio Hotel & Urban Resort",
@@ -177,7 +200,14 @@
       "osm": "https://www.openstreetmap.org/way/373415419",
       "geometry": "bbox center",
       "workChecked": "https://patio-hotel.com/facilities.php",
-      "decision": "GPS + WORK, contrôles Radar en attente"
+      "decision": "GPS + WORK, contrôles Radar en attente",
+      "emailSeenOnOfficialPages": true,
+      "osmCheck": {
+        "label": "Patio",
+        "latitude": 11.5544493,
+        "longitude": 104.92681695,
+        "matchesDraft": true
+      }
     },
     {
       "name": "Aquarius Hotel & Urban Resort",
@@ -185,7 +215,14 @@
       "osm": "https://www.openstreetmap.org/node/4320846092",
       "geometry": "node",
       "workChecked": "https://www.aquariushotel.asia/en/home/meetingroom",
-      "decision": "GPS + WORK, contrôles Radar en attente"
+      "decision": "GPS + WORK, contrôles Radar en attente",
+      "emailSeenOnOfficialPages": true,
+      "osmCheck": {
+        "label": "Aquarius Hotel & Urban Resort",
+        "latitude": 11.5594717,
+        "longitude": 104.9264786,
+        "matchesDraft": true
+      }
     },
     {
       "name": "Arison Hotel",
@@ -223,7 +260,8 @@
           "description": "Arison Hotel welcomes business and leisure travellers on Street 278 in Boeng Keng Kang.",
           "confidence": "HIGH"
         }
-      }
+      },
+      "emailSeenOnOfficialPages": true
     },
     {
       "name": "HM Grand Central Hotel",
@@ -231,7 +269,14 @@
       "osm": "https://www.openstreetmap.org/node/6461420628",
       "geometry": "node",
       "workChecked": "https://hmgrandcentralhotel.com/about-us/",
-      "decision": "GPS + WORK, contrôles Radar en attente"
+      "decision": "GPS + WORK, contrôles Radar en attente",
+      "emailSeenOnOfficialPages": true,
+      "osmCheck": {
+        "label": "HM Grand Central Hotel",
+        "latitude": 11.5611167,
+        "longitude": 104.9227754,
+        "matchesDraft": true
+      }
     },
     {
       "name": "Central Mansions",
@@ -239,7 +284,20 @@
       "osm": "https://www.openstreetmap.org/node/3296461023",
       "geometry": "node",
       "workChecked": "https://www.centralmansions.com/",
-      "decision": "GPS + WORK, contrôles Radar en attente"
+      "decision": "GPS + WORK, contrôles Radar en attente",
+      "emailSeenOnOfficialPages": true,
+      "osmCheck": {
+        "label": "Central Mansions",
+        "latitude": 11.5740646,
+        "longitude": 104.9192755,
+        "matchesDraft": true
+      }
     }
-  ]
+  ],
+  "recheck": {
+    "date": "2026-12-24",
+    "osmTimestamp": "2026-12-23T21:21:27Z",
+    "previousHead": "681d4eeabd3ca2f71140eede0053561dd32124cb",
+    "method": "Lecture des pages officielles, comparaison adresse e-mail et recherche OSM par noms, variantes et type tourism à Siem Reap et Phnom Penh. Aucun changement d’index ni publication."
+  }
 }

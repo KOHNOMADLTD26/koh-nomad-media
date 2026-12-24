@@ -10,8 +10,8 @@
       "contact": "https://www.sinakaangkorhotel.com/contact-us/",
       "osm": "https://www.openstreetmap.org/node/2216721828",
       "geometry": "node",
-      "workChecked": "https://www.sinakaangkorhotel.com/",
-      "decision": "Domaine Golden Dynasty dans OSM, opérateur à vérifier",
+      "workChecked": "https://www.sinakaangkorhotel.com/facilities/meetings/",
+      "decision": "Salle avec projecteur et Wi-Fi confirmée. Le point OSM porte le même nom mais le domaine historique Golden Dynasty correspond aussi à Hotel 20th Street. Vérifier avant activation.",
       "deferred": {
         "source": {
           "platform": "other",
@@ -33,14 +33,21 @@
           "address": "Street 20th, Junction Wat Bo, Siem Reap, Cambodia",
           "latitude": null,
           "longitude": null,
-          "verificationUrl": "https://www.sinakaangkorhotel.com/contact-us/",
+          "verificationUrl": "https://www.sinakaangkorhotel.com/facilities/meetings/",
           "coordinatesSourceUrl": null,
           "website": "https://www.sinakaangkorhotel.com/",
           "officialInstagram": null,
           "email": "info@sinakaangkorhotel.com",
-          "description": "Sinaka Angkor Hotel offers meeting facilities at the junction of Street 20 and Wat Bo.",
+          "description": "The hotel at Street 20 and Wat Bo offers a meeting room with a projector, screen and high-speed Wi-Fi.",
           "confidence": "HIGH"
         }
+      },
+      "emailSeenOnOfficialPages": true,
+      "osmCheck": {
+        "label": "Sinaka Angkor Hotel",
+        "latitude": 13.3594774,
+        "longitude": 103.8616509,
+        "matchesDraft": false
       }
     },
     {
@@ -49,7 +56,14 @@
       "osm": "https://www.openstreetmap.org/node/5023362512",
       "geometry": "node",
       "workChecked": "https://www.royalangkorresort.com/meeting-event.html",
-      "decision": "GPS + WORK, contrôles Radar en attente"
+      "decision": "GPS + WORK, contrôles Radar en attente",
+      "emailSeenOnOfficialPages": true,
+      "osmCheck": {
+        "label": "Royal Angkor Resort",
+        "latitude": 13.3804502,
+        "longitude": 103.8297055,
+        "matchesDraft": true
+      }
     },
     {
       "name": "J7 Hotel",
@@ -89,7 +103,8 @@
           "description": "J7 Hotel is next to the Royal Residence on Road 6 in central Siem Reap.",
           "confidence": "HIGH"
         }
-      }
+      },
+      "emailSeenOnOfficialPages": true
     },
     {
       "name": "Angkor Howard Hotel",
@@ -97,7 +112,14 @@
       "osm": "https://www.openstreetmap.org/node/567338359",
       "geometry": "node",
       "workChecked": "https://angkorhowardhotel.com/meetings-events/",
-      "decision": "GPS + WORK, contrôles Radar en attente"
+      "decision": "GPS + WORK, contrôles Radar en attente",
+      "emailSeenOnOfficialPages": true,
+      "osmCheck": {
+        "label": "Angkor Howard Hotel",
+        "latitude": 13.3818863,
+        "longitude": 103.8241234,
+        "matchesDraft": true
+      }
     },
     {
       "name": "Ta Prohm Hotel",
@@ -105,7 +127,14 @@
       "osm": "https://www.openstreetmap.org/way/222045636",
       "geometry": "bbox center",
       "workChecked": "https://www.taprohmhotel.com/facilities.html",
-      "decision": "GPS + WORK, contrôles Radar en attente"
+      "decision": "GPS + WORK, contrôles Radar en attente",
+      "emailSeenOnOfficialPages": true,
+      "osmCheck": {
+        "label": "Ta Prohm Hotel",
+        "latitude": 13.35316305,
+        "longitude": 103.85423990000001,
+        "matchesDraft": true
+      }
     },
     {
       "name": "New York Hotel Phnom Penh",
@@ -113,7 +142,14 @@
       "osm": "https://www.openstreetmap.org/way/404360310",
       "geometry": "bbox center",
       "workChecked": "https://www.newyorkhotel.com.kh/",
-      "decision": "GPS + WORK, contrôles Radar en attente"
+      "decision": "GPS + WORK, contrôles Radar en attente",
+      "emailSeenOnOfficialPages": true,
+      "osmCheck": {
+        "label": "New York Hotel",
+        "latitude": 11.564834300000001,
+        "longitude": 104.91956160000001,
+        "matchesDraft": true
+      }
     },
     {
       "name": "Wyndham Grand Phnom Penh Capital",
@@ -121,7 +157,14 @@
       "osm": "https://www.openstreetmap.org/way/620755376",
       "geometry": "bbox center",
       "workChecked": "https://www.wyndhamgrandphnompenhcapital.com/en/meeting",
-      "decision": "GPS + WORK, contrôles Radar en attente"
+      "decision": "GPS + WORK, contrôles Radar en attente",
+      "emailSeenOnOfficialPages": true,
+      "osmCheck": {
+        "label": "Wyndham Grand Phnom Penh Capital",
+        "latitude": 11.5832043,
+        "longitude": 104.91692230000001,
+        "matchesDraft": true
+      }
     },
     {
       "name": "Penh House",
@@ -129,7 +172,14 @@
       "osm": "https://www.openstreetmap.org/way/997312761",
       "geometry": "bbox center",
       "workChecked": "https://penhhouse.asia/",
-      "decision": "GPS + WORK, vérifier voisin Planta avant toute activation"
+      "decision": "GPS + WORK, vérifier voisin Planta avant toute activation",
+      "emailSeenOnOfficialPages": true,
+      "osmCheck": {
+        "label": "Penh House",
+        "latitude": 11.56033165,
+        "longitude": 104.92997735,
+        "matchesDraft": true
+      }
     },
     {
       "name": "Indra Hotel",
@@ -167,7 +217,8 @@
           "description": "This hotel in Touk Kork has a café and two dining venues on Street 592.",
           "confidence": "HIGH"
         }
-      }
+      },
+      "emailSeenOnOfficialPages": true
     },
     {
       "name": "Ohana Phnom Penh Palace Hotel",
@@ -175,7 +226,20 @@
       "osm": "https://www.openstreetmap.org/node/8345641793",
       "geometry": "node",
       "workChecked": "https://ohanahotelpp.com/meetings-and-events/",
-      "decision": "GPS + WORK, contrôles Radar en attente"
+      "decision": "GPS + WORK, contrôles Radar en attente",
+      "emailSeenOnOfficialPages": true,
+      "osmCheck": {
+        "label": "Ohana Palace",
+        "latitude": 11.5695962,
+        "longitude": 104.9297234,
+        "matchesDraft": true
+      }
     }
-  ]
+  ],
+  "recheck": {
+    "date": "2026-12-24",
+    "osmTimestamp": "2026-12-23T21:21:27Z",
+    "previousHead": "0bb50d28cf5c7668311a1d75537e86ecab908620",
+    "method": "Lecture des pages officielles, comparaison adresse e-mail et recherche OSM par noms, variantes et type tourism à Siem Reap et Phnom Penh. Aucun changement d’index ni publication."
+  }
 }

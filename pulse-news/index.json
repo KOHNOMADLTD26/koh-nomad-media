@@ -1,6 +1,310 @@
 {
- "updated": "2026-12-23T06:00:00Z",
+ "updated": "2026-12-24T03:49:50.249Z",
  "articles": [
+  {
+   "slug": "news-2026-12-24-new-year-2027-tokyo",
+   "published": "2026-12-24",
+   "reviewed": "24 December 2026",
+   "title": "New Year 2027 in Tokyo: a shrine visit and a slower restart",
+   "description": "Swap a countdown for hatsumode, then plan a realistic laptop session for Saturday 2 January.",
+   "intro": "Tokyo's New Year can be a rare opportunity to slow down. The city is not shutting down completely, but the holiday calendar is different from a normal workweek.",
+   "image": "https://images.pexels.com/photos/32005314/pexels-photo-32005314.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "sections": [
+    {
+     "heading": "Where to welcome 2027",
+     "paragraphs": [
+      "Tokyo's official travel guide, updated 1 December, recommends hatsumode, the first shrine or temple visit of the year. Meiji Jingu in Harajuku is normally open through the night on 31 December; expect very long queues through 3 January. Go early or choose a quieter local shrine instead."
+     ]
+    },
+    {
+     "heading": "Where to work on 2 January",
+     "paragraphs": [
+      "Saturday 2 January falls in the Shogatsu holiday period. .andwork Shibuya lists drop-in desks at ¥1,100 an hour or ¥3,300 a day, with regular daily-plan hours of 07:00–24:00. It is an adults-only workspace. Holiday availability has not been confirmed, so request confirmation before you travel. A desk in your accommodation is the dependable backup."
+     ]
+    },
+    {
+     "heading": "A nomad's budget and plan",
+     "paragraphs": [
+      "The ¥3,300 listed day rate is a useful planning benchmark, not a guaranteed holiday price. Reserve separate money for local transport and food, and keep 1 January free of deadlines. Download essential files before the holiday so you can work offline if needed."
+     ]
+    }
+   ],
+   "checklist": [
+    "Pick a shrine and check its holiday access",
+    "Confirm your workspace and price directly",
+    "Protect one block of time for an offline reset"
+   ],
+   "sources": [
+    {
+     "label": "GO TOKYO – Hatsumode (updated 1 December 2026)",
+     "href": "https://www.gotokyo.org/en/spot/ev110/index.html"
+    },
+    {
+     "label": "Japan Guide – Visiting Japan during New Year (checked 24 December 2026)",
+     "href": "https://www.japan-guide.com/e/e2276.html"
+    },
+    {
+     "label": ".andwork Shibuya – drop-in rates (checked 24 December 2026)",
+     "href": "https://www.xandwork.com/en/location/shibuya/"
+    },
+    {
+     "label": ".andwork – FAQ and age restrictions (checked 24 December 2026)",
+     "href": "https://www.xandwork.com/en/faq/"
+    }
+   ]
+  },
+  {
+   "slug": "news-2026-12-24-new-year-2027-sydney",
+   "published": "2026-12-24",
+   "reviewed": "24 December 2026",
+   "title": "New Year 2027 in Sydney: fireworks without a ticket and a library restart",
+   "description": "Watch Sydney's harbour display without spending on admission, then find a quiet desk on 2 January.",
+   "intro": "You do not need an expensive dinner package to welcome 2027 on Sydney Harbour. Plan the crowd and the return journey first, then plan your next work session.",
+   "image": "https://images.pexels.com/photos/37072785/pexels-photo-37072785.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "sections": [
+    {
+     "heading": "Where to watch",
+     "paragraphs": [
+      "Darling Harbour's 31 December programme lists free fireworks at 9pm and midnight over Cockle Bay. The Rocks also advertises free, capacity-limited viewing areas at Dawes Point Park and Hickson Road Reserve. Arrive with time to spare, and remember that leaving a full viewing area may mean you cannot return."
+     ]
+    },
+    {
+     "heading": "Where to work on Saturday 2 January",
+     "paragraphs": [
+      "The City of Sydney's holiday schedule says its libraries reopen at 10am on 2 January. Customs House Library at Circular Quay provides desks and self-service computers, with its usual Saturday hours of 10am–4pm. Choose it for quiet planning or writing, not client calls. Check the latest notice before setting out and respect other readers."
+     ]
+    },
+    {
+     "heading": "Budget the experience, not the hype",
+     "paragraphs": [
+      "Both the public fireworks and the library visit have no admission charge. Set aside money for transport, meals and any accommodation. If you need a private call, work from your accommodation or book a staffed space for a later weekday; holiday day-pass availability is not assumed."
+     ]
+    }
+   ],
+   "checklist": [
+    "Choose one free viewing area",
+    "Check return transport and capacity updates",
+    "Pack headphones for a quiet Saturday session"
+   ],
+   "sources": [
+    {
+     "label": "Darling Harbour – New Year's Eve 2026 (31 December event, checked 24 December)",
+     "href": "https://www.darlingharbour.com/whats-on/campaigns/new-years-eve"
+    },
+    {
+     "label": "The Rocks – New Year's Eve 2026 (31 December event, checked 24 December)",
+     "href": "https://www.therocks.com/whats-on/campaigns/new-years-eve"
+    },
+    {
+     "label": "City of Sydney – 2026/27 holiday opening hours (checked 24 December)",
+     "href": "https://www.cityofsydney.nsw.gov.au/christmas-new-year-opening-hours"
+    },
+    {
+     "label": "City of Sydney – Customs House Library (checked 24 December 2026)",
+     "href": "https://www.cityofsydney.nsw.gov.au/libraries/customs-house-library"
+    }
+   ]
+  },
+  {
+   "slug": "news-2026-12-24-new-year-2027-lisbon",
+   "published": "2026-12-24",
+   "reviewed": "24 December 2026",
+   "title": "New Year 2027 in Lisbon: a free riverside countdown and a coffee-powered reset",
+   "description": "Lisbon's central celebration returns to Terreiro do Paço; a work-friendly coffee shop offers a concrete Saturday backup.",
+   "intro": "Start the year by the Tagus and save your energy for building something meaningful. Lisbon's free city celebration makes a low-cost night possible.",
+   "image": "https://images.pexels.com/photos/24403632/pexels-photo-24403632.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "sections": [
+    {
+     "heading": "Where to celebrate",
+     "paragraphs": [
+      "Visit Lisboa's 2026/27 programme confirms a free party in Terreiro do Paço (Praça do Comércio) on 31 December, with entertainment, a drone display before midnight and fireworks over the Tagus. Check for updates and plan your journey home before joining the crowds."
+     ]
+    },
+    {
+     "heading": "Your Saturday workspace",
+     "paragraphs": [
+      "On 2 January, How About Coffee in the Alameda area is a promising option. Its website lists weekend opening hours of 9am–5pm and reserved coworking desks: €7 for two hours, €14 for five hours including a specified coffee, or €25 for the day with a drink and cake. Confirm holiday hours and availability before booking."
+     ]
+    },
+    {
+     "heading": "Keep a simple budget",
+     "paragraphs": [
+      "The public celebration is free to enter; food, transport and accommodation are separate. A two-hour desk reservation at €7 is enough for a small first task of 2027, while a full day can wait until you need it. Download your calendar and map before going out."
+     ]
+    }
+   ],
+   "checklist": [
+    "Check the official waterfront programme",
+    "Reserve a desk only after confirming 2 January hours",
+    "Choose one priority for January"
+   ],
+   "sources": [
+    {
+     "label": "Visit Lisboa – New Year's Eve Lisboa 2026/27 (31 December event, checked 24 December)",
+     "href": "https://www.visitlisboa.com/en/events/new-year-s-eve-lisboa-1"
+    },
+    {
+     "label": "How About Coffee – coworking plans and opening hours (checked 24 December 2026)",
+     "href": "https://howaboutcoffeelisboa.com/"
+    }
+   ]
+  },
+  {
+   "slug": "news-2026-12-24-new-year-2027-mexico-city",
+   "published": "2026-12-24",
+   "reviewed": "24 December 2026",
+   "title": "New Year 2027 in Mexico City: dance on Reforma, then work by the hour",
+   "description": "The city has announced a tropical New Year's Eve party; here's a flexible workspace plan for the first Saturday of 2027.",
+   "intro": "Mexico City is starting 2027 with an outdoor celebration, and its time cafés are a useful model for nomads who don't need a permanent office.",
+   "image": "https://images.pexels.com/photos/40527332/pexels-photo-40527332.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "sections": [
+    {
+     "heading": "Where to celebrate",
+     "paragraphs": [
+      "The Mexico City government announced on 22 December a tropical New Year party on Paseo de la Reforma around the Ángel de la Independencia from 18:00 on 31 December. The free celebration is set to feature cumbia, salsa and other Latin American styles. Check the city's latest access and transport updates before you leave."
+     ]
+    },
+    {
+     "heading": "Where to work on 2 January",
+     "paragraphs": [
+      "Chez Vous TimeCafé on Calle Marsella 81, Juárez, is a flexible option: the operator charges for time and includes refreshments and workspace amenities according to the chosen tariff. Its booking listing shows Saturday hours, but the special holiday schedule and exact pass price are not confirmed. Ask the venue for both before leaving."
+     ]
+    },
+    {
+     "heading": "Budget and alternatives",
+     "paragraphs": [
+      "Entry to the city party is free. For work, IZA's Antara Polanco day pass advertises MXN 270 plus VAT, but only on working weekdays, so treat that as a price benchmark for Monday 4 January, not Saturday. Budget transport and food separately and keep a reliable desk at your accommodation as plan B."
+     ]
+    }
+   ],
+   "checklist": [
+    "Check the government programme",
+    "Confirm the time café's holiday rate",
+    "Schedule one short, focused work block"
+   ],
+   "sources": [
+    {
+     "label": "Mexico City Government – Tropical New Year announcement (22 December 2026)",
+     "href": "https://jefaturadegobierno.cdmx.gob.mx/comunicacion/nota/la-ciudad-de-mexico-recibira-el-ano-nuevo-2027-con-una-gran-fiesta-tropical-en-reforma"
+    },
+    {
+     "label": "Quadratín México – Free tropical celebration (22 December 2026)",
+     "href": "https://mexico.quadratin.com.mx/cdmx-recibira-el-ano-nuevo-con-fiesta-tropical-en-reforma/"
+    },
+    {
+     "label": "Chez Vous TimeCafé – official model (checked 24 December 2026)",
+     "href": "https://chezvoustimecafe.com/"
+    },
+    {
+     "label": "Upflex – Chez Vous Marsella normal weekend hours (checked 24 December 2026)",
+     "href": "https://exploreprioritypass.upflex.com/workspace/81965/chez-vous-marsella/"
+    },
+    {
+     "label": "IZA – Antara Polanco weekday day pass (checked 24 December 2026)",
+     "href": "https://izabc.com.mx/product/workhub-open-day-pass-antara-polanco/"
+    }
+   ]
+  },
+  {
+   "slug": "news-2026-12-24-new-year-2027-dubai",
+   "published": "2026-12-24",
+   "reviewed": "24 December 2026",
+   "title": "New Year 2027 in Dubai: free Downtown views or a premium show?",
+   "description": "Compare the free and paid Burj Khalifa festivities before booking; work from JBR on the first Saturday if availability is confirmed.",
+   "intro": "Dubai is planning a spectacular countdown, but the cost can depend more on the viewing location than on the show itself.",
+   "image": "https://images.pexels.com/photos/33423176/pexels-photo-33423176.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "sections": [
+    {
+     "heading": "Where to celebrate",
+     "paragraphs": [
+      "Visit Dubai's programme for 31 December announces a Burj Khalifa show combining fireworks, drones, fountain and lighting displays, plus paid performances at Burj Park. Free public viewing areas in Downtown are also planned on a first-come basis. Visit Dubai's 27 November guide lists tickets starting at AED 1,837.50 for the park experience, not for the free public areas."
+     ]
+    },
+    {
+     "heading": "Where to work on 2 January",
+     "paragraphs": [
+      "Oh My Desk lists coworking day passes at its JBR location opposite JBR 1 tram station, including weekends. The workspace rate is AED 120 before 5% VAT, or AED 126 total. Confirm Saturday 2 January availability and any festive changes before paying. Other locations' usual day passes are weekday-only."
+     ]
+    },
+    {
+     "heading": "Plan the spend and return trip",
+     "paragraphs": [
+      "The free celebration and a reserved day pass are two separate decisions. Check the official access restrictions and transport operator updates, because Downtown roads may have closures and Metro access can change. Allow a buffer for the return trip and avoid committing to an early client call after midnight."
+     ]
+    }
+   ],
+   "checklist": [
+    "Choose free viewing or a ticketed experience",
+    "Confirm JBR desk price and availability",
+    "Keep transport plans flexible"
+   ],
+   "sources": [
+    {
+     "label": "Visit Dubai – Downtown New Year's Eve Cirque du Soleil event (31 December 2026)",
+     "href": "https://www.visitdubai.com/en/festivals-and-events/dubai-events-calendar/nye-cirque-du-soleil-downtown-dubai"
+    },
+    {
+     "label": "Visit Dubai – NYE 2026/27 planning guide (27 November 2026)",
+     "href": "https://www.visitdubai.com/en/articles/everything-you-need-to-know-new-years-eve-dubai"
+    },
+    {
+     "label": "Oh My Desk – JBR weekend day pass (checked 24 December 2026)",
+     "href": "https://www.ohmydesk.com/booking-day-pass?loc=jbr&type=coworking"
+    }
+   ]
+  },
+  {
+   "slug": "news-2026-12-24-new-year-2027-cape-town",
+   "published": "2026-12-24",
+   "reviewed": "24 December 2026",
+   "title": "New Year 2027 in Cape Town: a waterfront celebration and a weekend work plan",
+   "description": "The V&A Waterfront has announced a free live celebration. Plan a gentle work session and a realistic budget for the first Saturday.",
+   "intro": "Cape Town's festive season is an opportunity to enjoy the waterfront while making room for a fresh working routine.",
+   "image": "https://images.pexels.com/photos/30678973/pexels-photo-30678973.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "sections": [
+    {
+     "heading": "Where to celebrate",
+     "paragraphs": [
+      "The V&A Waterfront's official programme lists a free celebration from 6pm to 1am on 31 December, with live performers and a midnight fireworks display. The Waterfront advises planning transport ahead because services and pickup areas can differ on the night. Restaurant meals and parking are separate from the free event."
+     ]
+    },
+    {
+     "heading": "Where to work on Saturday 2 January",
+     "paragraphs": [
+      "At Ideas Cartel+ in Green Point, the operator lists Saturday café hours of 7am–7pm, but its staffed coworking is listed Monday to Friday. Ask the café whether a laptop session is welcome and confirm the special holiday schedule; use your accommodation if a desk or a quiet call is essential."
+     ]
+    },
+    {
+     "heading": "A practical budget",
+     "paragraphs": [
+      "The waterfront event has no entry fee. As a weekday comparison, Venture Workspace publishes a hot-desking day rate of R225 excluding VAT in its June 2026 guide; that rate does not confirm a Saturday booking. Keep a separate budget for food and local travel, and check the workspace's actual rate before paying."
+     ]
+    }
+   ],
+   "checklist": [
+    "Check the Waterfront transport notice",
+    "Confirm the café's laptop policy and holiday hours",
+    "Keep a backup desk for confidential calls"
+   ],
+   "sources": [
+    {
+     "label": "V&A Waterfront – official New Year's Eve event (31 December 2026)",
+     "href": "https://www.waterfront.co.za/events/nye-celebration-at-the-va-waterfront-2026-12-31"
+    },
+    {
+     "label": "V&A Waterfront – New Year's Eve guide (27 November 2026)",
+     "href": "https://www.waterfront.co.za/articles/cape-town-nightlife-ring-in-the-new-year-at-the-va-waterfront"
+    },
+    {
+     "label": "Ideas Cartel – Green Point coworking and café opening hours (checked 24 December 2026)",
+     "href": "https://www.ideascartel.com/coworking-in-south-africa/inner-city-coworking"
+    },
+    {
+     "label": "Venture Workspace – day pass price guide (19 June 2026)",
+     "href": "https://ventureworkspace.co.za/how-much-does-a-coworking-day-pass-cost-in-cape-town-and-what-is-included/"
+    }
+   ]
+  },
   {
    "slug": "news-2026-12-29-new-year-traditions-around-the-world",
    "published": "2026-12-29",

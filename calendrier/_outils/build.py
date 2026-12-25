@@ -122,8 +122,8 @@ LI_Q = {q['n']: q for q in J("linkedin/queue.json")}
 LI_PICKS = [106, 108, 110, 112, 113, 114, 115, 117, 118, 120, 121, 128, 133]
 d = DEBUT
 while d <= FIN:
-    if not any(e["date"] == d.isoformat() and "LinkedIn" in " ".join(e["canaux"]) for e in ev):
-        if d >= D(2026, 12, 27) and LI_PICKS:  # dès le 27/12 : post précis de la file (evergreen), plus de « post suivant »
+    if d.weekday() < 5 and not any(e["date"] == d.isoformat() and "LinkedIn" in " ".join(e["canaux"]) for e in ev):  # LinkedIn : jours ouvrés seulement (README)
+        if False and LI_PICKS:  # retiré 26/12 : ces posts de la file sont déjà sortis (Muse avance dans queue.json)  # dès le 27/12 : post précis de la file (evergreen), plus de « post suivant »
             q = LI_Q[LI_PICKS.pop(0)]
             add(d, "08:30" if d.weekday() < 5 else "10:30", ["LinkedIn"], f"LinkedIn #{q['n']} (file)", "linkedin/queue.json", "à publier", media=q["media"], texte=q["texte_linkedin"])
         else:

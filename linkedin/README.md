@@ -15,6 +15,10 @@ Chaque post : `n` (numéro), `type` (video / carrousel / image), `media` (liens 
 4. Écrire dans `journal-muse.md` : `LinkedIn #n · date · lien du post`.
 5. Sauter un post s'il parle d'une promo terminée (Black Friday, Cyber Monday, « Christmas in X days »…) ou d'une date passée : noter `LinkedIn #n · sauté (promo finie)`.
 
+## Posts datés (dès le #172)
+
+À partir du #172, chaque post a un champ `date` : le poster CE jour-là (08:30 Bangkok), même s'il en reste d'anciens non postés. Deux posts le même jour : les deux, à 08:30 et 12:00. Janvier est rempli jusqu'au 31/01 ; Claude ajoute la suite à chaque nouveau lot du calendrier.
+
 ## Règles
 
 - Rien d'autre que ces textes ; ne pas inventer de chiffres ni de promos.

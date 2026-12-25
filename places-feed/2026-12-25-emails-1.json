@@ -1,0 +1,642 @@
+{
+  "version": 1,
+  "command": "social_saved_sync",
+  "requestedBy": "Founder",
+  "generatedAt": "2026-12-25T01:15:00.000Z",
+  "items": [
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.breakfastthieves.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Breakfast Thieves",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Bangsar",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "29-5 Jalan Riong, Bangsar, 59100 Kuala Lumpur",
+        "latitude": 3.124327,
+        "longitude": 101.674182,
+        "verificationUrl": "https://www.breakfastthieves.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5596043628",
+        "website": "https://www.breakfastthieves.com/",
+        "officialInstagram": "https://www.instagram.com/breakfastthieveskl/",
+        "description": "Glasshouse interior with suspended stairs.",
+        "confidence": "HIGH",
+        "email": "kl@breakfastthieves.com"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://donabakehouse.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Doña Bakehouse",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Imbi",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "L1-01, TSLAW Tower, 39 Jalan Kamuning, Imbi, 55100 Kuala Lumpur",
+        "latitude": 3.144251,
+        "longitude": 101.719912,
+        "verificationUrl": "https://donabakehouse.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12644499329",
+        "website": "https://donabakehouse.com/",
+        "officialInstagram": "https://www.instagram.com/donabakehouse/",
+        "description": "Pastry café in Imbi, calm in the morning.",
+        "confidence": "HIGH",
+        "email": "connect@donabakehouse.com"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.ksanamatcha.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Ksana Central Park",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Silom",
+        "category": "cafe",
+        "mode": "WORK",
+        "address": "4F Central Park, Rama IV Road, Silom, Bang Rak, Bangkok 10500",
+        "latitude": 13.7283196,
+        "longitude": 100.5378142,
+        "verificationUrl": "https://www.ksanamatcha.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/756634304",
+        "website": "https://www.ksanamatcha.com/",
+        "officialInstagram": "https://www.instagram.com/ksana.bkk/",
+        "description": "All-white, cave-like matcha café. Pure aesthetic spot.",
+        "confidence": "HIGH",
+        "track": "extraordinary",
+        "email": "info@ksanamatcha.com"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Siem Reap",
+        "url": "https://thebeanembassy.com/contact/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Bean Embassy",
+        "aliases": [],
+        "city": "Siem Reap",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Wat Damnak",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "52 Chocolate Road, off Sala Kamreuk Market, Wat Damnak Village, Siem Reap, Cambodia",
+        "latitude": 13.3497576,
+        "longitude": 103.8609396,
+        "verificationUrl": "https://thebeanembassy.com/contact/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11951304569",
+        "website": "https://thebeanembassy.com/",
+        "officialInstagram": null,
+        "description": "Award-winning specialty coffee in Wat Damnak.",
+        "confidence": "HIGH",
+        "email": "orders@thebeanembassy.com"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.kopenhagencoffee.com/pages/contact-us",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Kopenhagen Coffee Mont Kiara",
+        "aliases": [
+          "Kopenhagen Coffee"
+        ],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Mont Kiara",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Shoplot 7, Vista Kiara, Jalan Kiara 3, Mont Kiara, 50480 Kuala Lumpur",
+        "latitude": 3.1665908,
+        "longitude": 101.6490082,
+        "verificationUrl": "https://www.kopenhagencoffee.com/pages/contact-us",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5278580894",
+        "website": "https://www.kopenhagencoffee.com/",
+        "officialInstagram": "https://www.instagram.com/kopenhagencoffee/",
+        "description": "Sunny minimalist café that works well for laptop sessions.",
+        "confidence": "HIGH",
+        "email": "retail@kopenhagencoffee.com"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://greenlightsamui.com/contact/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Greenlight Cafe",
+        "aliases": [
+          "GREENLIGHT Café"
+        ],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Fisherman's Village",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "3/28 Moo 1, Fisherman's Village, Bo Phut, Ko Samui, Surat Thani 84320",
+        "latitude": 9.559464,
+        "longitude": 100.0319284,
+        "verificationUrl": "https://greenlightsamui.com/contact/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5348170821",
+        "website": "https://greenlightsamui.com/",
+        "officialInstagram": "https://www.instagram.com/greenlightcafebarsamui/",
+        "description": "All-day café-bar in Fisherman's Village.",
+        "confidence": "HIGH",
+        "email": "admin@greenlightsamui.com"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://www.jungleclubsamui.com/contact/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Jungle Club",
+        "aliases": [],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Chaweng Noi",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "44/11 Soi Panyadee, Bo Phut, Ko Samui, Surat Thani 84320",
+        "latitude": 9.499813,
+        "longitude": 100.0471864,
+        "verificationUrl": "https://www.jungleclubsamui.com/contact/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/1561556696",
+        "website": "https://www.jungleclubsamui.com/",
+        "officialInstagram": null,
+        "description": "Hillside restaurant over Chaweng Bay with good wifi.",
+        "confidence": "HIGH",
+        "email": "reception@jungleclubsamui.com"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://www.anantara.com/uploads/minor/anantara/documents/anantara-lawana-koh-samui-resort/hotel-info/anantara_lawana_factsheet_august23.pdf#page=32",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Palette Cafe & Studio",
+        "aliases": [],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Chaweng",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "Anantara Lawana Koh Samui Resort, 92/1 Moo 2, Bo Phut, Ko Samui, Surat Thani 84320",
+        "latitude": 9.5419674,
+        "longitude": 100.0745963,
+        "verificationUrl": "https://www.anantara.com/uploads/minor/anantara/documents/anantara-lawana-koh-samui-resort/hotel-info/anantara_lawana_factsheet_august23.pdf#page=32",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/2649218887",
+        "website": "https://www.anantara.com/en/lawana-koh-samui/restaurants/palette-cafe-and-studio",
+        "officialInstagram": null,
+        "description": "Art-themed coffee bar in a beach resort.",
+        "confidence": "HIGH",
+        "email": "lawanasamui@anantara.com"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Phnom Penh",
+        "url": "https://www.vattanaccapital.com/offices/co-working-hub/the-atom/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Atom (Vattanac Capital)",
+        "aliases": [],
+        "city": "Phnom Penh",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Daun Penh",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Vattanac Capital, 66 Preah Monivong Blvd, Phnom Penh",
+        "latitude": 11.5734934,
+        "longitude": 104.9187746,
+        "verificationUrl": "https://www.vattanaccapital.com/offices/co-working-hub/the-atom/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/222340979",
+        "website": "https://theatomvattanac.com/contact-us",
+        "officialInstagram": "https://www.instagram.com/theatom.vattanac/",
+        "description": "Business coworking inside Vattanac Capital tower, Mon-Fri 8am-8pm.",
+        "confidence": "HIGH",
+        "email": "sales@theatomvattanac.com"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://zenichub.com/en/faq",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "ZenicHub",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Khlong Toei",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "170/72 Ocean Tower 1, 23rd floor, Ratchadaphisek Rd, Khlong Toei, Bangkok 10110",
+        "latitude": 13.7303936,
+        "longitude": 100.5603191,
+        "verificationUrl": "https://zenichub.com/en/faq",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/380940565",
+        "website": "https://zenichub.com/en/faq",
+        "email": "info@zenichub.com",
+        "officialInstagram": null,
+        "description": "Coworking with hot desks and day access near Asoke.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://www.chillinnthailand.com/co-working",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Chill Inn CoWorking",
+        "aliases": [],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Koh Samui",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "438/118, Koh Samui, Surat Thani 84310, Thailand",
+        "latitude": 9.4510639,
+        "longitude": 100.029576,
+        "verificationUrl": "https://www.chillinnthailand.com/co-working",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4066333428",
+        "website": "https://www.chillinnthailand.com/co-working",
+        "email": "samui@chillinnthailand.com",
+        "officialInstagram": null,
+        "description": "Coworking desks, fast internet, meeting rooms and a café between Chaweng and Lamai.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://lubd.com/destination/bangkok-siam",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Lub d Bangkok Siam",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Siam",
+        "category": "hostel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "925 Rama I Rd, Wang Mai, Pathum Wan, Bangkok 10330",
+        "latitude": 13.7469606,
+        "longitude": 100.5286265,
+        "verificationUrl": "https://lubd.com/destination/bangkok-siam",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/234375356",
+        "website": "https://lubd.com/destination/bangkok-siam",
+        "officialInstagram": null,
+        "email": "contact.siam@lubd.com",
+        "description": "Social hostel in Siam with a co-working space.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Siem Reap",
+        "url": "https://lubd.com/destination/cambodia-siem-reap/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Lub d Siem Reap",
+        "aliases": [],
+        "city": "Siem Reap",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Wat Bo",
+        "category": "hostel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "7 Makara Street, Wat Bo Village, Siem Reap 17254, Cambodia",
+        "latitude": 13.3523396,
+        "longitude": 103.8587033,
+        "verificationUrl": "https://lubd.com/destination/cambodia-siem-reap/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6690210185",
+        "website": "https://lubd.com/destination/cambodia-siem-reap/",
+        "officialInstagram": null,
+        "email": "contact.siemreap@lubd.com",
+        "description": "Social hostel in Wat Bo with co-working and creative corners.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://lubd.com/destination/koh-samui/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Lub d Koh Samui Chaweng Beach",
+        "aliases": [],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Chaweng",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "159/99 Moo 2, Bophut, Koh Samui, Surat Thani 84320",
+        "latitude": 9.5311235,
+        "longitude": 100.0657952,
+        "verificationUrl": "https://lubd.com/destination/koh-samui/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12347252203",
+        "website": "https://lubd.com/destination/koh-samui/",
+        "officialInstagram": null,
+        "email": "contact.samui@lubd.com",
+        "description": "Beachfront social hotel in Chaweng with a restaurant and bar.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Siem Reap",
+        "url": "https://www.jayahousehotels.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Jaya House River Park",
+        "aliases": [],
+        "city": "Siem Reap",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Riverside",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "River Road, Treang Village, Slor Kram Commune, Siem Reap",
+        "latitude": 13.370168,
+        "longitude": 103.8646532,
+        "verificationUrl": "https://www.jayahousehotels.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/504600487",
+        "website": "https://www.jayahousehotels.com/",
+        "officialInstagram": null,
+        "email": "info@jayahouseriverpark.com",
+        "description": "Plastic-free boutique hotel on the Siem Reap river with a strong community programme and a calm, green work setting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Siem Reap",
+        "url": "https://reservoirhotels.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Reservoir, Yoga and Wellness Retreat",
+        "aliases": [],
+        "city": "Siem Reap",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Svay Dangkum",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Funky Lane, Siem Reap, Cambodia",
+        "latitude": 13.3574057,
+        "longitude": 103.8507171,
+        "verificationUrl": "https://reservoirhotels.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6349344796",
+        "website": "https://reservoirhotels.com/",
+        "officialInstagram": null,
+        "email": "reservations@reservoirhotels.com",
+        "description": "Yoga and wellness retreat in central Siem Reap, home of the Mocha & Krem restaurant.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Siem Reap",
+        "url": "https://angkorvillagehotel.asia/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Angkor Village Hotel",
+        "aliases": [],
+        "city": "Siem Reap",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Wat Bo",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Street 26, Wat Bo Road, Siem Reap, Cambodia",
+        "latitude": 13.3533847,
+        "longitude": 103.858807,
+        "verificationUrl": "https://angkorvillagehotel.asia/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3112070623",
+        "website": "https://angkorvillagehotel.asia/",
+        "officialInstagram": null,
+        "email": "reservations@angkorvillage.com",
+        "description": "Hotel in the Wat Bo quarter with its own lounge bar.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Phnom Penh",
+        "url": "https://www.ostrohotel.com",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Ostro Hotel",
+        "aliases": [],
+        "city": "Phnom Penh",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Riverside",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "#28-30, Street 130, Sangkat Phsar Kandal 1, Khan Daun Penh, Phnom Penh 12204, Cambodia",
+        "latitude": 11.571634,
+        "longitude": 104.9286114,
+        "verificationUrl": "https://www.ostrohotel.com",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/7896284031",
+        "website": "https://www.ostrohotel.com",
+        "officialInstagram": null,
+        "email": "reservation@ostrohotel.com",
+        "description": "City hotel near the riverside with free high-speed Wi-Fi and an all-day bistro serving coffee.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "http://podsbackpacker.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "PODs The Backpackers Home & Cafe",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Brickfields",
+        "category": "hostel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "G-6, No 30, Jalan Thambipillay, Brickfields, 50470 Kuala Lumpur, Malaysia",
+        "latitude": 3.1317956,
+        "longitude": 101.6878915,
+        "verificationUrl": "http://podsbackpacker.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4281623093",
+        "website": "http://podsbackpacker.com/",
+        "officialInstagram": null,
+        "email": "admin@podsbackpacker.com",
+        "description": "Backpackers hostel in Brickfields with a cafe, a rooftop and printing.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://ymcakl.com/our-facilities/hostel/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "YMCA of Kuala Lumpur Hostel",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Brickfields",
+        "category": "hostel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "95, Jalan Padang Belia, Brickfields, 50470 Kuala Lumpur, Malaysia",
+        "latitude": 3.1335203,
+        "longitude": 101.689741,
+        "verificationUrl": "https://ymcakl.com/our-facilities/hostel/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13152175458",
+        "website": "https://ymcakl.com/our-facilities/hostel/",
+        "officialInstagram": null,
+        "email": "reservation@ymcakl.com",
+        "description": "Hostel in Brickfields with Wi-Fi and a cafe where you can get some work done.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://thelibrarysamui.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Library Koh Samui",
+        "aliases": [],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Chaweng",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "14/1 Moo 2, Chaweng Beach, Bophut, Koh Samui, Surat Thani 84320, Thailand",
+        "latitude": 9.5274446,
+        "longitude": 100.060472,
+        "verificationUrl": "https://thelibrarysamui.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11800131369",
+        "website": "https://thelibrarysamui.com/",
+        "officialInstagram": null,
+        "email": "rsvn@thelibrarysamui.com",
+        "description": "Design hotel on Chaweng Beach.",
+        "confidence": "HIGH"
+      }
+    }
+  ]
+}

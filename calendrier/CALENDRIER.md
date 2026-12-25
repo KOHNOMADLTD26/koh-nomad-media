@@ -4,6 +4,10 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 
 🤖 Metricool publie seul · 🟢 Muse publie · ⏳ attend le lancement du produit · 🛠️ Claude doit produire le visuel
 
+## Produits en attente de lancement
+
+- **The 100 · Abundance Collection (10 nouveaux livres)** (prévu 2026-12-27) : NE RIEN POSTER tant que les 10 pages https://koh-nomad.app/the-100/<titre> ne s'ouvrent pas avec l'achat (migrations 20261225130000/130100 + Publish Lovable, puis 1er affichage de chaque page). Claude passe alors `lancement` à la date du jour et ajoute les posts LinkedIn à linkedin/queue.json et l'article Pulse au flux. Un livre par jour, ordre conseillé : Gratitude, Affirmations, Money, Calm, Manifestation, Positive, Belief, Self-Worth, Brain, Letting Go. Offre $11 jusqu'au 31/01 : si le lancement glisse, garder tous les posts avant le 31/01.
+
 
 ## dim 13/12/2026
 
@@ -233,11 +237,18 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
+| 07:00 | Pulse | The 100 · Abundance Collection (10 nouveaux livres) | `calendrier/campagnes/abundance-collection/campagne.json` | ⏳ |
 | 07:00 | Pulse | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 08:30 | LinkedIn | The 100 · Abundance Collection (10 nouveaux livres) | `calendrier/campagnes/abundance-collection/campagne.json` | ⏳ |
 | 08:30 | LinkedIn (document/carrousel) | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 12:00 | LinkedIn (document/carrousel) | The 100 · Abundance Collection (10 nouveaux livres) | `calendrier/campagnes/abundance-collection/campagne.json` | ⏳ |
 | 12:00 | TikTok (photo mode) | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 14:00 | Pinterest | The 100 · Abundance Collection (10 nouveaux livres) | `calendrier/campagnes/abundance-collection/campagne.json` | ⏳ |
+| 14:30 | Pinterest | The 100 · Abundance Collection (10 nouveaux livres) | `calendrier/campagnes/abundance-collection/campagne.json` | ⏳ |
 | 17:00 | YouTube Shorts, TikTok | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 18:30 | TikTok (vidéo), YouTube Shorts | The 100 · Abundance Collection (10 nouveaux livres) | `calendrier/campagnes/abundance-collection/campagne.json` | ⏳ |
+| 19:00 | TikTok (photo mode) | The 100 · Abundance Collection (10 nouveaux livres) | `calendrier/campagnes/abundance-collection/campagne.json` | ⏳ |
 | 19:00 | TikTok, YouTube Shorts | Boarding Pass (mini guide d'arrivée) | `calendrier/campagnes/boarding-pass/campagne.json` | 🟢 |
 | 20:30 | Pinterest | Épingle 20:30 : How to pick the right business bank as a freelancer | `pinterest/file-20h30/pins.json` | 🟢 |
 
@@ -250,9 +261,13 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | 08:30 | LinkedIn | City guides « Where to work » | `calendrier/campagnes/city-guides/campagne.json` | 🟢 |
 | 08:30 | LinkedIn (document/carrousel) | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 12:00 | LinkedIn (document/carrousel) | The 100 · Abundance Collection (10 nouveaux livres) | `calendrier/campagnes/abundance-collection/campagne.json` | ⏳ |
 | 12:00 | TikTok (photo mode) | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 14:30 | Pinterest | The 100 · Abundance Collection (10 nouveaux livres) | `calendrier/campagnes/abundance-collection/campagne.json` | ⏳ |
 | 17:00 | YouTube Shorts | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
 | 17:30 | YouTube Shorts | Short : Before, I waited. Now I ship 🚀 | `Metricool (vidéo à télécharger)` | 🟢 |
+| 18:30 | TikTok (vidéo), YouTube Shorts | The 100 · Abundance Collection (10 nouveaux livres) | `calendrier/campagnes/abundance-collection/campagne.json` | ⏳ |
+| 19:00 | TikTok (photo mode) | The 100 · Abundance Collection (10 nouveaux livres) | `calendrier/campagnes/abundance-collection/campagne.json` | ⏳ |
 | 20:30 | Pinterest | Épingle 20:30 : Phnom Penh for digital nomads: 5 things to know before 2027 | `pinterest/file-20h30/pins.json` | 🟢 |
 
 ## mar 29/12/2026
@@ -262,8 +277,12 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | 07:00 | Pulse | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
 | 08:30 | LinkedIn (document/carrousel) | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 12:00 | LinkedIn (document/carrousel) | The 100 · Abundance Collection (10 nouveaux livres) | `calendrier/campagnes/abundance-collection/campagne.json` | ⏳ |
 | 12:00 | TikTok (photo mode) | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 14:30 | Pinterest | The 100 · Abundance Collection (10 nouveaux livres) | `calendrier/campagnes/abundance-collection/campagne.json` | ⏳ |
 | 17:00 | YouTube Shorts, TikTok | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 18:30 | TikTok (vidéo), YouTube Shorts | The 100 · Abundance Collection (10 nouveaux livres) | `calendrier/campagnes/abundance-collection/campagne.json` | ⏳ |
+| 19:00 | TikTok (photo mode) | The 100 · Abundance Collection (10 nouveaux livres) | `calendrier/campagnes/abundance-collection/campagne.json` | ⏳ |
 | 20:30 | Pinterest | Épingle 20:30 : 5 ways to spot fake airline emails and travel phishing scams | `pinterest/file-20h30/pins.json` | 🟢 |
 
 ## mer 30/12/2026
@@ -274,9 +293,13 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | 07:00 | Pulse | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
 | 08:30 | LinkedIn (document/carrousel) | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 12:00 | LinkedIn (document/carrousel) | The 100 · Abundance Collection (10 nouveaux livres) | `calendrier/campagnes/abundance-collection/campagne.json` | ⏳ |
 | 12:00 | TikTok (photo mode) | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 14:30 | Pinterest | The 100 · Abundance Collection (10 nouveaux livres) | `calendrier/campagnes/abundance-collection/campagne.json` | ⏳ |
 | 17:00 | YouTube Shorts, TikTok | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
 | 17:30 | YouTube Shorts | Short : 2027: new cities, same laptop ✨ | `Metricool (vidéo à télécharger)` | 🟢 |
+| 18:30 | TikTok (vidéo), YouTube Shorts | The 100 · Abundance Collection (10 nouveaux livres) | `calendrier/campagnes/abundance-collection/campagne.json` | ⏳ |
+| 19:00 | TikTok (photo mode) | The 100 · Abundance Collection (10 nouveaux livres) | `calendrier/campagnes/abundance-collection/campagne.json` | ⏳ |
 | 20:30 | Pinterest | Épingle 20:30 : How to start a clothing brand with no inventory: on-demand fashion | `pinterest/file-20h30/pins.json` | 🟢 |
 
 ## jeu 31/12/2026
@@ -287,8 +310,12 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | 08:30 | LinkedIn (document/carrousel) | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
 | 10:00 | LinkedIn | Founding Nomad (offre de décembre) | `calendrier/campagnes/founding-nomad/campagne.json` | 🟢 |
+| 12:00 | LinkedIn (document/carrousel) | The 100 · Abundance Collection (10 nouveaux livres) | `calendrier/campagnes/abundance-collection/campagne.json` | ⏳ |
 | 12:00 | TikTok (photo mode) | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 14:30 | Pinterest | The 100 · Abundance Collection (10 nouveaux livres) | `calendrier/campagnes/abundance-collection/campagne.json` | ⏳ |
 | 17:00 | YouTube Shorts, TikTok | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 18:30 | TikTok (vidéo), YouTube Shorts | The 100 · Abundance Collection (10 nouveaux livres) | `calendrier/campagnes/abundance-collection/campagne.json` | ⏳ |
+| 19:00 | TikTok (photo mode) | The 100 · Abundance Collection (10 nouveaux livres) | `calendrier/campagnes/abundance-collection/campagne.json` | ⏳ |
 | 20:30 | Pinterest | Épingle 20:30 : How to choose the right AI model for your work | `pinterest/file-20h30/pins.json` | 🟢 |
 
 ## ven 01/01/2027
@@ -299,9 +326,13 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | 07:00 | Pulse | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 08:30 | LinkedIn (document/carrousel) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
+| 12:00 | LinkedIn (document/carrousel) | The 100 · Abundance Collection (10 nouveaux livres) | `calendrier/campagnes/abundance-collection/campagne.json` | ⏳ |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
+| 14:30 | Pinterest | The 100 · Abundance Collection (10 nouveaux livres) | `calendrier/campagnes/abundance-collection/campagne.json` | ⏳ |
 | 17:00 | YouTube Shorts, TikTok | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 17:00 | TikTok | Teaser Next destination ??? (Passport) | `calendrier/campagnes/next-destination/campagne.json` | 🟢 |
+| 18:30 | TikTok (vidéo), YouTube Shorts | The 100 · Abundance Collection (10 nouveaux livres) | `calendrier/campagnes/abundance-collection/campagne.json` | ⏳ |
+| 19:00 | TikTok (photo mode) | The 100 · Abundance Collection (10 nouveaux livres) | `calendrier/campagnes/abundance-collection/campagne.json` | ⏳ |
 | 20:30 | Pinterest | Épingle 20:30 : 5 laptop security habits for remote workers and digital nomads | `pinterest/file-20h30/pins.json` | 🟢 |
 
 ## sam 02/01/2027
@@ -311,9 +342,13 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | 01:00 | TikTok | Rest is part of the work 🌿 | `Metricool` | 🤖 |
 | 07:00 | Pulse | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
+| 12:00 | LinkedIn (document/carrousel) | The 100 · Abundance Collection (10 nouveaux livres) | `calendrier/campagnes/abundance-collection/campagne.json` | ⏳ |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
+| 14:30 | Pinterest | The 100 · Abundance Collection (10 nouveaux livres) | `calendrier/campagnes/abundance-collection/campagne.json` | ⏳ |
 | 17:00 | YouTube Shorts | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 17:30 | YouTube Shorts | Short : Rest is part of the work 🌿 | `Metricool (vidéo à télécharger)` | 🟢 |
+| 18:30 | TikTok (vidéo), YouTube Shorts | The 100 · Abundance Collection (10 nouveaux livres) | `calendrier/campagnes/abundance-collection/campagne.json` | ⏳ |
+| 19:00 | TikTok (photo mode) | The 100 · Abundance Collection (10 nouveaux livres) | `calendrier/campagnes/abundance-collection/campagne.json` | ⏳ |
 | 20:30 | Pinterest | Épingle 20:30 : 5 smart money moves when stock markets and bitcoin fall | `pinterest/file-20h30/pins.json` | 🟢 |
 
 ## dim 03/01/2027
@@ -323,9 +358,13 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | 01:00 | TikTok | Free AI prompt: plan your first week in a new city 🤖 | `Metricool` | 🤖 |
 | 07:00 | Pulse | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
+| 12:00 | LinkedIn (document/carrousel) | The 100 · Abundance Collection (10 nouveaux livres) | `calendrier/campagnes/abundance-collection/campagne.json` | ⏳ |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
+| 14:30 | Pinterest | The 100 · Abundance Collection (10 nouveaux livres) | `calendrier/campagnes/abundance-collection/campagne.json` | ⏳ |
 | 17:00 | YouTube Shorts | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 17:30 | YouTube Shorts | Short : Free AI prompt: plan your first week in a new city 🤖 | `Metricool (vidéo à télécharger)` | 🟢 |
+| 18:30 | TikTok (vidéo), YouTube Shorts | The 100 · Abundance Collection (10 nouveaux livres) | `calendrier/campagnes/abundance-collection/campagne.json` | ⏳ |
+| 19:00 | TikTok (photo mode) | The 100 · Abundance Collection (10 nouveaux livres) | `calendrier/campagnes/abundance-collection/campagne.json` | ⏳ |
 | 20:30 | Pinterest | Épingle 20:30 : Thailand high season for digital nomads: book early, work smart | `pinterest/file-20h30/pins.json` | 🟢 |
 
 ## lun 04/01/2027
@@ -336,9 +375,13 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | 07:00 | Pulse | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 08:30 | LinkedIn (document/carrousel) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
+| 12:00 | LinkedIn (document/carrousel) | The 100 · Abundance Collection (10 nouveaux livres) | `calendrier/campagnes/abundance-collection/campagne.json` | ⏳ |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
+| 14:30 | Pinterest | The 100 · Abundance Collection (10 nouveaux livres) | `calendrier/campagnes/abundance-collection/campagne.json` | ⏳ |
 | 17:00 | YouTube Shorts, TikTok | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 17:30 | YouTube Shorts | Short : Solo mum building a business abroad 💚 | `Metricool (vidéo à télécharger)` | 🟢 |
+| 18:30 | TikTok (vidéo), YouTube Shorts | The 100 · Abundance Collection (10 nouveaux livres) | `calendrier/campagnes/abundance-collection/campagne.json` | ⏳ |
+| 19:00 | TikTok (photo mode) | The 100 · Abundance Collection (10 nouveaux livres) | `calendrier/campagnes/abundance-collection/campagne.json` | ⏳ |
 | 20:30 | Pinterest | Épingle 20:30 : How to turn client calls into notes with AI transcription | `pinterest/file-20h30/pins.json` | 🟢 |
 
 ## mar 05/01/2027
@@ -348,8 +391,12 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | 07:00 | Pulse | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 08:30 | LinkedIn (document/carrousel) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
+| 12:00 | LinkedIn (document/carrousel) | The 100 · Abundance Collection (10 nouveaux livres) | `calendrier/campagnes/abundance-collection/campagne.json` | ⏳ |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
+| 14:30 | Pinterest | The 100 · Abundance Collection (10 nouveaux livres) | `calendrier/campagnes/abundance-collection/campagne.json` | ⏳ |
 | 17:00 | YouTube Shorts | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
+| 18:30 | TikTok (vidéo), YouTube Shorts | The 100 · Abundance Collection (10 nouveaux livres) | `calendrier/campagnes/abundance-collection/campagne.json` | ⏳ |
+| 19:00 | TikTok (photo mode) | The 100 · Abundance Collection (10 nouveaux livres) | `calendrier/campagnes/abundance-collection/campagne.json` | ⏳ |
 | 20:30 | Pinterest | Épingle 20:30 : How to get your business found by AI assistants | `pinterest/file-20h30/pins.json` | 🟢 |
 
 ## mer 06/01/2027

@@ -1,0 +1,635 @@
+{
+ "produit": "The 100 · Abundance Collection (10 nouveaux livres)",
+ "prix": "$11 jusqu'au 31/01/2027 puis $29 (e-book) ; workbook $9.99",
+ "lancement": null,
+ "lancement_prevu": "2026-12-27",
+ "condition": "NE RIEN POSTER tant que les 10 pages https://koh-nomad.app/the-100/<titre> ne s'ouvrent pas avec l'achat (migrations 20261225130000/130100 + Publish Lovable, puis 1er affichage de chaque page). Claude passe alors `lancement` à la date du jour et ajoute les posts LinkedIn à linkedin/queue.json et l'article Pulse au flux. Un livre par jour, ordre conseillé : Gratitude, Affirmations, Money, Calm, Manifestation, Positive, Belief, Self-Worth, Brain, Letting Go. Offre $11 jusqu'au 31/01 : si le lancement glisse, garder tous les posts avant le 31/01.",
+ "liens": {
+  "lien": "https://koh-nomad.app/library"
+ },
+ "posts": [
+  {
+   "j": 0,
+   "heure": "07:00",
+   "canaux": [
+    "Pulse"
+   ],
+   "media": [],
+   "texte": "Article Pulse « The Abundance Collection » : à AJOUTER au flux pulse-news le jour du lancement (brouillon : calendrier/campagnes/abundance-collection/pulse-article.json, published = date du jour).",
+   "note": "Pas avant que les 10 pages /the-100/<titre> répondent."
+  },
+  {
+   "j": 0,
+   "heure": "08:30",
+   "canaux": [
+    "LinkedIn"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/collection.jpg"
+   ],
+   "texte": "The 100 · Abundance Collection is out: ten new books on money, belief, calm and self-worth.\n\nNo promise that a thought makes money appear. Each book has 100 practical entries, each with a labelled source, a real-life example and three simple steps, plus a fillable workbook and a free preview.\n\nAbundance month: $11 per e-book until 31 January, then $29.\n\n👉 {lien}\n\n#selfgrowth #moneymindset #mentalhealth #kohnomad",
+   "note": "Lien = page de la collection"
+  },
+  {
+   "j": 0,
+   "heure": "14:00",
+   "canaux": [
+    "Pinterest"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/collection.jpg"
+   ],
+   "texte": "The 100 · Abundance Collection: 10 books for a calm, rich life\n\nMoney mindset, gratitude, calm, self-worth and more. 100 practical entries per book, with sources. $11 until 31 January, then $29.\n\n🔗 Tableau Abundance rituals, lien = {lien}"
+  },
+  {
+   "j": 0,
+   "heure": "14:30",
+   "canaux": [
+    "Pinterest"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-gratitude/pin.jpg"
+   ],
+   "texte": "5 ways to start with gratitude prompts\n\nQuestions for a journal that stays honest. Five first steps from 100 Gratitude Prompts, part of The 100 · Abundance Collection by KOH NOMAD.\n\n🔗 Tableau Abundance rituals, lien = https://koh-nomad.app/the-100/100-gratitude-prompts"
+  },
+  {
+   "j": 0,
+   "heure": "19:00",
+   "canaux": [
+    "TikTok (photo mode)"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-gratitude/slide-01.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-gratitude/slide-02.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-gratitude/slide-03.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-gratitude/slide-04.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-gratitude/slide-05.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-gratitude/slide-06.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-gratitude/slide-07.jpg"
+   ],
+   "texte": "100 Gratitude Prompts ✨ Questions for a journal that stays honest.\n\nStart with “The first good thing”. Which one would you try first? 👇\n\n📘 $11 until 31 January, then $29. Free preview: link in bio.\n\n#selfgrowth #abundance #journaling #kohnomad",
+   "musique": "Ajouter un son calme tendance"
+  },
+  {
+   "j": 0,
+   "heure": "18:30",
+   "canaux": [
+    "TikTok (vidéo)",
+    "YouTube Shorts"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-gratitude/reel.mp4"
+   ],
+   "texte": "100 Gratitude Prompts: questions for a journal that stays honest 🌙\n\n10 chapters, 100 entries, each with a source and three small steps. $11 until 31 January, then $29. Link in bio.\n\n#selfgrowth #abundance #mindset #kohnomad",
+   "musique": "Ajouter un son calme (fichier muet)"
+  },
+  {
+   "j": 0,
+   "heure": "12:00",
+   "canaux": [
+    "LinkedIn (document/carrousel)"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-gratitude/slide-01.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-gratitude/slide-02.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-gratitude/slide-03.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-gratitude/slide-04.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-gratitude/slide-05.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-gratitude/slide-06.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-gratitude/slide-07.jpg"
+   ],
+   "texte": "New in The 100 · Abundance Collection: 100 Gratitude Prompts.\n\nQuestions for a journal that stays honest. Ten chapters, from “Notice what is already here” to “Keep the good close”. Each entry has a labelled source, an example and three simple steps.\n\nA first one to try today: “The first good thing”.\n\n$11 until 31 January, then $29. Free preview on the page:\n👉 https://koh-nomad.app/the-100/100-gratitude-prompts\n\n#selfgrowth #wellbeing #kohnomad"
+  },
+  {
+   "j": 1,
+   "heure": "14:30",
+   "canaux": [
+    "Pinterest"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-affirmations/pin.jpg"
+   ],
+   "texte": "5 ways to start with believable affirmations\n\nSentences that nothing in you refuses. Five first steps from 100 Believable Affirmations, part of The 100 · Abundance Collection by KOH NOMAD.\n\n🔗 Tableau Abundance rituals, lien = https://koh-nomad.app/the-100/100-believable-affirmations"
+  },
+  {
+   "j": 1,
+   "heure": "19:00",
+   "canaux": [
+    "TikTok (photo mode)"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-affirmations/slide-01.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-affirmations/slide-02.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-affirmations/slide-03.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-affirmations/slide-04.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-affirmations/slide-05.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-affirmations/slide-06.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-affirmations/slide-07.jpg"
+   ],
+   "texte": "100 Believable Affirmations ✨ Sentences that nothing in you refuses.\n\nStart with “I am learning to be on my own side”. Which one would you try first? 👇\n\n📘 $11 until 31 January, then $29. Free preview: link in bio.\n\n#selfgrowth #abundance #journaling #kohnomad",
+   "musique": "Ajouter un son calme tendance"
+  },
+  {
+   "j": 1,
+   "heure": "18:30",
+   "canaux": [
+    "TikTok (vidéo)",
+    "YouTube Shorts"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-affirmations/reel.mp4"
+   ],
+   "texte": "100 Believable Affirmations: sentences that nothing in you refuses 🌙\n\n10 chapters, 100 entries, each with a source and three small steps. $11 until 31 January, then $29. Link in bio.\n\n#selfgrowth #abundance #mindset #kohnomad",
+   "musique": "Ajouter un son calme (fichier muet)"
+  },
+  {
+   "j": 1,
+   "heure": "12:00",
+   "canaux": [
+    "LinkedIn (document/carrousel)"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-affirmations/slide-01.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-affirmations/slide-02.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-affirmations/slide-03.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-affirmations/slide-04.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-affirmations/slide-05.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-affirmations/slide-06.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-affirmations/slide-07.jpg"
+   ],
+   "texte": "New in The 100 · Abundance Collection: 100 Believable Affirmations.\n\nSentences that nothing in you refuses. Ten chapters, from “Words that hold” to “The person you are becoming”. Each entry has a labelled source, an example and three simple steps.\n\nA first one to try today: “I am learning to be on my own side”.\n\n$11 until 31 January, then $29. Free preview on the page:\n👉 https://koh-nomad.app/the-100/100-believable-affirmations\n\n#selfgrowth #wellbeing #kohnomad"
+  },
+  {
+   "j": 2,
+   "heure": "14:30",
+   "canaux": [
+    "Pinterest"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-money/pin.jpg"
+   ],
+   "texte": "5 ways to start with money mindset shifts\n\nThe sentences you grew up with, and new ones. Five first steps from 100 Money Mindset Shifts, part of The 100 · Abundance Collection by KOH NOMAD.\n\n🔗 Tableau Abundance rituals, lien = https://koh-nomad.app/the-100/100-money-mindset-shifts"
+  },
+  {
+   "j": 2,
+   "heure": "19:00",
+   "canaux": [
+    "TikTok (photo mode)"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-money/slide-01.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-money/slide-02.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-money/slide-03.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-money/slide-04.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-money/slide-05.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-money/slide-06.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-money/slide-07.jpg"
+   ],
+   "texte": "100 Money Mindset Shifts ✨ The sentences you grew up with, and new ones.\n\nStart with “My money beliefs were learned”. Which one would you try first? 👇\n\n📘 $11 until 31 January, then $29. Free preview: link in bio.\n\n#selfgrowth #abundance #journaling #kohnomad",
+   "musique": "Ajouter un son calme tendance"
+  },
+  {
+   "j": 2,
+   "heure": "18:30",
+   "canaux": [
+    "TikTok (vidéo)",
+    "YouTube Shorts"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-money/reel.mp4"
+   ],
+   "texte": "100 Money Mindset Shifts: the sentences you grew up with, and new ones 🌙\n\n10 chapters, 100 entries, each with a source and three small steps. $11 until 31 January, then $29. Link in bio.\n\n#selfgrowth #abundance #mindset #kohnomad",
+   "musique": "Ajouter un son calme (fichier muet)"
+  },
+  {
+   "j": 2,
+   "heure": "12:00",
+   "canaux": [
+    "LinkedIn (document/carrousel)"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-money/slide-01.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-money/slide-02.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-money/slide-03.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-money/slide-04.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-money/slide-05.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-money/slide-06.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-money/slide-07.jpg"
+   ],
+   "texte": "New in The 100 · Abundance Collection: 100 Money Mindset Shifts.\n\nThe sentences you grew up with, and new ones. Ten chapters, from “See your money story” to “Save for freedom”. Each entry has a labelled source, an example and three simple steps.\n\nA first one to try today: “My money beliefs were learned”.\n\n$11 until 31 January, then $29. Free preview on the page:\n👉 https://koh-nomad.app/the-100/100-money-mindset-shifts\n\n#selfgrowth #wellbeing #kohnomad"
+  },
+  {
+   "j": 3,
+   "heure": "14:30",
+   "canaux": [
+    "Pinterest"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-calm/pin.jpg"
+   ],
+   "texte": "5 ways to start with calm mind resets\n\nPauses from ten seconds to one hour. Five first steps from 100 Calm Mind Resets, part of The 100 · Abundance Collection by KOH NOMAD.\n\n🔗 Tableau Abundance rituals, lien = https://koh-nomad.app/the-100/100-calm-mind-resets"
+  },
+  {
+   "j": 3,
+   "heure": "19:00",
+   "canaux": [
+    "TikTok (photo mode)"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-calm/slide-01.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-calm/slide-02.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-calm/slide-03.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-calm/slide-04.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-calm/slide-05.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-calm/slide-06.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-calm/slide-07.jpg"
+   ],
+   "texte": "100 Calm Mind Resets ✨ Pauses from ten seconds to one hour.\n\nStart with “Put your shoulders down”. Which one would you try first? 👇\n\n📘 $11 until 31 January, then $29. Free preview: link in bio.\n\n#selfgrowth #abundance #journaling #kohnomad",
+   "musique": "Ajouter un son calme tendance"
+  },
+  {
+   "j": 3,
+   "heure": "18:30",
+   "canaux": [
+    "TikTok (vidéo)",
+    "YouTube Shorts"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-calm/reel.mp4"
+   ],
+   "texte": "100 Calm Mind Resets: pauses from ten seconds to one hour 🌙\n\n10 chapters, 100 entries, each with a source and three small steps. $11 until 31 January, then $29. Link in bio.\n\n#selfgrowth #abundance #mindset #kohnomad",
+   "musique": "Ajouter un son calme (fichier muet)"
+  },
+  {
+   "j": 3,
+   "heure": "12:00",
+   "canaux": [
+    "LinkedIn (document/carrousel)"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-calm/slide-01.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-calm/slide-02.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-calm/slide-03.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-calm/slide-04.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-calm/slide-05.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-calm/slide-06.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-calm/slide-07.jpg"
+   ],
+   "texte": "New in The 100 · Abundance Collection: 100 Calm Mind Resets.\n\nPauses from ten seconds to one hour. Ten chapters, from “One minute is a place” to “Begin again”. Each entry has a labelled source, an example and three simple steps.\n\nA first one to try today: “Put your shoulders down”.\n\n$11 until 31 January, then $29. Free preview on the page:\n👉 https://koh-nomad.app/the-100/100-calm-mind-resets\n\n#selfgrowth #wellbeing #kohnomad"
+  },
+  {
+   "j": 4,
+   "heure": "14:30",
+   "canaux": [
+    "Pinterest"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-manifestation/pin.jpg"
+   ],
+   "texte": "5 ways to start with manifestation practices\n\nFrom a wish to a first step. Five first steps from 100 Manifestation Practices, part of The 100 · Abundance Collection by KOH NOMAD.\n\n🔗 Tableau Abundance rituals, lien = https://koh-nomad.app/the-100/100-manifestation-practices"
+  },
+  {
+   "j": 4,
+   "heure": "19:00",
+   "canaux": [
+    "TikTok (photo mode)"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-manifestation/slide-01.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-manifestation/slide-02.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-manifestation/slide-03.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-manifestation/slide-04.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-manifestation/slide-05.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-manifestation/slide-06.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-manifestation/slide-07.jpg"
+   ],
+   "texte": "100 Manifestation Practices ✨ From a wish to a first step.\n\nStart with “The ten wishes list”. Which one would you try first? 👇\n\n📘 $11 until 31 January, then $29. Free preview: link in bio.\n\n#selfgrowth #abundance #journaling #kohnomad",
+   "musique": "Ajouter un son calme tendance"
+  },
+  {
+   "j": 4,
+   "heure": "18:30",
+   "canaux": [
+    "TikTok (vidéo)",
+    "YouTube Shorts"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-manifestation/reel.mp4"
+   ],
+   "texte": "100 Manifestation Practices: from a wish to a first step 🌙\n\n10 chapters, 100 entries, each with a source and three small steps. $11 until 31 January, then $29. Link in bio.\n\n#selfgrowth #abundance #mindset #kohnomad",
+   "musique": "Ajouter un son calme (fichier muet)"
+  },
+  {
+   "j": 4,
+   "heure": "12:00",
+   "canaux": [
+    "LinkedIn (document/carrousel)"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-manifestation/slide-01.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-manifestation/slide-02.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-manifestation/slide-03.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-manifestation/slide-04.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-manifestation/slide-05.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-manifestation/slide-06.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-manifestation/slide-07.jpg"
+   ],
+   "texte": "New in The 100 · Abundance Collection: 100 Manifestation Practices.\n\nFrom a wish to a first step. Ten chapters, from “Hear what you want” to “Write the future”. Each entry has a labelled source, an example and three simple steps.\n\nA first one to try today: “The ten wishes list”.\n\n$11 until 31 January, then $29. Free preview on the page:\n👉 https://koh-nomad.app/the-100/100-manifestation-practices\n\n#selfgrowth #wellbeing #kohnomad"
+  },
+  {
+   "j": 5,
+   "heure": "14:30",
+   "canaux": [
+    "Pinterest"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-positive/pin.jpg"
+   ],
+   "texte": "5 ways to start with positive thinking habits\n\nRealistic optimism, one day at a time. Five first steps from 100 Positive Thinking Habits, part of The 100 · Abundance Collection by KOH NOMAD.\n\n🔗 Tableau Abundance rituals, lien = https://koh-nomad.app/the-100/100-positive-thinking-habits"
+  },
+  {
+   "j": 5,
+   "heure": "19:00",
+   "canaux": [
+    "TikTok (photo mode)"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-positive/slide-01.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-positive/slide-02.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-positive/slide-03.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-positive/slide-04.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-positive/slide-05.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-positive/slide-06.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-positive/slide-07.jpg"
+   ],
+   "texte": "100 Positive Thinking Habits ✨ Realistic optimism, one day at a time.\n\nStart with “Say the hard part first”. Which one would you try first? 👇\n\n📘 $11 until 31 January, then $29. Free preview: link in bio.\n\n#selfgrowth #abundance #journaling #kohnomad",
+   "musique": "Ajouter un son calme tendance"
+  },
+  {
+   "j": 5,
+   "heure": "18:30",
+   "canaux": [
+    "TikTok (vidéo)",
+    "YouTube Shorts"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-positive/reel.mp4"
+   ],
+   "texte": "100 Positive Thinking Habits: realistic optimism, one day at a time 🌙\n\n10 chapters, 100 entries, each with a source and three small steps. $11 until 31 January, then $29. Link in bio.\n\n#selfgrowth #abundance #mindset #kohnomad",
+   "musique": "Ajouter un son calme (fichier muet)"
+  },
+  {
+   "j": 5,
+   "heure": "12:00",
+   "canaux": [
+    "LinkedIn (document/carrousel)"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-positive/slide-01.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-positive/slide-02.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-positive/slide-03.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-positive/slide-04.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-positive/slide-05.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-positive/slide-06.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-positive/slide-07.jpg"
+   ],
+   "texte": "New in The 100 · Abundance Collection: 100 Positive Thinking Habits.\n\nRealistic optimism, one day at a time. Ten chapters, from “Begin with what is true” to “Keep the door open”. Each entry has a labelled source, an example and three simple steps.\n\nA first one to try today: “Say the hard part first”.\n\n$11 until 31 January, then $29. Free preview on the page:\n👉 https://koh-nomad.app/the-100/100-positive-thinking-habits\n\n#selfgrowth #wellbeing #kohnomad"
+  },
+  {
+   "j": 6,
+   "heure": "14:30",
+   "canaux": [
+    "Pinterest"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-belief/pin.jpg"
+   ],
+   "texte": "5 ways to start with belief shifts\n\nLook again at what you hold as true. Five first steps from 100 Belief Shifts, part of The 100 · Abundance Collection by KOH NOMAD.\n\n🔗 Tableau Abundance rituals, lien = https://koh-nomad.app/the-100/100-belief-shifts"
+  },
+  {
+   "j": 6,
+   "heure": "19:00",
+   "canaux": [
+    "TikTok (photo mode)"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-belief/slide-01.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-belief/slide-02.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-belief/slide-03.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-belief/slide-04.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-belief/slide-05.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-belief/slide-06.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-belief/slide-07.jpg"
+   ],
+   "texte": "100 Belief Shifts ✨ Look again at what you hold as true.\n\nStart with “There is the event, and there is my story”. Which one would you try first? 👇\n\n📘 $11 until 31 January, then $29. Free preview: link in bio.\n\n#selfgrowth #abundance #journaling #kohnomad",
+   "musique": "Ajouter un son calme tendance"
+  },
+  {
+   "j": 6,
+   "heure": "18:30",
+   "canaux": [
+    "TikTok (vidéo)",
+    "YouTube Shorts"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-belief/reel.mp4"
+   ],
+   "texte": "100 Belief Shifts: look again at what you hold as true 🌙\n\n10 chapters, 100 entries, each with a source and three small steps. $11 until 31 January, then $29. Link in bio.\n\n#selfgrowth #abundance #mindset #kohnomad",
+   "musique": "Ajouter un son calme (fichier muet)"
+  },
+  {
+   "j": 6,
+   "heure": "12:00",
+   "canaux": [
+    "LinkedIn (document/carrousel)"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-belief/slide-01.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-belief/slide-02.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-belief/slide-03.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-belief/slide-04.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-belief/slide-05.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-belief/slide-06.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-belief/slide-07.jpg"
+   ],
+   "texte": "New in The 100 · Abundance Collection: 100 Belief Shifts.\n\nLook again at what you hold as true. Ten chapters, from “Notice the story” to “Build new narratives”. Each entry has a labelled source, an example and three simple steps.\n\nA first one to try today: “There is the event, and there is my story”.\n\n$11 until 31 January, then $29. Free preview on the page:\n👉 https://koh-nomad.app/the-100/100-belief-shifts\n\n#selfgrowth #wellbeing #kohnomad"
+  },
+  {
+   "j": 7,
+   "heure": "14:30",
+   "canaux": [
+    "Pinterest"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-self-worth/pin.jpg"
+   ],
+   "texte": "5 ways to start with self-worth reminders\n\nA reflection journal for your own side. Five first steps from 100 Self-Worth Reminders, part of The 100 · Abundance Collection by KOH NOMAD.\n\n🔗 Tableau Abundance rituals, lien = https://koh-nomad.app/the-100/100-self-worth-reminders"
+  },
+  {
+   "j": 7,
+   "heure": "19:00",
+   "canaux": [
+    "TikTok (photo mode)"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-self-worth/slide-01.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-self-worth/slide-02.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-self-worth/slide-03.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-self-worth/slide-04.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-self-worth/slide-05.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-self-worth/slide-06.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-self-worth/slide-07.jpg"
+   ],
+   "texte": "100 Self-Worth Reminders ✨ A reflection journal for your own side.\n\nStart with “You were born with it”. Which one would you try first? 👇\n\n📘 $11 until 31 January, then $29. Free preview: link in bio.\n\n#selfgrowth #abundance #journaling #kohnomad",
+   "musique": "Ajouter un son calme tendance"
+  },
+  {
+   "j": 7,
+   "heure": "18:30",
+   "canaux": [
+    "TikTok (vidéo)",
+    "YouTube Shorts"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-self-worth/reel.mp4"
+   ],
+   "texte": "100 Self-Worth Reminders: a reflection journal for your own side 🌙\n\n10 chapters, 100 entries, each with a source and three small steps. $11 until 31 January, then $29. Link in bio.\n\n#selfgrowth #abundance #mindset #kohnomad",
+   "musique": "Ajouter un son calme (fichier muet)"
+  },
+  {
+   "j": 7,
+   "heure": "12:00",
+   "canaux": [
+    "LinkedIn (document/carrousel)"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-self-worth/slide-01.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-self-worth/slide-02.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-self-worth/slide-03.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-self-worth/slide-04.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-self-worth/slide-05.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-self-worth/slide-06.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-self-worth/slide-07.jpg"
+   ],
+   "texte": "New in The 100 · Abundance Collection: 100 Self-Worth Reminders.\n\nA reflection journal for your own side. Ten chapters, from “Worth comes first” to “Stay on your own side”. Each entry has a labelled source, an example and three simple steps.\n\nA first one to try today: “You were born with it”.\n\n$11 until 31 January, then $29. Free preview on the page:\n👉 https://koh-nomad.app/the-100/100-self-worth-reminders\n\n#selfgrowth #wellbeing #kohnomad"
+  },
+  {
+   "j": 8,
+   "heure": "14:30",
+   "canaux": [
+    "Pinterest"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-brain/pin.jpg"
+   ],
+   "texte": "5 ways to start with brain-friendly habits\n\nWork with your head, not against it. Five first steps from 100 Brain-Friendly Habits, part of The 100 · Abundance Collection by KOH NOMAD.\n\n🔗 Tableau Abundance rituals, lien = https://koh-nomad.app/the-100/100-brain-friendly-habits"
+  },
+  {
+   "j": 8,
+   "heure": "19:00",
+   "canaux": [
+    "TikTok (photo mode)"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-brain/slide-01.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-brain/slide-02.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-brain/slide-03.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-brain/slide-04.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-brain/slide-05.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-brain/slide-06.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-brain/slide-07.jpg"
+   ],
+   "texte": "100 Brain-Friendly Habits ✨ Work with your head, not against it.\n\nStart with “Throw out the brain myths”. Which one would you try first? 👇\n\n📘 $11 until 31 January, then $29. Free preview: link in bio.\n\n#selfgrowth #abundance #journaling #kohnomad",
+   "musique": "Ajouter un son calme tendance"
+  },
+  {
+   "j": 8,
+   "heure": "18:30",
+   "canaux": [
+    "TikTok (vidéo)",
+    "YouTube Shorts"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-brain/reel.mp4"
+   ],
+   "texte": "100 Brain-Friendly Habits: work with your head, not against it 🌙\n\n10 chapters, 100 entries, each with a source and three small steps. $11 until 31 January, then $29. Link in bio.\n\n#selfgrowth #abundance #mindset #kohnomad",
+   "musique": "Ajouter un son calme (fichier muet)"
+  },
+  {
+   "j": 8,
+   "heure": "12:00",
+   "canaux": [
+    "LinkedIn (document/carrousel)"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-brain/slide-01.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-brain/slide-02.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-brain/slide-03.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-brain/slide-04.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-brain/slide-05.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-brain/slide-06.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-brain/slide-07.jpg"
+   ],
+   "texte": "New in The 100 · Abundance Collection: 100 Brain-Friendly Habits.\n\nWork with your head, not against it. Ten chapters, from “Get to know the tenant” to “Slow and steady”. Each entry has a labelled source, an example and three simple steps.\n\nA first one to try today: “Throw out the brain myths”.\n\n$11 until 31 January, then $29. Free preview on the page:\n👉 https://koh-nomad.app/the-100/100-brain-friendly-habits\n\n#selfgrowth #wellbeing #kohnomad"
+  },
+  {
+   "j": 9,
+   "heure": "14:30",
+   "canaux": [
+    "Pinterest"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-letting-go/pin.jpg"
+   ],
+   "texte": "5 ways to start with letting go practices\n\nOpen hands, at your own pace. Five first steps from 100 Letting Go Practices, part of The 100 · Abundance Collection by KOH NOMAD.\n\n🔗 Tableau Abundance rituals, lien = https://koh-nomad.app/the-100/100-letting-go-practices"
+  },
+  {
+   "j": 9,
+   "heure": "19:00",
+   "canaux": [
+    "TikTok (photo mode)"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-letting-go/slide-01.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-letting-go/slide-02.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-letting-go/slide-03.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-letting-go/slide-04.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-letting-go/slide-05.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-letting-go/slide-06.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-letting-go/slide-07.jpg"
+   ],
+   "texte": "100 Letting Go Practices ✨ Open hands, at your own pace.\n\nStart with “Draw the line”. Which one would you try first? 👇\n\n📘 $11 until 31 January, then $29. Free preview: link in bio.\n\n#selfgrowth #abundance #journaling #kohnomad",
+   "musique": "Ajouter un son calme tendance"
+  },
+  {
+   "j": 9,
+   "heure": "18:30",
+   "canaux": [
+    "TikTok (vidéo)",
+    "YouTube Shorts"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-letting-go/reel.mp4"
+   ],
+   "texte": "100 Letting Go Practices: open hands, at your own pace 🌙\n\n10 chapters, 100 entries, each with a source and three small steps. $11 until 31 January, then $29. Link in bio.\n\n#selfgrowth #abundance #mindset #kohnomad",
+   "musique": "Ajouter un son calme (fichier muet)"
+  },
+  {
+   "j": 9,
+   "heure": "12:00",
+   "canaux": [
+    "LinkedIn (document/carrousel)"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-letting-go/slide-01.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-letting-go/slide-02.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-letting-go/slide-03.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-letting-go/slide-04.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-letting-go/slide-05.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-letting-go/slide-06.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/ab-letting-go/slide-07.jpg"
+   ],
+   "texte": "New in The 100 · Abundance Collection: 100 Letting Go Practices.\n\nOpen hands, at your own pace. Ten chapters, from “Look at your hands” to “Open hands”. Each entry has a labelled source, an example and three simple steps.\n\nA first one to try today: “Draw the line”.\n\n$11 until 31 January, then $29. Free preview on the page:\n👉 https://koh-nomad.app/the-100/100-letting-go-practices\n\n#selfgrowth #wellbeing #kohnomad"
+  }
+ ]
+}

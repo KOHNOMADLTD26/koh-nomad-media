@@ -1,6 +1,285 @@
 {
- "updated": "2026-12-24T06:00:00Z",
+ "updated": "2026-12-25T06:00:00Z",
  "articles": [
+  {
+   "slug": "news-2026-12-25-dutch-court-meta-smart-glasses",
+   "published": "2026-12-25",
+   "reviewed": "25 December 2026",
+   "title": "A Dutch court just pulled Meta's smart glasses from sale",
+   "description": "An Amsterdam court says the glasses make secret filming too easy. What was decided, and what to know before you wear a camera.",
+   "intro": "Smart glasses are sold as a hands-free camera and assistant. A court in Amsterdam has decided that the people being filmed need better protection.",
+   "image": "https://images.pexels.com/photos/40180238/pexels-photo-40180238.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "sections": [
+    {
+     "heading": "What the court decided",
+     "paragraphs": [
+      "The Amsterdam District Court ordered Meta to stop selling its smart glasses in the Netherlands straight away. It found that their discreet design and a recording light that does not do its job make hidden filming easier.",
+      "Meta also may not process recordings of people living in the Netherlands, or train AI on them. Penalties of €100,000 a day, up to €10 million, can apply from 18 January. This is an interim ruling, and Meta says it will appeal. The case was brought by the consumer group Consumentenbond with Offlimits and The Firewall."
+     ]
+    },
+    {
+     "heading": "What it means for you",
+     "paragraphs": [
+      "The order is about sales and about what Meta does with recordings. The court also noted that wearers are responsible for unlawful filming. If you create content on the road, asking first is the safe habit, whatever camera you use.",
+      "Building a product with a camera or a microphone? The message is that a small warning light may not be enough. Plan for the people around your user, not only the user."
+     ],
+     "links": [
+      {
+       "label": "More from Pulse",
+       "href": "/guides"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Ask before you film people in cafés and coworkings",
+    "Check local rules before you travel with smart glasses",
+    "If you build hardware, make recording obvious"
+   ],
+   "sources": [
+    {
+     "label": "SBS News / Reuters – Dutch court orders Meta to stop selling smart glasses",
+     "href": "https://www.sbs.com.au/news/article/dutch-court-orders-meta-to-stop-selling-smart-glasses/b2rm04t8m"
+    },
+    {
+     "label": "CNBC – Dutch court orders Meta to halt sales of smart glasses in Netherlands",
+     "href": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html"
+    }
+   ]
+  },
+  {
+   "slug": "news-2026-12-25-ai-costs-cap-developers-survey",
+   "published": "2026-12-25",
+   "reviewed": "25 December 2026",
+   "title": "AI bills are now delaying product launches",
+   "description": "In a survey of 1,000 developers, 26% say their AI use has been capped. How a small team can keep its own bill under control.",
+   "intro": "For two years the question was which AI tool to use. A new survey suggests the question for 2027 is how much of it you can afford.",
+   "image": "https://images.pexels.com/photos/6804612/pexels-photo-6804612.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "sections": [
+    {
+     "heading": "The numbers",
+     "paragraphs": [
+      "Software and AI consulting company Sombra surveyed 1,000 developers. 63% said their employer has taken at least one step to deal with rising AI costs, and 26% said their own use has been capped.",
+      "15% said a customer-facing feature was delayed or cancelled because of the cost, and 11% said other budgets were cut to pay for AI. Sombra sells AI consulting, so read the results with that in mind."
+     ]
+    },
+    {
+     "heading": "What it means for you",
+     "paragraphs": [
+      "Small teams feel this faster, because one forgotten subscription or one busy agent shows up on the bill at once. Give each tool a job, a monthly limit and a date to review it.",
+      "If you sell a product with AI inside, work out the cost per customer before you set the price. A flat price with unlimited use can cost you more than it earns."
+     ],
+     "links": [
+      {
+       "label": "More from Pulse",
+       "href": "/guides"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "List every AI tool you pay for",
+    "Set a monthly spending limit on each one",
+    "Work out your AI cost per customer"
+   ],
+   "sources": [
+    {
+     "label": "Tech in Asia – AI expenses prompt companies to restrict usage, survey reveals",
+     "href": "https://www.techinasia.com/news/ai-expenses-prompt-companies-restrict-usage-survey"
+    }
+   ]
+  },
+  {
+   "slug": "news-2026-12-25-christmas-eve-stocks-china-truce",
+   "published": "2026-12-25",
+   "reviewed": "25 December 2026",
+   "title": "Wall Street ended Christmas Eve higher. Here is why",
+   "description": "A longer US-China trade truce lifted stocks in a short session, while chip stocks slipped. The day in plain words.",
+   "intro": "US markets closed early on Thursday 24 December, and closed up. Trade news did most of the work.",
+   "image": "https://images.pexels.com/photos/28962712/pexels-photo-28962712.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "sections": [
+    {
+     "heading": "What happened",
+     "paragraphs": [
+      "The Dow gained 0.86%, the S&P 500 rose 0.71% and the Nasdaq added 0.63%. The United States and China agreed to extend their trade truce to 10 July 2027.",
+      "Chip stocks went the other way: the PHLX Semiconductor index fell 0.90%. President Trump said he will sign a bill banning sales of the most powerful AI chips to China, and China threatened countermeasures. US markets are closed on 25 December and reopen on Monday 28 December."
+     ]
+    },
+    {
+     "heading": "What it means for you",
+     "paragraphs": [
+      "If you import or sell physical products, a longer truce gives you a clearer window to plan orders in the first half of 2027. It is a pause with an end date, so avoid building a whole year around it.",
+      "Holiday sessions are short and quiet, so one good day says little about January. This is news and context, not financial advice."
+     ],
+     "links": [
+      {
+       "label": "Yesterday's background on the chip bill",
+       "href": "/guides/news-2026-12-23-wall-street-chip-bill-nvidia-nasdaq"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Note 10 July 2027 if you buy from China or the US",
+    "Remember that US markets reopen on 28 December",
+    "Do not make a big decision on one holiday session"
+   ],
+   "sources": [
+    {
+     "label": "StockTitan – Stock Market Today, December 24, 2026",
+     "href": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
+    },
+    {
+     "label": "CNBC – Stocks close higher in shortened session",
+     "href": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+    }
+   ]
+  },
+  {
+   "slug": "news-2026-12-25-power-bank-100wh-flight-rule-2027",
+   "published": "2026-12-25",
+   "reviewed": "25 December 2026",
+   "title": "Check your power bank before you fly in January",
+   "description": "From 1 January 2027, airline rules cap power banks at 100 Wh, with two per person. How to check yours in a minute.",
+   "intro": "That big power bank that keeps your laptop alive may no longer be welcome on board. The new airline rulebook starts on 1 January.",
+   "image": "https://images.pexels.com/photos/14706040/pexels-photo-14706040.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "sections": [
+    {
+     "heading": "What changes",
+     "paragraphs": [
+      "The new edition of IATA's Dangerous Goods Regulations applies from 1 January 2027. Until now, a power bank between 100 and 160 Wh could fly if the airline agreed. That exception is not carried into the new edition, so the limit is 100 Wh.",
+      "You can bring two power banks at most, in your cabin bag and never in checked luggage. They must not be recharged on board, and you should not use them to charge other devices in flight. Some airlines are stricter still."
+     ]
+    },
+    {
+     "heading": "What it means for you",
+     "paragraphs": [
+      "Look for the Wh number on the case. If you only see mAh, multiply mAh by the voltage (often 3.7) and divide by 1,000. A 20,000 mAh model is about 74 Wh and passes. A 30,000 mAh model is about 111 Wh and does not.",
+      "If the label has worn off, replace the power bank before you travel, because some airlines refuse one without a readable rating. And charge your laptop before boarding."
+     ],
+     "links": [
+      {
+       "label": "IATA battery advice",
+       "href": "https://www.iata.org/en/youandiata/travelers/batteries/"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Read the Wh rating on every power bank you own",
+    "Pack two at most, in your cabin bag",
+    "Check your airline's own page before you leave"
+   ],
+   "sources": [
+    {
+     "label": "IATA – Guidance to operators: power banks",
+     "href": "https://www.iata.org/contentassets/90f8038b0eea42069554b2f4530f49ea/guidance-to-operators---power-banks.pdf"
+    },
+    {
+     "label": "Euro Weekly News – New 2027 rules for power banks on flights",
+     "href": "https://euroweeklynews.com/world-news/new-2027-rules-for-power-banks-on-flights.html"
+    }
+   ]
+  },
+  {
+   "slug": "news-2026-12-25-siem-reap-seoul-direct-flights",
+   "published": "2026-12-25",
+   "reviewed": "25 December 2026",
+   "title": "Siem Reap gets a daily direct flight from Seoul",
+   "description": "Trinity Airways links Seoul and Siem Reap every day until 3 March. What the new route changes if you plan a stay near Angkor.",
+   "intro": "Siem Reap is getting easier to reach this winter. A daily non-stop flight from Seoul was scheduled to begin on 24 December.",
+   "image": "https://images.pexels.com/photos/15890568/pexels-photo-15890568.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "sections": [
+    {
+     "heading": "The new route",
+     "paragraphs": [
+      "Trinity Airways, the Korean airline formerly called T'way Air, flies between Seoul Incheon and Siem Reap every day. The seasonal service runs until 3 March 2027.",
+      "The published timetable has flight TW139 leaving Seoul at 20:10 and landing in Siem Reap at 23:55. TW140 leaves Siem Reap at 01:00 and reaches Seoul at 08:15."
+     ]
+    },
+    {
+     "heading": "What it means for you",
+     "paragraphs": [
+      "A direct flight means no stop in Bangkok or another hub if you come from Korea, or connect through Seoul. The late arrival is the catch: book your first night and your transfer before you fly.",
+      "Leaving at 01:00 means being at the airport the evening before the date on your ticket. It is an easy one to get wrong, so check the date twice."
+     ],
+     "links": [
+      {
+       "label": "Siem Reap on KOH NOMAD",
+       "href": "/guides/news-2027-01-04-siem-reap-is-live"
+      },
+      {
+       "label": "Find a work spot",
+       "href": "/explore"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Confirm times with the airline before you book",
+    "Reserve your transfer for a midnight arrival",
+    "Double-check the date on the 01:00 return flight"
+   ],
+   "sources": [
+    {
+     "label": "AeroRoutes – Trinity Airways Adds Seoul – Siem Reap From late-Dec 2026",
+     "href": "https://www.aeroroutes.com/eng/261130-twnw26sai"
+    },
+    {
+     "label": "Cambodia Expats Online – Daily Seoul Incheon to Siem Reap flights",
+     "href": "https://cambodiaexpatsonline.com/post698273.html"
+    }
+   ]
+  },
+  {
+   "slug": "news-2026-12-25-the-brief",
+   "published": "2026-12-25",
+   "reviewed": "25 December 2026",
+   "title": "The Brief, 25 December",
+   "description": "Smart glasses pulled from sale, AI bills, a Christmas Eve rally, a new power bank limit and a direct flight to Siem Reap.",
+   "intro": "Merry Christmas. Five short stories to read between two meals.",
+   "sections": [
+    {
+     "heading": "Today in 5 links",
+     "paragraphs": [
+      "AI: a Dutch court stops sales of Meta's glasses. Business: AI costs slow down teams. Money: stocks end Christmas Eve higher. Travel: check your power bank. Asia: Seoul to Siem Reap, direct."
+     ],
+     "links": [
+      {
+       "label": "Meta's smart glasses",
+       "href": "/guides/news-2026-12-25-dutch-court-meta-smart-glasses"
+      },
+      {
+       "label": "AI bills and small teams",
+       "href": "/guides/news-2026-12-25-ai-costs-cap-developers-survey"
+      },
+      {
+       "label": "Christmas Eve on Wall Street",
+       "href": "/guides/news-2026-12-25-christmas-eve-stocks-china-truce"
+      },
+      {
+       "label": "The 100 Wh power bank rule",
+       "href": "/guides/news-2026-12-25-power-bank-100wh-flight-rule-2027"
+      },
+      {
+       "label": "Seoul to Siem Reap",
+       "href": "/guides/news-2026-12-25-siem-reap-seoul-direct-flights"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Check your power bank",
+    "Set a limit on your AI tools",
+    "Enjoy the day off"
+   ],
+   "sources": [
+    {
+     "label": "KOH NOMAD – Pulse",
+     "href": "https://koh-nomad.app/guides"
+    }
+   ]
+  },
   {
    "slug": "news-2026-12-30-founding-nomad-last-call",
    "published": "2026-12-30",

@@ -62,7 +62,12 @@ def tag_links(e):
 
 # 1. Metricool (publie seul, ne rien faire)
 for m in J("calendrier/sources/metricool.json"):
-    if any(x in m["canal"] for x in META):  # Metricool ne peut plus publier sur Instagram/Facebook
+    if m.get("media"):  # instantané complet (getScheduledPosts) : Metricool publie TikTok seul, Muse reprend la vidéo en Short
+        add(m["date"], m["heure"], ["TikTok"], m["titre"], "Metricool", "programmé (auto)", par="Metricool", media=m["media"], texte=m.get("texte"))
+        if m["media"][0].endswith(".mp4"):
+            add(m["date"], "17:30", ["YouTube Shorts"], f"Short : {m['titre']}", "Metricool (vidéo à télécharger)", "à publier", media=m["media"],
+                texte=f"{m['titre']}\n\n{m.get('texte', '')}")
+    elif any(x in m["canal"] for x in META):  # Metricool ne peut plus publier sur Instagram/Facebook
         add(m["date"], m["heure"], ["TikTok", "YouTube Shorts"] if "Reel" in m["canal"] or "Instagram" == m["canal"] else [m["canal"]], f"(ex-Instagram) {m['titre']}", "Metricool", "à publier")
     else:
         add(m["date"], m["heure"], [m["canal"]], m["titre"], "Metricool", "programmé (auto)", par="Metricool")
@@ -81,6 +86,11 @@ for p in J("passport/posts-muse-dec13/planning.json"):
 for p in J("muse-posts/queue.json"):
     add(p["date"], "15:00", ["Instagram post", "Facebook page"], f"Muse post #{p['n']} ({p['theme']})",
         "muse-posts/queue.json", "à publier", media=p["media"], texte=p["texte_instagram"])
+
+# 4c. File Pinterest 20:30 de Muse (après les city guides, dès le 27/12) : épingles déjà faites et jamais publiées
+for p in J("pinterest/file-20h30/pins.json"):
+    add(p["date"], p["heure"], ["Pinterest"], f"Épingle 20:30 : {p['title']}", "pinterest/file-20h30/pins.json", p.get("statut", "à publier"),
+        media=[p["image"]], texte=f"{p['title']}\n\n{p['description']}\n\nTableau : {p['board']} · Lien : {p['link']}")
 
 # 4b. Pinterest : épingles du jour (pinterest/AAAA-MM-JJ/pins.json) + city guides (une par jour dès le 13/12)
 RAW = "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/"
@@ -108,10 +118,16 @@ for f in sorted(glob.glob(os.path.join(C, "campagnes", "*", "campagne.json"))):
             media=p.get("media"), texte=p["texte"].replace("{lien}", lien), extra={k: p[k] for k in ("mot_cle_dm", "musique", "note") if k in p})
 
 # 6. Créneaux récurrents (remplis chaque jour par Muse depuis les files)
+LI_Q = {q['n']: q for q in J("linkedin/queue.json")}
+LI_PICKS = [106, 108, 110, 112, 113, 114, 115, 117, 118, 120, 121, 128, 133]
 d = DEBUT
 while d <= FIN:
     if not any(e["date"] == d.isoformat() and "LinkedIn" in " ".join(e["canaux"]) for e in ev):
-        add(d, "08:30" if d.weekday() < 5 else "10:30", ["LinkedIn"], "Post suivant de linkedin/queue.json", "linkedin/queue.json", "à publier")
+        if d >= D(2026, 12, 27) and LI_PICKS:  # dès le 27/12 : post précis de la file (evergreen), plus de « post suivant »
+            q = LI_Q[LI_PICKS.pop(0)]
+            add(d, "08:30" if d.weekday() < 5 else "10:30", ["LinkedIn"], f"LinkedIn #{q['n']} (file)", "linkedin/queue.json", "à publier", media=q["media"], texte=q["texte_linkedin"])
+        else:
+            add(d, "08:30" if d.weekday() < 5 else "10:30", ["LinkedIn"], "Post suivant de linkedin/queue.json", "linkedin/queue.json", "à publier")
     d += dt.timedelta(days=1)
 
 # 7. Plan à produire (Claude) : fin décembre + janvier

@@ -549,6 +549,16 @@
     "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/fetes-2026/2026-12-30/slide-07.jpg"
    ],
    "texte": "Last call: Founding Nomad ✈️\n$49 a year, locked for life. The founding price closes 31 December.\n👉 https://koh-nomad.app/membership\n#digitalnomad #remotework #foundingmember #kohnomad"
+  },
+  {
+   "j": 6,
+   "heure": "07:00",
+   "canaux": [
+    "Pulse"
+   ],
+   "media": [],
+   "texte": "Article Pulse daté (en ligne le jour J) : https://koh-nomad.app/guides/news-2026-12-30-founding-nomad-last-call",
+   "note": "En ligne automatiquement (flux pulse-news). La routine du matin ajoute les actus."
   }
  ]
 }

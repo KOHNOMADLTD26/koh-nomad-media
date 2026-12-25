@@ -4,10 +4,6 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 
 🤖 Metricool publie seul · 🟢 Muse publie · ⏳ attend le lancement du produit · 🛠️ Claude doit produire le visuel
 
-## Produits en attente de lancement
-
-- **Teaser Next destination ??? (Passport)** (prévu 2026-12-18) : Poster seulement quand https://koh-nomad.app/next-destination affiche le hublot (PR koh-nomad 621 fusionnée + Publish Lovable). Ne JAMAIS écrire le nom de la ville avant le 1er février 2027.
-
 
 ## dim 13/12/2026
 
@@ -103,14 +99,14 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
 | 01:00 | TikTok, YouTube Shorts | (ex-Instagram) Add to cart: nomad starter kit | `Metricool` | 🟢 |
-| 08:30 | LinkedIn | Teaser Next destination ??? (Passport) | `calendrier/campagnes/next-destination/campagne.json` | ⏳ |
+| 08:30 | LinkedIn | Teaser Next destination ??? (Passport) | `calendrier/campagnes/next-destination/campagne.json` | 🟢 |
 | 09:00 | Pinterest | 100 Abundance Rituals (e-book + workbook + pack, The 100 Essentials, Book 25) | `calendrier/campagnes/abundance-rituals/campagne.json` | 🟢 |
-| 09:00 | Pinterest | Teaser Next destination ??? (Passport) | `calendrier/campagnes/next-destination/campagne.json` | ⏳ |
+| 09:00 | Pinterest | Teaser Next destination ??? (Passport) | `calendrier/campagnes/next-destination/campagne.json` | 🟢 |
 | 12:00 | TikTok (photo mode), LinkedIn (document/carrousel, jour ouvré sinon lundi suivant) | Carrousel Pulse 07-vc | `pulse/carrousels-pulse-dec13/planning.json` | 🟢 |
 | 15:00 | TikTok (photo mode), LinkedIn, Pinterest | Muse post #7 (app) | `muse-posts/queue.json` | 🟢 |
 | 17:00 | TikTok, YouTube Shorts | Passport · Reel | `passport/posts-muse-dec13/planning.json` | 🟢 |
 | 17:00 | TikTok (vidéo), YouTube Shorts | 100 Abundance Rituals (e-book + workbook + pack, The 100 Essentials, Book 25) | `calendrier/campagnes/abundance-rituals/campagne.json` | 🟢 |
-| 17:00 | TikTok, YouTube Shorts | Teaser Next destination ??? (Passport) | `calendrier/campagnes/next-destination/campagne.json` | ⏳ |
+| 17:00 | TikTok, YouTube Shorts | Teaser Next destination ??? (Passport) | `calendrier/campagnes/next-destination/campagne.json` | 🟢 |
 
 ## sam 19/12/2026
 
@@ -133,7 +129,7 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | 11:00 | Pinterest | Épingle : How to protect your face from AI avatar copies and deepfakes | `pinterest/2026-12-20/pins.json` | 🟢 |
 | 12:00 | TikTok | Carrousel 6 lieux en Asie du Sud-Est | `Metricool` | 🤖 |
 | 12:00 | TikTok (photo mode), LinkedIn (document/carrousel, jour ouvré sinon lundi suivant) | Carrousel Pulse 09-cambodge | `pulse/carrousels-pulse-dec13/planning.json` | 🟢 |
-| 12:00 | TikTok (photo mode), LinkedIn | Teaser Next destination ??? (Passport) | `calendrier/campagnes/next-destination/campagne.json` | ⏳ |
+| 12:00 | TikTok (photo mode), LinkedIn | Teaser Next destination ??? (Passport) | `calendrier/campagnes/next-destination/campagne.json` | 🟢 |
 | 13:00 | Pinterest | Épingle : Thailand high season for digital nomads: book early, work smart | `pinterest/2026-12-20/pins.json` | 🟢 |
 | 15:00 | TikTok (photo mode), LinkedIn, Pinterest | Muse post #9 (pulse) | `muse-posts/queue.json` | 🟢 |
 
@@ -144,7 +140,7 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | 01:00 | TikTok | KL underrated workspaces | `Metricool` | 🤖 |
 | 08:30 | LinkedIn | 100 Abundance Rituals (e-book + workbook + pack, The 100 Essentials, Book 25) | `calendrier/campagnes/abundance-rituals/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Épingle : Live voice AI for solo founders: how to use talking AI at work | `pinterest/2026-12-21/pins.json` | 🟢 |
-| 09:00 | Pinterest | Teaser Next destination ??? (Passport) | `calendrier/campagnes/next-destination/campagne.json` | ⏳ |
+| 09:00 | Pinterest | Teaser Next destination ??? (Passport) | `calendrier/campagnes/next-destination/campagne.json` | 🟢 |
 | 11:00 | Pinterest | Épingle : How to get your business found by AI assistants | `pinterest/2026-12-21/pins.json` | 🟢 |
 | 12:00 | TikTok (photo mode), LinkedIn (document/carrousel, jour ouvré sinon lundi suivant) | Carrousel Pulse 10-budget | `pulse/carrousels-pulse-dec13/planning.json` | 🟢 |
 | 13:00 | Pinterest | Épingle : Do you already own AI stocks through your index fund? | `pinterest/2026-12-21/pins.json` | 🟢 |
@@ -189,11 +185,16 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | 01:00 | TikTok, YouTube Shorts | (ex-Instagram) Solo founder Christmas | `Metricool` | 🟢 |
 | 07:00 | Pulse | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
 | 08:30 | LinkedIn (document/carrousel) | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 09:00 | Pinterest | Épingle : How to choose AI tools for a small team | `pinterest/2026-12-24/pins.json` | 🟢 |
 | 09:00 | Pinterest | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
-| 09:00 | Pinterest | Teaser Next destination ??? (Passport) | `calendrier/campagnes/next-destination/campagne.json` | ⏳ |
+| 09:00 | Pinterest | Teaser Next destination ??? (Passport) | `calendrier/campagnes/next-destination/campagne.json` | 🟢 |
+| 11:00 | Pinterest | Épingle : Get your business ready for AI agents | `pinterest/2026-12-24/pins.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 13:00 | Pinterest | Épingle : iPhone security checklist for travelers | `pinterest/2026-12-24/pins.json` | 🟢 |
 | 15:00 | TikTok (photo mode), LinkedIn, Pinterest | Muse post #13 (place) | `muse-posts/queue.json` | 🟢 |
+| 15:00 | Pinterest | Épingle : Flight cancelled? Do these 5 things | `pinterest/2026-12-24/pins.json` | 🟢 |
 | 17:00 | YouTube Shorts, TikTok | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 18:00 | Pinterest | Épingle : Where to go in Thailand for New Year | `pinterest/2026-12-24/pins.json` | 🟢 |
 | 19:00 | TikTok, YouTube Shorts | City guides « Where to work » | `calendrier/campagnes/city-guides/campagne.json` | 🟢 |
 
 ## ven 25/12/2026
@@ -206,13 +207,13 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | 12:00 | TikTok (photo mode) | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
 | 15:00 | TikTok (photo mode), LinkedIn, Pinterest | Muse post #14 (place) | `muse-posts/queue.json` | 🟢 |
 | 17:00 | YouTube Shorts, TikTok | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
-| 17:00 | TikTok | Teaser Next destination ??? (Passport) | `calendrier/campagnes/next-destination/campagne.json` | ⏳ |
+| 17:00 | TikTok | Teaser Next destination ??? (Passport) | `calendrier/campagnes/next-destination/campagne.json` | 🟢 |
 
 ## sam 26/12/2026
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
-| 01:00 | TikTok, YouTube Shorts | (ex-Instagram) Merry Christmas: everything free | `Metricool` | 🟢 |
+| 01:00 | TikTok | Merry Christmas: everything free 🎁 | `Metricool` | 🤖 |
 | 07:00 | Pulse | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
 | 08:30 | LinkedIn | Boarding Pass (mini guide d'arrivée) | `calendrier/campagnes/boarding-pass/campagne.json` | 🟢 |
 | 08:30 | LinkedIn (document/carrousel) | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
@@ -220,6 +221,7 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | 09:00 | Pinterest | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
 | 17:00 | YouTube Shorts | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 17:30 | YouTube Shorts | Short : Merry Christmas: everything free 🎁 | `Metricool (vidéo à télécharger)` | 🟢 |
 | 19:00 | TikTok (photo mode) | Boarding Pass (mini guide d'arrivée) | `calendrier/campagnes/boarding-pass/campagne.json` | 🟢 |
 
 ## dim 27/12/2026
@@ -232,18 +234,21 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | 12:00 | TikTok (photo mode) | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
 | 17:00 | YouTube Shorts, TikTok | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
 | 19:00 | TikTok, YouTube Shorts | Boarding Pass (mini guide d'arrivée) | `calendrier/campagnes/boarding-pass/campagne.json` | 🟢 |
+| 20:30 | Pinterest | Épingle 20:30 : How to pick the right business bank as a freelancer | `pinterest/file-20h30/pins.json` | 🟢 |
 
 ## lun 28/12/2026
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
-| 01:00 | TikTok, YouTube Shorts | (ex-Instagram) Before, I waited. Now I ship | `Metricool` | 🟢 |
+| 01:00 | TikTok | Before, I waited. Now I ship 🚀 | `Metricool` | 🤖 |
 | 07:00 | Pulse | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
 | 08:30 | LinkedIn | City guides « Where to work » | `calendrier/campagnes/city-guides/campagne.json` | 🟢 |
 | 08:30 | LinkedIn (document/carrousel) | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
 | 17:00 | YouTube Shorts | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 17:30 | YouTube Shorts | Short : Before, I waited. Now I ship 🚀 | `Metricool (vidéo à télécharger)` | 🟢 |
+| 20:30 | Pinterest | Épingle 20:30 : Phnom Penh for digital nomads: 5 things to know before 2027 | `pinterest/file-20h30/pins.json` | 🟢 |
 
 ## mar 29/12/2026
 
@@ -254,16 +259,20 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | 09:00 | Pinterest | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
 | 17:00 | YouTube Shorts, TikTok | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 20:30 | Pinterest | Épingle 20:30 : 5 ways to spot fake airline emails and travel phishing scams | `pinterest/file-20h30/pins.json` | 🟢 |
 
 ## mer 30/12/2026
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
-| 01:00 | TikTok, YouTube Shorts | (ex-Instagram) 2027: new cities, same laptop | `Metricool` | 🟢 |
+| 01:00 | TikTok | 2027: new cities, same laptop ✨ | `Metricool` | 🤖 |
+| 07:00 | Pulse | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
 | 08:30 | LinkedIn (document/carrousel) | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
 | 17:00 | YouTube Shorts, TikTok | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 17:30 | YouTube Shorts | Short : 2027: new cities, same laptop ✨ | `Metricool (vidéo à télécharger)` | 🟢 |
+| 20:30 | Pinterest | Épingle 20:30 : How to start a clothing brand with no inventory: on-demand fashion | `pinterest/file-20h30/pins.json` | 🟢 |
 
 ## jeu 31/12/2026
 
@@ -275,51 +284,59 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | 10:00 | LinkedIn | Founding Nomad (offre de décembre) | `calendrier/campagnes/founding-nomad/campagne.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
 | 17:00 | YouTube Shorts, TikTok | Fêtes et fin d'année 2026 (24-31/12) | `calendrier/campagnes/fetes-2026/campagne.json` | 🟢 |
+| 20:30 | Pinterest | Épingle 20:30 : How to choose the right AI model for your work | `pinterest/file-20h30/pins.json` | 🟢 |
 
 ## ven 01/01/2027
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
-| 01:00 | TikTok (photo mode), LinkedIn, Pinterest | (ex-Instagram) Carrousel: café en 5 minutes | `Metricool` | 🟢 |
+| 01:00 | TikTok | Find a laptop-friendly café in 5 minutes ☕ | `Metricool` | 🤖 |
 | 07:00 | Pulse | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 08:30 | LinkedIn (document/carrousel) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 17:00 | YouTube Shorts, TikTok | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
-| 17:00 | TikTok | Teaser Next destination ??? (Passport) | `calendrier/campagnes/next-destination/campagne.json` | ⏳ |
+| 17:00 | TikTok | Teaser Next destination ??? (Passport) | `calendrier/campagnes/next-destination/campagne.json` | 🟢 |
+| 20:30 | Pinterest | Épingle 20:30 : 5 laptop security habits for remote workers and digital nomads | `pinterest/file-20h30/pins.json` | 🟢 |
 
 ## sam 02/01/2027
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
-| 01:00 | TikTok, YouTube Shorts | (ex-Instagram) Rest is part of the work | `Metricool` | 🟢 |
+| 01:00 | TikTok | Rest is part of the work 🌿 | `Metricool` | 🤖 |
 | 07:00 | Pulse | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
-| 10:30 | LinkedIn | Post suivant de linkedin/queue.json | `linkedin/queue.json` | 🟢 |
+| 10:30 | LinkedIn | LinkedIn #106 (file) | `linkedin/queue.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 17:00 | YouTube Shorts | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
+| 17:30 | YouTube Shorts | Short : Rest is part of the work 🌿 | `Metricool (vidéo à télécharger)` | 🟢 |
+| 20:30 | Pinterest | Épingle 20:30 : 5 smart money moves when stock markets and bitcoin fall | `pinterest/file-20h30/pins.json` | 🟢 |
 
 ## dim 03/01/2027
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
-| 01:00 | TikTok, YouTube Shorts | (ex-Instagram) Prompt IA nouvelle ville | `Metricool` | 🟢 |
+| 01:00 | TikTok | Free AI prompt: plan your first week in a new city 🤖 | `Metricool` | 🤖 |
 | 07:00 | Pulse | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
-| 10:30 | LinkedIn | Post suivant de linkedin/queue.json | `linkedin/queue.json` | 🟢 |
+| 10:30 | LinkedIn | LinkedIn #108 (file) | `linkedin/queue.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 17:00 | YouTube Shorts | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
+| 17:30 | YouTube Shorts | Short : Free AI prompt: plan your first week in a new city 🤖 | `Metricool (vidéo à télécharger)` | 🟢 |
+| 20:30 | Pinterest | Épingle 20:30 : Thailand high season for digital nomads: book early, work smart | `pinterest/file-20h30/pins.json` | 🟢 |
 
 ## lun 04/01/2027
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
-| 01:00 | TikTok, YouTube Shorts | (ex-Instagram) Solo mum building abroad | `Metricool` | 🟢 |
+| 01:00 | TikTok | Solo mum building a business abroad 💚 | `Metricool` | 🤖 |
 | 07:00 | Pulse | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 08:30 | LinkedIn (document/carrousel) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 17:00 | YouTube Shorts, TikTok | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
+| 17:30 | YouTube Shorts | Short : Solo mum building a business abroad 💚 | `Metricool (vidéo à télécharger)` | 🟢 |
+| 20:30 | Pinterest | Épingle 20:30 : How to turn client calls into notes with AI transcription | `pinterest/file-20h30/pins.json` | 🟢 |
 
 ## mar 05/01/2027
 
@@ -330,17 +347,20 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | 09:00 | Pinterest | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 17:00 | YouTube Shorts | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
+| 20:30 | Pinterest | Épingle 20:30 : How to get your business found by AI assistants | `pinterest/file-20h30/pins.json` | 🟢 |
 
 ## mer 06/01/2027
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
-| 01:00 | TikTok, YouTube Shorts | (ex-Instagram) 5 free tools | `Metricool` | 🟢 |
+| 01:00 | TikTok | 5 free tools I run my business with 💻 | `Metricool` | 🤖 |
 | 07:00 | Pulse | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 08:30 | LinkedIn (document/carrousel) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 17:00 | YouTube Shorts, TikTok | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
+| 17:30 | YouTube Shorts | Short : 5 free tools I run my business with 💻 | `Metricool (vidéo à télécharger)` | 🟢 |
+| 20:30 | Pinterest | Épingle 20:30 : 5 ways to protect your passport data when applying for a visa | `pinterest/file-20h30/pins.json` | 🟢 |
 
 ## jeu 07/01/2027
 
@@ -351,18 +371,21 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | 09:00 | Pinterest | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 17:00 | YouTube Shorts | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
+| 20:30 | Pinterest | Épingle 20:30 : Build your own phone widget with AI (Claude for iPhone & Android) | `pinterest/file-20h30/pins.json` | 🟢 |
 
 ## ven 08/01/2027
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
-| 01:00 | TikTok, YouTube Shorts | (ex-Instagram) Start an online business with €0 | `Metricool` | 🟢 |
+| 01:00 | TikTok | Start an online business with $0 💡 | `Metricool` | 🤖 |
 | 07:00 | Pulse | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 08:30 | LinkedIn (document/carrousel) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 17:00 | YouTube Shorts, TikTok | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
-| 17:00 | TikTok | Teaser Next destination ??? (Passport) | `calendrier/campagnes/next-destination/campagne.json` | ⏳ |
+| 17:00 | TikTok | Teaser Next destination ??? (Passport) | `calendrier/campagnes/next-destination/campagne.json` | 🟢 |
+| 17:30 | YouTube Shorts | Short : Start an online business with $0 💡 | `Metricool (vidéo à télécharger)` | 🟢 |
+| 20:30 | Pinterest | Épingle 20:30 : 5 morning rituals for a calm, rich day | `pinterest/file-20h30/pins.json` | 🟢 |
 
 ## sam 09/01/2027
 
@@ -370,20 +393,23 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 |---|---|---|---|---|
 | 07:00 | Pulse | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
-| 10:30 | LinkedIn | Post suivant de linkedin/queue.json | `linkedin/queue.json` | 🟢 |
+| 10:30 | LinkedIn | LinkedIn #110 (file) | `linkedin/queue.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 17:00 | YouTube Shorts | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
+| 20:30 | Pinterest | Épingle 20:30 : Startup fundraising checklist: 5 things to prepare | `pinterest/file-20h30/pins.json` | 🟢 |
 
 ## dim 10/01/2027
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
-| 01:00 | TikTok, YouTube Shorts | (ex-Instagram) Test the café wifi | `Metricool` | 🟢 |
+| 01:00 | TikTok | Test the café wifi before you order 📶 | `Metricool` | 🤖 |
 | 07:00 | Pulse | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
-| 10:30 | LinkedIn | Post suivant de linkedin/queue.json | `linkedin/queue.json` | 🟢 |
+| 10:30 | LinkedIn | LinkedIn #112 (file) | `linkedin/queue.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 17:00 | YouTube Shorts | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
+| 17:30 | YouTube Shorts | Short : Test the café wifi before you order 📶 | `Metricool (vidéo à télécharger)` | 🟢 |
+| 20:30 | Pinterest | Épingle 20:30 : How to check if your airfare is personalized: cheap flight tips | `pinterest/file-20h30/pins.json` | 🟢 |
 
 ## lun 11/01/2027
 
@@ -394,28 +420,33 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | 09:00 | Pinterest | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 17:00 | YouTube Shorts, TikTok | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
+| 20:30 | Pinterest | Épingle 20:30 : 5 rules before you let an AI agent use your Mac (ChatGPT Skydive) | `pinterest/file-20h30/pins.json` | 🟢 |
 
 ## mar 12/01/2027
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
-| 01:00 | TikTok, YouTube Shorts | (ex-Instagram) Kuala Lumpur cheat sheet | `Metricool` | 🟢 |
+| 01:00 | TikTok | Kuala Lumpur for remote workers 🇲🇾 | `Metricool` | 🤖 |
 | 07:00 | Pulse | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 08:30 | LinkedIn (document/carrousel) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 17:00 | YouTube Shorts | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
+| 17:30 | YouTube Shorts | Short : Kuala Lumpur for remote workers 🇲🇾 | `Metricool (vidéo à télécharger)` | 🟢 |
+| 20:30 | Pinterest | Épingle 20:30 : Bangkok smog season survival guide for digital nomads | `pinterest/file-20h30/pins.json` | 🟢 |
 
 ## mer 13/01/2027
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
-| 01:00 | TikTok, YouTube Shorts | (ex-Instagram) 3 AI prompts for captions | `Metricool` | 🟢 |
+| 01:00 | TikTok | 3 AI prompts for social media captions ✍️ | `Metricool` | 🤖 |
 | 07:00 | Pulse | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 08:30 | LinkedIn (document/carrousel) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 17:00 | YouTube Shorts, TikTok | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
+| 17:30 | YouTube Shorts | Short : 3 AI prompts for social media captions ✍️ | `Metricool (vidéo à télécharger)` | 🟢 |
+| 20:30 | Pinterest | Épingle 20:30 : Is a premium bank card worth it for digital nomads? N26 Aura | `pinterest/file-20h30/pins.json` | 🟢 |
 
 ## jeu 14/01/2027
 
@@ -426,18 +457,21 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | 09:00 | Pinterest | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 17:00 | YouTube Shorts | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
+| 20:30 | Pinterest | Épingle 20:30 : Live voice AI for solo founders: how to use talking AI at work | `pinterest/file-20h30/pins.json` | 🟢 |
 
 ## ven 15/01/2027
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
-| 01:00 | TikTok, YouTube Shorts | (ex-Instagram) New city first-week checklist | `Metricool` | 🟢 |
+| 01:00 | TikTok | New city? My first-week checklist ✅ | `Metricool` | 🤖 |
 | 07:00 | Pulse | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 08:30 | LinkedIn (document/carrousel) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
 | 17:00 | YouTube Shorts, TikTok | Janvier 2027 · lot 1 | `calendrier/campagnes/janvier-lot1/campagne.json` | 🟢 |
-| 17:00 | TikTok, YouTube Shorts | Teaser Next destination ??? (Passport) | `calendrier/campagnes/next-destination/campagne.json` | ⏳ |
+| 17:00 | TikTok, YouTube Shorts | Teaser Next destination ??? (Passport) | `calendrier/campagnes/next-destination/campagne.json` | 🟢 |
+| 17:30 | YouTube Shorts | Short : New city? My first-week checklist ✅ | `Metricool (vidéo à télécharger)` | 🟢 |
+| 20:30 | Pinterest | Épingle 20:30 : Money rituals for financial calm | `pinterest/file-20h30/pins.json` | 🟢 |
 
 ## sam 16/01/2027
 
@@ -445,30 +479,36 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 |---|---|---|---|---|
 | 07:00 | Pulse | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
-| 10:30 | LinkedIn | Post suivant de linkedin/queue.json | `linkedin/queue.json` | 🟢 |
+| 10:30 | LinkedIn | LinkedIn #113 (file) | `linkedin/queue.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 17:00 | YouTube Shorts | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 20:30 | Pinterest | Épingle 20:30 : What to do if an app update had malware: 5 security steps | `pinterest/file-20h30/pins.json` | 🟢 |
 
 ## dim 17/01/2027
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
-| 01:00 | TikTok, YouTube Shorts | (ex-Instagram) 5 mistakes building alone | `Metricool` | 🟢 |
+| 01:00 | TikTok | 5 mistakes I made building alone 🚧 | `Metricool` | 🤖 |
+| 07:00 | Pulse | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
-| 10:30 | LinkedIn | Post suivant de linkedin/queue.json | `linkedin/queue.json` | 🟢 |
+| 10:30 | LinkedIn | LinkedIn #114 (file) | `linkedin/queue.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 17:00 | YouTube Shorts | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 17:30 | YouTube Shorts | Short : 5 mistakes I made building alone 🚧 | `Metricool (vidéo à télécharger)` | 🟢 |
+| 20:30 | Pinterest | Épingle 20:30 : What to do when the stock market drops | `pinterest/file-20h30/pins.json` | 🟢 |
 
 ## lun 18/01/2027
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
-| 01:00 | TikTok, YouTube Shorts | (ex-Instagram) Business in one sentence | `Metricool` | 🟢 |
+| 01:00 | TikTok | Explain your business in one sentence 🗣️ | `Metricool` | 🤖 |
 | 07:00 | Pulse | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 08:30 | LinkedIn (document/carrousel) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 17:00 | YouTube Shorts, TikTok | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 17:30 | YouTube Shorts | Short : Explain your business in one sentence 🗣️ | `Metricool (vidéo à télécharger)` | 🟢 |
+| 20:30 | Pinterest | Épingle 20:30 : How to choose AI tools for a small team | `pinterest/file-20h30/pins.json` | 🟢 |
 
 ## mar 19/01/2027
 
@@ -479,17 +519,20 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | 09:00 | Pinterest | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 17:00 | YouTube Shorts | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 20:30 | Pinterest | Épingle 20:30 : Where to work in Bangkok: cafés & coworking for digital nomads | `pinterest/file-20h30/pins.json` | 🟢 |
 
 ## mer 20/01/2027
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
-| 01:00 | TikTok, YouTube Shorts | (ex-Instagram) Bangkok areas | `Metricool` | 🟢 |
+| 01:00 | TikTok | Bangkok areas for remote workers 🇹🇭 | `Metricool` | 🤖 |
 | 07:00 | Pulse | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 08:30 | LinkedIn (document/carrousel) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 17:00 | YouTube Shorts, TikTok | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 17:30 | YouTube Shorts | Short : Bangkok areas for remote workers 🇹🇭 | `Metricool (vidéo à télécharger)` | 🟢 |
+| 20:30 | Pinterest | Épingle 20:30 : Winter flight tips: avoid delays and missed connections | `pinterest/file-20h30/pins.json` | 🟢 |
 
 ## jeu 21/01/2027
 
@@ -500,17 +543,21 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | 09:00 | Pinterest | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 17:00 | YouTube Shorts | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 20:30 | Pinterest | Épingle 20:30 : How to protect your face from AI avatar copies and deepfakes | `pinterest/file-20h30/pins.json` | 🟢 |
 
 ## ven 22/01/2027
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
-| 01:00 | TikTok, YouTube Shorts | (ex-Instagram) Voice note into a post | `Metricool` | 🟢 |
+| 01:00 | TikTok | Turn a voice note into a post 🎙️ | `Metricool` | 🤖 |
+| 07:00 | Pulse | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 08:30 | LinkedIn (document/carrousel) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
-| 09:00 | Pinterest | Teaser Next destination ??? (Passport) | `calendrier/campagnes/next-destination/campagne.json` | ⏳ |
+| 09:00 | Pinterest | Teaser Next destination ??? (Passport) | `calendrier/campagnes/next-destination/campagne.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 17:00 | YouTube Shorts, TikTok | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 17:30 | YouTube Shorts | Short : Turn a voice note into a post 🎙️ | `Metricool (vidéo à télécharger)` | 🟢 |
+| 20:30 | Pinterest | Épingle 20:30 : Manifest with a plan: the WOOP method | `pinterest/file-20h30/pins.json` | 🟢 |
 
 ## sam 23/01/2027
 
@@ -518,19 +565,23 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 |---|---|---|---|---|
 | 07:00 | Pulse | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
-| 10:30 | LinkedIn | Post suivant de linkedin/queue.json | `linkedin/queue.json` | 🟢 |
+| 10:30 | LinkedIn | LinkedIn #115 (file) | `linkedin/queue.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 17:00 | YouTube Shorts | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 20:30 | Pinterest | Épingle 20:30 : Do you already own AI stocks through your index fund? | `pinterest/file-20h30/pins.json` | 🟢 |
 
 ## dim 24/01/2027
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
-| 01:00 | TikTok, YouTube Shorts | (ex-Instagram) 6-line budget | `Metricool` | 🟢 |
+| 01:00 | TikTok | The 6-line budget before moving abroad 💸 | `Metricool` | 🤖 |
+| 07:00 | Pulse | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
-| 10:30 | LinkedIn | Post suivant de linkedin/queue.json | `linkedin/queue.json` | 🟢 |
+| 10:30 | LinkedIn | LinkedIn #117 (file) | `linkedin/queue.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 17:00 | YouTube Shorts | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 17:30 | YouTube Shorts | Short : The 6-line budget before moving abroad 💸 | `Metricool (vidéo à télécharger)` | 🟢 |
+| 20:30 | Pinterest | Épingle 20:30 : Where to work in Kuala Lumpur: cafés & coworking for digital nomads | `pinterest/file-20h30/pins.json` | 🟢 |
 
 ## lun 25/01/2027
 
@@ -541,27 +592,33 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | 09:00 | Pinterest | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 17:00 | YouTube Shorts, TikTok | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 20:30 | Pinterest | Épingle 20:30 : How to make a 3D model with AI: 5 simple steps | `pinterest/file-20h30/pins.json` | 🟢 |
 
 ## mar 26/01/2027
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
-| 01:00 | TikTok, YouTube Shorts | (ex-Instagram) One month per city | `Metricool` | 🟢 |
+| 01:00 | TikTok | Why I stay one month per city 🐢 | `Metricool` | 🤖 |
+| 07:00 | Pulse | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 08:30 | LinkedIn (document/carrousel) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 17:00 | YouTube Shorts | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 17:30 | YouTube Shorts | Short : Why I stay one month per city 🐢 | `Metricool (vidéo à télécharger)` | 🟢 |
+| 20:30 | Pinterest | Épingle 20:30 : Airline status in 2027: 5 smart moves (American Airlines Silverbird) | `pinterest/file-20h30/pins.json` | 🟢 |
 
 ## mer 27/01/2027
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
-| 01:00 | TikTok, YouTube Shorts | (ex-Instagram) Meet people abroad | `Metricool` | 🟢 |
+| 01:00 | TikTok | How I meet people working alone abroad 🤝 | `Metricool` | 🤖 |
 | 07:00 | Pulse | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 08:30 | LinkedIn (document/carrousel) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 17:00 | YouTube Shorts, TikTok | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 17:30 | YouTube Shorts | Short : How I meet people working alone abroad 🤝 | `Metricool (vidéo à télécharger)` | 🟢 |
+| 20:30 | Pinterest | Épingle 20:30 : Access token security checklist for small businesses | `pinterest/file-20h30/pins.json` | 🟢 |
 
 ## jeu 28/01/2027
 
@@ -572,35 +629,43 @@ Généré par `calendrier/_outils/build.py`. Ne pas modifier à la main : modifi
 | 09:00 | Pinterest | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 17:00 | YouTube Shorts | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 20:30 | Pinterest | Épingle 20:30 : Gratitude rituals that take 2 minutes a day | `pinterest/file-20h30/pins.json` | 🟢 |
 
 ## ven 29/01/2027
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
-| 01:00 | TikTok, YouTube Shorts | (ex-Instagram) Koh Samui for remote workers | `Metricool` | 🟢 |
+| 01:00 | TikTok | Koh Samui for remote workers 🌴 | `Metricool` | 🤖 |
+| 07:00 | Pulse | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 08:30 | LinkedIn (document/carrousel) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 17:00 | YouTube Shorts, TikTok | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 17:30 | YouTube Shorts | Short : Koh Samui for remote workers 🌴 | `Metricool (vidéo à télécharger)` | 🟢 |
+| 20:30 | Pinterest | Épingle 20:30 : Get your business ready for AI agents | `pinterest/file-20h30/pins.json` | 🟢 |
 
 ## sam 30/01/2027
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
-| 01:00 | TikTok, YouTube Shorts | (ex-Instagram) AI prompt: business idea | `Metricool` | 🟢 |
+| 01:00 | TikTok | AI prompt: find your business idea 💡 | `Metricool` | 🤖 |
 | 07:00 | Pulse | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
-| 10:30 | LinkedIn | Post suivant de linkedin/queue.json | `linkedin/queue.json` | 🟢 |
+| 10:30 | LinkedIn | LinkedIn #118 (file) | `linkedin/queue.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 17:00 | YouTube Shorts | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 17:30 | YouTube Shorts | Short : AI prompt: find your business idea 💡 | `Metricool (vidéo à télécharger)` | 🟢 |
+| 20:30 | Pinterest | Épingle 20:30 : Where to work in Koh Samui: cafés & coworking for digital nomads | `pinterest/file-20h30/pins.json` | 🟢 |
 
 ## dim 31/01/2027
 
 | Heure | Canaux | Quoi | Source | |
 |---|---|---|---|---|
-| 01:00 | TikTok, YouTube Shorts | (ex-Instagram) Why I'm building Koh Nomad | `Metricool` | 🟢 |
+| 01:00 | TikTok | Why I'm building Koh Nomad 🧭 | `Metricool` | 🤖 |
 | 07:00 | Pulse | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 09:00 | Pinterest | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
-| 10:30 | LinkedIn | Post suivant de linkedin/queue.json | `linkedin/queue.json` | 🟢 |
+| 10:30 | LinkedIn | LinkedIn #120 (file) | `linkedin/queue.json` | 🟢 |
 | 12:00 | TikTok (photo mode) | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
 | 17:00 | YouTube Shorts | Janvier 2027 · lot 2 | `calendrier/campagnes/janvier-lot2/campagne.json` | 🟢 |
+| 17:30 | YouTube Shorts | Short : Why I'm building Koh Nomad 🧭 | `Metricool (vidéo à télécharger)` | 🟢 |
+| 20:30 | Pinterest | Épingle 20:30 : 5 security habits every small business needs | `pinterest/file-20h30/pins.json` | 🟢 |

@@ -1,0 +1,308 @@
+{
+  "version": 1,
+  "command": "social_saved_sync",
+  "requestedBy": "Founder",
+  "generatedAt": "2026-12-25T01:22:00.000Z",
+  "items": [
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.movylodge.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Movylodge Hostel",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Ratchathewi",
+        "category": "hostel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "505 Phetchaburi Rd., Phaya Thai, Ratchathewi, Bangkok 10400, Thailand",
+        "latitude": 13.7531091,
+        "longitude": 100.5325983,
+        "verificationUrl": "https://www.movylodge.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12440856793",
+        "website": "https://www.movylodge.com/",
+        "officialInstagram": null,
+        "email": "info@movylodge.com",
+        "description": "Hostel in Ratchathewi with free Wi-Fi throughout and a coffee shop in the lobby.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.theroyshotel.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "ROYS Hotel Bangkok",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Huai Khwang",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "135/6 Phetphraram Yaek 9 Rd., Bangkapi, Huaykhwang, Bangkok 10310, Thailand",
+        "latitude": 13.748474,
+        "longitude": 100.5979401,
+        "verificationUrl": "https://www.theroyshotel.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/331966756",
+        "website": "https://www.theroyshotel.com/",
+        "officialInstagram": null,
+        "email": "reservation@theroyshotel.com",
+        "description": "City hotel with an all-day café-bar and flexible spaces for meetings and workshops.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.ir-onhotel.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "IR-ON Hotel",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Sukhumvit",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "10/10 Sukhumvit 36, Klongton, Klong Toey, Bangkok 10110, Thailand",
+        "latitude": 13.7223207,
+        "longitude": 100.5766969,
+        "verificationUrl": "https://www.ir-onhotel.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13731459401",
+        "website": "https://www.ir-onhotel.com/",
+        "officialInstagram": null,
+        "email": "info@ir-onhotel.com",
+        "description": "Hotel on Sukhumvit 36 with a café and a common room.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://artinohotel.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Artino Hotel",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Silom",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "1 Soi Phiphat 2, Convent Road, Silom, Bang Rak, Bangkok 10500, Thailand",
+        "latitude": 13.7253868,
+        "longitude": 100.5337265,
+        "verificationUrl": "https://artinohotel.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11586100669",
+        "website": "https://artinohotel.com/",
+        "officialInstagram": null,
+        "email": "rsvn@artinohotel.com",
+        "description": "Silom hotel with free WiFi, a restaurant and a meeting room.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.w22hotel.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "W22 by Burasari",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Pom Prap",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "422 Mittphan Road, Pomprab, Pomprabsattrupai, Bangkok 10100, Thailand",
+        "latitude": 13.7416524,
+        "longitude": 100.512883,
+        "verificationUrl": "https://www.w22hotel.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/333223561",
+        "website": "https://www.w22hotel.com/",
+        "officialInstagram": null,
+        "email": "rsvn@w22hotel.com",
+        "description": "Hotel with a 7-story garden atrium, common areas and a restaurant lounge.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.thepathsiam.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Path Siam",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Siam",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "22 Soi Kasemsan 1, Rama 1 Road, Wangmai, Patumwan, Bangkok 10330, Thailand",
+        "latitude": 13.7490633,
+        "longitude": 100.5293621,
+        "verificationUrl": "https://www.thepathsiam.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/333177968",
+        "website": "https://www.thepathsiam.com/",
+        "officialInstagram": null,
+        "email": "info@thepathsiam.com",
+        "description": "Hotel in the Siam area of Bangkok.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.stayatease.com",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "AT EASE Saladaeng",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Silom",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "5 Saladaeng Soi 1, Silom, Bangrak, Bangkok 10500, Thailand",
+        "latitude": 13.7261589,
+        "longitude": 100.5406484,
+        "verificationUrl": "https://www.stayatease.com",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1230808188",
+        "website": "https://www.stayatease.com",
+        "officialInstagram": null,
+        "email": "reservation@stayatease.com",
+        "description": "Hotel in Saladaeng with an all-day dining venue.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://hotelsapin.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Hotel Sapin",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Pathum Wan",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "6 Rong Mueang Soi 2 (Rama 6 Soi 3), Pathumwan, Bangkok 10330, Thailand",
+        "latitude": 13.7450299,
+        "longitude": 100.5190709,
+        "verificationUrl": "https://hotelsapin.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1173707541",
+        "website": "https://hotelsapin.com/",
+        "officialInstagram": null,
+        "email": "info@hotelsapin.com",
+        "description": "Hotel in Pathum Wan, Bangkok.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://phranakhonposhtel.com",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Phra Nakhon Poshtel",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Phra Nakhon",
+        "category": "hostel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "108 Soi Phraengsanphasat, San Chaopho Suea, Phranakhon, Bangkok 10200, Thailand",
+        "latitude": 13.7530725,
+        "longitude": 100.4973022,
+        "verificationUrl": "https://phranakhonposhtel.com",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1505031101",
+        "website": "https://phranakhonposhtel.com",
+        "officialInstagram": null,
+        "email": "reception@phranakhonposhtel.com",
+        "description": "Poshtel in the old town of Bangkok.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://www.maryoosamuihotel.com",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Maryoo Samui Hotel",
+        "aliases": [],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Chaweng",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "99/99 Moo 2, North Chaweng Road, Bophut, Koh Samui 84320, Thailand",
+        "latitude": 9.5552225,
+        "longitude": 100.0776696,
+        "verificationUrl": "https://www.maryoosamuihotel.com",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4100901890",
+        "website": "https://www.maryoosamuihotel.com",
+        "officialInstagram": null,
+        "email": "info@maryoosamuihotel.com",
+        "description": "North Chaweng hotel with Wi-Fi, a pool and a welcome for long-term travelers.",
+        "confidence": "HIGH"
+      }
+    }
+  ]
+}

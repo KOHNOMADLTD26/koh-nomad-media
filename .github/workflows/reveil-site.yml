@@ -36,6 +36,10 @@ jobs:
                   raise ValueError("invalid counters")
               if any(not isinstance(x, dict) or x.get("kind") not in ("INVITATION", "FOLLOW_UP") for x in sent):
                   raise ValueError("invalid delivery kind")
+              if type(result.get("dailyLimitReached")) is not bool or "note" not in result:
+                  raise ValueError("missing cap or completion status")
+              if len(sent) > 20 or any(not isinstance(x.get("name"), str) or not x["name"].strip() for x in sent):
+                  raise ValueError("invalid delivery evidence")
               invites = sum(x["kind"] == "INVITATION" for x in sent)
               print("invitations", invites, "follow-ups", len(sent)-invites, "failed", len(failed), "bound", bound, "daily_cap", result.get("dailyLimitReached") is True)
               if failed or result.get("note"):

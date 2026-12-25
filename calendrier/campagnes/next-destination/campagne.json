@@ -1,9 +1,9 @@
 {
  "produit": "Teaser Next destination ??? (Passport)",
  "prix": "gratuit (Passport)",
- "lancement": null,
+ "lancement": "2026-12-18",
  "lancement_prevu": "2026-12-18",
- "condition": "Poster seulement quand https://koh-nomad.app/next-destination affiche le hublot (PR koh-nomad 621 fusionnée + Publish Lovable). Ne JAMAIS écrire le nom de la ville avant le 1er février 2027.",
+ "condition": "Poster seulement quand https://koh-nomad.app/next-destination affiche le hublot (PR koh-nomad 621 fusionnée + Publish Lovable). Ne JAMAIS écrire le nom de la ville avant le 1er février 2027. (vérifié en ligne le 25/12/2026 : page active.)",
  "liens": {
   "lien": "https://koh-nomad.app/next-destination?utm_source={canal}&utm_campaign=next_destination"
  },

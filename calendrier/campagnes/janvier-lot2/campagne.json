@@ -951,6 +951,56 @@
    "media": [],
    "texte": "Article Pulse (déjà en ligne) : https://koh-nomad.app/guides/plan-2027-location-independent",
    "note": "Lien repris dans le LinkedIn du jour. La routine du matin ajoute les actus."
+  },
+  {
+   "j": 1,
+   "heure": "07:00",
+   "canaux": [
+    "Pulse"
+   ],
+   "media": [],
+   "texte": "Article Pulse daté (en ligne le jour J) : https://koh-nomad.app/guides/news-2027-01-17-one-city-a-month-or-a-week",
+   "note": "En ligne automatiquement (flux pulse-news). La routine du matin ajoute les actus."
+  },
+  {
+   "j": 6,
+   "heure": "07:00",
+   "canaux": [
+    "Pulse"
+   ],
+   "media": [],
+   "texte": "Article Pulse daté (en ligne le jour J) : https://koh-nomad.app/guides/news-2027-01-22-your-own-departures-board",
+   "note": "En ligne automatiquement (flux pulse-news). La routine du matin ajoute les actus."
+  },
+  {
+   "j": 8,
+   "heure": "07:00",
+   "canaux": [
+    "Pulse"
+   ],
+   "media": [],
+   "texte": "Article Pulse daté (en ligne le jour J) : https://koh-nomad.app/guides/news-2027-01-24-will-ai-kill-freelancing",
+   "note": "En ligne automatiquement (flux pulse-news). La routine du matin ajoute les actus."
+  },
+  {
+   "j": 10,
+   "heure": "07:00",
+   "canaux": [
+    "Pulse"
+   ],
+   "media": [],
+   "texte": "Article Pulse daté (en ligne le jour J) : https://koh-nomad.app/guides/news-2027-01-26-next-stop-koh-samui",
+   "note": "En ligne automatiquement (flux pulse-news). La routine du matin ajoute les actus."
+  },
+  {
+   "j": 13,
+   "heure": "07:00",
+   "canaux": [
+    "Pulse"
+   ],
+   "media": [],
+   "texte": "Article Pulse daté (en ligne le jour J) : https://koh-nomad.app/guides/news-2027-01-29-write-for-pulse",
+   "note": "En ligne automatiquement (flux pulse-news). La routine du matin ajoute les actus."
   }
  ]
 }

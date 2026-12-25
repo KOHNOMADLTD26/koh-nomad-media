@@ -1106,7 +1106,7 @@
   ],
   "quoi": "Teaser Next destination ??? (Passport)",
   "source": "calendrier/campagnes/next-destination/campagne.json",
-  "statut": "attend lancement (vérifier la condition)",
+  "statut": "à publier",
   "par": "Muse",
   "media": [
    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/next-destination/pin-01-next-destination.jpg"
@@ -1139,7 +1139,7 @@
   ],
   "quoi": "Teaser Next destination ??? (Passport)",
   "source": "calendrier/campagnes/next-destination/campagne.json",
-  "statut": "attend lancement (vérifier la condition)",
+  "statut": "à publier",
   "par": "Muse",
   "media": [
    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/next-destination/pin-01-next-destination.jpg"
@@ -1233,7 +1233,7 @@
   ],
   "quoi": "Teaser Next destination ??? (Passport)",
   "source": "calendrier/campagnes/next-destination/campagne.json",
-  "statut": "attend lancement (vérifier la condition)",
+  "statut": "à publier",
   "par": "Muse",
   "media": [
    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/next-destination/reel-next-destination.mp4"
@@ -1451,7 +1451,7 @@
   ],
   "quoi": "Teaser Next destination ??? (Passport)",
   "source": "calendrier/campagnes/next-destination/campagne.json",
-  "statut": "attend lancement (vérifier la condition)",
+  "statut": "à publier",
   "par": "Muse",
   "media": [
    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/next-destination/tiktok-01-hook.jpg",
@@ -1550,7 +1550,7 @@
   ],
   "quoi": "Teaser Next destination ??? (Passport)",
   "source": "calendrier/campagnes/next-destination/campagne.json",
-  "statut": "attend lancement (vérifier la condition)",
+  "statut": "à publier",
   "par": "Muse",
   "media": [
    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/next-destination/pin-03-three-clues.jpg"
@@ -2029,6 +2029,22 @@
   "canaux": [
    "Pinterest"
   ],
+  "quoi": "Épingle : How to choose AI tools for a small team",
+  "source": "pinterest/2026-12-24/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/2026-12-24/ai-tools-small-team-checklist.jpg"
+  ],
+  "texte": "How to choose AI tools for a small team\n\nChoose AI tools without wasting money: 5 quick checks for freelancers and small teams. Read on KOH NOMAD Pulse\n\nTableau : AI & Tools · Lien : https://koh-nomad.app/guides/news-2026-12-24-openai-gpt-ada-voyager-gpt-6-2-cyber?utm_source=pinterest&utm_medium=social&utm_campaign=pinterest-2026-12-24-pins-json",
+  "id": "2026-12-24 09:00 Épingle : How to choose AI tools for a small team"
+ },
+ {
+  "date": "2026-12-24",
+  "heure": "09:00",
+  "canaux": [
+   "Pinterest"
+  ],
   "quoi": "Fêtes et fin d'année 2026 (24-31/12)",
   "source": "calendrier/campagnes/fetes-2026/campagne.json",
   "statut": "à publier",
@@ -2048,7 +2064,7 @@
   ],
   "quoi": "Teaser Next destination ??? (Passport)",
   "source": "calendrier/campagnes/next-destination/campagne.json",
-  "statut": "attend lancement (vérifier la condition)",
+  "statut": "à publier",
   "par": "Muse",
   "media": [
    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/next-destination/pin-02-reserve-seat.jpg"
@@ -2056,6 +2072,22 @@
   "texte": "Reserve your window seat: free KOH NOMAD Passport, secret city revealed 1 February\n\n🔗 Tableau Digital nomad life, lien = https://koh-nomad.app/next-destination?utm_source=pinterest&utm_campaign=next_destination",
   "note": "Tableau Digital nomad life, lien = https://koh-nomad.app/next-destination?utm_source=pinterest&utm_campaign=next_destination",
   "id": "2026-12-24 09:00 Teaser Next destination ??? (Passport)"
+ },
+ {
+  "date": "2026-12-24",
+  "heure": "11:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : Get your business ready for AI agents",
+  "source": "pinterest/2026-12-24/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/2026-12-24/ai-agent-ready-business-checklist.jpg"
+  ],
+  "texte": "Get your business ready for AI agents\n\nAI agents are starting to book and shop for people. 5 simple fixes to make your business easy to find and book. Read on KOH NOMAD Pulse\n\nTableau : Business & Startups · Lien : https://koh-nomad.app/guides/news-2026-12-24-pickle-73m-personal-ai-agent?utm_source=pinterest&utm_medium=social&utm_campaign=pinterest-2026-12-24-pins-json",
+  "id": "2026-12-24 11:00 Épingle : Get your business ready for AI agents"
  },
  {
   "date": "2026-12-24",
@@ -2081,6 +2113,22 @@
  },
  {
   "date": "2026-12-24",
+  "heure": "13:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : iPhone security checklist for travelers",
+  "source": "pinterest/2026-12-24/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/2026-12-24/iphone-security-travel-checklist.jpg"
+  ],
+  "texte": "iPhone security checklist for travelers\n\n5 iPhone security steps to do before a trip, from updates to backups. Read on KOH NOMAD Pulse\n\nTableau : Cybersecurity · Lien : https://koh-nomad.app/guides/news-2026-12-24-apple-ios-27-3-1-zero-day-update?utm_source=pinterest&utm_medium=social&utm_campaign=pinterest-2026-12-24-pins-json",
+  "id": "2026-12-24 13:00 Épingle : iPhone security checklist for travelers"
+ },
+ {
+  "date": "2026-12-24",
   "heure": "15:00",
   "canaux": [
    "TikTok (photo mode)",
@@ -2099,6 +2147,22 @@
  },
  {
   "date": "2026-12-24",
+  "heure": "15:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : Flight cancelled? Do these 5 things",
+  "source": "pinterest/2026-12-24/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/2026-12-24/flight-cancelled-what-to-do.jpg"
+  ],
+  "texte": "Flight cancelled? Do these 5 things\n\nFlight cancelled or delayed by a storm? 5 steps to rebook or ask for a refund, and what to keep for your insurance. Read on KOH NOMAD Pulse\n\nTableau : Digital Nomad Life · Lien : https://koh-nomad.app/guides/news-2026-12-24-us-christmas-storm-flight-delays?utm_source=pinterest&utm_medium=social&utm_campaign=pinterest-2026-12-24-pins-json",
+  "id": "2026-12-24 15:00 Épingle : Flight cancelled? Do these 5 things"
+ },
+ {
+  "date": "2026-12-24",
   "heure": "17:00",
   "canaux": [
    "YouTube Shorts",
@@ -2114,6 +2178,22 @@
   "texte": "Gifts for nomads: zero luggage 🎁\nBoarding Pass $0.99 · City guide $3.99 · E-books $9.99 · Planner 2027 $19.\nInstant download, nothing to pack. Link in bio.\n#digitalnomad #giftguide #remotework #kohnomad",
   "musique": "Ajouter un son de fête tendance (fichier muet)",
   "id": "2026-12-24 17:00 Fêtes et fin d'année 2026 (24-31/12)"
+ },
+ {
+  "date": "2026-12-24",
+  "heure": "18:00",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle : Where to go in Thailand for New Year",
+  "source": "pinterest/2026-12-24/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/2026-12-24/thailand-new-year-where-to-go.jpg"
+  ],
+  "texte": "Where to go in Thailand for New Year\n\nBangkok, Phuket, Chiang Mai or Koh Samui? The most searched places in Thailand for New Year, and how to plan a calmer week. Read on KOH NOMAD Pulse\n\nTableau : Southeast Asia · Lien : https://koh-nomad.app/guides/news-2026-12-24-thailand-new-year-agoda-searches?utm_source=pinterest&utm_medium=social&utm_campaign=pinterest-2026-12-24-pins-json",
+  "id": "2026-12-24 18:00 Épingle : Where to go in Thailand for New Year"
  },
  {
   "date": "2026-12-24",
@@ -2252,7 +2332,7 @@
   ],
   "quoi": "Teaser Next destination ??? (Passport)",
   "source": "calendrier/campagnes/next-destination/campagne.json",
-  "statut": "attend lancement (vérifier la condition)",
+  "statut": "à publier",
   "par": "Muse",
   "media": [
    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/next-destination/tiktok-02-clue1.jpg"
@@ -2264,14 +2344,17 @@
   "date": "2026-12-26",
   "heure": "01:00",
   "canaux": [
-   "TikTok",
-   "YouTube Shorts"
+   "TikTok"
   ],
-  "quoi": "(ex-Instagram) Merry Christmas: everything free",
+  "quoi": "Merry Christmas: everything free 🎁",
   "source": "Metricool",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2026-12-26 01:00 (ex-Instagram) Merry Christmas: everything free"
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "media": [
+   "https://static.metricool.com/planner/202612/7680448-file-6947472994041638685.mp4"
+  ],
+  "texte": "Merry Christmas from Koh Nomad 🎁\n\nOur gift to you: everything you need to start, for free.\n\n✅ Free Nomad Passport\n✅ Free express course\n✅ Free city guides\n✅ Free map of work-friendly cafés\n\nTag a friend who needs this in 2027 ❤️\n\n🎄 All free on koh-nomad.app: link in bio.\n\n#merrychristmas #freeresources #digitalnomad #solofounder #kohnomad",
+  "id": "2026-12-26 01:00 Merry Christmas: everything free 🎁"
  },
  {
   "date": "2026-12-26",
@@ -2397,6 +2480,22 @@
   "texte": "What we built in 2026 🛫\nThree cities departed, Pulse, the Passport, city guides. Next gate: Siem Reap, 4 January.\nJoin the journey: free Passport, link in bio.\n#digitalnomad #buildinpublic #2026recap #kohnomad",
   "musique": "Ajouter un son tendance (fichier muet)",
   "id": "2026-12-26 17:00 Fêtes et fin d'année 2026 (24-31/12)"
+ },
+ {
+  "date": "2026-12-26",
+  "heure": "17:30",
+  "canaux": [
+   "YouTube Shorts"
+  ],
+  "quoi": "Short : Merry Christmas: everything free 🎁",
+  "source": "Metricool (vidéo à télécharger)",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://static.metricool.com/planner/202612/7680448-file-6947472994041638685.mp4"
+  ],
+  "texte": "Merry Christmas: everything free 🎁\n\nMerry Christmas from Koh Nomad 🎁\n\nOur gift to you: everything you need to start, for free.\n\n✅ Free Nomad Passport\n✅ Free express course\n✅ Free city guides\n✅ Free map of work-friendly cafés\n\nTag a friend who needs this in 2027 ❤️\n\n🎄 All free on koh-nomad.app: link in bio.\n\n#merrychristmas #freeresources #digitalnomad #solofounder #kohnomad",
+  "id": "2026-12-26 17:30 Short : Merry Christmas: everything free 🎁"
  },
  {
   "date": "2026-12-26",
@@ -2532,17 +2631,36 @@
   "id": "2026-12-27 19:00 Boarding Pass (mini guide d'arrivée)"
  },
  {
+  "date": "2026-12-27",
+  "heure": "20:30",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle 20:30 : How to pick the right business bank as a freelancer",
+  "source": "pinterest/file-20h30/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/2026-12-13/news-2026-12-13-finom-300m-general-catalyst-freelancers.jpg"
+  ],
+  "texte": "How to pick the right business bank as a freelancer\n\nFees, FX costs, invoicing: a simple checklist to choose a business account as a freelancer or digital nomad, as challenger banks like Finom raise more money. Read on KOH NOMAD Pulse.\n\nTableau : Business & Startups · Lien : https://koh-nomad.app/guides/news-2026-12-13-finom-300m-general-catalyst-freelancers?utm_source=pinterest&utm_medium=social&utm_campaign=pin-20h30",
+  "id": "2026-12-27 20:30 Épingle 20:30 : How to pick the right business bank as a freelancer"
+ },
+ {
   "date": "2026-12-28",
   "heure": "01:00",
   "canaux": [
-   "TikTok",
-   "YouTube Shorts"
+   "TikTok"
   ],
-  "quoi": "(ex-Instagram) Before, I waited. Now I ship",
+  "quoi": "Before, I waited. Now I ship 🚀",
   "source": "Metricool",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2026-12-28 01:00 (ex-Instagram) Before, I waited. Now I ship"
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "media": [
+   "https://static.metricool.com/planner/202611/7680448-file-5264085680638984549.mp4"
+  ],
+  "texte": "Before, I waited. Now I ship. 🚀\n\nBefore: the perfect plan. Now: launch at 70%.\nBefore: 12h at a desk. Now: 4 deep hours in a café.\nBefore: ask permission. Now: ask customers.\nBefore: someday. Now: today.\n\nWhich “before” are you stuck in? 👇\n\n📕 100 Rules of the Solo Founder, $9.99: link in bio.\n\n#beforeandafter #solofounder #entrepreneurmindset #buildinpublic #kohnomad",
+  "id": "2026-12-28 01:00 Before, I waited. Now I ship 🚀"
  },
  {
   "date": "2026-12-28",
@@ -2653,6 +2771,38 @@
   "id": "2026-12-28 17:00 Fêtes et fin d'année 2026 (24-31/12)"
  },
  {
+  "date": "2026-12-28",
+  "heure": "17:30",
+  "canaux": [
+   "YouTube Shorts"
+  ],
+  "quoi": "Short : Before, I waited. Now I ship 🚀",
+  "source": "Metricool (vidéo à télécharger)",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://static.metricool.com/planner/202611/7680448-file-5264085680638984549.mp4"
+  ],
+  "texte": "Before, I waited. Now I ship 🚀\n\nBefore, I waited. Now I ship. 🚀\n\nBefore: the perfect plan. Now: launch at 70%.\nBefore: 12h at a desk. Now: 4 deep hours in a café.\nBefore: ask permission. Now: ask customers.\nBefore: someday. Now: today.\n\nWhich “before” are you stuck in? 👇\n\n📕 100 Rules of the Solo Founder, $9.99: link in bio.\n\n#beforeandafter #solofounder #entrepreneurmindset #buildinpublic #kohnomad",
+  "id": "2026-12-28 17:30 Short : Before, I waited. Now I ship 🚀"
+ },
+ {
+  "date": "2026-12-28",
+  "heure": "20:30",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle 20:30 : Phnom Penh for digital nomads: 5 things to know before 2027",
+  "source": "pinterest/file-20h30/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/2026-12-16/news-2026-12-16-cambodia-2026-tourism-reset-phnom-penh.jpg"
+  ],
+  "texte": "Phnom Penh for digital nomads: 5 things to know before 2027\n\nCambodia's tourist arrivals fell 42.6% in 2026. What it means for long stays, monthly rents, border advice and job scams in Phnom Penh and Siem Reap. Read on KOH NOMAD Pulse.\n\nTableau : Southeast Asia · Lien : https://koh-nomad.app/guides/news-2026-12-16-cambodia-2026-tourism-reset-phnom-penh?utm_source=pinterest&utm_medium=social&utm_campaign=pin-20h30",
+  "id": "2026-12-28 20:30 Épingle 20:30 : Phnom Penh for digital nomads: 5 things to know before 2027"
+ },
+ {
   "date": "2026-12-29",
   "heure": "07:00",
   "canaux": [
@@ -2746,17 +2896,50 @@
   "id": "2026-12-29 17:00 Fêtes et fin d'année 2026 (24-31/12)"
  },
  {
+  "date": "2026-12-29",
+  "heure": "20:30",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle 20:30 : 5 ways to spot fake airline emails and travel phishing scams",
+  "source": "pinterest/file-20h30/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/2026-12-14/news-2026-12-14-ryanair-apexx-breach-500000.jpg"
+  ],
+  "texte": "5 ways to spot fake airline emails and travel phishing scams\n\nAfter a breach exposed 500,000 Ryanair passengers' booking details, here is how to spot fake flight change and refund messages. Travel security tips for digital nomads. Read on KOH NOMAD Pulse.\n\nTableau : Cybersecurity · Lien : https://koh-nomad.app/guides/news-2026-12-14-ryanair-apexx-breach-500000?utm_source=pinterest&utm_medium=social&utm_campaign=pin-20h30",
+  "id": "2026-12-29 20:30 Épingle 20:30 : 5 ways to spot fake airline emails and travel phishing scams"
+ },
+ {
   "date": "2026-12-30",
   "heure": "01:00",
   "canaux": [
-   "TikTok",
-   "YouTube Shorts"
+   "TikTok"
   ],
-  "quoi": "(ex-Instagram) 2027: new cities, same laptop",
+  "quoi": "2027: new cities, same laptop ✨",
   "source": "Metricool",
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "media": [
+   "https://static.metricool.com/planner/202612/7680448-file-6544250978265317686.mp4"
+  ],
+  "texte": "2027: new cities, same laptop ✨\n\nBangkok, done. Koh Samui, done. Kuala Lumpur, done. Next: Cambodia, then Da Nang.\n\nWhere should we go after that? 👇\n\n💸 Come with me: 100 Ways to Earn Money While Traveling, $9.99, link in bio.\n\n#hello2027 #digitalnomad #cambodia #danang #kohnomad",
+  "id": "2026-12-30 01:00 2027: new cities, same laptop ✨"
+ },
+ {
+  "date": "2026-12-30",
+  "heure": "07:00",
+  "canaux": [
+   "Pulse"
+  ],
+  "quoi": "Fêtes et fin d'année 2026 (24-31/12)",
+  "source": "calendrier/campagnes/fetes-2026/campagne.json",
   "statut": "à publier",
   "par": "Muse",
-  "id": "2026-12-30 01:00 (ex-Instagram) 2027: new cities, same laptop"
+  "texte": "Article Pulse daté (en ligne le jour J) : https://koh-nomad.app/guides/news-2026-12-30-founding-nomad-last-call",
+  "note": "En ligne automatiquement (flux pulse-news). La routine du matin ajoute les actus.",
+  "id": "2026-12-30 07:00 Fêtes et fin d'année 2026 (24-31/12)"
  },
  {
   "date": "2026-12-30",
@@ -2836,6 +3019,38 @@
   "texte": "Last call: Founding Nomad ✈️\n$49 a year, locked for life. The founding price closes 31 December.\nLink in bio.\n#digitalnomad #remotework #foundingmember #kohnomad",
   "musique": "Ajouter un son tendance (fichier muet)",
   "id": "2026-12-30 17:00 Fêtes et fin d'année 2026 (24-31/12)"
+ },
+ {
+  "date": "2026-12-30",
+  "heure": "17:30",
+  "canaux": [
+   "YouTube Shorts"
+  ],
+  "quoi": "Short : 2027: new cities, same laptop ✨",
+  "source": "Metricool (vidéo à télécharger)",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://static.metricool.com/planner/202612/7680448-file-6544250978265317686.mp4"
+  ],
+  "texte": "2027: new cities, same laptop ✨\n\n2027: new cities, same laptop ✨\n\nBangkok, done. Koh Samui, done. Kuala Lumpur, done. Next: Cambodia, then Da Nang.\n\nWhere should we go after that? 👇\n\n💸 Come with me: 100 Ways to Earn Money While Traveling, $9.99, link in bio.\n\n#hello2027 #digitalnomad #cambodia #danang #kohnomad",
+  "id": "2026-12-30 17:30 Short : 2027: new cities, same laptop ✨"
+ },
+ {
+  "date": "2026-12-30",
+  "heure": "20:30",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle 20:30 : How to start a clothing brand with no inventory: on-demand fashion",
+  "source": "pinterest/file-20h30/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/2026-12-15/news-2026-12-15-tapstitch-42m-fashion-on-demand.jpg"
+  ],
+  "texte": "How to start a clothing brand with no inventory: on-demand fashion\n\nTapstitch raised $42M to help 50,000+ brands sell clothes without holding stock. How solo founders can test a merch line or niche apparel brand online. Read on KOH NOMAD Pulse.\n\nTableau : Business & Startups · Lien : https://koh-nomad.app/guides/news-2026-12-15-tapstitch-42m-fashion-on-demand?utm_source=pinterest&utm_medium=social&utm_campaign=pin-20h30",
+  "id": "2026-12-30 20:30 Épingle 20:30 : How to start a clothing brand with no inventory: on-demand fashion"
  },
  {
   "date": "2026-12-31",
@@ -2947,18 +3162,42 @@
   "id": "2026-12-31 17:00 Fêtes et fin d'année 2026 (24-31/12)"
  },
  {
+  "date": "2026-12-31",
+  "heure": "20:30",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle 20:30 : How to choose the right AI model for your work",
+  "source": "pinterest/file-20h30/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/2026-12-22/choose-ai-model-for-your-work.jpg"
+  ],
+  "texte": "How to choose the right AI model for your work\n\nGoogle just launched Gemini Helium, a leaner model for everyday tasks. 5 simple steps to compare AI models on your own work before you switch. Read on KOH NOMAD Pulse\n\nTableau : AI & Tools · Lien : https://koh-nomad.app/guides/news-2026-12-22-gemini-helium-google-cheaper-ai?utm_source=pinterest&utm_medium=social&utm_campaign=pin-20h30",
+  "id": "2026-12-31 20:30 Épingle 20:30 : How to choose the right AI model for your work"
+ },
+ {
   "date": "2027-01-01",
   "heure": "01:00",
   "canaux": [
-   "TikTok (photo mode)",
-   "LinkedIn",
-   "Pinterest"
+   "TikTok"
   ],
-  "quoi": "(ex-Instagram) Carrousel: café en 5 minutes",
+  "quoi": "Find a laptop-friendly café in 5 minutes ☕",
   "source": "Metricool",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2027-01-01 01:00 (ex-Instagram) Carrousel: café en 5 minutes"
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "media": [
+   "https://static.metricool.com/planner/202612/7680448-file-1750865132896339873.jpg",
+   "https://static.metricool.com/planner/202612/7680448-file-696600834631302281.jpg",
+   "https://static.metricool.com/planner/202612/7680448-file-6920107208896082419.jpg",
+   "https://static.metricool.com/planner/202612/7680448-file-4944826055759424747.jpg",
+   "https://static.metricool.com/planner/202612/7680448-file-6361115522819512198.jpg",
+   "https://static.metricool.com/planner/202612/7680448-file-9319261889373805905.jpg",
+   "https://static.metricool.com/planner/202612/7680448-file-15521833258847199414.jpg"
+  ],
+  "texte": "My 5-minute routine to find a café I can actually work from, in any new city ☕💻\n\nSave it for your next move 💾\n\nWhich step do you skip? 👇\n\n📍 Work-friendly cafés in Bangkok, Koh Samui & KL, free on koh-nomad.app\n\n#digitalnomad #remotework #cafehopping #workfromanywhere #kohnomad",
+  "id": "2027-01-01 01:00 Find a laptop-friendly café in 5 minutes ☕"
  },
  {
   "date": "2027-01-01",
@@ -3061,7 +3300,7 @@
   ],
   "quoi": "Teaser Next destination ??? (Passport)",
   "source": "calendrier/campagnes/next-destination/campagne.json",
-  "statut": "attend lancement (vérifier la condition)",
+  "statut": "à publier",
   "par": "Muse",
   "media": [
    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/next-destination/tiktok-03-clue2.jpg"
@@ -3070,17 +3309,36 @@
   "id": "2027-01-01 17:00 Teaser Next destination ??? (Passport)"
  },
  {
+  "date": "2027-01-01",
+  "heure": "20:30",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle 20:30 : 5 laptop security habits for remote workers and digital nomads",
+  "source": "pinterest/file-20h30/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/2026-12-16/news-2026-12-16-keytremor-macbook-motion-sensor-typing.jpg"
+  ],
+  "texte": "5 laptop security habits for remote workers and digital nomads\n\nResearchers showed a MacBook's motion sensor can guess what you type. Simple cybersecurity habits for remote workers: trusted apps, password manager, 2FA. Read on KOH NOMAD Pulse.\n\nTableau : Cybersecurity · Lien : https://koh-nomad.app/guides/news-2026-12-16-keytremor-macbook-motion-sensor-typing?utm_source=pinterest&utm_medium=social&utm_campaign=pin-20h30",
+  "id": "2027-01-01 20:30 Épingle 20:30 : 5 laptop security habits for remote workers and digital nomads"
+ },
+ {
   "date": "2027-01-02",
   "heure": "01:00",
   "canaux": [
-   "TikTok",
-   "YouTube Shorts"
+   "TikTok"
   ],
-  "quoi": "(ex-Instagram) Rest is part of the work",
+  "quoi": "Rest is part of the work 🌿",
   "source": "Metricool",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2027-01-02 01:00 (ex-Instagram) Rest is part of the work"
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "media": [
+   "https://static.metricool.com/planner/202612/7680448-file-8580185815897701512.mp4"
+  ],
+  "texte": "My only resolution for 2027 🌿\n\nWhat's yours? 👇\n\n#newyear #solofounder #worklifebalance #slowliving #kohnomad",
+  "id": "2027-01-02 01:00 Rest is part of the work 🌿"
  },
  {
   "date": "2027-01-02",
@@ -3119,11 +3377,16 @@
   "canaux": [
    "LinkedIn"
   ],
-  "quoi": "Post suivant de linkedin/queue.json",
+  "quoi": "LinkedIn #106 (file)",
   "source": "linkedin/queue.json",
   "statut": "à publier",
   "par": "Muse",
-  "id": "2027-01-02 10:30 Post suivant de linkedin/queue.json"
+  "media": [
+   "https://raw.githubusercontent.com/KOHNOMADLTD26/koh-nomad-media/main/formats2/kl-first-week/carrousel-01.jpg",
+   "https://raw.githubusercontent.com/KOHNOMADLTD26/koh-nomad-media/main/formats2/kl-first-week/carrousel-02.jpg"
+  ],
+  "texte": "🇲🇾 Your KL first-week checklist.\n\nTeh tarik before 9am. Monorail past the Petronas. Nasi lemak for lunch. Rain? Shophouse café. Sunset at the KLCC lake. And a work café you can count on.\n\n☕ KL cafés & guide on Koh Nomad: koh-nomad.app.\n\n#kualalumpur #klguide #digitalnomad #kohnomad",
+  "id": "2027-01-02 10:30 LinkedIn #106 (file)"
  },
  {
   "date": "2027-01-02",
@@ -3165,17 +3428,52 @@
   "id": "2027-01-02 17:00 Janvier 2027 · lot 1"
  },
  {
+  "date": "2027-01-02",
+  "heure": "17:30",
+  "canaux": [
+   "YouTube Shorts"
+  ],
+  "quoi": "Short : Rest is part of the work 🌿",
+  "source": "Metricool (vidéo à télécharger)",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://static.metricool.com/planner/202612/7680448-file-8580185815897701512.mp4"
+  ],
+  "texte": "Rest is part of the work 🌿\n\nMy only resolution for 2027 🌿\n\nWhat's yours? 👇\n\n#newyear #solofounder #worklifebalance #slowliving #kohnomad",
+  "id": "2027-01-02 17:30 Short : Rest is part of the work 🌿"
+ },
+ {
+  "date": "2027-01-02",
+  "heure": "20:30",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle 20:30 : 5 smart money moves when stock markets and bitcoin fall",
+  "source": "pinterest/file-20h30/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/2026-12-15/news-2026-12-15-stocks-correction-bitcoin-46000.jpg"
+  ],
+  "texte": "5 smart money moves when stock markets and bitcoin fall\n\nStocks are in correction and bitcoin slipped near $46,000 before a big central bank week. A simple checklist on debt, cash buffers and currency risk. News and context, not financial advice. Read on KOH NOMAD Pulse.\n\nTableau : Money · Lien : https://koh-nomad.app/guides/news-2026-12-15-stocks-correction-bitcoin-46000?utm_source=pinterest&utm_medium=social&utm_campaign=pin-20h30",
+  "id": "2027-01-02 20:30 Épingle 20:30 : 5 smart money moves when stock markets and bitcoin fall"
+ },
+ {
   "date": "2027-01-03",
   "heure": "01:00",
   "canaux": [
-   "TikTok",
-   "YouTube Shorts"
+   "TikTok"
   ],
-  "quoi": "(ex-Instagram) Prompt IA nouvelle ville",
+  "quoi": "Free AI prompt: plan your first week in a new city 🤖",
   "source": "Metricool",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2027-01-03 01:00 (ex-Instagram) Prompt IA nouvelle ville"
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "media": [
+   "https://static.metricool.com/planner/202612/7680448-file-17385484686074596711.mp4"
+  ],
+  "texte": "I use this exact prompt every time I land somewhere new 🤖✈️\n\nCopy it, change the brackets, done.\n\nWant more free AI prompts for travelers? Tell me in the comments 👇\n\n🧭 Free guides & café maps on koh-nomad.app\n\n#aitools #chatgpt #digitalnomad #travelhacks #kohnomad",
+  "id": "2027-01-03 01:00 Free AI prompt: plan your first week in a new city 🤖"
  },
  {
   "date": "2027-01-03",
@@ -3214,11 +3512,15 @@
   "canaux": [
    "LinkedIn"
   ],
-  "quoi": "Post suivant de linkedin/queue.json",
+  "quoi": "LinkedIn #108 (file)",
   "source": "linkedin/queue.json",
   "statut": "à publier",
   "par": "Muse",
-  "id": "2027-01-03 10:30 Post suivant de linkedin/queue.json"
+  "media": [
+   "https://raw.githubusercontent.com/KOHNOMADLTD26/koh-nomad-media/main/videos-reels/kl-underrated-desks.mp4"
+  ],
+  "texte": "KL has the most underrated workspaces 🇲🇾💻\n\nMall cafés with real tables. Quiet corners and cold AC. Sockets at the table. Bring your own keyboard.\n\n📗 Turn café days into content: 100 Content Ideas That Sell on Instagram, $9.99, koh-nomad.app.\n\n#kualalumpur #klcafe #coworking #kohnomad",
+  "id": "2027-01-03 10:30 LinkedIn #108 (file)"
  },
  {
   "date": "2027-01-03",
@@ -3260,17 +3562,52 @@
   "id": "2027-01-03 17:00 Janvier 2027 · lot 1"
  },
  {
+  "date": "2027-01-03",
+  "heure": "17:30",
+  "canaux": [
+   "YouTube Shorts"
+  ],
+  "quoi": "Short : Free AI prompt: plan your first week in a new city 🤖",
+  "source": "Metricool (vidéo à télécharger)",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://static.metricool.com/planner/202612/7680448-file-17385484686074596711.mp4"
+  ],
+  "texte": "Free AI prompt: plan your first week in a new city 🤖\n\nI use this exact prompt every time I land somewhere new 🤖✈️\n\nCopy it, change the brackets, done.\n\nWant more free AI prompts for travelers? Tell me in the comments 👇\n\n🧭 Free guides & café maps on koh-nomad.app\n\n#aitools #chatgpt #digitalnomad #travelhacks #kohnomad",
+  "id": "2027-01-03 17:30 Short : Free AI prompt: plan your first week in a new city 🤖"
+ },
+ {
+  "date": "2027-01-03",
+  "heure": "20:30",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle 20:30 : Thailand high season for digital nomads: book early, work smart",
+  "source": "pinterest/file-20h30/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/2026-12-20/bangkok-high-season-nomads.jpg"
+  ],
+  "texte": "Thailand high season for digital nomads: book early, work smart\n\nThailand passed 29.49 million visitors by mid-December and Malaysian arrivals jumped. How to plan stays, transfers and work days in Bangkok and the islands over the holidays. Read on KOH NOMAD Pulse\n\nTableau : Southeast Asia · Lien : https://koh-nomad.app/guides/news-2026-12-20-thailand-29-million-arrivals-malaysia-surge?utm_source=pinterest&utm_medium=social&utm_campaign=pin-20h30",
+  "id": "2027-01-03 20:30 Épingle 20:30 : Thailand high season for digital nomads: book early, work smart"
+ },
+ {
   "date": "2027-01-04",
   "heure": "01:00",
   "canaux": [
-   "TikTok",
-   "YouTube Shorts"
+   "TikTok"
   ],
-  "quoi": "(ex-Instagram) Solo mum building abroad",
+  "quoi": "Solo mum building a business abroad 💚",
   "source": "Metricool",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2027-01-04 01:00 (ex-Instagram) Solo mum building abroad"
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "media": [
+   "https://static.metricool.com/planner/202612/7680448-file-4121796706644063341.mp4"
+  ],
+  "texte": "Solo mum. One laptop. A new country every few months. Here's the honest version 💚\n\nParents who work from anywhere: what's your hardest part? 👇\n\n🌍 Follow the journey: I'm building Koh Nomad in public\n\n#solomum #momboss #femalefounder #worldschooling #kohnomad",
+  "id": "2027-01-04 01:00 Solo mum building a business abroad 💚"
  },
  {
   "date": "2027-01-04",
@@ -3366,6 +3703,38 @@
   "id": "2027-01-04 17:00 Janvier 2027 · lot 1"
  },
  {
+  "date": "2027-01-04",
+  "heure": "17:30",
+  "canaux": [
+   "YouTube Shorts"
+  ],
+  "quoi": "Short : Solo mum building a business abroad 💚",
+  "source": "Metricool (vidéo à télécharger)",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://static.metricool.com/planner/202612/7680448-file-4121796706644063341.mp4"
+  ],
+  "texte": "Solo mum building a business abroad 💚\n\nSolo mum. One laptop. A new country every few months. Here's the honest version 💚\n\nParents who work from anywhere: what's your hardest part? 👇\n\n🌍 Follow the journey: I'm building Koh Nomad in public\n\n#solomum #momboss #femalefounder #worldschooling #kohnomad",
+  "id": "2027-01-04 17:30 Short : Solo mum building a business abroad 💚"
+ },
+ {
+  "date": "2027-01-04",
+  "heure": "20:30",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle 20:30 : How to turn client calls into notes with AI transcription",
+  "source": "pinterest/file-20h30/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/2026-12-14/news-2026-12-14-gemini-transcribe-1-google.jpg"
+  ],
+  "texte": "How to turn client calls into notes with AI transcription\n\nGoogle's Gemini Transcribe 1 turns hours of audio into text in 93 languages for a low price. A 5-step checklist for freelancers and founders to transcribe calls, podcasts and workshops. Read on KOH NOMAD Pulse.\n\nTableau : AI & Tools · Lien : https://koh-nomad.app/guides/news-2026-12-14-gemini-transcribe-1-google?utm_source=pinterest&utm_medium=social&utm_campaign=pin-20h30",
+  "id": "2027-01-04 20:30 Épingle 20:30 : How to turn client calls into notes with AI transcription"
+ },
+ {
   "date": "2027-01-05",
   "heure": "07:00",
   "canaux": [
@@ -3458,17 +3827,36 @@
   "id": "2027-01-05 17:00 Janvier 2027 · lot 1"
  },
  {
+  "date": "2027-01-05",
+  "heure": "20:30",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle 20:30 : How to get your business found by AI assistants",
+  "source": "pinterest/file-20h30/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/2026-12-21/ai-assistants-and-your-search-traffic.jpg"
+  ],
+  "texte": "How to get your business found by AI assistants\n\nKakao and Naver shares fell after their AI assistant launches: fewer searches, fewer ad clicks. 5 steps to make sure AI assistants describe your business correctly. Read on KOH NOMAD Pulse\n\nTableau : Business & Startups · Lien : https://koh-nomad.app/guides/news-2026-12-21-kakao-naver-ai-assistants-ad-fears?utm_source=pinterest&utm_medium=social&utm_campaign=pin-20h30",
+  "id": "2027-01-05 20:30 Épingle 20:30 : How to get your business found by AI assistants"
+ },
+ {
   "date": "2027-01-06",
   "heure": "01:00",
   "canaux": [
-   "TikTok",
-   "YouTube Shorts"
+   "TikTok"
   ],
-  "quoi": "(ex-Instagram) 5 free tools",
+  "quoi": "5 free tools I run my business with 💻",
   "source": "Metricool",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2027-01-06 01:00 (ex-Instagram) 5 free tools"
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "media": [
+   "https://static.metricool.com/planner/202612/7680448-file-9406632390363618528.mp4"
+  ],
+  "texte": "My whole business runs on 5 free tools and a café table 💻☕\n\nWhat would you add to the list? 👇\n\n💾 Save it for later\n\n#freetools #solopreneur #onlinebusiness #digitalnomad #kohnomad",
+  "id": "2027-01-06 01:00 5 free tools I run my business with 💻"
  },
  {
   "date": "2027-01-06",
@@ -3564,6 +3952,38 @@
   "id": "2027-01-06 17:00 Janvier 2027 · lot 1"
  },
  {
+  "date": "2027-01-06",
+  "heure": "17:30",
+  "canaux": [
+   "YouTube Shorts"
+  ],
+  "quoi": "Short : 5 free tools I run my business with 💻",
+  "source": "Metricool (vidéo à télécharger)",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://static.metricool.com/planner/202612/7680448-file-9406632390363618528.mp4"
+  ],
+  "texte": "5 free tools I run my business with 💻\n\nMy whole business runs on 5 free tools and a café table 💻☕\n\nWhat would you add to the list? 👇\n\n💾 Save it for later\n\n#freetools #solopreneur #onlinebusiness #digitalnomad #kohnomad",
+  "id": "2027-01-06 17:30 Short : 5 free tools I run my business with 💻"
+ },
+ {
+  "date": "2027-01-06",
+  "heure": "20:30",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle 20:30 : 5 ways to protect your passport data when applying for a visa",
+  "source": "pinterest/file-20h30/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/2026-12-15/news-2026-12-15-border-systems-passport-data-exposed.jpg"
+  ],
+  "texte": "5 ways to protect your passport data when applying for a visa\n\nFlaws in six countries' border systems exposed millions of passport and visa records. Travel security tips for digital nomads to avoid visa phishing and identity fraud. Read on KOH NOMAD Pulse.\n\nTableau : Cybersecurity · Lien : https://koh-nomad.app/guides/news-2026-12-15-border-systems-passport-data-exposed?utm_source=pinterest&utm_medium=social&utm_campaign=pin-20h30",
+  "id": "2027-01-06 20:30 Épingle 20:30 : 5 ways to protect your passport data when applying for a visa"
+ },
+ {
   "date": "2027-01-07",
   "heure": "07:00",
   "canaux": [
@@ -3656,17 +4076,36 @@
   "id": "2027-01-07 17:00 Janvier 2027 · lot 1"
  },
  {
+  "date": "2027-01-07",
+  "heure": "20:30",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle 20:30 : Build your own phone widget with AI (Claude for iPhone & Android)",
+  "source": "pinterest/file-20h30/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/2026-12-17/news-2026-12-17-claude-widgets-ios-android.jpg"
+  ],
+  "texte": "Build your own phone widget with AI (Claude for iPhone & Android)\n\nClaude can now build home-screen widgets from a simple prompt on iOS and Android. Five easy steps to create a daily to-do, countdown or focus widget, and stay safe with connected apps. Read on KOH NOMAD Pulse.\n\nTableau : AI & Tools · Lien : https://koh-nomad.app/guides/news-2026-12-17-claude-widgets-ios-android?utm_source=pinterest&utm_medium=social&utm_campaign=pin-20h30",
+  "id": "2027-01-07 20:30 Épingle 20:30 : Build your own phone widget with AI (Claude for iPhone & Android)"
+ },
+ {
   "date": "2027-01-08",
   "heure": "01:00",
   "canaux": [
-   "TikTok",
-   "YouTube Shorts"
+   "TikTok"
   ],
-  "quoi": "(ex-Instagram) Start an online business with €0",
+  "quoi": "Start an online business with $0 💡",
   "source": "Metricool",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2027-01-08 01:00 (ex-Instagram) Start an online business with €0"
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "media": [
+   "https://static.metricool.com/planner/202612/7680448-file-12661796761340067279.mp4"
+  ],
+  "texte": "No savings, no investor, no office. Here's what actually worked 💡\n\nWhat's stopping you from starting? Be honest 👇\n\n🧭 Join the journey on koh-nomad.app\n\n#startabusiness #sidehustle #onlinebusiness #solopreneur #kohnomad",
+  "id": "2027-01-08 01:00 Start an online business with $0 💡"
  },
  {
   "date": "2027-01-08",
@@ -3769,13 +4208,45 @@
   ],
   "quoi": "Teaser Next destination ??? (Passport)",
   "source": "calendrier/campagnes/next-destination/campagne.json",
-  "statut": "attend lancement (vérifier la condition)",
+  "statut": "à publier",
   "par": "Muse",
   "media": [
    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/next-destination/tiktok-04-clue3.jpg"
   ],
   "texte": "Clue 03: one short flight from Phnom Penh ✈️ Last chance to guess 👇 #digitalnomad #remotework #southeastasia #travel2027 #kohnomad",
   "id": "2027-01-08 17:00 Teaser Next destination ??? (Passport)"
+ },
+ {
+  "date": "2027-01-08",
+  "heure": "17:30",
+  "canaux": [
+   "YouTube Shorts"
+  ],
+  "quoi": "Short : Start an online business with $0 💡",
+  "source": "Metricool (vidéo à télécharger)",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://static.metricool.com/planner/202612/7680448-file-12661796761340067279.mp4"
+  ],
+  "texte": "Start an online business with $0 💡\n\nNo savings, no investor, no office. Here's what actually worked 💡\n\nWhat's stopping you from starting? Be honest 👇\n\n🧭 Join the journey on koh-nomad.app\n\n#startabusiness #sidehustle #onlinebusiness #solopreneur #kohnomad",
+  "id": "2027-01-08 17:30 Short : Start an online business with $0 💡"
+ },
+ {
+  "date": "2027-01-08",
+  "heure": "20:30",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle 20:30 : 5 morning rituals for a calm, rich day",
+  "source": "pinterest/file-20h30/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/abundance-rituals/abundance-morning-rituals.jpg"
+  ],
+  "texte": "5 morning rituals for a calm, rich day\n\n5 morning rituals for a calm, rich day. Simple rituals for a calm mind and calm money, from 100 Abundance Rituals on KOH NOMAD.\n\nTableau : Abundance rituals · Lien : https://koh-nomad.app/the-100/100-abundance-rituals?utm_source=pinterest&utm_medium=social&utm_campaign=pin-20h30",
+  "id": "2027-01-08 20:30 Épingle 20:30 : 5 morning rituals for a calm, rich day"
  },
  {
   "date": "2027-01-09",
@@ -3814,11 +4285,15 @@
   "canaux": [
    "LinkedIn"
   ],
-  "quoi": "Post suivant de linkedin/queue.json",
+  "quoi": "LinkedIn #110 (file)",
   "source": "linkedin/queue.json",
   "statut": "à publier",
   "par": "Muse",
-  "id": "2027-01-09 10:30 Post suivant de linkedin/queue.json"
+  "media": [
+   "https://raw.githubusercontent.com/KOHNOMADLTD26/koh-nomad-media/main/specials/koh-samui/reel.mp4"
+  ],
+  "texte": "Samui office 🌊 Where the wifi meets the sea. Morning at Vikasa Life Café, lunch by a waterfall, iced coffee with the whole bay in front.\n\nWhere I work there: @vikasa.retreats @l.o.t.samui @wonderwall_samui @coffeecollectivesamui @deskandchairsamui @roasteryvillage_samui\n\n📍 Every spot is on the free Koh Nomad map, tested for wifi, plugs and calm.\n👉 Get your free Passport: koh-nomad.app (koh-nomad.app)\n\n#kohsamui #samuicafe #digitalnomadthailand #kohnomad",
+  "id": "2027-01-09 10:30 LinkedIn #110 (file)"
  },
  {
   "date": "2027-01-09",
@@ -3860,17 +4335,36 @@
   "id": "2027-01-09 17:00 Janvier 2027 · lot 1"
  },
  {
+  "date": "2027-01-09",
+  "heure": "20:30",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle 20:30 : Startup fundraising checklist: 5 things to prepare",
+  "source": "pinterest/file-20h30/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/2026-12-23/startup-fundraising-checklist.jpg"
+  ],
+  "texte": "Startup fundraising checklist: 5 things to prepare\n\nInvestors decide faster than they did ten years ago. Prepare these 5 things before your first call. Read on KOH NOMAD Pulse\n\nTableau : Business & Startups · Lien : https://koh-nomad.app/guides/news-2026-12-23-vc-deals-faster-smaller-stakes?utm_source=pinterest&utm_medium=social&utm_campaign=pin-20h30",
+  "id": "2027-01-09 20:30 Épingle 20:30 : Startup fundraising checklist: 5 things to prepare"
+ },
+ {
   "date": "2027-01-10",
   "heure": "01:00",
   "canaux": [
-   "TikTok",
-   "YouTube Shorts"
+   "TikTok"
   ],
-  "quoi": "(ex-Instagram) Test the café wifi",
+  "quoi": "Test the café wifi before you order 📶",
   "source": "Metricool",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2027-01-10 01:00 (ex-Instagram) Test the café wifi"
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "media": [
+   "https://static.metricool.com/planner/202612/7680448-file-5400622120281797400.mp4"
+  ],
+  "texte": "I learned this the hard way, mid-call, with a cold latte 😅📶\n\nWhat's the worst café wifi you've worked on? 👇\n\n📍 Cafés with tested wifi, free on koh-nomad.app\n\n#remotework #digitalnomad #worktravel #cafedesk #kohnomad",
+  "id": "2027-01-10 01:00 Test the café wifi before you order 📶"
  },
  {
   "date": "2027-01-10",
@@ -3909,11 +4403,15 @@
   "canaux": [
    "LinkedIn"
   ],
-  "quoi": "Post suivant de linkedin/queue.json",
+  "quoi": "LinkedIn #112 (file)",
   "source": "linkedin/queue.json",
   "statut": "à publier",
   "par": "Muse",
-  "id": "2027-01-10 10:30 Post suivant de linkedin/queue.json"
+  "media": [
+   "https://raw.githubusercontent.com/KOHNOMADLTD26/koh-nomad-media/main/lecons-entrepreneur/lecon-09/reel.mp4"
+  ],
+  "texte": "🐚 CONSISTENCY BEATS INTENSITY.\n\nOne post a day for a year beats ten posts in one week. Show up small, every day.\n\n✈️ Create your free Passport → koh-nomad.app\n\n#entrepreneur #businesstips #founder #kohnomad",
+  "id": "2027-01-10 10:30 LinkedIn #112 (file)"
  },
  {
   "date": "2027-01-10",
@@ -3953,6 +4451,38 @@
   "texte": "Island Or City? Where do you work best?.\nIsland or city? Tell us in the comments. 👆\n#digitalnomad #coworking #cafe #kohnomad",
   "musique": "Ajouter un son tendance (fichier muet)",
   "id": "2027-01-10 17:00 Janvier 2027 · lot 1"
+ },
+ {
+  "date": "2027-01-10",
+  "heure": "17:30",
+  "canaux": [
+   "YouTube Shorts"
+  ],
+  "quoi": "Short : Test the café wifi before you order 📶",
+  "source": "Metricool (vidéo à télécharger)",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://static.metricool.com/planner/202612/7680448-file-5400622120281797400.mp4"
+  ],
+  "texte": "Test the café wifi before you order 📶\n\nI learned this the hard way, mid-call, with a cold latte 😅📶\n\nWhat's the worst café wifi you've worked on? 👇\n\n📍 Cafés with tested wifi, free on koh-nomad.app\n\n#remotework #digitalnomad #worktravel #cafedesk #kohnomad",
+  "id": "2027-01-10 17:30 Short : Test the café wifi before you order 📶"
+ },
+ {
+  "date": "2027-01-10",
+  "heure": "20:30",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle 20:30 : How to check if your airfare is personalized: cheap flight tips",
+  "source": "pinterest/file-20h30/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/2026-12-14/news-2026-12-14-delta-ai-fares-lawsuit.jpg"
+  ],
+  "texte": "How to check if your airfare is personalized: cheap flight tips\n\nA lawsuit claims Delta uses AI to set individual fares. Five simple habits to compare flight prices and book smarter as a frequent traveler or digital nomad. Read on KOH NOMAD Pulse.\n\nTableau : Digital Nomad Life · Lien : https://koh-nomad.app/guides/news-2026-12-14-delta-ai-fares-lawsuit?utm_source=pinterest&utm_medium=social&utm_campaign=pin-20h30",
+  "id": "2027-01-10 20:30 Épingle 20:30 : How to check if your airfare is personalized: cheap flight tips"
  },
  {
   "date": "2027-01-11",
@@ -4048,17 +4578,36 @@
   "id": "2027-01-11 17:00 Janvier 2027 · lot 1"
  },
  {
+  "date": "2027-01-11",
+  "heure": "20:30",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle 20:30 : 5 rules before you let an AI agent use your Mac (ChatGPT Skydive)",
+  "source": "pinterest/file-20h30/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/2026-12-16/news-2026-12-16-openai-skydive-mac-computer-control.jpg"
+  ],
+  "texte": "5 rules before you let an AI agent use your Mac (ChatGPT Skydive)\n\nOpenAI's Skydive lets ChatGPT see your screen, click and type on macOS, over 10x faster than before. Five simple safety rules for freelancers and founders before handing over the mouse. Read on KOH NOMAD Pulse.\n\nTableau : AI & Tools · Lien : https://koh-nomad.app/guides/news-2026-12-16-openai-skydive-mac-computer-control?utm_source=pinterest&utm_medium=social&utm_campaign=pin-20h30",
+  "id": "2027-01-11 20:30 Épingle 20:30 : 5 rules before you let an AI agent use your Mac (ChatGPT Skydive)"
+ },
+ {
   "date": "2027-01-12",
   "heure": "01:00",
   "canaux": [
-   "TikTok",
-   "YouTube Shorts"
+   "TikTok"
   ],
-  "quoi": "(ex-Instagram) Kuala Lumpur cheat sheet",
+  "quoi": "Kuala Lumpur for remote workers 🇲🇾",
   "source": "Metricool",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2027-01-12 01:00 (ex-Instagram) Kuala Lumpur cheat sheet"
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "media": [
+   "https://static.metricool.com/planner/202612/7680448-file-6021979547752181320.mp4"
+  ],
+  "texte": "Living and working from KL right now. Here's my cheat sheet 🇲🇾\n\nBeen to KL? What would you add? 👇\n\n☕ KL work spots, free on koh-nomad.app\n\n#kualalumpur #malaysia #digitalnomad #remotework #kohnomad",
+  "id": "2027-01-12 01:00 Kuala Lumpur for remote workers 🇲🇾"
  },
  {
   "date": "2027-01-12",
@@ -4153,17 +4702,52 @@
   "id": "2027-01-12 17:00 Janvier 2027 · lot 1"
  },
  {
+  "date": "2027-01-12",
+  "heure": "17:30",
+  "canaux": [
+   "YouTube Shorts"
+  ],
+  "quoi": "Short : Kuala Lumpur for remote workers 🇲🇾",
+  "source": "Metricool (vidéo à télécharger)",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://static.metricool.com/planner/202612/7680448-file-6021979547752181320.mp4"
+  ],
+  "texte": "Kuala Lumpur for remote workers 🇲🇾\n\nLiving and working from KL right now. Here's my cheat sheet 🇲🇾\n\nBeen to KL? What would you add? 👇\n\n☕ KL work spots, free on koh-nomad.app\n\n#kualalumpur #malaysia #digitalnomad #remotework #kohnomad",
+  "id": "2027-01-12 17:30 Short : Kuala Lumpur for remote workers 🇲🇾"
+ },
+ {
+  "date": "2027-01-12",
+  "heure": "20:30",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle 20:30 : Bangkok smog season survival guide for digital nomads",
+  "source": "pinterest/file-20h30/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/2026-12-14/news-2026-12-14-bangkok-pm25-work-from-home.jpg"
+  ],
+  "texte": "Bangkok smog season survival guide for digital nomads\n\nBangkok asks offices to work from home as PM2.5 dust rises. How digital nomads can work, move and stay healthy in Bangkok during smog season. Read on KOH NOMAD Pulse.\n\nTableau : Southeast Asia · Lien : https://koh-nomad.app/guides/news-2026-12-14-bangkok-pm25-work-from-home?utm_source=pinterest&utm_medium=social&utm_campaign=pin-20h30",
+  "id": "2027-01-12 20:30 Épingle 20:30 : Bangkok smog season survival guide for digital nomads"
+ },
+ {
   "date": "2027-01-13",
   "heure": "01:00",
   "canaux": [
-   "TikTok",
-   "YouTube Shorts"
+   "TikTok"
   ],
-  "quoi": "(ex-Instagram) 3 AI prompts for captions",
+  "quoi": "3 AI prompts for social media captions ✍️",
   "source": "Metricool",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2027-01-13 01:00 (ex-Instagram) 3 AI prompts for captions"
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "media": [
+   "https://static.metricool.com/planner/202612/7680448-file-6614041991565278839.mp4"
+  ],
+  "texte": "I write most of my captions this way now. 2 minutes, not 20 ✍️🤖\n\nWhich prompt will you try first? 👇\n\n💾 Save it, follow for more free AI tips\n\n#aitools #captiontips #contentcreation #smallbusiness #kohnomad",
+  "id": "2027-01-13 01:00 3 AI prompts for social media captions ✍️"
  },
  {
   "date": "2027-01-13",
@@ -4259,6 +4843,38 @@
   "id": "2027-01-13 17:00 Janvier 2027 · lot 1"
  },
  {
+  "date": "2027-01-13",
+  "heure": "17:30",
+  "canaux": [
+   "YouTube Shorts"
+  ],
+  "quoi": "Short : 3 AI prompts for social media captions ✍️",
+  "source": "Metricool (vidéo à télécharger)",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://static.metricool.com/planner/202612/7680448-file-6614041991565278839.mp4"
+  ],
+  "texte": "3 AI prompts for social media captions ✍️\n\nI write most of my captions this way now. 2 minutes, not 20 ✍️🤖\n\nWhich prompt will you try first? 👇\n\n💾 Save it, follow for more free AI tips\n\n#aitools #captiontips #contentcreation #smallbusiness #kohnomad",
+  "id": "2027-01-13 17:30 Short : 3 AI prompts for social media captions ✍️"
+ },
+ {
+  "date": "2027-01-13",
+  "heure": "20:30",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle 20:30 : Is a premium bank card worth it for digital nomads? N26 Aura",
+  "source": "pinterest/file-20h30/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/2026-12-15/news-apps-2026-12-15-n26-aura-travel-plan.jpg"
+  ],
+  "texte": "Is a premium bank card worth it for digital nomads? N26 Aura\n\nN26 Aura costs €55 a month with airport lounges, eSIM data and travel insurance. A quick checklist to see if a premium travel bank plan pays off. Read on KOH NOMAD Pulse.\n\nTableau : Nomad Apps · Lien : https://koh-nomad.app/guides/news-apps-2026-12-15-n26-aura-travel-plan?utm_source=pinterest&utm_medium=social&utm_campaign=pin-20h30",
+  "id": "2027-01-13 20:30 Épingle 20:30 : Is a premium bank card worth it for digital nomads? N26 Aura"
+ },
+ {
   "date": "2027-01-14",
   "heure": "07:00",
   "canaux": [
@@ -4351,17 +4967,36 @@
   "id": "2027-01-14 17:00 Janvier 2027 · lot 1"
  },
  {
+  "date": "2027-01-14",
+  "heure": "20:30",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle 20:30 : Live voice AI for solo founders: how to use talking AI at work",
+  "source": "pinterest/file-20h30/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/2026-12-21/live-voice-ai-for-solo-founders.jpg"
+  ],
+  "texte": "Live voice AI for solo founders: how to use talking AI at work\n\nOpenAI, Google and Thinking Machines just shipped real-time voice models that listen, see and answer while they work. 5 simple ways to test live voice AI on real tasks, without risking client data. Read on KOH NOMAD Pulse\n\nTableau : AI & Tools · Lien : https://koh-nomad.app/guides/news-2026-12-21-live-voice-ai-gpt-live-gemini-inkling?utm_source=pinterest&utm_medium=social&utm_campaign=pin-20h30",
+  "id": "2027-01-14 20:30 Épingle 20:30 : Live voice AI for solo founders: how to use talking AI at work"
+ },
+ {
   "date": "2027-01-15",
   "heure": "01:00",
   "canaux": [
-   "TikTok",
-   "YouTube Shorts"
+   "TikTok"
   ],
-  "quoi": "(ex-Instagram) New city first-week checklist",
+  "quoi": "New city? My first-week checklist ✅",
   "source": "Metricool",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2027-01-15 01:00 (ex-Instagram) New city first-week checklist"
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "media": [
+   "https://static.metricool.com/planner/202612/7680448-file-10678088065419289160.mp4"
+  ],
+  "texte": "This is how I land in a new city without burning out ✅\n\nSave it for your next move 💾\n\nWhat's the first thing YOU do when you arrive? 👇\n\n🧭 City guides & cafés, free on koh-nomad.app\n\n#slowtravel #digitalnomad #movingabroad #travelchecklist #kohnomad",
+  "id": "2027-01-15 01:00 New city? My first-week checklist ✅"
  },
  {
   "date": "2027-01-15",
@@ -4465,13 +5100,45 @@
   ],
   "quoi": "Teaser Next destination ??? (Passport)",
   "source": "calendrier/campagnes/next-destination/campagne.json",
-  "statut": "attend lancement (vérifier la condition)",
+  "statut": "à publier",
   "par": "Muse",
   "media": [
    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/next-destination/reel-next-destination.mp4"
   ],
   "texte": "Revealed on 1 February. Reserve your free window seat before the doors close ✈️ link in bio #digitalnomad #remotework #southeastasia #travel2027 #kohnomad",
   "id": "2027-01-15 17:00 Teaser Next destination ??? (Passport)"
+ },
+ {
+  "date": "2027-01-15",
+  "heure": "17:30",
+  "canaux": [
+   "YouTube Shorts"
+  ],
+  "quoi": "Short : New city? My first-week checklist ✅",
+  "source": "Metricool (vidéo à télécharger)",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://static.metricool.com/planner/202612/7680448-file-10678088065419289160.mp4"
+  ],
+  "texte": "New city? My first-week checklist ✅\n\nThis is how I land in a new city without burning out ✅\n\nSave it for your next move 💾\n\nWhat's the first thing YOU do when you arrive? 👇\n\n🧭 City guides & cafés, free on koh-nomad.app\n\n#slowtravel #digitalnomad #movingabroad #travelchecklist #kohnomad",
+  "id": "2027-01-15 17:30 Short : New city? My first-week checklist ✅"
+ },
+ {
+  "date": "2027-01-15",
+  "heure": "20:30",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle 20:30 : Money rituals for financial calm",
+  "source": "pinterest/file-20h30/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/abundance-rituals/abundance-money-rituals.jpg"
+  ],
+  "texte": "Money rituals for financial calm\n\nMoney rituals for financial calm. Simple rituals for a calm mind and calm money, from 100 Abundance Rituals on KOH NOMAD.\n\nTableau : Abundance rituals · Lien : https://koh-nomad.app/the-100/100-abundance-rituals?utm_source=pinterest&utm_medium=social&utm_campaign=pin-20h30",
+  "id": "2027-01-15 20:30 Épingle 20:30 : Money rituals for financial calm"
  },
  {
   "date": "2027-01-16",
@@ -4510,11 +5177,15 @@
   "canaux": [
    "LinkedIn"
   ],
-  "quoi": "Post suivant de linkedin/queue.json",
+  "quoi": "LinkedIn #113 (file)",
   "source": "linkedin/queue.json",
   "statut": "à publier",
   "par": "Muse",
-  "id": "2027-01-16 10:30 Post suivant de linkedin/queue.json"
+  "media": [
+   "https://raw.githubusercontent.com/KOHNOMADLTD26/koh-nomad-media/main/ou-travailler/reel-bangkok-cafes.mp4"
+  ],
+  "texte": "☕ BANGKOK CAFÉS WITH REAL WI-FI.\n\nBangkok cafés to work from: 8 laptop-friendly spots 💻☕\n\n1. Sarnies (Charoen Krung) @sarnies.sukhumvit\n2. Mother Roaster (Talat Noi) @motherroasterpratuphi\n3. Paper Plane Project (Thonglor) @paperplaneproject.bkk\n4. Brave Roasters (The PARQ) @braveroasters\n5. Yellow Lane (Ari) @yellowlanebkk\n6. City Cup (Khlong Toei) @citycup.bkk\n7. Coffee Room (Yaowarat) @coffeeroom.yaowarat\n8. MTCH (Sukhumvit 23) @mtch.official\n\nOwn one of these places? Your page is already live: claim it for free on koh-nomad.app 🔑\n\n#digitalnomad #remotework #coworking #kohnomad",
+  "id": "2027-01-16 10:30 LinkedIn #113 (file)"
  },
  {
   "date": "2027-01-16",
@@ -4556,17 +5227,50 @@
   "id": "2027-01-16 17:00 Janvier 2027 · lot 2"
  },
  {
+  "date": "2027-01-16",
+  "heure": "20:30",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle 20:30 : What to do if an app update had malware: 5 security steps",
+  "source": "pinterest/file-20h30/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/2026-12-17/news-2026-12-17-mailbird-installer-malware.jpg"
+  ],
+  "texte": "What to do if an app update had malware: 5 security steps\n\nSome official Mailbird installers and updates for Windows carried malware. Five simple security habits for digital nomads and freelancers: update, scan, change passwords, enable MFA and back up. Read on KOH NOMAD Pulse.\n\nTableau : Cybersecurity · Lien : https://koh-nomad.app/guides/news-2026-12-17-mailbird-installer-malware?utm_source=pinterest&utm_medium=social&utm_campaign=pin-20h30",
+  "id": "2027-01-16 20:30 Épingle 20:30 : What to do if an app update had malware: 5 security steps"
+ },
+ {
   "date": "2027-01-17",
   "heure": "01:00",
   "canaux": [
-   "TikTok",
-   "YouTube Shorts"
+   "TikTok"
   ],
-  "quoi": "(ex-Instagram) 5 mistakes building alone",
+  "quoi": "5 mistakes I made building alone 🚧",
   "source": "Metricool",
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "media": [
+   "https://static.metricool.com/planner/202612/7680448-file-313432298578707319.mp4"
+  ],
+  "texte": "Building Koh Nomad alone taught me a lot. Mostly by getting it wrong first 🚧\n\nWhich one have you made too? 👇\n\n🧭 Follow the journey on koh-nomad.app\n\n#buildinpublic #solofounder #femalefounder #startuplessons #kohnomad",
+  "id": "2027-01-17 01:00 5 mistakes I made building alone 🚧"
+ },
+ {
+  "date": "2027-01-17",
+  "heure": "07:00",
+  "canaux": [
+   "Pulse"
+  ],
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
   "statut": "à publier",
   "par": "Muse",
-  "id": "2027-01-17 01:00 (ex-Instagram) 5 mistakes building alone"
+  "texte": "Article Pulse daté (en ligne le jour J) : https://koh-nomad.app/guides/news-2027-01-17-one-city-a-month-or-a-week",
+  "note": "En ligne automatiquement (flux pulse-news). La routine du matin ajoute les actus.",
+  "id": "2027-01-17 07:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-17",
@@ -4591,11 +5295,15 @@
   "canaux": [
    "LinkedIn"
   ],
-  "quoi": "Post suivant de linkedin/queue.json",
+  "quoi": "LinkedIn #114 (file)",
   "source": "linkedin/queue.json",
   "statut": "à publier",
   "par": "Muse",
-  "id": "2027-01-17 10:30 Post suivant de linkedin/queue.json"
+  "media": [
+   "https://raw.githubusercontent.com/KOHNOMADLTD26/koh-nomad-media/main/2026-12-04/reel.mp4"
+  ],
+  "texte": "🌴 A WORKDAY IN KOH SAMUI.\n\n8 am: coffee by the sea. 1 pm: deep work. 6 pm: sunset swim. 🌅\n\nThe full Samui guide (cafés, coworkings, people) is live on Koh Nomad.\n\n✈️ Free Passport → koh-nomad.app\n\n#kohsamui #digitalnomad #thailand #kohnomad",
+  "id": "2027-01-17 10:30 LinkedIn #114 (file)"
  },
  {
   "date": "2027-01-17",
@@ -4637,17 +5345,52 @@
   "id": "2027-01-17 17:00 Janvier 2027 · lot 2"
  },
  {
+  "date": "2027-01-17",
+  "heure": "17:30",
+  "canaux": [
+   "YouTube Shorts"
+  ],
+  "quoi": "Short : 5 mistakes I made building alone 🚧",
+  "source": "Metricool (vidéo à télécharger)",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://static.metricool.com/planner/202612/7680448-file-313432298578707319.mp4"
+  ],
+  "texte": "5 mistakes I made building alone 🚧\n\nBuilding Koh Nomad alone taught me a lot. Mostly by getting it wrong first 🚧\n\nWhich one have you made too? 👇\n\n🧭 Follow the journey on koh-nomad.app\n\n#buildinpublic #solofounder #femalefounder #startuplessons #kohnomad",
+  "id": "2027-01-17 17:30 Short : 5 mistakes I made building alone 🚧"
+ },
+ {
+  "date": "2027-01-17",
+  "heure": "20:30",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle 20:30 : What to do when the stock market drops",
+  "source": "pinterest/file-20h30/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/2026-12-23/stock-market-drop-calm-guide.jpg"
+  ],
+  "texte": "What to do when the stock market drops\n\nChip stocks pulled Wall Street down before Christmas. The numbers, the reasons and three calm checks. News and context, not financial advice. Read on KOH NOMAD Pulse\n\nTableau : Money · Lien : https://koh-nomad.app/guides/news-2026-12-23-wall-street-chip-bill-nvidia-nasdaq?utm_source=pinterest&utm_medium=social&utm_campaign=pin-20h30",
+  "id": "2027-01-17 20:30 Épingle 20:30 : What to do when the stock market drops"
+ },
+ {
   "date": "2027-01-18",
   "heure": "01:00",
   "canaux": [
-   "TikTok",
-   "YouTube Shorts"
+   "TikTok"
   ],
-  "quoi": "(ex-Instagram) Business in one sentence",
+  "quoi": "Explain your business in one sentence 🗣️",
   "source": "Metricool",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2027-01-18 01:00 (ex-Instagram) Business in one sentence"
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "media": [
+   "https://static.metricool.com/planner/202612/7680448-file-3115315643006904883.mp4"
+  ],
+  "texte": "If you can't say it in one sentence, people can't share it 🗣️\n\nWrite yours in the comments 👇\n\n#smallbusiness #entrepreneurtips #marketingtips #solopreneur #kohnomad",
+  "id": "2027-01-18 01:00 Explain your business in one sentence 🗣️"
  },
  {
   "date": "2027-01-18",
@@ -4743,6 +5486,38 @@
   "id": "2027-01-18 17:00 Janvier 2027 · lot 2"
  },
  {
+  "date": "2027-01-18",
+  "heure": "17:30",
+  "canaux": [
+   "YouTube Shorts"
+  ],
+  "quoi": "Short : Explain your business in one sentence 🗣️",
+  "source": "Metricool (vidéo à télécharger)",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://static.metricool.com/planner/202612/7680448-file-3115315643006904883.mp4"
+  ],
+  "texte": "Explain your business in one sentence 🗣️\n\nIf you can't say it in one sentence, people can't share it 🗣️\n\nWrite yours in the comments 👇\n\n#smallbusiness #entrepreneurtips #marketingtips #solopreneur #kohnomad",
+  "id": "2027-01-18 17:30 Short : Explain your business in one sentence 🗣️"
+ },
+ {
+  "date": "2027-01-18",
+  "heure": "20:30",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle 20:30 : How to choose AI tools for a small team",
+  "source": "pinterest/file-20h30/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/2026-12-24/ai-tools-small-team-checklist.jpg"
+  ],
+  "texte": "How to choose AI tools for a small team\n\nChoose AI tools without wasting money: 5 quick checks for freelancers and small teams. Read on KOH NOMAD Pulse\n\nTableau : AI & Tools · Lien : https://koh-nomad.app/guides/news-2026-12-24-openai-gpt-ada-voyager-gpt-6-2-cyber?utm_source=pinterest&utm_medium=social&utm_campaign=pin-20h30",
+  "id": "2027-01-18 20:30 Épingle 20:30 : How to choose AI tools for a small team"
+ },
+ {
   "date": "2027-01-19",
   "heure": "07:00",
   "canaux": [
@@ -4835,17 +5610,36 @@
   "id": "2027-01-19 17:00 Janvier 2027 · lot 2"
  },
  {
+  "date": "2027-01-19",
+  "heure": "20:30",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle 20:30 : Where to work in Bangkok: cafés & coworking for digital nomads",
+  "source": "pinterest/file-20h30/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/city-guides/where-to-work-in-bangkok.jpg"
+  ],
+  "texte": "Where to work in Bangkok: cafés & coworking for digital nomads\n\nThe best laptop-friendly cafés, coworking spaces and remote-work spots in Bangkok, picked for digital nomads: wifi, sockets, quiet corners. Read on KOH NOMAD Pulse.. Top 10 free, full guide $3.99.\n\nTableau : Southeast Asia · Lien : https://koh-nomad.app/coworking/bangkok?utm_source=pinterest&utm_medium=social&utm_campaign=pin-20h30",
+  "id": "2027-01-19 20:30 Épingle 20:30 : Where to work in Bangkok: cafés & coworking for digital nomads"
+ },
+ {
   "date": "2027-01-20",
   "heure": "01:00",
   "canaux": [
-   "TikTok",
-   "YouTube Shorts"
+   "TikTok"
   ],
-  "quoi": "(ex-Instagram) Bangkok areas",
+  "quoi": "Bangkok areas for remote workers 🇹🇭",
   "source": "Metricool",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2027-01-20 01:00 (ex-Instagram) Bangkok areas"
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "media": [
+   "https://static.metricool.com/planner/202612/7680448-file-108029377186407017.mp4"
+  ],
+  "texte": "Bangkok is huge. Picking the right area changes everything 🇹🇭\n\nWhich one would you pick? 👇\n\n📍 Bangkok work spots, free on koh-nomad.app\n\n#bangkok #thailand #digitalnomad #remotework #kohnomad",
+  "id": "2027-01-20 01:00 Bangkok areas for remote workers 🇹🇭"
  },
  {
   "date": "2027-01-20",
@@ -4941,6 +5735,38 @@
   "id": "2027-01-20 17:00 Janvier 2027 · lot 2"
  },
  {
+  "date": "2027-01-20",
+  "heure": "17:30",
+  "canaux": [
+   "YouTube Shorts"
+  ],
+  "quoi": "Short : Bangkok areas for remote workers 🇹🇭",
+  "source": "Metricool (vidéo à télécharger)",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://static.metricool.com/planner/202612/7680448-file-108029377186407017.mp4"
+  ],
+  "texte": "Bangkok areas for remote workers 🇹🇭\n\nBangkok is huge. Picking the right area changes everything 🇹🇭\n\nWhich one would you pick? 👇\n\n📍 Bangkok work spots, free on koh-nomad.app\n\n#bangkok #thailand #digitalnomad #remotework #kohnomad",
+  "id": "2027-01-20 17:30 Short : Bangkok areas for remote workers 🇹🇭"
+ },
+ {
+  "date": "2027-01-20",
+  "heure": "20:30",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle 20:30 : Winter flight tips: avoid delays and missed connections",
+  "source": "pinterest/file-20h30/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/2026-12-15/news-2026-12-15-faa-a220-freezing-fog-rule.jpg"
+  ],
+  "texte": "Winter flight tips: avoid delays and missed connections\n\nA new FAA rule stops Airbus A220 takeoffs in freezing fog. Simple winter travel tips on aircraft type, connections and airline alerts for frequent flyers. Read on KOH NOMAD Pulse.\n\nTableau : Digital Nomad Life · Lien : https://koh-nomad.app/guides/news-2026-12-15-faa-a220-freezing-fog-rule?utm_source=pinterest&utm_medium=social&utm_campaign=pin-20h30",
+  "id": "2027-01-20 20:30 Épingle 20:30 : Winter flight tips: avoid delays and missed connections"
+ },
+ {
   "date": "2027-01-21",
   "heure": "07:00",
   "canaux": [
@@ -5033,17 +5859,50 @@
   "id": "2027-01-21 17:00 Janvier 2027 · lot 2"
  },
  {
+  "date": "2027-01-21",
+  "heure": "20:30",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle 20:30 : How to protect your face from AI avatar copies and deepfakes",
+  "source": "pinterest/file-20h30/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/2026-12-20/protect-your-face-ai-avatars.jpg"
+  ],
+  "texte": "How to protect your face from AI avatar copies and deepfakes\n\nHeyGen's Identity Vault blocks avatars of your face without consent. What it covers, what it does not (voice clones, other apps) and 5 steps to protect your likeness online. Read on KOH NOMAD Pulse\n\nTableau : Cybersecurity · Lien : https://koh-nomad.app/guides/news-2026-12-20-heygen-identity-vault-ai-avatar-likeness?utm_source=pinterest&utm_medium=social&utm_campaign=pin-20h30",
+  "id": "2027-01-21 20:30 Épingle 20:30 : How to protect your face from AI avatar copies and deepfakes"
+ },
+ {
   "date": "2027-01-22",
   "heure": "01:00",
   "canaux": [
-   "TikTok",
-   "YouTube Shorts"
+   "TikTok"
   ],
-  "quoi": "(ex-Instagram) Voice note into a post",
+  "quoi": "Turn a voice note into a post 🎙️",
   "source": "Metricool",
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "media": [
+   "https://static.metricool.com/planner/202612/7680448-file-4485167159597064976.mp4"
+  ],
+  "texte": "This is literally how most of my posts are made now 🎙️🤖\n\nWould you try it? 👇\n\n#aitools #contentcreation #productivityhacks #solopreneur #kohnomad",
+  "id": "2027-01-22 01:00 Turn a voice note into a post 🎙️"
+ },
+ {
+  "date": "2027-01-22",
+  "heure": "07:00",
+  "canaux": [
+   "Pulse"
+  ],
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
   "statut": "à publier",
   "par": "Muse",
-  "id": "2027-01-22 01:00 (ex-Instagram) Voice note into a post"
+  "texte": "Article Pulse daté (en ligne le jour J) : https://koh-nomad.app/guides/news-2027-01-22-your-own-departures-board",
+  "note": "En ligne automatiquement (flux pulse-news). La routine du matin ajoute les actus.",
+  "id": "2027-01-22 07:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-22",
@@ -5092,7 +5951,7 @@
   ],
   "quoi": "Teaser Next destination ??? (Passport)",
   "source": "calendrier/campagnes/next-destination/campagne.json",
-  "statut": "attend lancement (vérifier la condition)",
+  "statut": "à publier",
   "par": "Muse",
   "media": [
    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/next-destination/pin-01-next-destination.jpg"
@@ -5142,6 +6001,38 @@
   "id": "2027-01-22 17:00 Janvier 2027 · lot 2"
  },
  {
+  "date": "2027-01-22",
+  "heure": "17:30",
+  "canaux": [
+   "YouTube Shorts"
+  ],
+  "quoi": "Short : Turn a voice note into a post 🎙️",
+  "source": "Metricool (vidéo à télécharger)",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://static.metricool.com/planner/202612/7680448-file-4485167159597064976.mp4"
+  ],
+  "texte": "Turn a voice note into a post 🎙️\n\nThis is literally how most of my posts are made now 🎙️🤖\n\nWould you try it? 👇\n\n#aitools #contentcreation #productivityhacks #solopreneur #kohnomad",
+  "id": "2027-01-22 17:30 Short : Turn a voice note into a post 🎙️"
+ },
+ {
+  "date": "2027-01-22",
+  "heure": "20:30",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle 20:30 : Manifest with a plan: the WOOP method",
+  "source": "pinterest/file-20h30/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/abundance-rituals/abundance-manifestation-plan.jpg"
+  ],
+  "texte": "Manifest with a plan: the WOOP method\n\nManifest with a plan: the WOOP method. Simple rituals for a calm mind and calm money, from 100 Abundance Rituals on KOH NOMAD.\n\nTableau : Abundance rituals · Lien : https://koh-nomad.app/guides/abundance-manifestation-without-magic?utm_source=pinterest&utm_medium=social&utm_campaign=pin-20h30",
+  "id": "2027-01-22 20:30 Épingle 20:30 : Manifest with a plan: the WOOP method"
+ },
+ {
   "date": "2027-01-23",
   "heure": "07:00",
   "canaux": [
@@ -5178,11 +6069,22 @@
   "canaux": [
    "LinkedIn"
   ],
-  "quoi": "Post suivant de linkedin/queue.json",
+  "quoi": "LinkedIn #115 (file)",
   "source": "linkedin/queue.json",
   "statut": "à publier",
   "par": "Muse",
-  "id": "2027-01-23 10:30 Post suivant de linkedin/queue.json"
+  "media": [
+   "https://raw.githubusercontent.com/KOHNOMADLTD26/koh-nomad-media/main/2026-12-04/carrousel-01.jpg",
+   "https://raw.githubusercontent.com/KOHNOMADLTD26/koh-nomad-media/main/2026-12-04/carrousel-02.jpg",
+   "https://raw.githubusercontent.com/KOHNOMADLTD26/koh-nomad-media/main/2026-12-04/carrousel-03.jpg",
+   "https://raw.githubusercontent.com/KOHNOMADLTD26/koh-nomad-media/main/2026-12-04/carrousel-04.jpg",
+   "https://raw.githubusercontent.com/KOHNOMADLTD26/koh-nomad-media/main/2026-12-04/carrousel-05.jpg",
+   "https://raw.githubusercontent.com/KOHNOMADLTD26/koh-nomad-media/main/2026-12-04/carrousel-06.jpg",
+   "https://raw.githubusercontent.com/KOHNOMADLTD26/koh-nomad-media/main/2026-12-04/carrousel-07.jpg",
+   "https://raw.githubusercontent.com/KOHNOMADLTD26/koh-nomad-media/main/2026-12-04/carrousel-08.jpg"
+  ],
+  "texte": "Bophut for an easy first base, Lamai for a sporty local vibe, Maenam for deep focus. Plus beach cafés, getting around and the best months to go. ☀️\n\nThe full guide, tested by nomads, lives on the app.\n\n📍 Open the Samui guide → koh-nomad.app\n\n#kohsamui #samui #digitalnomadthailand #kohnomad",
+  "id": "2027-01-23 10:30 LinkedIn #115 (file)"
  },
  {
   "date": "2027-01-23",
@@ -5224,17 +6126,50 @@
   "id": "2027-01-23 17:00 Janvier 2027 · lot 2"
  },
  {
+  "date": "2027-01-23",
+  "heure": "20:30",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle 20:30 : Do you already own AI stocks through your index fund?",
+  "source": "pinterest/file-20h30/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/2026-12-21/ai-stocks-in-your-index-fund.jpg"
+  ],
+  "texte": "Do you already own AI stocks through your index fund?\n\nAnthropic crossed $2 trillion and was expected to join the Nasdaq-100. Why index funds may give you AI exposure without choosing it, and what to check first. News and context, not financial advice. Read on KOH NOMAD Pulse\n\nTableau : Money · Lien : https://koh-nomad.app/guides/news-2026-12-21-anthropic-2-trillion-nasdaq-100?utm_source=pinterest&utm_medium=social&utm_campaign=pin-20h30",
+  "id": "2027-01-23 20:30 Épingle 20:30 : Do you already own AI stocks through your index fund?"
+ },
+ {
   "date": "2027-01-24",
   "heure": "01:00",
   "canaux": [
-   "TikTok",
-   "YouTube Shorts"
+   "TikTok"
   ],
-  "quoi": "(ex-Instagram) 6-line budget",
+  "quoi": "The 6-line budget before moving abroad 💸",
   "source": "Metricool",
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "media": [
+   "https://static.metricool.com/planner/202612/7680448-file-11211525466639430145.mp4"
+  ],
+  "texte": "Simple budget, fewer surprises. This is the one I use 💸\n\nSave it for later 💾\n\nWhat's the line people always forget? 👇\n\n#movingabroad #budgettravel #digitalnomad #slowtravel #kohnomad",
+  "id": "2027-01-24 01:00 The 6-line budget before moving abroad 💸"
+ },
+ {
+  "date": "2027-01-24",
+  "heure": "07:00",
+  "canaux": [
+   "Pulse"
+  ],
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
   "statut": "à publier",
   "par": "Muse",
-  "id": "2027-01-24 01:00 (ex-Instagram) 6-line budget"
+  "texte": "Article Pulse daté (en ligne le jour J) : https://koh-nomad.app/guides/news-2027-01-24-will-ai-kill-freelancing",
+  "note": "En ligne automatiquement (flux pulse-news). La routine du matin ajoute les actus.",
+  "id": "2027-01-24 07:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-24",
@@ -5259,11 +6194,16 @@
   "canaux": [
    "LinkedIn"
   ],
-  "quoi": "Post suivant de linkedin/queue.json",
+  "quoi": "LinkedIn #117 (file)",
   "source": "linkedin/queue.json",
   "statut": "à publier",
   "par": "Muse",
-  "id": "2027-01-24 10:30 Post suivant de linkedin/queue.json"
+  "media": [
+   "https://raw.githubusercontent.com/KOHNOMADLTD26/koh-nomad-media/main/formats2/soft-productivity/carrousel-01.jpg",
+   "https://raw.githubusercontent.com/KOHNOMADLTD26/koh-nomad-media/main/formats2/soft-productivity/carrousel-02.jpg"
+  ],
+  "texte": "🍂 SOFT PRODUCTIVITY: work less hard, not less well.\n\nIced latte first, inbox second. Three tasks max. A slow walk between two cafés. Cake counts as a meeting break. Log off before sunset.\n\n#softproductivity #slowliving #remotework #kohnomad",
+  "id": "2027-01-24 10:30 LinkedIn #117 (file)"
  },
  {
   "date": "2027-01-24",
@@ -5303,6 +6243,38 @@
   "texte": "Will ai kill freelancing? The 2027 debate.\nAI and freelancing: which side are you on? Vote on Pulse, link in bio. 👆\n#digitalnomad #remotework #debate #kohnomad",
   "musique": "Ajouter un son tendance (fichier muet)",
   "id": "2027-01-24 17:00 Janvier 2027 · lot 2"
+ },
+ {
+  "date": "2027-01-24",
+  "heure": "17:30",
+  "canaux": [
+   "YouTube Shorts"
+  ],
+  "quoi": "Short : The 6-line budget before moving abroad 💸",
+  "source": "Metricool (vidéo à télécharger)",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://static.metricool.com/planner/202612/7680448-file-11211525466639430145.mp4"
+  ],
+  "texte": "The 6-line budget before moving abroad 💸\n\nSimple budget, fewer surprises. This is the one I use 💸\n\nSave it for later 💾\n\nWhat's the line people always forget? 👇\n\n#movingabroad #budgettravel #digitalnomad #slowtravel #kohnomad",
+  "id": "2027-01-24 17:30 Short : The 6-line budget before moving abroad 💸"
+ },
+ {
+  "date": "2027-01-24",
+  "heure": "20:30",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle 20:30 : Where to work in Kuala Lumpur: cafés & coworking for digital nomads",
+  "source": "pinterest/file-20h30/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/city-guides/where-to-work-in-kuala-lumpur.jpg"
+  ],
+  "texte": "Where to work in Kuala Lumpur: cafés & coworking for digital nomads\n\nThe best laptop-friendly cafés, coworking spaces and remote-work spots in Kuala Lumpur, picked for digital nomads: wifi, sockets, quiet corners. Read on KOH NOMAD Pulse.. Top 10 free, full guide $3.99.\n\nTableau : Southeast Asia · Lien : https://koh-nomad.app/coworking/kuala-lumpur?utm_source=pinterest&utm_medium=social&utm_campaign=pin-20h30",
+  "id": "2027-01-24 20:30 Épingle 20:30 : Where to work in Kuala Lumpur: cafés & coworking for digital nomads"
  },
  {
   "date": "2027-01-25",
@@ -5398,17 +6370,50 @@
   "id": "2027-01-25 17:00 Janvier 2027 · lot 2"
  },
  {
+  "date": "2027-01-25",
+  "heure": "20:30",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle 20:30 : How to make a 3D model with AI: 5 simple steps",
+  "source": "pinterest/file-20h30/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/2026-12-23/3d-model-with-ai-checklist.jpg"
+  ],
+  "texte": "How to make a 3D model with AI: 5 simple steps\n\nTurn an idea into a 3D draft you can edit and export. 5 steps for founders and makers, from exact sizes to the final check. Read on KOH NOMAD Pulse\n\nTableau : AI & Tools · Lien : https://koh-nomad.app/guides/news-2026-12-23-claude-opus-sonnet-5-6-3d-builds?utm_source=pinterest&utm_medium=social&utm_campaign=pin-20h30",
+  "id": "2027-01-25 20:30 Épingle 20:30 : How to make a 3D model with AI: 5 simple steps"
+ },
+ {
   "date": "2027-01-26",
   "heure": "01:00",
   "canaux": [
-   "TikTok",
-   "YouTube Shorts"
+   "TikTok"
   ],
-  "quoi": "(ex-Instagram) One month per city",
+  "quoi": "Why I stay one month per city 🐢",
   "source": "Metricool",
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "media": [
+   "https://static.metricool.com/planner/202612/7680448-file-11908883895542925624.mp4"
+  ],
+  "texte": "Slow travel changed my life and my business 🐢🌏\n\nFast or slow traveler? 👇\n\n🧭 Follow the journey on koh-nomad.app\n\n#slowtravel #digitalnomadlife #worldschooling #remotework #kohnomad",
+  "id": "2027-01-26 01:00 Why I stay one month per city 🐢"
+ },
+ {
+  "date": "2027-01-26",
+  "heure": "07:00",
+  "canaux": [
+   "Pulse"
+  ],
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
   "statut": "à publier",
   "par": "Muse",
-  "id": "2027-01-26 01:00 (ex-Instagram) One month per city"
+  "texte": "Article Pulse daté (en ligne le jour J) : https://koh-nomad.app/guides/news-2027-01-26-next-stop-koh-samui",
+  "note": "En ligne automatiquement (flux pulse-news). La routine du matin ajoute les actus.",
+  "id": "2027-01-26 07:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-26",
@@ -5489,17 +6494,52 @@
   "id": "2027-01-26 17:00 Janvier 2027 · lot 2"
  },
  {
+  "date": "2027-01-26",
+  "heure": "17:30",
+  "canaux": [
+   "YouTube Shorts"
+  ],
+  "quoi": "Short : Why I stay one month per city 🐢",
+  "source": "Metricool (vidéo à télécharger)",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://static.metricool.com/planner/202612/7680448-file-11908883895542925624.mp4"
+  ],
+  "texte": "Why I stay one month per city 🐢\n\nSlow travel changed my life and my business 🐢🌏\n\nFast or slow traveler? 👇\n\n🧭 Follow the journey on koh-nomad.app\n\n#slowtravel #digitalnomadlife #worldschooling #remotework #kohnomad",
+  "id": "2027-01-26 17:30 Short : Why I stay one month per city 🐢"
+ },
+ {
+  "date": "2027-01-26",
+  "heure": "20:30",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle 20:30 : Airline status in 2027: 5 smart moves (American Airlines Silverbird)",
+  "source": "pinterest/file-20h30/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/2026-12-17/news-2026-12-17-american-airlines-silverbird-status.jpg"
+  ],
+  "texte": "Airline status in 2027: 5 smart moves (American Airlines Silverbird)\n\nAmerican Airlines adds Silverbird, a new entry status tier, and raises the bar for higher tiers. Five smart moves for frequent travellers and digital nomads planning flights in 2027. Read on KOH NOMAD Pulse.\n\nTableau : Digital Nomad Life · Lien : https://koh-nomad.app/guides/news-2026-12-17-american-airlines-silverbird-status?utm_source=pinterest&utm_medium=social&utm_campaign=pin-20h30",
+  "id": "2027-01-26 20:30 Épingle 20:30 : Airline status in 2027: 5 smart moves (American Airlines Silverbird)"
+ },
+ {
   "date": "2027-01-27",
   "heure": "01:00",
   "canaux": [
-   "TikTok",
-   "YouTube Shorts"
+   "TikTok"
   ],
-  "quoi": "(ex-Instagram) Meet people abroad",
+  "quoi": "How I meet people working alone abroad 🤝",
   "source": "Metricool",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2027-01-27 01:00 (ex-Instagram) Meet people abroad"
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "media": [
+   "https://static.metricool.com/planner/202612/7680448-file-11100982709843550805.mp4"
+  ],
+  "texte": "Week 3 in a new city can feel lonely. Here's what helps me 🤝\n\nHow do YOU meet people when you travel? 👇\n\n#digitalnomad #remotework #solotravel #nomadcommunity #kohnomad",
+  "id": "2027-01-27 01:00 How I meet people working alone abroad 🤝"
  },
  {
   "date": "2027-01-27",
@@ -5595,6 +6635,38 @@
   "id": "2027-01-27 17:00 Janvier 2027 · lot 2"
  },
  {
+  "date": "2027-01-27",
+  "heure": "17:30",
+  "canaux": [
+   "YouTube Shorts"
+  ],
+  "quoi": "Short : How I meet people working alone abroad 🤝",
+  "source": "Metricool (vidéo à télécharger)",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://static.metricool.com/planner/202612/7680448-file-11100982709843550805.mp4"
+  ],
+  "texte": "How I meet people working alone abroad 🤝\n\nWeek 3 in a new city can feel lonely. Here's what helps me 🤝\n\nHow do YOU meet people when you travel? 👇\n\n#digitalnomad #remotework #solotravel #nomadcommunity #kohnomad",
+  "id": "2027-01-27 17:30 Short : How I meet people working alone abroad 🤝"
+ },
+ {
+  "date": "2027-01-27",
+  "heure": "20:30",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle 20:30 : Access token security checklist for small businesses",
+  "source": "pinterest/file-20h30/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/2026-12-22/access-token-security-checklist.jpg"
+  ],
+  "texte": "Access token security checklist for small businesses\n\nA stolen GitHub token opened the door to the Redis breach. 5 quick actions to protect your apps, code and customer data. Read on KOH NOMAD Pulse\n\nTableau : Cybersecurity · Lien : https://koh-nomad.app/guides/news-2026-12-22-redis-breach-github-token?utm_source=pinterest&utm_medium=social&utm_campaign=pin-20h30",
+  "id": "2027-01-27 20:30 Épingle 20:30 : Access token security checklist for small businesses"
+ },
+ {
   "date": "2027-01-28",
   "heure": "07:00",
   "canaux": [
@@ -5687,17 +6759,50 @@
   "id": "2027-01-28 17:00 Janvier 2027 · lot 2"
  },
  {
+  "date": "2027-01-28",
+  "heure": "20:30",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle 20:30 : Gratitude rituals that take 2 minutes a day",
+  "source": "pinterest/file-20h30/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/abundance-rituals/abundance-gratitude-2-minutes.jpg"
+  ],
+  "texte": "Gratitude rituals that take 2 minutes a day\n\nGratitude rituals that take 2 minutes a day. Simple rituals for a calm mind and calm money, from 100 Abundance Rituals on KOH NOMAD.\n\nTableau : Abundance rituals · Lien : https://koh-nomad.app/guides/abundance-gratitude-rituals-two-minutes?utm_source=pinterest&utm_medium=social&utm_campaign=pin-20h30",
+  "id": "2027-01-28 20:30 Épingle 20:30 : Gratitude rituals that take 2 minutes a day"
+ },
+ {
   "date": "2027-01-29",
   "heure": "01:00",
   "canaux": [
-   "TikTok",
-   "YouTube Shorts"
+   "TikTok"
   ],
-  "quoi": "(ex-Instagram) Koh Samui for remote workers",
+  "quoi": "Koh Samui for remote workers 🌴",
   "source": "Metricool",
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "media": [
+   "https://static.metricool.com/planner/202612/7680448-file-2928544689546122200.mp4"
+  ],
+  "texte": "Island life and real work can go together. Here's how 🌴💻\n\nWould you work from an island for a month? 👇\n\n📍 Samui work spots, free on koh-nomad.app\n\n#kohsamui #islandlife #digitalnomad #thailand #kohnomad",
+  "id": "2027-01-29 01:00 Koh Samui for remote workers 🌴"
+ },
+ {
+  "date": "2027-01-29",
+  "heure": "07:00",
+  "canaux": [
+   "Pulse"
+  ],
+  "quoi": "Janvier 2027 · lot 2",
+  "source": "calendrier/campagnes/janvier-lot2/campagne.json",
   "statut": "à publier",
   "par": "Muse",
-  "id": "2027-01-29 01:00 (ex-Instagram) Koh Samui for remote workers"
+  "texte": "Article Pulse daté (en ligne le jour J) : https://koh-nomad.app/guides/news-2027-01-29-write-for-pulse",
+  "note": "En ligne automatiquement (flux pulse-news). La routine du matin ajoute les actus.",
+  "id": "2027-01-29 07:00 Janvier 2027 · lot 2"
  },
  {
   "date": "2027-01-29",
@@ -5779,17 +6884,52 @@
   "id": "2027-01-29 17:00 Janvier 2027 · lot 2"
  },
  {
+  "date": "2027-01-29",
+  "heure": "17:30",
+  "canaux": [
+   "YouTube Shorts"
+  ],
+  "quoi": "Short : Koh Samui for remote workers 🌴",
+  "source": "Metricool (vidéo à télécharger)",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://static.metricool.com/planner/202612/7680448-file-2928544689546122200.mp4"
+  ],
+  "texte": "Koh Samui for remote workers 🌴\n\nIsland life and real work can go together. Here's how 🌴💻\n\nWould you work from an island for a month? 👇\n\n📍 Samui work spots, free on koh-nomad.app\n\n#kohsamui #islandlife #digitalnomad #thailand #kohnomad",
+  "id": "2027-01-29 17:30 Short : Koh Samui for remote workers 🌴"
+ },
+ {
+  "date": "2027-01-29",
+  "heure": "20:30",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle 20:30 : Get your business ready for AI agents",
+  "source": "pinterest/file-20h30/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/2026-12-24/ai-agent-ready-business-checklist.jpg"
+  ],
+  "texte": "Get your business ready for AI agents\n\nAI agents are starting to book and shop for people. 5 simple fixes to make your business easy to find and book. Read on KOH NOMAD Pulse\n\nTableau : Business & Startups · Lien : https://koh-nomad.app/guides/news-2026-12-24-pickle-73m-personal-ai-agent?utm_source=pinterest&utm_medium=social&utm_campaign=pin-20h30",
+  "id": "2027-01-29 20:30 Épingle 20:30 : Get your business ready for AI agents"
+ },
+ {
   "date": "2027-01-30",
   "heure": "01:00",
   "canaux": [
-   "TikTok",
-   "YouTube Shorts"
+   "TikTok"
   ],
-  "quoi": "(ex-Instagram) AI prompt: business idea",
+  "quoi": "AI prompt: find your business idea 💡",
   "source": "Metricool",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2027-01-30 01:00 (ex-Instagram) AI prompt: business idea"
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "media": [
+   "https://static.metricool.com/planner/202612/7680448-file-16955336287602429418.mp4"
+  ],
+  "texte": "Stuck on what to start? Let AI do the brainstorming 💡🤖\n\nTell me which idea it gave you 👇\n\n#businessideas #aitools #sidehustle #onlinebusiness #kohnomad",
+  "id": "2027-01-30 01:00 AI prompt: find your business idea 💡"
  },
  {
   "date": "2027-01-30",
@@ -5828,11 +6968,15 @@
   "canaux": [
    "LinkedIn"
   ],
-  "quoi": "Post suivant de linkedin/queue.json",
+  "quoi": "LinkedIn #118 (file)",
   "source": "linkedin/queue.json",
   "statut": "à publier",
   "par": "Muse",
-  "id": "2027-01-30 10:30 Post suivant de linkedin/queue.json"
+  "media": [
+   "https://raw.githubusercontent.com/KOHNOMADLTD26/koh-nomad-media/main/bold/solo-rules.mp4"
+  ],
+  "texte": "3 rules I wish I knew on day 1 as a solo founder 📕\n\n1. Sell before you build.\n2. Your calendar is your business plan.\n3. Rest is part of the work.\n\n📕 97 more: 100 Rules of the Solo Founder, $9.99, koh-nomad.app.\n\n#solofounder #entrepreneurtips #womeninbusiness #kohnomad",
+  "id": "2027-01-30 10:30 LinkedIn #118 (file)"
  },
  {
   "date": "2027-01-30",
@@ -5874,17 +7018,52 @@
   "id": "2027-01-30 17:00 Janvier 2027 · lot 2"
  },
  {
+  "date": "2027-01-30",
+  "heure": "17:30",
+  "canaux": [
+   "YouTube Shorts"
+  ],
+  "quoi": "Short : AI prompt: find your business idea 💡",
+  "source": "Metricool (vidéo à télécharger)",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://static.metricool.com/planner/202612/7680448-file-16955336287602429418.mp4"
+  ],
+  "texte": "AI prompt: find your business idea 💡\n\nStuck on what to start? Let AI do the brainstorming 💡🤖\n\nTell me which idea it gave you 👇\n\n#businessideas #aitools #sidehustle #onlinebusiness #kohnomad",
+  "id": "2027-01-30 17:30 Short : AI prompt: find your business idea 💡"
+ },
+ {
+  "date": "2027-01-30",
+  "heure": "20:30",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle 20:30 : Where to work in Koh Samui: cafés & coworking for digital nomads",
+  "source": "pinterest/file-20h30/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/city-guides/where-to-work-in-koh-samui.jpg"
+  ],
+  "texte": "Where to work in Koh Samui: cafés & coworking for digital nomads\n\nThe best laptop-friendly cafés, coworking spaces and remote-work spots in Koh Samui, picked for digital nomads: wifi, sockets, quiet corners. Read on KOH NOMAD Pulse.. Top 10 free, full guide $3.99.\n\nTableau : Southeast Asia · Lien : https://koh-nomad.app/coworking/koh-samui?utm_source=pinterest&utm_medium=social&utm_campaign=pin-20h30",
+  "id": "2027-01-30 20:30 Épingle 20:30 : Where to work in Koh Samui: cafés & coworking for digital nomads"
+ },
+ {
   "date": "2027-01-31",
   "heure": "01:00",
   "canaux": [
-   "TikTok",
-   "YouTube Shorts"
+   "TikTok"
   ],
-  "quoi": "(ex-Instagram) Why I'm building Koh Nomad",
+  "quoi": "Why I'm building Koh Nomad 🧭",
   "source": "Metricool",
-  "statut": "à publier",
-  "par": "Muse",
-  "id": "2027-01-31 01:00 (ex-Instagram) Why I'm building Koh Nomad"
+  "statut": "programmé (auto)",
+  "par": "Metricool",
+  "media": [
+   "https://static.metricool.com/planner/202612/7680448-file-4679561921355413483.mp4"
+  ],
+  "texte": "This started from my own frustration in every new city 🧭\n\nWhich city should we add next? 👇\n\n📲 Free Passport on koh-nomad.app\n\n#buildinpublic #digitalnomad #femalefounder #startupjourney #kohnomad",
+  "id": "2027-01-31 01:00 Why I'm building Koh Nomad 🧭"
  },
  {
   "date": "2027-01-31",
@@ -5923,11 +7102,15 @@
   "canaux": [
    "LinkedIn"
   ],
-  "quoi": "Post suivant de linkedin/queue.json",
+  "quoi": "LinkedIn #120 (file)",
   "source": "linkedin/queue.json",
   "statut": "à publier",
   "par": "Muse",
-  "id": "2027-01-31 10:30 Post suivant de linkedin/queue.json"
+  "media": [
+   "https://raw.githubusercontent.com/KOHNOMADLTD26/koh-nomad-media/main/videos-reels/bangkok-not-traffic.mp4"
+  ],
+  "texte": "Bangkok is not just traffic. 🇹🇭\n\nQuiet temple lanes at noon. Golden giants above the trees. Ceilings that stop you in your tracks. And a business district that never sleeps.\n\n📘 Big city, big ideas: 100 Business Ideas You Can Start, $9.99, koh-nomad.app.\n\n#bangkok #thailandtravel #digitalnomad #kohnomad",
+  "id": "2027-01-31 10:30 LinkedIn #120 (file)"
  },
  {
   "date": "2027-01-31",
@@ -5967,5 +7150,37 @@
   "texte": "Remote job or own business? The freedom debate.\nRemote job or own business? Vote on Pulse, link in bio. 👆\n#digitalnomad #remotework #debate #kohnomad",
   "musique": "Ajouter un son tendance (fichier muet)",
   "id": "2027-01-31 17:00 Janvier 2027 · lot 2"
+ },
+ {
+  "date": "2027-01-31",
+  "heure": "17:30",
+  "canaux": [
+   "YouTube Shorts"
+  ],
+  "quoi": "Short : Why I'm building Koh Nomad 🧭",
+  "source": "Metricool (vidéo à télécharger)",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://static.metricool.com/planner/202612/7680448-file-4679561921355413483.mp4"
+  ],
+  "texte": "Why I'm building Koh Nomad 🧭\n\nThis started from my own frustration in every new city 🧭\n\nWhich city should we add next? 👇\n\n📲 Free Passport on koh-nomad.app\n\n#buildinpublic #digitalnomad #femalefounder #startupjourney #kohnomad",
+  "id": "2027-01-31 17:30 Short : Why I'm building Koh Nomad 🧭"
+ },
+ {
+  "date": "2027-01-31",
+  "heure": "20:30",
+  "canaux": [
+   "Pinterest"
+  ],
+  "quoi": "Épingle 20:30 : 5 security habits every small business needs",
+  "source": "pinterest/file-20h30/pins.json",
+  "statut": "à publier",
+  "par": "Muse",
+  "media": [
+   "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/pinterest/2026-12-13/news-2026-12-13-shinyhunters-fbi-breach-100000.jpg"
+  ],
+  "texte": "5 security habits every small business needs\n\nA missed update exposed FBI data on 100,000+ people. Five simple cybersecurity habits for freelancers and small businesses: tool audit, updates, password manager, two-factor login. Read on KOH NOMAD Pulse.\n\nTableau : Cybersecurity · Lien : https://koh-nomad.app/guides/news-2026-12-13-shinyhunters-fbi-breach-100000?utm_source=pinterest&utm_medium=social&utm_campaign=pin-20h30",
+  "id": "2027-01-31 20:30 Épingle 20:30 : 5 security habits every small business needs"
  }
 ]

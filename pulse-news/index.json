@@ -2,6 +2,308 @@
  "updated": "2026-12-24T06:00:00Z",
  "articles": [
   {
+   "slug": "news-2026-12-30-founding-nomad-last-call",
+   "published": "2026-12-30",
+   "reviewed": "30 December 2026",
+   "title": "Founding Nomad closes tomorrow",
+   "description": "The December-only Founding Nomad pass ends on 31 December. Here is what it is, and what stays free after it closes.",
+   "intro": "Founding Nomad is the December-only membership for the first people who believe in KOH NOMAD: $49 a year, with a Founding Nomad badge on your Passport. The offer closes on 31 December.",
+   "image": "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/_outils/carrousel/photo-2026-12-30.jpg",
+   "sections": [
+    {
+     "heading": "What you get",
+     "paragraphs": [
+      "The yearly Economy pass at the founding price of $49, and a Founding Nomad badge that stays on your Passport. After 31 December the pass goes back to its normal price."
+     ],
+     "links": [
+      {
+       "label": "See the membership",
+       "href": "/membership"
+      }
+     ]
+    },
+    {
+     "heading": "What stays free",
+     "paragraphs": [
+      "Your Passport, the map of work-friendly cafés and coworkings, the Top 10 of each city guide and Pulse stay free, with or without a pass."
+     ],
+     "links": [
+      {
+       "label": "Create your free Passport",
+       "href": "/member/passport"
+      },
+      {
+       "label": "City guides",
+       "href": "/city-guides"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Read what the pass includes",
+    "Decide before 31 December",
+    "Keep your free Passport either way"
+   ],
+   "sources": [
+    {
+     "label": "KOH NOMAD – Membership",
+     "href": "https://koh-nomad.app/membership"
+    }
+   ]
+  },
+  {
+   "slug": "news-2027-01-17-one-city-a-month-or-a-week",
+   "published": "2027-01-17",
+   "reviewed": "17 January 2027",
+   "title": "One city a month or one a week?",
+   "description": "Fast or slow? How to pick a travel rhythm that still lets you do your best work, and the visa check to do first.",
+   "intro": "This weekend's Pulse debate asks a simple question: one city a month, or one a week? Both work. What matters is that your rhythm protects your deep work and stays inside the visa rules.",
+   "image": "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/_outils/carrousel/photo-2027-01-17.jpg",
+   "sections": [
+    {
+     "heading": "Why a month works",
+     "paragraphs": [
+      "A month gives you a routine: one café for mornings, one coworking for calls, a gym, a market. Most people stop losing the first days of every week to logistics."
+     ],
+     "links": [
+      {
+       "label": "Where to work, city by city",
+       "href": "/city-guides"
+      }
+     ]
+    },
+    {
+     "heading": "When a week works",
+     "paragraphs": [
+      "Short hops suit research trips and launches. Plan your work hours before the travel days, keep one fixed workspace per city, and save your spots before you land."
+     ],
+     "links": [
+      {
+       "label": "Save places in your Passport",
+       "href": "/member/passport"
+      }
+     ]
+    },
+    {
+     "heading": "Check the visa first",
+     "paragraphs": [
+      "Your rhythm depends on how long you may stay. Read the official e-visa site of each country, not a forum thread."
+     ],
+     "links": []
+    }
+   ],
+   "checklist": [
+    "Pick your rhythm for the next 3 months",
+    "Check each country's official visa rules",
+    "Save one café and one coworking per city"
+   ],
+   "sources": [
+    {
+     "label": "Kingdom of Cambodia – official e-Visa",
+     "href": "https://www.evisa.gov.kh/"
+    },
+    {
+     "label": "KOH NOMAD – City guides",
+     "href": "https://koh-nomad.app/city-guides"
+    }
+   ]
+  },
+  {
+   "slug": "news-2027-01-22-your-own-departures-board",
+   "published": "2027-01-22",
+   "reviewed": "22 January 2027",
+   "title": "Your own departures board",
+   "description": "Your KOH NOMAD Passport keeps every city you work from in one place, with your saved spots, like a departures board for your year.",
+   "intro": "On KOH NOMAD, every city has a status like an airport board: LIVE for the current city, DEPARTED for the ones we have covered, ON TIME for what comes next. Your Passport does the same for you.",
+   "image": "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/_outils/carrousel/photo-2027-01-22.jpg",
+   "sections": [
+    {
+     "heading": "One Passport, every city",
+     "paragraphs": [
+      "Add a stamp for each city you work from. Your saved cafés and coworkings stay attached to it, so going back is easy."
+     ],
+     "links": [
+      {
+       "label": "Open your Passport",
+       "href": "/member/passport"
+      }
+     ]
+    },
+    {
+     "heading": "Plan the next departure",
+     "paragraphs": [
+      "Before you fly, open the city guide and save your first spots. Day one starts with a table and a working wifi, not a search."
+     ],
+     "links": [
+      {
+       "label": "City guides",
+       "href": "/city-guides"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Create your free Passport",
+    "Add the city you are in",
+    "Save three spots for your next city"
+   ],
+   "sources": [
+    {
+     "label": "KOH NOMAD – Passport",
+     "href": "https://koh-nomad.app/member/passport"
+    }
+   ]
+  },
+  {
+   "slug": "news-2027-01-24-will-ai-kill-freelancing",
+   "published": "2027-01-24",
+   "reviewed": "24 January 2027",
+   "title": "Will AI kill freelancing?",
+   "description": "This weekend's debate: AI writes, designs and codes faster every month. What freelancers can do now to stay the person clients call.",
+   "intro": "This weekend's Pulse debate asks whether AI will kill freelancing. Nobody knows the answer yet. What freelancers can control is how they use the tools, and what they sell.",
+   "image": "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/_outils/carrousel/photo-2027-01-24.jpg",
+   "sections": [
+    {
+     "heading": "Sell the result, not the hours",
+     "paragraphs": [
+      "Clients pay for a problem solved. If AI makes you faster, price the outcome, not the time it took."
+     ],
+     "links": [
+      {
+       "label": "Read more on Pulse",
+       "href": "/guides"
+      }
+     ]
+    },
+    {
+     "heading": "Use AI where it saves time",
+     "paragraphs": [
+      "Drafts, research, captions, first versions. Keep the judgment, the taste and the client relationship for yourself."
+     ],
+     "links": []
+    },
+    {
+     "heading": "Build your own asset",
+     "paragraphs": [
+      "A small product, a guide or a niche newsletter keeps earning when a project ends."
+     ],
+     "links": [
+      {
+       "label": "The 100 Essentials library",
+       "href": "/library"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "List the tasks AI already speeds up for you",
+    "Price one offer by outcome",
+    "Start one small asset this month"
+   ],
+   "sources": [
+    {
+     "label": "KOH NOMAD Pulse",
+     "href": "https://koh-nomad.app/guides"
+    }
+   ]
+  },
+  {
+   "slug": "news-2027-01-26-next-stop-koh-samui",
+   "published": "2027-01-26",
+   "reviewed": "26 January 2027",
+   "title": "Next stop: Koh Samui?",
+   "description": "Island life and real work can go together. Where to start in Koh Samui, and how to sort day one before you land.",
+   "intro": "Koh Samui is on the KOH NOMAD map with cafés and coworkings checked for laptop days. If the island is your next stop, sort your first day before the ferry or the flight.",
+   "image": "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/_outils/carrousel/photo-2027-01-26.jpg",
+   "sections": [
+    {
+     "heading": "Pick your base",
+     "paragraphs": [
+      "Bophut for an easy first base, Lamai for a local, sporty vibe, Maenam for quiet focus. Check each place page for hours and day passes."
+     ],
+     "links": [
+      {
+       "label": "Where to work in Koh Samui",
+       "href": "/coworking/koh-samui"
+      },
+      {
+       "label": "Koh Samui city guide",
+       "href": "/city-guides/koh-samui"
+      }
+     ]
+    },
+    {
+     "heading": "Day one, sorted",
+     "paragraphs": [
+      "The KOH NOMAD shop has small guides for your first day in a city. Read the product page for what each one covers before you buy."
+     ],
+     "links": [
+      {
+       "label": "KOH NOMAD shop",
+       "href": "/shop"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Choose your area",
+    "Save two cafés and one coworking",
+    "Check the weather and ferry times before you go"
+   ],
+   "sources": [
+    {
+     "label": "KOH NOMAD – Koh Samui work spots",
+     "href": "https://koh-nomad.app/coworking/koh-samui"
+    }
+   ]
+  },
+  {
+   "slug": "news-2027-01-29-write-for-pulse",
+   "published": "2027-01-29",
+   "reviewed": "29 January 2027",
+   "title": "Write for Pulse",
+   "description": "Members can send a startup, a story or a city tip from their Passport. Selected pieces are published on Pulse with their first name.",
+   "intro": "Pulse is written for people on the move, and now partly by them. With a free KOH NOMAD account, you can send a startup, a personal story or a city tip from your Passport.",
+   "image": "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/_outils/carrousel/photo-2027-01-29.jpg",
+   "sections": [
+    {
+     "heading": "How it works",
+     "paragraphs": [
+      "Write from the Write for Pulse chapter of your Passport. Every piece is read before it goes live. Published pieces show your first name and a link to your public Passport."
+     ],
+     "links": [
+      {
+       "label": "Open your Passport",
+       "href": "/member/passport"
+      }
+     ]
+    },
+    {
+     "heading": "What we look for",
+     "paragraphs": [
+      "Useful, first-hand and specific: the café that saved your week, the tool that changed your workflow, the startup you think more people should know."
+     ],
+     "links": [
+      {
+       "label": "Read Pulse",
+       "href": "/guides"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Create your free Passport",
+    "Pick one city tip only you know",
+    "Send it from Write for Pulse"
+   ],
+   "sources": [
+    {
+     "label": "KOH NOMAD Pulse",
+     "href": "https://koh-nomad.app/guides"
+    }
+   ]
+  },
+  {
    "slug": "news-2026-12-24-openai-gpt-ada-voyager-gpt-6-2-cyber",
    "published": "2026-12-24",
    "reviewed": "24 December 2026",

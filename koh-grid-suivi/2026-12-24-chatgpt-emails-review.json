@@ -2091,5 +2091,40 @@
         "https://coool.cafe/cafe/nomads-coworking-da-nang-da-nang"
       ]
     }
-  ]
+  ],
+  "recheck20261225": {
+    "source": "https://download.geofabrik.de/asia/malaysia-singapore-brunei-latest.osm.pbf",
+    "timestamp": "2026-12-24T21:21:14Z",
+    "previousHead": "02f61bab00e7b74e0b4158fbf8b3592e88b73b8b",
+    "active": false,
+    "notes": "Three existing OSM nodes matched by name and GPS to six decimal places. This does not authorise invitations. Review before any import. Do not import all 16 as a batch.",
+    "pins": [
+      {
+        "name": "Breakfast Thieves",
+        "url": "https://www.openstreetmap.org/node/5596043628",
+        "latitude": 3.124327,
+        "longitude": 101.674182,
+        "decision": "CONTACTED on 25 Dec snapshot. Do not reinvite."
+      },
+      {
+        "name": "LOKL Coffee Co",
+        "url": "https://www.openstreetmap.org/node/4332356289",
+        "latitude": 3.148788,
+        "longitude": 101.697994,
+        "decision": "CONTACTED in 23 Dec review. No new invitation."
+      },
+      {
+        "name": "Doña Bakehouse",
+        "url": "https://www.openstreetmap.org/node/12644499329",
+        "latitude": 3.144251,
+        "longitude": 101.719912,
+        "decision": "TARGET, public title verified, no email shown. Confirm passport, ID, exclusions and WORK before activation."
+      }
+    ],
+    "other": [
+      "Kopenhagen retail email belongs to the operator, not confirmed for Vista Kiara.",
+      "Mukha address and workshops verified at https://home.mukha.com.my/contact/. Email published in order terms. GPS missing.",
+      "The Bean Embassy also proposed in #65. Do not duplicate."
+    ]
+  }
 }

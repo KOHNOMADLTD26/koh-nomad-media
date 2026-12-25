@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-24T06:00:00Z",
+ "updated": "2026-12-25T06:00:00Z",
  "startups": [
+  {
+   "id": "2026-12-24-21st",
+   "date": "2026-12-24",
+   "name": "21st",
+   "tagline": "Teach your coding agent your sense of design",
+   "why": "If you build with AI, your pages can all look the same. This helps your agent follow a style you like. Free options available.",
+   "url": "https://21st.dev",
+   "domain": "21st.dev",
+   "tag": "Design",
+   "intent": "Work",
+   "rank": 1,
+   "source": {
+    "label": "Product Hunt · #1 on 24 Dec",
+    "href": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers"
+   }
+  },
+  {
+   "id": "2026-12-24-git-gp",
+   "date": "2026-12-24",
+   "name": "git.gp",
+   "tagline": "Your GitHub commits, turned into a racing game",
+   "why": "A fun way to look back on a year of code, and an easy thing to share with your team over the holidays.",
+   "url": "https://git.gp",
+   "domain": "git.gp",
+   "tag": "Games",
+   "intent": "Live",
+   "rank": 2,
+   "source": {
+    "label": "Product Hunt · #2 on 24 Dec",
+    "href": "https://www.producthunt.com/products/git-gp"
+   }
+  },
+  {
+   "id": "2026-12-24-skylight",
+   "date": "2026-12-24",
+   "name": "Skylight",
+   "tagline": "An open-source dynamic island for Windows, Mac and Linux",
+   "why": "Brings the phone-style dynamic island to your computer. Open source, and not limited to Mac.",
+   "url": "https://coppsary.github.io/skylight.website/",
+   "domain": "coppsary.github.io",
+   "tag": "Productivity",
+   "intent": "Work",
+   "rank": 3,
+   "source": {
+    "label": "Product Hunt · #3 on 24 Dec",
+    "href": "https://www.producthunt.com/products/skylight-5"
+   }
+  },
+  {
+   "id": "2026-12-24-fastdive",
+   "date": "2026-12-24",
+   "name": "Fastdive",
+   "tagline": "Talk to your Mac and let it do the task on screen",
+   "why": "For days when you are tired of typing: say what you need and it works from what is on your screen. Open source.",
+   "url": "https://fastdive.velofy.co",
+   "domain": "velofy.co",
+   "tag": "Automation",
+   "intent": "Work",
+   "rank": 6,
+   "source": {
+    "label": "Product Hunt · #6 on 24 Dec",
+    "href": "https://www.producthunt.com/products/fastdive"
+   }
+  },
+  {
+   "id": "2026-12-24-opensurgery",
+   "date": "2026-12-24",
+   "name": "OpenSurgery",
+   "tagline": "Try a simulated operation in your browser",
+   "why": "A surprising way to learn: take over a simulated gallbladder operation, right in the browser. For curiosity, not medical training.",
+   "url": "https://www.opensurgery.com/",
+   "domain": "opensurgery.com",
+   "tag": "Learning",
+   "intent": "Grow",
+   "rank": 8,
+   "source": {
+    "label": "Product Hunt · #8 on 24 Dec",
+    "href": "https://www.producthunt.com/products/opensurgery"
+   }
+  },
   {
    "id": "2026-12-23-playyy",
    "date": "2026-12-23",

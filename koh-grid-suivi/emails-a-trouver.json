@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "note": "Instantané des lignes sans e-mail dans le flux d’origine. Consulter le rapprochement avant toute recherche. Aucun envoi manuel. Ne pas réimporter une ligne déjà renseignée ou protégée.",
  "count": 332,
  "places": [
@@ -2328,8 +2328,9 @@
    "batch": "2026-12-20-osm-pins.json"
   }
  ],
- "reviewPath": "reconciliation-2026-12-24.json",
+ "reviewPath": "reconciliation-2026-12-25.json",
  "previousReviewPaths": [
-  "reconciliation-2026-12-23.json"
+  "reconciliation-2026-12-23.json",
+  "reconciliation-2026-12-24.json"
  ]
 }

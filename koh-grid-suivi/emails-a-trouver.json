@@ -1,2337 +1,2337 @@
 {
-  "updated": "2026-12-26",
-  "note": "Instantané des lignes sans e-mail dans le flux d’origine. Consulter le rapprochement avant toute recherche. Aucun envoi manuel. Ne pas réimporter une ligne déjà renseignée ou protégée.",
-  "count": 332,
-  "places": [
-    {
-      "name": "Shaloba Boutique Coffee",
-      "city": "Bangkok",
-      "address": "2052/7-9, 2F Salil Riverside Hotel, Charoen Krung 72/1, Wat Phraya Krai, Bang Kho Laem, Bangkok 10120",
-      "website": null,
-      "batch": "2026-11-22-work-places-2.json"
-    },
-    {
-      "name": "Hansa River House",
-      "city": "Bangkok",
-      "address": "1616 Song Wat Road, Samphanthawong, Bangkok 10100",
-      "website": null,
-      "batch": "2026-11-22-work-places-2.json"
-    },
-    {
-      "name": "Before Sunset",
-      "city": "Bangkok",
-      "address": "2F The Deck, 40/1 Pratu Nok Yung Alley, Phra Nakhon, Bangkok 10200",
-      "website": null,
-      "batch": "2026-11-22-work-places-2.json"
-    },
-    {
-      "name": "Floral Café at Napasorn",
-      "city": "Bangkok",
-      "address": "67 Chakkraphet Road, Wang Burapha Phirom, Phra Nakhon, Bangkok 10200",
-      "website": null,
-      "batch": "2026-11-22-work-places-2.json"
-    },
-    {
-      "name": "Hands and Heart Coffee Roasters",
-      "city": "Bangkok",
-      "address": "155 Soi Pridi Banomyong 25, Khlong Tan Nuea, Watthana, Bangkok 10110",
-      "website": null,
-      "batch": "2026-11-22-work-places-2.json"
-    },
-    {
-      "name": "Gallery Drip Coffee",
-      "city": "Bangkok",
-      "address": "BACC, 939 Rama I Road, Wang Mai, Pathum Wan, Bangkok 10330",
-      "website": null,
-      "batch": "2026-11-22-work-places-2.json"
-    },
-    {
-      "name": "Luka Café",
-      "city": "Bangkok",
-      "address": "64/3 Pan Road, Silom, Bang Rak, Bangkok 10500",
-      "website": null,
-      "batch": "2026-11-22-work-places-2.json"
-    },
-    {
-      "name": "Merchant's Lane",
-      "city": "Kuala Lumpur",
-      "address": "150 Jalan Petaling, 50000 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-11-22-work-places-2.json"
-    },
-    {
-      "name": "Pokok KL",
-      "city": "Kuala Lumpur",
-      "address": "Block B, MAHSA Avenue, Jalan Ilmu, 59100 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-11-22-work-places-2.json"
-    },
-    {
-      "name": "The Lemon Tree",
-      "city": "Kuala Lumpur",
-      "address": "PARKROYAL COLLECTION Kuala Lumpur, Jalan Sultan Ismail, Bukit Bintang, 50250 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-11-22-work-places-2.json"
-    },
-    {
-      "name": "Breakfast Thieves",
-      "city": "Kuala Lumpur",
-      "address": "29-5 Jalan Riong, Bangsar, 59100 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-11-22-work-places-2.json"
-    },
-    {
-      "name": "Transparent Coffee",
-      "city": "Kuala Lumpur",
-      "address": "Sam Mansion Flat, Jalan Tuba, Kampung Attap, 50460 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-11-22-work-places-2.json"
-    },
-    {
-      "name": "Desk+Chair Samui",
-      "city": "Koh Samui",
-      "address": "Ring road near Lotus Chaweng, opposite Banana IT, Bo Phut, Ko Samui, Surat Thani 84320",
-      "website": "https://www.deskandchairsamui.com/",
-      "batch": "2026-11-22-work-places-2.json"
-    },
-    {
-      "name": "Bones Cafe",
-      "city": "Bangkok",
-      "address": "Soi Yothin Phatthana, Khlong Chan, Bang Kapi, Bangkok",
-      "website": null,
-      "batch": "2026-11-22-work-places.json"
-    },
-    {
-      "name": "Onibus Coffee Bangkok",
-      "city": "Bangkok",
-      "address": "Central Park, Rama IV Road, Silom, Bang Rak, Bangkok 10500",
-      "website": null,
-      "batch": "2026-11-22-work-places.json"
-    },
-    {
-      "name": "Ksana Central Park",
-      "city": "Bangkok",
-      "address": "4F Central Park, Rama IV Road, Silom, Bang Rak, Bangkok 10500",
-      "website": null,
-      "batch": "2026-11-22-work-places.json"
-    },
-    {
-      "name": "Norman's Collective",
-      "city": "Bangkok",
-      "address": "Kamphaeng Phet Road (MRT Kamphaeng Phet exit 1), Chatuchak, Bangkok 10900",
-      "website": null,
-      "batch": "2026-11-22-work-places.json"
-    },
-    {
-      "name": "Roast8ry BKK",
-      "city": "Bangkok",
-      "address": "25/1 Anuwong Road, Samphanthawong, Bangkok 10100",
-      "website": null,
-      "batch": "2026-11-22-work-places.json"
-    },
-    {
-      "name": "Rocket Coffeebar Sathorn",
-      "city": "Bangkok",
-      "address": "149 Sathorn Soi 12, Silom, Bang Rak, Bangkok 10500",
-      "website": null,
-      "batch": "2026-11-22-work-places.json"
-    },
-    {
-      "name": "Casa Lapin X26",
-      "city": "Bangkok",
-      "address": "51 Sukhumvit 26 Alley, Khlong Tan, Khlong Toei, Bangkok 10110",
-      "website": null,
-      "batch": "2026-11-22-work-places.json"
-    },
-    {
-      "name": "VCR",
-      "city": "Kuala Lumpur",
-      "address": "2 Jalan Galloway, Bukit Bintang, 50150 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-11-22-work-places.json"
-    },
-    {
-      "name": "LOKL Coffee Co",
-      "city": "Kuala Lumpur",
-      "address": "30 Jalan Tun H.S. Lee, 50000 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-11-22-work-places.json"
-    },
-    {
-      "name": "Superluna KL",
-      "city": "Kuala Lumpur",
-      "address": "Lot G-01, KLEC Mall, 3 Jalan Bangsar, 59200 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-11-22-work-places.json"
-    },
-    {
-      "name": "V88 Starhill",
-      "city": "Kuala Lumpur",
-      "address": "Level 1, The Starhill, 181 Jalan Bukit Bintang, 55100 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-11-22-work-places.json"
-    },
-    {
-      "name": "Bean Brothers KL",
-      "city": "Kuala Lumpur",
-      "address": "G-1, The LINC, 360 Jalan Tun Razak, 50400 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-11-22-work-places.json"
-    },
-    {
-      "name": "Feeka Coffee Roasters",
-      "city": "Kuala Lumpur",
-      "address": "19 Jalan Mesui, 50200 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-11-22-work-places.json"
-    },
-    {
-      "name": "Common Grind The Row",
-      "city": "Kuala Lumpur",
-      "address": "42 Jalan Doraisamy, 50300 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-11-22-work-places.json"
-    },
-    {
-      "name": "Pucks Coffee",
-      "city": "Kuala Lumpur",
-      "address": "180 Jalan Tun H.S. Lee, 50000 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-11-22-work-places.json"
-    },
-    {
-      "name": "Pause Cafe",
-      "city": "Kuala Lumpur",
-      "address": "140 Jalan Choo Cheng Khay, 50460 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-11-22-work-places.json"
-    },
-    {
-      "name": "Kofi by 77",
-      "city": "Kuala Lumpur",
-      "address": "Shoplot 7, Vista Kiara, 3 Jalan Kiara, 50480 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-11-22-work-places.json"
-    },
-    {
-      "name": "Collective",
-      "city": "Kuala Lumpur",
-      "address": "E-GF-01, Block E, The Five @ KPD, Jalan Dungun, 50490 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-11-22-work-places.json"
-    },
-    {
-      "name": "The Hub Coffee Roasters",
-      "city": "Kuala Lumpur",
-      "address": "61 Jalan Hujan Rahmat 3, Taman OUG, 58200 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-11-22-work-places.json"
-    },
-    {
-      "name": "L.O.T. Samui",
-      "city": "Koh Samui",
-      "address": "Nathon, next to Siam Commercial Bank, Ang Thong, Ko Samui, Surat Thani 84140",
-      "website": null,
-      "batch": "2026-11-22-work-places.json"
-    },
-    {
-      "name": "Wonderwall Cafe",
-      "city": "Koh Samui",
-      "address": "239 Ang Thong Road, Ang Thong, Ko Samui, Surat Thani 84140",
-      "website": null,
-      "batch": "2026-11-22-work-places.json"
-    },
-    {
-      "name": "Coffee Collective Samui",
-      "city": "Koh Samui",
-      "address": "70/38 Moo 1, Maenam, Ko Samui, Surat Thani 84330",
-      "website": null,
-      "batch": "2026-11-22-work-places.json"
-    },
-    {
-      "name": "Roastery Village",
-      "city": "Koh Samui",
-      "address": "45 Moo 1, Mae Nam, Ko Samui, Surat Thani 84330",
-      "website": null,
-      "batch": "2026-11-22-work-places.json"
-    },
-    {
-      "name": "Cats Cafe Samui Coffee & Co-Working",
-      "city": "Koh Samui",
-      "address": "Bophut, Ko Samui, Surat Thani 84320",
-      "website": null,
-      "batch": "2026-11-22-work-places.json"
-    },
-    {
-      "name": "HERE Coffee and Eatery",
-      "city": "Koh Samui",
-      "address": "Route 4169, Ko Samui, Surat Thani",
-      "website": null,
-      "batch": "2026-11-22-work-places.json"
-    },
-    {
-      "name": "UN:HOUR",
-      "city": "Bangkok",
-      "address": "588/2 Srinagarindra 16 Alley, Phatthanakan, Suan Luang, Bangkok 10250",
-      "website": null,
-      "batch": "2026-11-30-work-places.json"
-    },
-    {
-      "name": "Findfoundfounded",
-      "city": "Bangkok",
-      "address": "1174 Banthat Thong Road, Rong Mueang, Pathum Wan, Bangkok 10330",
-      "website": null,
-      "batch": "2026-11-30-work-places.json"
-    },
-    {
-      "name": "Batchworks Collective",
-      "city": "Bangkok",
-      "address": "91/10 Soi Sukhumvit 54 Intersection 6, Phra Khanong Tai, Phra Khanong, Bangkok 10260",
-      "website": null,
-      "batch": "2026-11-30-work-places.json"
-    },
-    {
-      "name": "Liku-Likoo Bukit Bintang",
-      "city": "Kuala Lumpur",
-      "address": "56, Lorong 1/77a, off Jalan Changkat Thambi Dollah, 55100 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-11-30-work-places.json"
-    },
-    {
-      "name": "Afloat Coffee Roaster",
-      "city": "Kuala Lumpur",
-      "address": "2-15, Second Floor, Jalan Jalil Perkasa 13, Arked Esplanad, 57000 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-11-30-work-places.json"
-    },
-    {
-      "name": "RaRa Coffee Hartamas",
-      "city": "Kuala Lumpur",
-      "address": "22, Jalan 30/70a, Desa Sri Hartamas, 50480 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-11-30-work-places.json"
-    },
-    {
-      "name": "Monkey Coffee Cup",
-      "city": "Kuala Lumpur",
-      "address": "117, Jalan Aminuddin Baki, Taman Tun Dr Ismail, 60000 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-11-30-work-places.json"
-    },
-    {
-      "name": "Khan Space",
-      "city": "Koh Samui",
-      "address": "83/87 Moo 2, Bo Phut, Ko Samui, Surat Thani 84320",
-      "website": null,
-      "batch": "2026-11-30-work-places.json"
-    },
-    {
-      "name": "Izzy's Coffee",
-      "city": "Koh Samui",
-      "address": "H26C+JH6, Bo Phut, Ko Samui, Surat Thani 84320",
-      "website": null,
-      "batch": "2026-11-30-work-places.json"
-    },
-    {
-      "name": "Commune Work",
-      "city": "Siem Reap",
-      "address": "Rose Apple Rd, Krong Siem Reap 17252, Cambodia",
-      "website": "https://www.communekh.com/work",
-      "batch": "2026-12-07-cambodia.json"
-    },
-    {
-      "name": "Mekong Space",
-      "city": "Phnom Penh",
-      "address": "191 Tonle Sap Road, Phnom Penh, Cambodia",
-      "website": "https://www.mekong-space.com/coworking-space",
-      "batch": "2026-12-07-cambodia.json"
-    },
-    {
-      "name": "Workspace by Factory",
-      "city": "Phnom Penh",
-      "address": "1159 National Road 2, Phnom Penh, Cambodia",
-      "website": "https://factoryphnompenh.com/workspace-1/",
-      "batch": "2026-12-07-cambodia.json"
-    },
-    {
-      "name": "The Little Red Fox Espresso",
-      "city": "Siem Reap",
-      "address": "593 Hap Guan Street, Kandal Village, Siem Reap, Cambodia",
-      "website": "https://thelittleredfoxespresso.com/",
-      "batch": "2026-12-07-cambodia.json"
-    },
-    {
-      "name": "Dialogue 26",
-      "city": "Siem Reap",
-      "address": "26 Wat Bo Road, corner Street 26, Wat Bo Village, Siem Reap, Cambodia",
-      "website": null,
-      "batch": "2026-12-07-cambodia.json"
-    },
-    {
-      "name": "The Bean Embassy",
-      "city": "Siem Reap",
-      "address": "52 Chocolate Road, off Sala Kamreuk Market, Wat Damnak Village, Siem Reap, Cambodia",
-      "website": null,
-      "batch": "2026-12-07-cambodia.json"
-    },
-    {
-      "name": "Chocolate Garden",
-      "city": "Siem Reap",
-      "address": "56 Chocolate Road, off Sala Kamreuk Market Road, Wat Damnak Village, Siem Reap, Cambodia",
-      "website": null,
-      "batch": "2026-12-07-cambodia.json"
-    },
-    {
-      "name": "Java Creative Café",
-      "city": "Phnom Penh",
-      "address": "56 Sihanouk Boulevard, Phnom Penh, Cambodia",
-      "website": null,
-      "batch": "2026-12-07-cambodia.json"
-    },
-    {
-      "name": "Connecting Hands Training Cafe",
-      "city": "Phnom Penh",
-      "address": "42 Street 178, Phnom Penh, Cambodia",
-      "website": null,
-      "batch": "2026-12-07-cambodia.json"
-    },
-    {
-      "name": "Vibe Café",
-      "city": "Phnom Penh",
-      "address": "26A Street 446, Phnom Penh, Cambodia",
-      "website": null,
-      "batch": "2026-12-07-cambodia.json"
-    },
-    {
-      "name": "Feel Good Cafe & Coffee Roasters 2",
-      "city": "Phnom Penh",
-      "address": "9B Street 29 (inside Botanico), Phnom Penh, Cambodia",
-      "website": null,
-      "batch": "2026-12-07-cambodia.json"
-    },
-    {
-      "name": "Kopenhagen Coffee Mont Kiara",
-      "city": "Kuala Lumpur",
-      "address": "Shoplot 7, Vista Kiara, Jalan Kiara 3, Mont Kiara, 50480 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-12-07-kuala-lumpur.json"
-    },
-    {
-      "name": "Urban Daybreak",
-      "city": "Kuala Lumpur",
-      "address": "11, Jalan Telawi 5, Bangsar, 59100 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-12-07-kuala-lumpur.json"
-    },
-    {
-      "name": "Since Then",
-      "city": "Kuala Lumpur",
-      "address": "6, Jalan Liku, Bangsar, 59100 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-12-07-kuala-lumpur.json"
-    },
-    {
-      "name": "Doña Bakehouse",
-      "city": "Kuala Lumpur",
-      "address": "L1-01, TSLAW Tower, 39 Jalan Kamuning, Imbi, 55100 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-12-07-kuala-lumpur.json"
-    },
-    {
-      "name": "Niko Neko 3.0",
-      "city": "Kuala Lumpur",
-      "address": "33-2 & 35-2, Jalan Medan Setia 1, Bukit Damansara, 50490 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-12-07-kuala-lumpur.json"
-    },
-    {
-      "name": "Tanuki by Crustz",
-      "city": "Kuala Lumpur",
-      "address": "26 Jalan Selera 1, 58200 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-12-07-kuala-lumpur.json"
-    },
-    {
-      "name": "Mingle Cafe",
-      "city": "Kuala Lumpur",
-      "address": "55 Jalan Sultan, City Centre, 50000 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-12-07-kuala-lumpur.json"
-    },
-    {
-      "name": "Mukha",
-      "city": "Kuala Lumpur",
-      "address": "15, Lorong Rahim Kajai 13, Taman Tun Dr Ismail, 60000 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-12-07-kuala-lumpur.json"
-    },
-    {
-      "name": "ALLO by The Owls Cafe",
-      "city": "Kuala Lumpur",
-      "address": "Lot G3A, Ground Floor, Arte, Jalan Sultan Haji Ahmad Shah, Mont Kiara, 50480 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-12-07-kuala-lumpur.json"
-    },
-    {
-      "name": "Lachér Patisserie",
-      "city": "Kuala Lumpur",
-      "address": "LG 01-02, Menara The MET, Jalan Dutamas 2, Mont Kiara, 50480 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-12-07-kuala-lumpur.json"
-    },
-    {
-      "name": "Pinki's Deli",
-      "city": "Bangkok",
-      "address": "Room 108, 1st floor, 7/1 Soi Sukhumvit 63, Khlong Tan Nuea, Watthana, Bangkok 10110",
-      "website": null,
-      "batch": "2026-12-08-batch-7.json"
-    },
-    {
-      "name": "Back of House Pattakarn",
-      "city": "Bangkok",
-      "address": "414/1 Phatthanakan 30, Suan Luang, Bangkok 10250",
-      "website": null,
-      "batch": "2026-12-08-batch-7.json"
-    },
-    {
-      "name": "CUM Coffee",
-      "city": "Bangkok",
-      "address": "125/1 Soi Sukhumvit 63, Khlong Tan Nuea, Watthana, Bangkok 10110",
-      "website": null,
-      "batch": "2026-12-08-batch-7.json"
-    },
-    {
-      "name": "Greenlight Cafe",
-      "city": "Koh Samui",
-      "address": "3/28 Moo 1, Fisherman's Village, Bo Phut, Ko Samui, Surat Thani 84320",
-      "website": null,
-      "batch": "2026-12-08-batch-7.json"
-    },
-    {
-      "name": "Boy's Organic Coffee",
-      "city": "Koh Samui",
-      "address": "30/5 Ban Thongkrut, Taling Ngam, Ko Samui, Surat Thani 84140",
-      "website": null,
-      "batch": "2026-12-08-batch-7.json"
-    },
-    {
-      "name": "Lachér Patisserie",
-      "city": "Kuala Lumpur",
-      "address": "LG 01-02, Menara The MET, Jalan Dutamas 2, Mont Kiara, 50480 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-12-08-batch-7.json"
-    },
-    {
-      "name": "Shio Artisans",
-      "city": "Kuala Lumpur",
-      "address": "Lorong Datuk Sulaiman 1, Taman Tun Dr Ismail, 60000 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-12-08-batch-7.json"
-    },
-    {
-      "name": "Amuse Cafe",
-      "city": "Kuala Lumpur",
-      "address": "71-3, Jalan Radin Bagus, Bandar Baru Sri Petaling, 57000 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-12-08-batch-7.json"
-    },
-    {
-      "name": "House of Wheat Chow Kit",
-      "city": "Kuala Lumpur",
-      "address": "15 & 17, Lorong Tiong Nam 2, Chow Kit, 50350 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-12-08-batch-7.json"
-    },
-    {
-      "name": "Grumpy Bagels",
-      "city": "Kuala Lumpur",
-      "address": "5, Jalan Kamuning, off Jalan Imbi, 55100 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-12-08-batch-7.json"
-    },
-    {
-      "name": "Bo.bkk",
-      "city": "Bangkok",
-      "address": "50/3 Soi Atthakan Prasit, Thung Maha Mek, Sathon, Bangkok 10120",
-      "website": null,
-      "batch": "2026-12-08-five-cities.json"
-    },
-    {
-      "name": "Sydny Bagels Charoenkrung",
-      "city": "Bangkok",
-      "address": "11 Charoen Krung 24, Talat Noi, Samphanthawong, Bangkok 10100",
-      "website": null,
-      "batch": "2026-12-08-five-cities.json"
-    },
-    {
-      "name": "Brown Coffee Vann Molyvann House",
-      "city": "Phnom Penh",
-      "address": "245 Mao Tse Toung Blvd, Phnom Penh, Cambodia",
-      "website": null,
-      "batch": "2026-12-08-five-cities.json"
-    },
-    {
-      "name": "Suzie Time Café",
-      "city": "Phnom Penh",
-      "address": "59A Street 350, Phnom Penh, Cambodia",
-      "website": null,
-      "batch": "2026-12-08-five-cities.json"
-    },
-    {
-      "name": "Endless Café",
-      "city": "Phnom Penh",
-      "address": "65 Preah Ang Phanavong St (240), Phnom Penh, Cambodia",
-      "website": null,
-      "batch": "2026-12-08-five-cities.json"
-    },
-    {
-      "name": "Nutty Bakery",
-      "city": "Phnom Penh",
-      "address": "23 Street 446, Phnom Penh, Cambodia",
-      "website": null,
-      "batch": "2026-12-08-five-cities.json"
-    },
-    {
-      "name": "Backyard Cafe",
-      "city": "Phnom Penh",
-      "address": "11B Street 246, Phnom Penh, Cambodia",
-      "website": null,
-      "batch": "2026-12-08-five-cities.json"
-    },
-    {
-      "name": "Lot 369 TTP",
-      "city": "Phnom Penh",
-      "address": "44 Street 155, Phnom Penh, Cambodia",
-      "website": null,
-      "batch": "2026-12-08-five-cities.json"
-    },
-    {
-      "name": "Farmhouse Coffee Space",
-      "city": "Phnom Penh",
-      "address": "78 Street 454, Phnom Penh, Cambodia",
-      "website": null,
-      "batch": "2026-12-08-five-cities.json"
-    },
-    {
-      "name": "BioLAB Coffee & Office",
-      "city": "Siem Reap",
-      "address": "418 Wat Bo Rd, Krong Siem Reap 17254, Cambodia",
-      "website": null,
-      "batch": "2026-12-08-five-cities.json"
-    },
-    {
-      "name": "New Leaf Eatery and Book Cafe",
-      "city": "Siem Reap",
-      "address": "306 Street 9, Old Market Quarter, Siem Reap, Cambodia",
-      "website": null,
-      "batch": "2026-12-08-five-cities.json"
-    },
-    {
-      "name": "Tang Mouy Coffee",
-      "city": "Siem Reap",
-      "address": "7 Makara Street, Wat Damnak Village, Siem Reap, Cambodia",
-      "website": null,
-      "batch": "2026-12-08-five-cities.json"
-    },
-    {
-      "name": "Kanmu",
-      "city": "Siem Reap",
-      "address": "Sombai Road corner Bamboo Street, Wat Damnak Village, Siem Reap, Cambodia",
-      "website": null,
-      "batch": "2026-12-08-five-cities.json"
-    },
-    {
-      "name": "Bao Bao Cafe",
-      "city": "Koh Samui",
-      "address": "203/4 Tambon Mae Nam, Ko Samui, Surat Thani 84330",
-      "website": null,
-      "batch": "2026-12-08-five-cities.json"
-    },
-    {
-      "name": "Zone6 Coworking",
-      "city": "Koh Samui",
-      "address": "27/12-13 Moo 4, Bangrak Beach, Ko Samui, Surat Thani 84320",
-      "website": null,
-      "batch": "2026-12-08-five-cities.json"
-    },
-    {
-      "name": "The Jungle Club",
-      "city": "Koh Samui",
-      "address": "44/11 Soi Panyadee, Bo Phut, Ko Samui, Surat Thani 84320",
-      "website": null,
-      "batch": "2026-12-08-five-cities.json"
-    },
-    {
-      "name": "For Rest Bar",
-      "city": "Koh Samui",
-      "address": "59/42 Ban Bang Makham, Ang Thong, Ko Samui, Surat Thani 84140",
-      "website": null,
-      "batch": "2026-12-08-five-cities.json"
-    },
-    {
-      "name": "Palette Cafe & Studio",
-      "city": "Koh Samui",
-      "address": "Anantara Lawana Koh Samui Resort, 92/1 Moo 2, Bo Phut, Ko Samui, Surat Thani 84320",
-      "website": null,
-      "batch": "2026-12-08-five-cities.json"
-    },
-    {
-      "name": "Cool Cats Coffee",
-      "city": "Kuala Lumpur",
-      "address": "DG1, Plaza Pekeliling, Jalan Tun Razak, Sentul Selatan, 50400 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-12-09-batch-8.json"
-    },
-    {
-      "name": "Smai Bakery",
-      "city": "Kuala Lumpur",
-      "address": "3 Jalan Sang Guna, off Jalan Tun H S Lee, City Centre, 50000 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-12-09-batch-8.json"
-    },
-    {
-      "name": "Koan Bakery & Coffee",
-      "city": "Kuala Lumpur",
-      "address": "33 Jalan Hujan, Taman Overseas Union, 58200 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-12-09-batch-8.json"
-    },
-    {
-      "name": "It's Herbs Sense",
-      "city": "Kuala Lumpur",
-      "address": "Ground Floor, REXKL, 80 Jalan Sultan, City Centre, 50000 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-12-09-batch-8.json"
-    },
-    {
-      "name": "Mizuniwa Aquascape Cafe",
-      "city": "Kuala Lumpur",
-      "address": "5G Jalan Ara SD 7/3b, Bandar Sri Damansara, 52200 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-12-09-batch-8.json"
-    },
-    {
-      "name": "Lazy Couch Cafe",
-      "city": "Kuala Lumpur",
-      "address": "5 Jalan 4/62a, Bandar Menjalara, 52200 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-12-09-batch-8.json"
-    },
-    {
-      "name": "Rough & Round",
-      "city": "Bangkok",
-      "address": "496/4 Song Wat Rd, Samphanthawong, Bangkok 10100",
-      "website": null,
-      "batch": "2026-12-09-batch-8.json"
-    },
-    {
-      "name": "Kurasu Thonglor",
-      "city": "Bangkok",
-      "address": "1109/2 Sukhumvit 57 Road, Khlong Tan Nuea, Watthana, Bangkok 10110",
-      "website": null,
-      "batch": "2026-12-09-batch-8.json"
-    },
-    {
-      "name": "Sauce Coffee at Friend Friend",
-      "city": "Bangkok",
-      "address": "3/F Emporium, 622 Sukhumvit Rd, Khlong Tan, Khlong Toei, Bangkok 10110",
-      "website": null,
-      "batch": "2026-12-09-batch-8.json"
-    },
-    {
-      "name": "Morgen Coffee",
-      "city": "Bangkok",
-      "address": "3/5 Soi Phromsri 1, Khlong Tan Nuea, Watthana, Bangkok 10110",
-      "website": null,
-      "batch": "2026-12-09-batch-8.json"
-    },
-    {
-      "name": "Halfway Brunch & Roastery",
-      "city": "Bangkok",
-      "address": "8 Ngam Duphli Alley, Thung Maha Mek, Sathon, Bangkok 10120",
-      "website": null,
-      "batch": "2026-12-09-batch-8.json"
-    },
-    {
-      "name": "Little Giant",
-      "city": "Bangkok",
-      "address": "452/2 Ratchawithi Rd, Thanon Phaya Thai, Ratchathewi, Bangkok 10400",
-      "website": null,
-      "batch": "2026-12-09-batch-8.json"
-    },
-    {
-      "name": "Thirdbase",
-      "city": "Bangkok",
-      "address": "38 Charoen Chai Alley, Khlong Tan Nuea, Watthana, Bangkok 10110",
-      "website": null,
-      "batch": "2026-12-09-batch-8.json"
-    },
-    {
-      "name": "Edspaze Cafe",
-      "city": "Bangkok",
-      "address": "5 Ratchaphruek Rd, Bang Ramat, Taling Chan, Bangkok 10170",
-      "website": null,
-      "batch": "2026-12-09-batch-8.json"
-    },
-    {
-      "name": "Sweet Sisters Cafe",
-      "city": "Koh Samui",
-      "address": "Baan Bang Kao Road (corner of routes 4173 and 4170), Na Mueang, Ko Samui, Surat Thani 84140",
-      "website": null,
-      "batch": "2026-12-09-batch-8.json"
-    },
-    {
-      "name": "About Cafe",
-      "city": "Koh Samui",
-      "address": "160/1 Moo 1, Mae Nam, Ko Samui, Surat Thani 84330",
-      "website": null,
-      "batch": "2026-12-09-batch-8.json"
-    },
-    {
-      "name": "The Desk Coworking Space",
-      "city": "Phnom Penh",
-      "address": "206 Eo, Preah Norodom Blvd, Chamkar Mon, Phnom Penh",
-      "website": "https://thedeskcambodia.com",
-      "batch": "2026-12-10-cambodia-2.json"
-    },
-    {
-      "name": "Sahaka Coworking Space",
-      "city": "Phnom Penh",
-      "address": "No.17, Street 484, Chamkarmon, Phnom Penh",
-      "website": null,
-      "batch": "2026-12-10-cambodia-2.json"
-    },
-    {
-      "name": "The Atom (Vattanac Capital)",
-      "city": "Phnom Penh",
-      "address": "Vattanac Capital, 66 Preah Monivong Blvd, Phnom Penh",
-      "website": null,
-      "batch": "2026-12-10-cambodia-2.json"
-    },
-    {
-      "name": "The Work Bar Coffee & Lounge",
-      "city": "Phnom Penh",
-      "address": "271 Yothapol Khemarak Phoumin Blvd, Phnom Penh",
-      "website": null,
-      "batch": "2026-12-10-cambodia-2.json"
-    },
-    {
-      "name": "OMO Hub",
-      "city": "Phnom Penh",
-      "address": "76 Street 299, Boeung Kok 2, Tuol Kouk, Phnom Penh 12152",
-      "website": null,
-      "batch": "2026-12-10-cambodia-2.json"
-    },
-    {
-      "name": "Maloop",
-      "city": "Phnom Penh",
-      "address": "209 Ta Phon Street, 12BT, Boeng Tumpun, Phnom Penh",
-      "website": null,
-      "batch": "2026-12-10-cambodia-2.json"
-    },
-    {
-      "name": "The Lighthouse",
-      "city": "Phnom Penh",
-      "address": "C05 Street 10CW, Borey Sopheak Mongkol, Chroy Changvar, Phnom Penh",
-      "website": null,
-      "batch": "2026-12-10-cambodia-2.json"
-    },
-    {
-      "name": "Format Cowork",
-      "city": "Siem Reap",
-      "address": "Siem Reap (near the main tourist area), Cambodia",
-      "website": "https://formatcowork.com/en/",
-      "batch": "2026-12-10-cambodia-2.json"
-    },
-    {
-      "name": "Footprint Cafe Hub",
-      "city": "Siem Reap",
-      "address": "Footprint Cafe, Siem Reap, Cambodia",
-      "website": "https://footprintcafes.org",
-      "batch": "2026-12-10-cambodia-2.json"
-    },
-    {
-      "name": "Ellen Coffee",
-      "city": "Siem Reap",
-      "address": "Siem Reap, Cambodia",
-      "website": null,
-      "batch": "2026-12-10-cambodia-2.json"
-    },
-    {
-      "name": "Romsai",
-      "city": "Siem Reap",
-      "address": "Siem Reap, Cambodia",
-      "website": null,
-      "batch": "2026-12-10-cambodia-2.json"
-    },
-    {
-      "name": "Brown Coffee and Bakery Siem Reap",
-      "city": "Siem Reap",
-      "address": "Siem Reap, Cambodia",
-      "website": null,
-      "batch": "2026-12-10-cambodia-2.json"
-    },
-    {
-      "name": "Snack & Relax",
-      "city": "Siem Reap",
-      "address": "86 Street 26, Wat Bo Village, Siem Reap",
-      "website": null,
-      "batch": "2026-12-10-cambodia-2.json"
-    },
-    {
-      "name": "The Muffin Man",
-      "city": "Siem Reap",
-      "address": "Street 27 corner Wat Bo Road, Wat Bo Village, Siem Reap",
-      "website": null,
-      "batch": "2026-12-10-cambodia-2.json"
-    },
-    {
-      "name": "The Shop Riverside",
-      "city": "Phnom Penh",
-      "address": "#1B Street 102, Daun Penh, Phnom Penh",
-      "website": "https://theshop-cambodia.com",
-      "batch": "2026-12-11-cambodia-3.json"
-    },
-    {
-      "name": "Enso Cafe",
-      "city": "Phnom Penh",
-      "address": "#50B Street 240, Phnom Penh",
-      "website": "https://enso-cafe.com",
-      "batch": "2026-12-11-cambodia-3.json"
-    },
-    {
-      "name": "La Chronique",
-      "city": "Phnom Penh",
-      "address": "Street 135 corner Street 446, Toul Tom Poung, Phnom Penh",
-      "website": "https://www.facebook.com/La.Chroniquecafebistro",
-      "batch": "2026-12-11-cambodia-3.json"
-    },
-    {
-      "name": "Ministry of Cat",
-      "city": "Phnom Penh",
-      "address": "#5 Street 442, Toul Tom Poung, Phnom Penh",
-      "website": "https://ministryofcat.com",
-      "batch": "2026-12-11-cambodia-3.json"
-    },
-    {
-      "name": "Farm to Table",
-      "city": "Phnom Penh",
-      "address": "#16 Street 360, Phnom Penh",
-      "website": "https://www.facebook.com/FarmToTablePP",
-      "batch": "2026-12-11-cambodia-3.json"
-    },
-    {
-      "name": "The Pelican Food Company",
-      "city": "Phnom Penh",
-      "address": "#52B Street 282, Phnom Penh",
-      "website": "https://pelicanfoodcompany.com",
-      "batch": "2026-12-11-cambodia-3.json"
-    },
-    {
-      "name": "Maison Kayser Phnom Penh",
-      "city": "Phnom Penh",
-      "address": "275 Preah Sisowath Quay, Phnom Penh",
-      "website": "https://www.facebook.com/maisonKaysercambodia",
-      "batch": "2026-12-11-cambodia-3.json"
-    },
-    {
-      "name": "Common Grounds Cafe",
-      "city": "Siem Reap",
-      "address": "#719 Mondul 1 Village, Street 14, Krong Siem Reap",
-      "website": "http://commongroundscafes.org/",
-      "batch": "2026-12-11-cambodia-3.json"
-    },
-    {
-      "name": "Sister Srey Cafe",
-      "city": "Siem Reap",
-      "address": "#9 Old Market Bridge area, Mondul 1, Siem Reap",
-      "website": "https://www.facebook.com/sistersreycafe",
-      "batch": "2026-12-11-cambodia-3.json"
-    },
-    {
-      "name": "Brother Bong Cafe",
-      "city": "Siem Reap",
-      "address": "Fluay Vong, Steung Thmey Village, Krong Siem Reap",
-      "website": "https://www.facebook.com/brotherbongcafe/",
-      "batch": "2026-12-11-cambodia-3.json"
-    },
-    {
-      "name": "The Missing Socks Laundry Cafe",
-      "city": "Siem Reap",
-      "address": "#55 Steung Thmey Village, Siem Reap",
-      "website": "https://www.facebook.com/themissingsocks",
-      "batch": "2026-12-11-cambodia-3.json"
-    },
-    {
-      "name": "Peace Cafe Angkor",
-      "city": "Siem Reap",
-      "address": "#115 Boeung Daun Pa Village, Sangkat Slor Kram, Siem Reap",
-      "website": "http://www.peacecafeangkor.org/",
-      "batch": "2026-12-11-cambodia-3.json"
-    },
-    {
-      "name": "Pages Cafe",
-      "city": "Siem Reap",
-      "address": "Street 24, off Wat Bo Road, Siem Reap",
-      "website": "https://pages-siemreap.com",
-      "batch": "2026-12-11-cambodia-3.json"
-    },
-    {
-      "name": "Impact Hub Phnom Penh",
-      "city": "Phnom Penh",
-      "address": "#65 Street 123, Tuol Tompoung 1, Chamkar Mon, Phnom Penh",
-      "website": "https://phnompenh.impacthub.net/",
-      "batch": "2026-12-13-coworkings.json"
-    },
-    {
-      "name": "Colony KLCC",
-      "city": "Kuala Lumpur",
-      "address": "Vipod Residences, 6 Jalan Kia Peng, 50450 Kuala Lumpur",
-      "website": "https://colony.work/",
-      "batch": "2026-12-13-coworkings.json"
-    },
-    {
-      "name": "Colony The MET Mont Kiara",
-      "city": "Kuala Lumpur",
-      "address": "Levels 9 and 10, The MET Corporate Towers, 20 Jalan Dutamas 2, 50480 Kuala Lumpur",
-      "website": "https://colony.work/",
-      "batch": "2026-12-13-coworkings.json"
-    },
-    {
-      "name": "Jerry Petaling Street",
-      "city": "Kuala Lumpur",
-      "address": "Level 11, Bangunan Pak Peng, 69 Jalan Petaling, City Centre, 50000 Kuala Lumpur",
-      "website": "https://www.imjerry.la/petaling-street-coworking-space/",
-      "batch": "2026-12-13-coworkings.json"
-    },
-    {
-      "name": "Jerry Sri Hartamas",
-      "city": "Kuala Lumpur",
-      "address": "No. 74 (Level 2), Jalan 27/70A, Desa Sri Hartamas, 50470 Kuala Lumpur",
-      "website": "https://www.imjerry.la/hartamas-coworking-space/",
-      "batch": "2026-12-13-coworkings.json"
-    },
-    {
-      "name": "Lemon Treehouse Bangsar South",
-      "city": "Kuala Lumpur",
-      "address": "Unit 3A-06, Tower A, Vertical Business Suite, Bangsar South City, No. 8 Jalan Kerinchi, 59200 Kuala Lumpur",
-      "website": "https://lemon-treehouse.com/",
-      "batch": "2026-12-13-coworkings.json"
-    },
-    {
-      "name": "Spaces Canadia Tower",
-      "city": "Phnom Penh",
-      "address": "18/F Canadia Bank Tower, No. 315 Ang Doung St corner Monivong Blvd, Phnom Penh 12202",
-      "website": "https://www.spacesworks.com/en/kh/phnom-penh/phnom-penh/coworking",
-      "batch": "2026-12-13-coworkings.json"
-    },
-    {
-      "name": "Spaces Exchange Square",
-      "city": "Phnom Penh",
-      "address": "Building #19&20, Street 106, 14th Floor, Exchange Square, Phnom Penh 12202",
-      "website": "https://www.spacesworks.com/en/kh/phnom-penh/phnom-penh/coworking",
-      "batch": "2026-12-13-coworkings.json"
-    },
-    {
-      "name": "34EIGHT",
-      "city": "Bangkok",
-      "address": "3/92 Phahonyothin 5 Road, Phaya Thai, Bangkok 10400",
-      "website": null,
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Anytime - Brunch, Focaccia, Coffee",
-      "city": "Bangkok",
-      "address": "215 ซอย สุขุมวิท 21 แขวงคลองเตยเหนือ เขตวัฒนา กรุงเทพมหานคร 10110 ประเทศไทย",
-      "website": null,
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Aribica",
-      "city": "Bangkok",
-      "address": "4, 1 ซอย อารีย์ 1 แขวงพญาไท เขตพญาไท กรุงเทพมหานคร 10400 ประเทศไทย",
-      "website": null,
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Biggie & Tiny",
-      "city": "Bangkok",
-      "address": "873 Thanon Sukhumvit 101/1, 10260, Bangkok",
-      "website": null,
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Bottomless S33",
-      "city": "Bangkok",
-      "address": "7/8 Soi Sukhumvit 33, 10110, Bangkok",
-      "website": "https://linktr.ee/bottomlesss33",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Breve BKK",
-      "city": "Bangkok",
-      "address": "แยก, 549 Soi Sukhumvit 50, 10260, Bangkok",
-      "website": "https://www.brevebkk.com/contact-home",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Brewlab Cafe Ari",
-      "city": "Bangkok",
-      "address": "959/3 ถ. พหลโยธิน แขวงพญาไท เขตพญาไท กรุงเทพมหานคร 10400 ประเทศไทย",
-      "website": null,
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Calm Kraam",
-      "city": "Bangkok",
-      "address": "47 Sukhumvit 27 Rd, แขวงคลองตันเหนือ เขตวัฒนา กรุงเทพมหานคร 10110 ประเทศไทย",
-      "website": null,
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Carwen Cafe",
-      "city": "Bangkok",
-      "address": "396, 398 ถ. พระรามที่ 1 แขวงปทุมวัน เขตปทุมวัน กรุงเทพมหานคร 10330 ประเทศไทย",
-      "website": null,
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Cloud Phranakhon",
-      "city": "Bangkok",
-      "address": "ถ. หน้าพระธาตุ แขวงพระบรมมหาราชวัง เขตพระนคร กรุงเทพมหานคร 10200 ประเทศไทย",
-      "website": "https://linktr.ee/cloudphranakhon",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Collector Cafe, Silom",
-      "city": "Bangkok",
-      "address": "733 Si Lom Rd, 10500, Bangkok",
-      "website": null,
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Everyday and Friends Siam Square Soi 3",
-      "city": "Bangkok",
-      "address": "258/5-6 ยูนิต 16 สยามสแควร์ ซอย 3 แขวงปทุมวัน เขตปทุมวัน กรุงเทพมหานคร 10330 ประเทศไทย",
-      "website": "https://karmakamet.co.th/en/project/everydaykmkm-at-siam-square-soi-3-flagship-stores/",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Flâneur Tea",
-      "city": "Bangkok",
-      "address": "Thanon Pan, Silom, Bang Rak, Bangkok 10500",
-      "website": null,
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "gentia cafe",
-      "city": "Bangkok",
-      "address": "430, 430/1 ล็อก 10 หมอน 1-3 ซอย10 แขวงปทุมวัน เขตปทุมวัน กรุงเทพมหานคร 10330 ประเทศไทย",
-      "website": null,
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "HQ 110 PSK Building",
-      "city": "Bangkok",
-      "address": "110 PSK Building, Soi Inthamara 18, Bangkok 10400",
-      "website": "https://www.regus.com/en/th/bangkok/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "HQ Bangkok Thai Tower",
-      "city": "Bangkok",
-      "address": "108 Rangnam Rd., Bangkok 10400",
-      "website": "https://www.regus.com/en/th/bangkok/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "HQ Blue Chips Building",
-      "city": "Bangkok",
-      "address": "No. 139, Soi Sukhumvit 63 Thong Lor 10, Sukhumvit Road, Khlong Tan Nuea, Wattana, Bangkok 10110",
-      "website": "https://www.regus.com/en/th/bangkok/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "HQ Live Work Asia",
-      "city": "Bangkok",
-      "address": "31 Sukhumvit Soi 26, Bangkok 10110",
-      "website": "https://www.regus.com/en/th/bangkok/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "HQ Phatra Complex Building",
-      "city": "Bangkok",
-      "address": "252 Ratchadaphisek Road, Bangkok 10310",
-      "website": "https://www.regus.com/en/th/bangkok/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "HQ Ratchada One Office Building",
-      "city": "Bangkok",
-      "address": "546 Ratchadaphisek Rd, Bangkok 10900",
-      "website": "https://www.regus.com/en/th/bangkok/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "HQ S.P Building",
-      "city": "Bangkok",
-      "address": "No 388 Phahonyothin Rd, Samsen Nai, Phaya Thai, Bangkok 10400",
-      "website": "https://www.regus.com/en/th/bangkok/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "HQ Sathorn Nakhon Tower",
-      "city": "Bangkok",
-      "address": "No. 100 N Sathon Rd, Bangkok 10500",
-      "website": "https://www.regus.com/en/th/bangkok/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "HQ Serm-Mit Tower",
-      "city": "Bangkok",
-      "address": "159/38, Serm-Mit Tower, Bangkok 10110",
-      "website": "https://www.regus.com/en/th/bangkok/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "HQ SO24",
-      "city": "Bangkok",
-      "address": "51 Sukhumvit 24 Alley, Bangkok 10110",
-      "website": "https://www.regus.com/en/th/bangkok/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "HQ Sukhumvit Hills",
-      "city": "Bangkok",
-      "address": "No.1840, Sukhumvit Hills Building, Bangkok 10260",
-      "website": "https://www.regus.com/en/th/bangkok/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "HQ SV City Tower",
-      "city": "Bangkok",
-      "address": "S.V. City Tower 2, Rama III Rd, Bangkok 10120",
-      "website": "https://www.regus.com/en/th/bangkok/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "HQ Teo Hong Silom Building",
-      "city": "Bangkok",
-      "address": "723 Si Lom, Khwaeng Silom, Bangkok 10500",
-      "website": "https://www.regus.com/en/th/bangkok/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "JustCo Capital Tower (All Seasons Place)",
-      "city": "Bangkok",
-      "address": "9th–11th Floors, 87/1 Wireless Road, Pathumwan, Bangkok 10330",
-      "website": "https://www.justcoglobal.com/en-th/locations/",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "JustCo Gaysorn Amarin",
-      "city": "Bangkok",
-      "address": "No. 496-502 Ploenchit Road, Unit A, 5th Floor, Gaysorn Amarin, Lumpini, Pathumwan, Bangkok 10330",
-      "website": "https://www.justcoglobal.com/en-th/locations/",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "JustCo Jubilee Prestige Tower",
-      "city": "Bangkok",
-      "address": "No.202 Jubilee Prestige Tower, 24th floor, Ratchadaphisek Rd, Khwaeng Huai Khwang, Huai Khwang, Bangkok 10310",
-      "website": "https://www.justcoglobal.com/en-th/locations/",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "KASHIYA",
-      "city": "Bangkok",
-      "address": "Kashiya PHM9+8JG M Towers : เอ็ม ทาวเวอร์ Soi Sukhumvit 35, 10110, Bangkok",
-      "website": null,
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Regus 11/95 Soi Sukhumvit 33",
-      "city": "Bangkok",
-      "address": "11/95 Soi Sukhumvit 33 (Daeng Udom), Bangkok 10110",
-      "website": "https://www.regus.com/en/th/bangkok/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Regus 66 Tower",
-      "city": "Bangkok",
-      "address": "No.2556, Sukhumvit Road, Bangkok 10260",
-      "website": "https://www.regus.com/en/th/bangkok/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Regus AIA Capital Centre",
-      "city": "Bangkok",
-      "address": "89 AIA Capital Center 20/F, Room 2005-2007, Bangkok 10400",
-      "website": "https://www.regus.com/en/th/bangkok/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Regus Central Tower",
-      "city": "Bangkok",
-      "address": "No. 4, 4/5 Central Tower, Rajdamri Road, Bangkok 10330",
-      "website": "https://www.regus.com/en/th/bangkok/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Regus Chartered Square",
-      "city": "Bangkok",
-      "address": "30th Floor, Chartered Square Building, Bangkok 10500",
-      "website": "https://www.regus.com/en/th/bangkok/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Regus Exchange Tower",
-      "city": "Bangkok",
-      "address": "No. 388, Exchange Tower, 42nd Floor, Unit No. 4201-4204, Bangkok 10110",
-      "website": "https://www.regus.com/en/th/bangkok/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Regus Interchange 21",
-      "city": "Bangkok",
-      "address": "Level 32 & 33, Interchange 21, Bangkok 10110",
-      "website": "https://www.regus.com/en/th/bangkok/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Regus KPN Tower",
-      "city": "Bangkok",
-      "address": "719, Rama 9 Road, Bangkapi, Huaykwang, Bangkok 10310",
-      "website": "https://www.regus.com/en/th/bangkok/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Regus M Thai Tower All Seasons Place",
-      "city": "Bangkok",
-      "address": "23/F, M. Thai Tower, All Seasons Place, Bangkok 10330",
-      "website": "https://www.regus.com/en/th/bangkok/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Regus Pearl Bangkok",
-      "city": "Bangkok",
-      "address": "1177, Pearl Bangkok Building, Bangkok 10400",
-      "website": "https://www.regus.com/en/th/bangkok/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Regus Rasa One",
-      "city": "Bangkok",
-      "address": "555 Phahonyothin Road, Bangkok 10900",
-      "website": "https://www.regus.com/en/th/bangkok/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Regus Shinawatra Tower 3",
-      "city": "Bangkok",
-      "address": "No. 1010, Shinawatra Tower III, 32nd Floor, Bangkok 10900",
-      "website": "https://www.regus.com/en/th/bangkok/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Regus Silom Complex",
-      "city": "Bangkok",
-      "address": "191 Silom Complex Building, Silom Road, Bangrak, Bangkok 10500",
-      "website": "https://www.regus.com/en/th/bangkok/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Regus Singha Complex",
-      "city": "Bangkok",
-      "address": "1788 New Petchaburi Road, Bangkok 10310",
-      "website": "https://www.regus.com/en/th/bangkok/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Regus SJ Infinite One Tower",
-      "city": "Bangkok",
-      "address": "20F, SJ Infinite I Business Complex, Bangkok 10900",
-      "website": "https://www.regus.com/en/th/bangkok/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Regus Somerset Thonglor",
-      "city": "Bangkok",
-      "address": "Sukhumvit 55, Klongton Nua, Bangkok 10110",
-      "website": "https://www.regus.com/en/th/bangkok/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Regus Supalai Icon Sathorn",
-      "city": "Bangkok",
-      "address": "No 63 South Sathon Road, Thung Maha Mek, Sathon, Bangkok 10120",
-      "website": "https://www.regus.com/en/th/bangkok/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Regus The Ninth Tower",
-      "city": "Bangkok",
-      "address": "35th floor, 33/4, Tower A Rama 9 Road, Bangkok 10310",
-      "website": "https://www.regus.com/en/th/bangkok/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Regus The Rice Tower",
-      "city": "Bangkok",
-      "address": "1467/8, Phahonyothin Road, The Rice Tower, Bangkok 10400",
-      "website": "https://www.regus.com/en/th/bangkok/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Regus W-District",
-      "city": "Bangkok",
-      "address": "1599, Sukhumvit Road, Phrakhanong, Watthana, Bangkok 10110",
-      "website": "https://www.regus.com/en/th/bangkok/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Spaces Empire Tower",
-      "city": "Bangkok",
-      "address": "M & 27F, 1 Empire Tower, Bangkok 10120",
-      "website": "https://www.regus.com/en/th/bangkok/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Spaces Kingbridge Tower",
-      "city": "Bangkok",
-      "address": "No. 989, Rama 3 Road, Bangpongpang, Yannawa, Bangkok 10120",
-      "website": "https://www.regus.com/en/th/bangkok/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Spaces Phahon 19",
-      "city": "Bangkok",
-      "address": "No. 1687/1 Phahonyothin Road, Bangkok 10900",
-      "website": "https://www.regus.com/en/th/bangkok/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Spaces Suthi Building",
-      "city": "Bangkok",
-      "address": "No.1624, New Petchaburi Road, Makkasan, Ratchathewi, Bangkok 10400",
-      "website": "https://www.regus.com/en/th/bangkok/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Spaces Vanit Place Aree",
-      "city": "Bangkok",
-      "address": "No.304, Phaholyothin Road, Samsen Nai, Phayathai, Bangkok 10400",
-      "website": "https://www.regus.com/en/th/bangkok/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "WeWork T-One Building",
-      "city": "Bangkok",
-      "address": "8 Soi Sukhumvit 40, T-One Building, Bangkok 10110",
-      "website": "https://www.wework.com/buildings/t-one-building--bangkok",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "WeWork The Parq",
-      "city": "Bangkok",
-      "address": "88 Ratchadaphisek Road, The Parq, Floors 7–8, Khlong Toei, Bangkok 10110",
-      "website": "https://www.wework.com/buildings/the-parq--bangkok",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Flo Coffee Roaster Bangrak",
-      "city": "Koh Samui",
-      "address": "55/7 Moo 4, Bangrak, Bo Phut, Koh Samui 84320",
-      "website": "https://linktr.ee/flocoffeesamui",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "King of Bread Bophut",
-      "city": "Koh Samui",
-      "address": "122/11, Bo Phut, Koh Samui 84320",
-      "website": "https://kingofbread.co/find-us/bophut-village/",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "LOCAL Coffee Samui",
-      "city": "Koh Samui",
-      "address": "58/22, Koh Samui 84320",
-      "website": null,
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "London Café | Workspace & Social Hub",
-      "city": "Koh Samui",
-      "address": "2/1, Bo Phut, Koh Samui 84320",
-      "website": null,
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "PauPau Cafe & Roastery",
-      "city": "Koh Samui",
-      "address": "162/88 Moo 2, Chaweng Beach Road, Bo Phut, Koh Samui 84320",
-      "website": "https://paupaucafe.com/",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "SOL Bake.Brew.Bites",
-      "city": "Koh Samui",
-      "address": "24/75, Choeng Mon, Bo Phut, Koh Samui 84320",
-      "website": "https://linktr.ee/solandco",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "The Coffee Club Central Festival Samui",
-      "city": "Koh Samui",
-      "address": "Room 129–130, Floor 1, Central Festival Samui, 209 Moo 2, Bo Phut, Koh Samui 84320",
-      "website": "https://www.thecoffeeclub.co.th/",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "The Coffee Club Fisherman Village Samui",
-      "city": "Koh Samui",
-      "address": "Room D2, Fisherman Village, Bo Phut, Koh Samui 84320",
-      "website": "https://www.thecoffeeclub.co.th/",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Arcc Spaces Gardens North Tower",
-      "city": "Kuala Lumpur",
-      "address": "30F, The Gardens North Tower, Lingkaran Syed Putra, Mid Valley City, 59200 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
-      "website": "https://www.arccspaces.com/centres/gardens-north-tower/",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Bayang Coffee TTDI",
-      "city": "Kuala Lumpur",
-      "address": "52, Jalan Datuk Sulaiman, Taman Tun Dr Ismail, 60000 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
-      "website": null,
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Bean Brothers at The Linc KL",
-      "city": "Kuala Lumpur",
-      "address": "G-1, THE LINC No, 360, Jln Tun Razak, Taman U Thant, 50400 Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
-      "website": "https://beanbrothers.my/pages/locations",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Big Black Coffee",
-      "city": "Kuala Lumpur",
-      "address": "3A(First Floor, Lorong Datuk Sulaiman 7, Taman Tun Dr Ismail, 60000 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
-      "website": null,
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "F CAFE",
-      "city": "Kuala Lumpur",
-      "address": "16, Jalan Liku, 1st Floor, Off, Jalan Riong, Bangsar, 59100 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
-      "website": null,
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Fito Bakery Cafe",
-      "city": "Kuala Lumpur",
-      "address": "27-1, Jalan Ara SD 7/3b, 52200, Kuala Lumpur",
-      "website": null,
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "HQ Megan Salak Park",
-      "city": "Kuala Lumpur",
-      "address": "Jalan 2/125E, Taman Desa Petaling, Megan Salak Park, Kuala Lumpur 57100",
-      "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "HQ Menara AmBank",
-      "city": "Kuala Lumpur",
-      "address": "No. 8, Jalan Yap Kwan Seng, Menara AmBank, Kuala Lumpur 50450",
-      "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "HQ Menara Rohas Tecnic",
-      "city": "Kuala Lumpur",
-      "address": "No.9, Jalan P. Ramlee, Menara Rohas Tecnic, Kuala Lumpur 50450",
-      "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Regus Aurora Place Bukit Jalil",
-      "city": "Kuala Lumpur",
-      "address": "Unit 3-03-01, Plaza Bukit Jalil (Aurora Place), Aurora Place Bukit Jalil, Kuala Lumpur 57000",
-      "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Regus D28 Damansara",
-      "city": "Kuala Lumpur",
-      "address": "No. 28, Jalan Damansara, Damansara Heights, D28 Damansara, Kuala Lumpur 50490",
-      "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Regus Kuala Lumpur Sentral",
-      "city": "Kuala Lumpur",
-      "address": "Jalan Stesen Sentral 5, Kuala Lumpur Sentral, Kuala Lumpur 50470",
-      "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Regus Menara Binjai",
-      "city": "Kuala Lumpur",
-      "address": "Suite 8.01, Level 8, Menara Binjai, Menara Binjai, Kuala Lumpur 50450",
-      "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Regus Menara Dungun",
-      "city": "Kuala Lumpur",
-      "address": "Menara Dungun, No. 46 Jalan Dungun, Menara Dungun, Kuala Lumpur 50490",
-      "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Regus Menara IGB",
-      "city": "Kuala Lumpur",
-      "address": "Mid Valley City, Menara IGB, Kuala Lumpur 59200",
-      "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Regus Menara Public Gold",
-      "city": "Kuala Lumpur",
-      "address": "No. 249, Jalan Tun Razak, Imbi, Menara Public Gold, Kuala Lumpur 50400",
-      "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Regus Plaza Mont Kiara",
-      "city": "Kuala Lumpur",
-      "address": "No.2, Jalan Kiara, Mont Kiara, Plaza Mont Kiara, Kuala Lumpur 50480",
-      "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Regus Regal House",
-      "city": "Kuala Lumpur",
-      "address": "No.1, Jalan U Thant, Regal House, Kuala Lumpur 55000",
-      "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Regus Solaris Mont Kiara Block L",
-      "city": "Kuala Lumpur",
-      "address": "2, Jalan Solaris Mont Kiara, Solaris Mont Kiara Block L, Kuala Lumpur 50480",
-      "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Regus The Gardens South Tower",
-      "city": "Kuala Lumpur",
-      "address": "Mid Valley City, The Gardens South Tower, Kuala Lumpur 59200",
-      "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Regus The Horizon",
-      "city": "Kuala Lumpur",
-      "address": "8, Jalan Kerinchi, The Horizon, Kuala Lumpur 59200",
-      "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Regus Tribeca",
-      "city": "Kuala Lumpur",
-      "address": "No 215, Jalan Imbi, Tribeca, Kuala Lumpur 55100",
-      "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Regus Visio Tower",
-      "city": "Kuala Lumpur",
-      "address": "Sunway Visio Tower Lingkaran SV, Sunway Velocity, Visio Tower, Kuala Lumpur 55100",
-      "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Regus Wisma Hamzah Kwong Hing",
-      "city": "Kuala Lumpur",
-      "address": "No.1, Lebuh Ampang, Wisma Hamzah Kwong Hing, Kuala Lumpur 50100",
-      "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Signature Menara Merdeka 118",
-      "city": "Kuala Lumpur",
-      "address": "Signature Menara Merdeka 118, Menara Merdeka 118, Kuala Lumpur 50118",
-      "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Spaces Menara Prestige",
-      "city": "Kuala Lumpur",
-      "address": "No. 1, Jalan Pinang, Menara Prestige, Kuala Lumpur 50450",
-      "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Spaces Platinum Sentral",
-      "city": "Kuala Lumpur",
-      "address": "Lot G02-G07, Level 3, Jalan Stesen Sentral 2, Platinum Sentral, Kuala Lumpur 50470",
-      "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Spaces Republik TTDI",
-      "city": "Kuala Lumpur",
-      "address": "Jalan Tun Mohd Fuad 3, Taman Tun Dr Ismail, Republik TTDI, Kuala Lumpur 60000",
-      "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "WORQ KLCC",
-      "city": "Kuala Lumpur",
-      "address": "Level 6, Wisma UOA 2, 21 Jalan Pinang, Kuala Lumpur 50450",
-      "website": "https://worq.space/location/klcc/",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "WORQ Menara Shell @ KL Sentral",
-      "city": "Kuala Lumpur",
-      "address": "Level 10, Menara Shell, 211 Jalan Tun Sambanthan, Kuala Lumpur 50470",
-      "website": "https://worq.space/location/menara-shell-kl-sentral/",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "WORQ TTDI",
-      "city": "Kuala Lumpur",
-      "address": "Lot 3A-01A, Level 3A, Glo Damansara Shopping Mall, 699 Jalan Damansara, Kuala Lumpur 60000",
-      "website": "https://worq.space/location/ttdi/",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "WORQ Well KL Eco City",
-      "city": "Kuala Lumpur",
-      "address": "Level 2, Mercu Aspire Corporate Tower, KL Eco City, Kuala Lumpur 59200",
-      "website": "https://worq.space/location/kl-eco-city/",
-      "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Level Up: Social Hub",
-      "city": "Siem Reap",
-      "address": "Plus code 9V24+55X, Krong Siem Reap",
-      "website": null,
-      "batch": "2026-12-14-coworkings-cafes.json"
-    },
-    {
-      "name": "Bang Bang Bakery",
-      "city": "Siem Reap",
-      "address": "Taphul Road, Siem Reap",
-      "website": null,
-      "batch": "2026-12-14-coworkings-cafes.json"
-    },
-    {
-      "name": "The Source Cafe",
-      "city": "Siem Reap",
-      "address": "Taphul Road, Siem Reap 17252",
-      "website": null,
-      "batch": "2026-12-14-coworkings-cafes.json"
-    },
-    {
-      "name": "BROWN Roastery BKK1",
-      "city": "Phnom Penh",
-      "address": "BKK1, Phnom Penh",
-      "website": null,
-      "batch": "2026-12-14-coworkings-cafes.json"
-    },
-    {
-      "name": "Selapak Coffee and Eatery",
-      "city": "Phnom Penh",
-      "address": "Toul Tom Poung, Phnom Penh",
-      "website": null,
-      "batch": "2026-12-14-coworkings-cafes.json"
-    },
-    {
-      "name": "Smart Startup Space",
-      "city": "Phnom Penh",
-      "address": "1st floor, Connexion Building, Koh Pich, Phnom Penh",
-      "website": "https://smart.com.kh/smart-startup-space",
-      "batch": "2026-12-14-coworkings-cafes.json"
-    },
-    {
-      "name": "Hummus House",
-      "city": "Phnom Penh",
-      "address": "Preah Sisowath Quay, Phnom Penh",
-      "website": null,
-      "batch": "2026-12-14-coworkings-cafes.json"
-    },
-    {
-      "name": "Regus Exchange Square",
-      "city": "Phnom Penh",
-      "address": "14th Floor, Building #19&20, Street 106, Exchange Square, Phnom Penh 12202",
-      "website": "https://www.regus.com/en-us/cambodia/phnom-penh/exchange-square-5043",
-      "batch": "2026-12-14-coworkings-cafes.json"
-    },
-    {
-      "name": "UnionSPACE Thong Lo",
-      "city": "Bangkok",
-      "address": "808/2-3 Thong Lo, Khlong Tan Nuea, Watthana, Bangkok 10110",
-      "website": "https://unionspace.co.th/workpod/",
-      "batch": "2026-12-14-coworkings-cafes.json"
-    },
-    {
-      "name": "UnionSPACE Silom",
-      "city": "Bangkok",
-      "address": "Charn Issara Tower 1, Ground Floor, Unit 47, 942 Rama IV Rd, Bang Rak, Bangkok 10500",
-      "website": "https://unionspace.co.th/workpod/",
-      "batch": "2026-12-14-coworkings-cafes.json"
-    },
-    {
-      "name": "Launchpad Silom",
-      "city": "Bangkok",
-      "address": "139 Pan Road, Silom, Bang Rak, Bangkok 10500",
-      "website": "https://www.launchpad.co.th/",
-      "batch": "2026-12-14-coworkings-cafes.json"
-    },
-    {
-      "name": "Ink & Lion Cafe",
-      "city": "Bangkok",
-      "address": "1, 7 Ekkamai 2 Alley, Phra Khanong Nuea, Watthana, Bangkok 10110",
-      "website": null,
-      "batch": "2026-12-14-coworkings-cafes.json"
-    },
-    {
-      "name": "Draftboard",
-      "city": "Bangkok",
-      "address": "26 Chitlom Alley, Chitlom, Bangkok 10330",
-      "website": null,
-      "batch": "2026-12-14-coworkings-cafes.json"
-    },
-    {
-      "name": "Be Productive Lamai",
-      "city": "Koh Samui",
-      "address": "145/1 Maret, Ko Samui, Surat Thani 84310",
-      "website": null,
-      "batch": "2026-12-14-coworkings-cafes.json"
-    },
-    {
-      "name": "Organic Coworking Club Amy Village",
-      "city": "Koh Samui",
-      "address": "99/13 Moo 6, Hat Lamai Road, Maret, Ko Samui, Surat Thani 84310",
-      "website": null,
-      "batch": "2026-12-14-coworkings-cafes.json"
-    },
-    {
-      "name": "A KEEN HOUSE",
-      "city": "Bangkok",
-      "address": "4 Soi Sukjai Sukhumvit 40, Khwaeng Phra Khanong, Khet Khlong Toei, Krung Thep Maha Nakhon 10110, Thailand",
-      "website": null,
-      "batch": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Artis Coffee Bangkok",
-      "city": "Bangkok",
-      "address": "390, 20 Soi Sukhumvit 18, Khwaeng Khlong Toei, Khet Khlong Toei, Krung Thep Maha Nakhon 10110, Thailand",
-      "website": null,
-      "batch": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "BARTELS Sathorn - Sourdough Sandwiches, Coffee & Juicery",
-      "city": "Bangkok",
-      "address": "167, 4-6 Soi Sathon 3, Khwaeng Thung Maha Mek, Khet Sathon, Krung Thep Maha Nakhon 10120, Thailand",
-      "website": "https://www.bartelsinternational.com/",
-      "batch": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "BARTELS Sukhumvit",
-      "city": "Bangkok",
-      "address": "760/1 Sukhumvit Rd, 10110, Bangkok",
-      "website": "https://www.bartelsinternational.com/",
-      "batch": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Better Moon cafe x Refill Station",
-      "city": "Bangkok",
-      "address": "Better Moon Cafe, 2031 Soi Sukhumvit 77/1, 10260, Bangkok",
-      "website": null,
-      "batch": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Aperture",
-      "city": "Kuala Lumpur",
-      "address": "12A, Lorong Datuk Sulaiman 1, Taman Tun Dr Ismail, 60000 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
-      "website": null,
-      "batch": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Beyondto Co.",
-      "city": "Kuala Lumpur",
-      "address": "N-1-5, Plaza Damas, Jalan Sri Hartamas 1, Taman Sri Hartamas, 50480 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
-      "website": "https://www.beyondto.co/",
-      "batch": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Blackbixon Cafe & Restaurant - Jalan Inai",
-      "city": "Kuala Lumpur",
-      "address": "17 Jalan Inai, Off, Jln Imbi, Imbi, 55100 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
-      "website": "https://blackbixoncafe.com/",
-      "batch": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Cafe:in House",
-      "city": "Kuala Lumpur",
-      "address": "Unit 1-01, Mercu, 8, Jalan Cendana, Kampung Baru, 50250 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
-      "website": null,
-      "batch": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Café 247",
-      "city": "Koh Samui",
-      "address": "209 209 / 1-2 หมู่ที่ 2 ตำบล บ่อผุด Tambon Bo Put, Amphoe Ko Samui, Chang Wat Surat Thani 84320, Thailand",
-      "website": null,
-      "batch": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Coffee Farm",
-      "city": "Koh Samui",
-      "address": "9/38 บ่อผุด Tambon Bo Put, Amphoe Ko Samui, Chang Wat Surat Thani 84320, Thailand",
-      "website": null,
-      "batch": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "GOODTHINGS Cafe & Hotel",
-      "city": "Koh Samui",
-      "address": "1/3 Moo 1, Bo Phut, Koh Samui, Surat Thani 84320, Thailand",
-      "website": null,
-      "batch": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "CEO SUITE – Menara Maxis 26th Floor",
-      "city": "Kuala Lumpur",
-      "address": "26th Floor, Menara Maxis, Kuala Lumpur City Centre, Kuala Lumpur 50088, Malaysia",
-      "website": "https://www.ceosuite.com/locations/kuala-lumpur-maxis-26th/",
-      "batch": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "CEO SUITE – Menara Maxis 36th Floor",
-      "city": "Kuala Lumpur",
-      "address": "36th Floor, Menara Maxis, Kuala Lumpur City Centre, Kuala Lumpur 50088, Malaysia",
-      "website": "https://www.ceosuite.com/locations/kuala-lumpur-maxis-36th/",
-      "batch": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Seaview Coworking",
-      "city": "Da Nang",
-      "address": "32 Ha Chuong, Phuoc My, Son Tra, Da Nang",
-      "website": "https://seaviewcoworkingdanang.com",
-      "batch": "2026-12-15-da-nang.json"
-    },
-    {
-      "name": "Coworking Danang",
-      "city": "Da Nang",
-      "address": "28 Tran Van Thanh, Khue My, Ngu Hanh Son, Da Nang",
-      "website": "https://coworkingdanang.com/",
-      "batch": "2026-12-15-da-nang.json"
-    },
-    {
-      "name": "Hana's Coworking",
-      "city": "Da Nang",
-      "address": "69 Bui Ta Han, Khue My, Ngu Hanh Son, Da Nang",
-      "website": "https://hanacoworkingdanang.com",
-      "batch": "2026-12-15-da-nang.json"
-    },
-    {
-      "name": "ACE Coworking",
-      "city": "Da Nang",
-      "address": "12 Tran Van Du, Bac My An, Ngu Hanh Son, Da Nang",
-      "website": "https://acecoworking.vn",
-      "batch": "2026-12-15-da-nang.json"
-    },
-    {
-      "name": "The Embassy Coworking Space",
-      "city": "Da Nang",
-      "address": "83 Tran Phu, Hai Chau, Da Nang",
-      "website": null,
-      "batch": "2026-12-15-da-nang.json"
-    },
-    {
-      "name": "Enosta Space",
-      "city": "Da Nang",
-      "address": "16-18 An Nhon 3, Son Tra, Da Nang",
-      "website": "https://enostaspace.com/co-working/",
-      "batch": "2026-12-15-da-nang.json"
-    },
-    {
-      "name": "HIVE Da Nang",
-      "city": "Da Nang",
-      "address": "48 An Thuong 5, Bac My An, Ngu Hanh Son, Da Nang",
-      "website": "https://hivedanang.carrd.co",
-      "batch": "2026-12-15-da-nang.json"
-    },
-    {
-      "name": "Common Ground Ploenchit",
-      "city": "Bangkok",
-      "address": "Canvas Building, Phloen Chit Road, Lumphini, Pathum Wan, Bangkok 10330",
-      "website": "https://thehive.com/thailand/ploenchit/",
-      "batch": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Industrious Park Silom",
-      "city": "Bangkok",
-      "address": "Levels 29–30, Park Silom, 1 Convent Road, Silom, Bang Rak, Bangkok 10500",
-      "website": "https://www.industriousoffice.com/en-GB/locations/1-convent-road-silom-bangrak-bangkok",
-      "batch": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "The Urban Office Quant Sukhumvit 25",
-      "city": "Bangkok",
-      "address": "Level 6, Quant Building, 2 Soi Sukhumvit 25, Khlong Toei Nuea, Watthana, Bangkok 10110",
-      "website": "https://www.theurbanoffice.com/locations/",
-      "batch": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "The Urban Office Summer Point",
-      "city": "Bangkok",
-      "address": "Level 2, Summer Point Building, 7 Sukhumvit 69 Road, Phra Khanong Nuea, Watthana, Bangkok 10110",
-      "website": "https://www.theurbanoffice.com/locations/",
-      "batch": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "HQ SPE Tower",
-      "city": "Bangkok",
-      "address": "10th floor, SPE Tower, 252 Phahonyothin Road, Sam Sen Nai, Phaya Thai, Bangkok 10400",
-      "website": "https://www.spacesworks.com/en/th/phaya-thai/coworking",
-      "batch": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "cocon coworking space",
-      "city": "Bangkok",
-      "address": "3/F The Seasons Mall, 899 Phahonyothin Road, Phaya Thai, Bangkok 10400",
-      "website": null,
-      "batch": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Chosan Coffee",
-      "city": "Koh Samui",
-      "address": "127/78 Moo 3, Maret, Koh Samui, Surat Thani 84310",
-      "website": null,
-      "batch": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Double T Samui",
-      "city": "Koh Samui",
-      "address": "215/19 Moo 3, Mae Nam, Koh Samui, Surat Thani 84320",
-      "website": null,
-      "batch": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "ACCEA CAFÉ Plaza Sentral",
-      "city": "Kuala Lumpur",
-      "address": "Unit 4-1-1, Block 4 Level 1, Plaza Sentral, Jalan Stesen Sentral 5, Kuala Lumpur 50470",
-      "website": "https://cafe.accea.com.my/",
-      "batch": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "The Hive Bukit KL",
-      "city": "Kuala Lumpur",
-      "address": "68 Kuala Lumpur–Seremban Expressway, Taman Bukit, Kuala Lumpur 57100",
-      "website": "https://commonground.work/malaysia/bukit-kl/",
-      "batch": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Common Ground Damansara Heights",
-      "city": "Kuala Lumpur",
-      "address": "Level 16 Penthouse 16-1, Wisma UOA Damansara II, 6 Changkat Semantan, Bukit Damansara, Kuala Lumpur 50490",
-      "website": "https://commonground.work/malaysia/damansara-heights/",
-      "batch": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Common Ground Mont Kiara",
-      "city": "Kuala Lumpur",
-      "address": "Levels 13 and 13A, Wisma Mont Kiara, 1 Jalan Kiara, Mont Kiara, Kuala Lumpur 50480",
-      "website": "https://commonground.work/mont-kiara/",
-      "batch": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Common Ground KLCC",
-      "city": "Kuala Lumpur",
-      "address": "Level 6, Menara Darussalam, 12 Jalan Pinang, Kuala Lumpur 50450",
-      "website": "https://commonground.work/malaysia/klcc/",
-      "batch": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Common Ground Bangsar South",
-      "city": "Kuala Lumpur",
-      "address": "Levels 1 and 2, Tower 3, Avenue 7, Horizon 2, Bangsar South City, Kuala Lumpur 59200",
-      "website": "https://www.commonground.work/malaysia/bangsar-south/",
-      "batch": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Colony KL Eco City",
-      "city": "Kuala Lumpur",
-      "address": "Levels 16–20, Boutique Office 1 (B-O1-D), Menara 2, 3 Jalan Bangsar, KL Eco City, Kuala Lumpur 59200",
-      "website": "https://colony.work/",
-      "batch": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json"
-    },
-    {
-      "name": "Daughters of Cambodia Cafe",
-      "city": "Phnom Penh",
-      "address": "321 Preah Sisowath Quay, Phnom Penh",
-      "website": null,
-      "batch": "2026-12-16-cambodia-friends.json"
-    },
-    {
-      "name": "The Village Bakery Cafe",
-      "city": "Siem Reap",
-      "address": "575 Hap Guan Street, Siem Reap",
-      "website": null,
-      "batch": "2026-12-16-cambodia-friends.json"
-    },
-    {
-      "name": "Fame Cafe Wat Bo",
-      "city": "Siem Reap",
-      "address": "Wat Bo Street, Siem Reap",
-      "website": null,
-      "batch": "2026-12-16-cambodia-friends.json"
-    },
-    {
-      "name": "Cafista Siem Reap",
-      "city": "Siem Reap",
-      "address": "Wat Bo Road, Siem Reap",
-      "website": null,
-      "batch": "2026-12-16-cambodia-friends.json"
-    },
-    {
-      "name": "1961 Coffee and Art Space",
-      "city": "Siem Reap",
-      "address": "9VC7+6FW, Siem Reap",
-      "website": null,
-      "batch": "2026-12-16-cambodia-friends.json"
-    },
-    {
-      "name": "Jumrok Cafe",
-      "city": "Siem Reap",
-      "address": "Street 27, Siem Reap",
-      "website": null,
-      "batch": "2026-12-16-cambodia-friends.json"
-    },
-    {
-      "name": "Coworking Space Da Nang Airport",
-      "city": "Da Nang",
-      "address": "208 Nguyen Tri Phuong, Thac Gian, Thanh Khe, Da Nang",
-      "website": "https://www.csdn.coffee/",
-      "batch": "2026-12-16-cambodia-friends.json"
-    },
-    {
-      "name": "Nomads Coworking Da Nang",
-      "city": "Da Nang",
-      "address": "57A Le Loi, Thach Thang, Hai Chau, Da Nang",
-      "website": null,
-      "batch": "2026-12-16-cambodia-friends.json"
-    },
-    {
-      "name": "JustCo Samyan Mitrtown",
-      "city": "Bangkok",
-      "address": "944 Rama 4 Road, Floor 24-27, Mitrtown Office Tower, Wangmai, Pathumwan, Bangkok 10330",
-      "website": "https://www.justcoglobal.com/districts/samyan/",
-      "batch": "2026-12-16-cambodia-friends.json"
-    },
-    {
-      "name": "Merchant's Lane",
-      "city": "Kuala Lumpur",
-      "address": "150 Jalan Petaling, 50000 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-12-20-osm-pins.json"
-    },
-    {
-      "name": "Pokok KL",
-      "city": "Kuala Lumpur",
-      "address": "Block B, MAHSA Avenue, Jalan Ilmu, 59100 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-12-20-osm-pins.json"
-    },
-    {
-      "name": "Breakfast Thieves",
-      "city": "Kuala Lumpur",
-      "address": "29-5 Jalan Riong, Bangsar, 59100 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-12-20-osm-pins.json"
-    },
-    {
-      "name": "Transparent Coffee",
-      "city": "Kuala Lumpur",
-      "address": "Sam Mansion Flat, Jalan Tuba, Kampung Attap, 50460 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-12-20-osm-pins.json"
-    },
-    {
-      "name": "VCR",
-      "city": "Kuala Lumpur",
-      "address": "2 Jalan Galloway, Bukit Bintang, 50150 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-12-20-osm-pins.json"
-    },
-    {
-      "name": "LOKL Coffee Co",
-      "city": "Kuala Lumpur",
-      "address": "30 Jalan Tun H.S. Lee, 50000 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-12-20-osm-pins.json"
-    },
-    {
-      "name": "Superluna KL",
-      "city": "Kuala Lumpur",
-      "address": "Lot G-01, KLEC Mall, 3 Jalan Bangsar, 59200 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-12-20-osm-pins.json"
-    },
-    {
-      "name": "Bean Brothers KL",
-      "city": "Kuala Lumpur",
-      "address": "G-1, The LINC, 360 Jalan Tun Razak, 50400 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-12-20-osm-pins.json"
-    },
-    {
-      "name": "Feeka Coffee Roasters",
-      "city": "Kuala Lumpur",
-      "address": "19 Jalan Mesui, 50200 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-12-20-osm-pins.json"
-    },
-    {
-      "name": "Pucks Coffee",
-      "city": "Kuala Lumpur",
-      "address": "180 Jalan Tun H.S. Lee, 50000 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-12-20-osm-pins.json"
-    },
-    {
-      "name": "Kofi by 77",
-      "city": "Kuala Lumpur",
-      "address": "Shoplot 7, Vista Kiara, 3 Jalan Kiara, 50480 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-12-20-osm-pins.json"
-    },
-    {
-      "name": "Collective",
-      "city": "Kuala Lumpur",
-      "address": "E-GF-01, Block E, The Five @ KPD, Jalan Dungun, 50490 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-12-20-osm-pins.json"
-    },
-    {
-      "name": "Coffee Collective Samui",
-      "city": "Koh Samui",
-      "address": "70/38 Moo 1, Maenam, Ko Samui, Surat Thani 84330",
-      "website": null,
-      "batch": "2026-12-20-osm-pins.json"
-    },
-    {
-      "name": "Monkey Coffee Cup",
-      "city": "Kuala Lumpur",
-      "address": "117, Jalan Aminuddin Baki, Taman Tun Dr Ismail, 60000 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-12-20-osm-pins.json"
-    },
-    {
-      "name": "Urban Daybreak",
-      "city": "Kuala Lumpur",
-      "address": "11, Jalan Telawi 5, Bangsar, 59100 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-12-20-osm-pins.json"
-    },
-    {
-      "name": "Since Then",
-      "city": "Kuala Lumpur",
-      "address": "6, Jalan Liku, Bangsar, 59100 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-12-20-osm-pins.json"
-    },
-    {
-      "name": "Doña Bakehouse",
-      "city": "Kuala Lumpur",
-      "address": "L1-01, TSLAW Tower, 39 Jalan Kamuning, Imbi, 55100 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-12-20-osm-pins.json"
-    },
-    {
-      "name": "Mingle Cafe",
-      "city": "Kuala Lumpur",
-      "address": "55 Jalan Sultan, City Centre, 50000 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-12-20-osm-pins.json"
-    },
-    {
-      "name": "Lachér Patisserie",
-      "city": "Kuala Lumpur",
-      "address": "LG 01-02, Menara The MET, Jalan Dutamas 2, Mont Kiara, 50480 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-12-20-osm-pins.json"
-    },
-    {
-      "name": "Grumpy Bagels",
-      "city": "Kuala Lumpur",
-      "address": "5, Jalan Kamuning, off Jalan Imbi, 55100 Kuala Lumpur",
-      "website": null,
-      "batch": "2026-12-20-osm-pins.json"
-    },
-    {
-      "name": "About Cafe",
-      "city": "Koh Samui",
-      "address": "160/1 Moo 1, Mae Nam, Ko Samui, Surat Thani 84330",
-      "website": null,
-      "batch": "2026-12-20-osm-pins.json"
-    },
-    {
-      "name": "Impact Hub Phnom Penh",
-      "city": "Phnom Penh",
-      "address": "#65 Street 123, Tuol Tompoung 1, Chamkar Mon, Phnom Penh",
-      "website": "https://phnompenh.impacthub.net/",
-      "batch": "2026-12-20-osm-pins.json"
-    },
-    {
-      "name": "Colony KLCC",
-      "city": "Kuala Lumpur",
-      "address": "Vipod Residences, 6 Jalan Kia Peng, 50450 Kuala Lumpur",
-      "website": "https://colony.work/",
-      "batch": "2026-12-20-osm-pins.json"
-    },
-    {
-      "name": "F CAFE",
-      "city": "Kuala Lumpur",
-      "address": "16, Jalan Liku, 1st Floor, Off, Jalan Riong, Bangsar, 59100 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
-      "website": null,
-      "batch": "2026-12-20-osm-pins.json"
-    },
-    {
-      "name": "Aperture",
-      "city": "Kuala Lumpur",
-      "address": "12A, Lorong Datuk Sulaiman 1, Taman Tun Dr Ismail, 60000 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
-      "website": null,
-      "batch": "2026-12-20-osm-pins.json"
-    },
-    {
-      "name": "Cafe:in House",
-      "city": "Kuala Lumpur",
-      "address": "Unit 1-01, Mercu, 8, Jalan Cendana, Kampung Baru, 50250 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
-      "website": null,
-      "batch": "2026-12-20-osm-pins.json"
-    },
-    {
-      "name": "Coworking Danang",
-      "city": "Da Nang",
-      "address": "28 Tran Van Thanh, Khue My, Ngu Hanh Son, Da Nang",
-      "website": "https://coworkingdanang.com/",
-      "batch": "2026-12-20-osm-pins.json"
-    }
-  ],
-  "reviewPath": "reconciliation-2026-12-26.json",
-  "previousReviewPaths": [
-    "reconciliation-2026-12-23.json",
-    "reconciliation-2026-12-24.json",
-    "reconciliation-2026-12-25.json"
-  ]
+ "updated": "2026-12-26",
+ "note": "Instantané des lignes sans e-mail dans le flux d’origine. Consulter le rapprochement avant toute recherche. Aucun envoi manuel. Ne pas réimporter une ligne déjà renseignée ou protégée.",
+ "count": 332,
+ "places": [
+  {
+   "name": "Shaloba Boutique Coffee",
+   "city": "Bangkok",
+   "address": "2052/7-9, 2F Salil Riverside Hotel, Charoen Krung 72/1, Wat Phraya Krai, Bang Kho Laem, Bangkok 10120",
+   "website": null,
+   "batch": "2026-11-22-work-places-2.json"
+  },
+  {
+   "name": "Hansa River House",
+   "city": "Bangkok",
+   "address": "1616 Song Wat Road, Samphanthawong, Bangkok 10100",
+   "website": null,
+   "batch": "2026-11-22-work-places-2.json"
+  },
+  {
+   "name": "Before Sunset",
+   "city": "Bangkok",
+   "address": "2F The Deck, 40/1 Pratu Nok Yung Alley, Phra Nakhon, Bangkok 10200",
+   "website": null,
+   "batch": "2026-11-22-work-places-2.json"
+  },
+  {
+   "name": "Floral Café at Napasorn",
+   "city": "Bangkok",
+   "address": "67 Chakkraphet Road, Wang Burapha Phirom, Phra Nakhon, Bangkok 10200",
+   "website": null,
+   "batch": "2026-11-22-work-places-2.json"
+  },
+  {
+   "name": "Hands and Heart Coffee Roasters",
+   "city": "Bangkok",
+   "address": "155 Soi Pridi Banomyong 25, Khlong Tan Nuea, Watthana, Bangkok 10110",
+   "website": null,
+   "batch": "2026-11-22-work-places-2.json"
+  },
+  {
+   "name": "Gallery Drip Coffee",
+   "city": "Bangkok",
+   "address": "BACC, 939 Rama I Road, Wang Mai, Pathum Wan, Bangkok 10330",
+   "website": null,
+   "batch": "2026-11-22-work-places-2.json"
+  },
+  {
+   "name": "Luka Café",
+   "city": "Bangkok",
+   "address": "64/3 Pan Road, Silom, Bang Rak, Bangkok 10500",
+   "website": null,
+   "batch": "2026-11-22-work-places-2.json"
+  },
+  {
+   "name": "Merchant's Lane",
+   "city": "Kuala Lumpur",
+   "address": "150 Jalan Petaling, 50000 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-11-22-work-places-2.json"
+  },
+  {
+   "name": "Pokok KL",
+   "city": "Kuala Lumpur",
+   "address": "Block B, MAHSA Avenue, Jalan Ilmu, 59100 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-11-22-work-places-2.json"
+  },
+  {
+   "name": "The Lemon Tree",
+   "city": "Kuala Lumpur",
+   "address": "PARKROYAL COLLECTION Kuala Lumpur, Jalan Sultan Ismail, Bukit Bintang, 50250 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-11-22-work-places-2.json"
+  },
+  {
+   "name": "Breakfast Thieves",
+   "city": "Kuala Lumpur",
+   "address": "29-5 Jalan Riong, Bangsar, 59100 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-11-22-work-places-2.json"
+  },
+  {
+   "name": "Transparent Coffee",
+   "city": "Kuala Lumpur",
+   "address": "Sam Mansion Flat, Jalan Tuba, Kampung Attap, 50460 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-11-22-work-places-2.json"
+  },
+  {
+   "name": "Desk+Chair Samui",
+   "city": "Koh Samui",
+   "address": "Ring road near Lotus Chaweng, opposite Banana IT, Bo Phut, Ko Samui, Surat Thani 84320",
+   "website": "https://www.deskandchairsamui.com/",
+   "batch": "2026-11-22-work-places-2.json"
+  },
+  {
+   "name": "Bones Cafe",
+   "city": "Bangkok",
+   "address": "Soi Yothin Phatthana, Khlong Chan, Bang Kapi, Bangkok",
+   "website": null,
+   "batch": "2026-11-22-work-places.json"
+  },
+  {
+   "name": "Onibus Coffee Bangkok",
+   "city": "Bangkok",
+   "address": "Central Park, Rama IV Road, Silom, Bang Rak, Bangkok 10500",
+   "website": null,
+   "batch": "2026-11-22-work-places.json"
+  },
+  {
+   "name": "Ksana Central Park",
+   "city": "Bangkok",
+   "address": "4F Central Park, Rama IV Road, Silom, Bang Rak, Bangkok 10500",
+   "website": null,
+   "batch": "2026-11-22-work-places.json"
+  },
+  {
+   "name": "Norman's Collective",
+   "city": "Bangkok",
+   "address": "Kamphaeng Phet Road (MRT Kamphaeng Phet exit 1), Chatuchak, Bangkok 10900",
+   "website": null,
+   "batch": "2026-11-22-work-places.json"
+  },
+  {
+   "name": "Roast8ry BKK",
+   "city": "Bangkok",
+   "address": "25/1 Anuwong Road, Samphanthawong, Bangkok 10100",
+   "website": null,
+   "batch": "2026-11-22-work-places.json"
+  },
+  {
+   "name": "Rocket Coffeebar Sathorn",
+   "city": "Bangkok",
+   "address": "149 Sathorn Soi 12, Silom, Bang Rak, Bangkok 10500",
+   "website": null,
+   "batch": "2026-11-22-work-places.json"
+  },
+  {
+   "name": "Casa Lapin X26",
+   "city": "Bangkok",
+   "address": "51 Sukhumvit 26 Alley, Khlong Tan, Khlong Toei, Bangkok 10110",
+   "website": null,
+   "batch": "2026-11-22-work-places.json"
+  },
+  {
+   "name": "VCR",
+   "city": "Kuala Lumpur",
+   "address": "2 Jalan Galloway, Bukit Bintang, 50150 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-11-22-work-places.json"
+  },
+  {
+   "name": "LOKL Coffee Co",
+   "city": "Kuala Lumpur",
+   "address": "30 Jalan Tun H.S. Lee, 50000 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-11-22-work-places.json"
+  },
+  {
+   "name": "Superluna KL",
+   "city": "Kuala Lumpur",
+   "address": "Lot G-01, KLEC Mall, 3 Jalan Bangsar, 59200 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-11-22-work-places.json"
+  },
+  {
+   "name": "V88 Starhill",
+   "city": "Kuala Lumpur",
+   "address": "Level 1, The Starhill, 181 Jalan Bukit Bintang, 55100 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-11-22-work-places.json"
+  },
+  {
+   "name": "Bean Brothers KL",
+   "city": "Kuala Lumpur",
+   "address": "G-1, The LINC, 360 Jalan Tun Razak, 50400 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-11-22-work-places.json"
+  },
+  {
+   "name": "Feeka Coffee Roasters",
+   "city": "Kuala Lumpur",
+   "address": "19 Jalan Mesui, 50200 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-11-22-work-places.json"
+  },
+  {
+   "name": "Common Grind The Row",
+   "city": "Kuala Lumpur",
+   "address": "42 Jalan Doraisamy, 50300 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-11-22-work-places.json"
+  },
+  {
+   "name": "Pucks Coffee",
+   "city": "Kuala Lumpur",
+   "address": "180 Jalan Tun H.S. Lee, 50000 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-11-22-work-places.json"
+  },
+  {
+   "name": "Pause Cafe",
+   "city": "Kuala Lumpur",
+   "address": "140 Jalan Choo Cheng Khay, 50460 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-11-22-work-places.json"
+  },
+  {
+   "name": "Kofi by 77",
+   "city": "Kuala Lumpur",
+   "address": "Shoplot 7, Vista Kiara, 3 Jalan Kiara, 50480 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-11-22-work-places.json"
+  },
+  {
+   "name": "Collective",
+   "city": "Kuala Lumpur",
+   "address": "E-GF-01, Block E, The Five @ KPD, Jalan Dungun, 50490 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-11-22-work-places.json"
+  },
+  {
+   "name": "The Hub Coffee Roasters",
+   "city": "Kuala Lumpur",
+   "address": "61 Jalan Hujan Rahmat 3, Taman OUG, 58200 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-11-22-work-places.json"
+  },
+  {
+   "name": "L.O.T. Samui",
+   "city": "Koh Samui",
+   "address": "Nathon, next to Siam Commercial Bank, Ang Thong, Ko Samui, Surat Thani 84140",
+   "website": null,
+   "batch": "2026-11-22-work-places.json"
+  },
+  {
+   "name": "Wonderwall Cafe",
+   "city": "Koh Samui",
+   "address": "239 Ang Thong Road, Ang Thong, Ko Samui, Surat Thani 84140",
+   "website": null,
+   "batch": "2026-11-22-work-places.json"
+  },
+  {
+   "name": "Coffee Collective Samui",
+   "city": "Koh Samui",
+   "address": "70/38 Moo 1, Maenam, Ko Samui, Surat Thani 84330",
+   "website": null,
+   "batch": "2026-11-22-work-places.json"
+  },
+  {
+   "name": "Roastery Village",
+   "city": "Koh Samui",
+   "address": "45 Moo 1, Mae Nam, Ko Samui, Surat Thani 84330",
+   "website": null,
+   "batch": "2026-11-22-work-places.json"
+  },
+  {
+   "name": "Cats Cafe Samui Coffee & Co-Working",
+   "city": "Koh Samui",
+   "address": "Bophut, Ko Samui, Surat Thani 84320",
+   "website": null,
+   "batch": "2026-11-22-work-places.json"
+  },
+  {
+   "name": "HERE Coffee and Eatery",
+   "city": "Koh Samui",
+   "address": "Route 4169, Ko Samui, Surat Thani",
+   "website": null,
+   "batch": "2026-11-22-work-places.json"
+  },
+  {
+   "name": "UN:HOUR",
+   "city": "Bangkok",
+   "address": "588/2 Srinagarindra 16 Alley, Phatthanakan, Suan Luang, Bangkok 10250",
+   "website": null,
+   "batch": "2026-11-30-work-places.json"
+  },
+  {
+   "name": "Findfoundfounded",
+   "city": "Bangkok",
+   "address": "1174 Banthat Thong Road, Rong Mueang, Pathum Wan, Bangkok 10330",
+   "website": null,
+   "batch": "2026-11-30-work-places.json"
+  },
+  {
+   "name": "Batchworks Collective",
+   "city": "Bangkok",
+   "address": "91/10 Soi Sukhumvit 54 Intersection 6, Phra Khanong Tai, Phra Khanong, Bangkok 10260",
+   "website": null,
+   "batch": "2026-11-30-work-places.json"
+  },
+  {
+   "name": "Liku-Likoo Bukit Bintang",
+   "city": "Kuala Lumpur",
+   "address": "56, Lorong 1/77a, off Jalan Changkat Thambi Dollah, 55100 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-11-30-work-places.json"
+  },
+  {
+   "name": "Afloat Coffee Roaster",
+   "city": "Kuala Lumpur",
+   "address": "2-15, Second Floor, Jalan Jalil Perkasa 13, Arked Esplanad, 57000 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-11-30-work-places.json"
+  },
+  {
+   "name": "RaRa Coffee Hartamas",
+   "city": "Kuala Lumpur",
+   "address": "22, Jalan 30/70a, Desa Sri Hartamas, 50480 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-11-30-work-places.json"
+  },
+  {
+   "name": "Monkey Coffee Cup",
+   "city": "Kuala Lumpur",
+   "address": "117, Jalan Aminuddin Baki, Taman Tun Dr Ismail, 60000 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-11-30-work-places.json"
+  },
+  {
+   "name": "Khan Space",
+   "city": "Koh Samui",
+   "address": "83/87 Moo 2, Bo Phut, Ko Samui, Surat Thani 84320",
+   "website": null,
+   "batch": "2026-11-30-work-places.json"
+  },
+  {
+   "name": "Izzy's Coffee",
+   "city": "Koh Samui",
+   "address": "H26C+JH6, Bo Phut, Ko Samui, Surat Thani 84320",
+   "website": null,
+   "batch": "2026-11-30-work-places.json"
+  },
+  {
+   "name": "Commune Work",
+   "city": "Siem Reap",
+   "address": "Rose Apple Rd, Krong Siem Reap 17252, Cambodia",
+   "website": "https://www.communekh.com/work",
+   "batch": "2026-12-07-cambodia.json"
+  },
+  {
+   "name": "Mekong Space",
+   "city": "Phnom Penh",
+   "address": "191 Tonle Sap Road, Phnom Penh, Cambodia",
+   "website": "https://www.mekong-space.com/coworking-space",
+   "batch": "2026-12-07-cambodia.json"
+  },
+  {
+   "name": "Workspace by Factory",
+   "city": "Phnom Penh",
+   "address": "1159 National Road 2, Phnom Penh, Cambodia",
+   "website": "https://factoryphnompenh.com/workspace-1/",
+   "batch": "2026-12-07-cambodia.json"
+  },
+  {
+   "name": "The Little Red Fox Espresso",
+   "city": "Siem Reap",
+   "address": "593 Hap Guan Street, Kandal Village, Siem Reap, Cambodia",
+   "website": "https://thelittleredfoxespresso.com/",
+   "batch": "2026-12-07-cambodia.json"
+  },
+  {
+   "name": "Dialogue 26",
+   "city": "Siem Reap",
+   "address": "26 Wat Bo Road, corner Street 26, Wat Bo Village, Siem Reap, Cambodia",
+   "website": null,
+   "batch": "2026-12-07-cambodia.json"
+  },
+  {
+   "name": "The Bean Embassy",
+   "city": "Siem Reap",
+   "address": "52 Chocolate Road, off Sala Kamreuk Market, Wat Damnak Village, Siem Reap, Cambodia",
+   "website": null,
+   "batch": "2026-12-07-cambodia.json"
+  },
+  {
+   "name": "Chocolate Garden",
+   "city": "Siem Reap",
+   "address": "56 Chocolate Road, off Sala Kamreuk Market Road, Wat Damnak Village, Siem Reap, Cambodia",
+   "website": null,
+   "batch": "2026-12-07-cambodia.json"
+  },
+  {
+   "name": "Java Creative Café",
+   "city": "Phnom Penh",
+   "address": "56 Sihanouk Boulevard, Phnom Penh, Cambodia",
+   "website": null,
+   "batch": "2026-12-07-cambodia.json"
+  },
+  {
+   "name": "Connecting Hands Training Cafe",
+   "city": "Phnom Penh",
+   "address": "42 Street 178, Phnom Penh, Cambodia",
+   "website": null,
+   "batch": "2026-12-07-cambodia.json"
+  },
+  {
+   "name": "Vibe Café",
+   "city": "Phnom Penh",
+   "address": "26A Street 446, Phnom Penh, Cambodia",
+   "website": null,
+   "batch": "2026-12-07-cambodia.json"
+  },
+  {
+   "name": "Feel Good Cafe & Coffee Roasters 2",
+   "city": "Phnom Penh",
+   "address": "9B Street 29 (inside Botanico), Phnom Penh, Cambodia",
+   "website": null,
+   "batch": "2026-12-07-cambodia.json"
+  },
+  {
+   "name": "Kopenhagen Coffee Mont Kiara",
+   "city": "Kuala Lumpur",
+   "address": "Shoplot 7, Vista Kiara, Jalan Kiara 3, Mont Kiara, 50480 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-12-07-kuala-lumpur.json"
+  },
+  {
+   "name": "Urban Daybreak",
+   "city": "Kuala Lumpur",
+   "address": "11, Jalan Telawi 5, Bangsar, 59100 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-12-07-kuala-lumpur.json"
+  },
+  {
+   "name": "Since Then",
+   "city": "Kuala Lumpur",
+   "address": "6, Jalan Liku, Bangsar, 59100 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-12-07-kuala-lumpur.json"
+  },
+  {
+   "name": "Doña Bakehouse",
+   "city": "Kuala Lumpur",
+   "address": "L1-01, TSLAW Tower, 39 Jalan Kamuning, Imbi, 55100 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-12-07-kuala-lumpur.json"
+  },
+  {
+   "name": "Niko Neko 3.0",
+   "city": "Kuala Lumpur",
+   "address": "33-2 & 35-2, Jalan Medan Setia 1, Bukit Damansara, 50490 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-12-07-kuala-lumpur.json"
+  },
+  {
+   "name": "Tanuki by Crustz",
+   "city": "Kuala Lumpur",
+   "address": "26 Jalan Selera 1, 58200 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-12-07-kuala-lumpur.json"
+  },
+  {
+   "name": "Mingle Cafe",
+   "city": "Kuala Lumpur",
+   "address": "55 Jalan Sultan, City Centre, 50000 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-12-07-kuala-lumpur.json"
+  },
+  {
+   "name": "Mukha",
+   "city": "Kuala Lumpur",
+   "address": "15, Lorong Rahim Kajai 13, Taman Tun Dr Ismail, 60000 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-12-07-kuala-lumpur.json"
+  },
+  {
+   "name": "ALLO by The Owls Cafe",
+   "city": "Kuala Lumpur",
+   "address": "Lot G3A, Ground Floor, Arte, Jalan Sultan Haji Ahmad Shah, Mont Kiara, 50480 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-12-07-kuala-lumpur.json"
+  },
+  {
+   "name": "Lachér Patisserie",
+   "city": "Kuala Lumpur",
+   "address": "LG 01-02, Menara The MET, Jalan Dutamas 2, Mont Kiara, 50480 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-12-07-kuala-lumpur.json"
+  },
+  {
+   "name": "Pinki's Deli",
+   "city": "Bangkok",
+   "address": "Room 108, 1st floor, 7/1 Soi Sukhumvit 63, Khlong Tan Nuea, Watthana, Bangkok 10110",
+   "website": null,
+   "batch": "2026-12-08-batch-7.json"
+  },
+  {
+   "name": "Back of House Pattakarn",
+   "city": "Bangkok",
+   "address": "414/1 Phatthanakan 30, Suan Luang, Bangkok 10250",
+   "website": null,
+   "batch": "2026-12-08-batch-7.json"
+  },
+  {
+   "name": "CUM Coffee",
+   "city": "Bangkok",
+   "address": "125/1 Soi Sukhumvit 63, Khlong Tan Nuea, Watthana, Bangkok 10110",
+   "website": null,
+   "batch": "2026-12-08-batch-7.json"
+  },
+  {
+   "name": "Greenlight Cafe",
+   "city": "Koh Samui",
+   "address": "3/28 Moo 1, Fisherman's Village, Bo Phut, Ko Samui, Surat Thani 84320",
+   "website": null,
+   "batch": "2026-12-08-batch-7.json"
+  },
+  {
+   "name": "Boy's Organic Coffee",
+   "city": "Koh Samui",
+   "address": "30/5 Ban Thongkrut, Taling Ngam, Ko Samui, Surat Thani 84140",
+   "website": null,
+   "batch": "2026-12-08-batch-7.json"
+  },
+  {
+   "name": "Lachér Patisserie",
+   "city": "Kuala Lumpur",
+   "address": "LG 01-02, Menara The MET, Jalan Dutamas 2, Mont Kiara, 50480 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-12-08-batch-7.json"
+  },
+  {
+   "name": "Shio Artisans",
+   "city": "Kuala Lumpur",
+   "address": "Lorong Datuk Sulaiman 1, Taman Tun Dr Ismail, 60000 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-12-08-batch-7.json"
+  },
+  {
+   "name": "Amuse Cafe",
+   "city": "Kuala Lumpur",
+   "address": "71-3, Jalan Radin Bagus, Bandar Baru Sri Petaling, 57000 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-12-08-batch-7.json"
+  },
+  {
+   "name": "House of Wheat Chow Kit",
+   "city": "Kuala Lumpur",
+   "address": "15 & 17, Lorong Tiong Nam 2, Chow Kit, 50350 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-12-08-batch-7.json"
+  },
+  {
+   "name": "Grumpy Bagels",
+   "city": "Kuala Lumpur",
+   "address": "5, Jalan Kamuning, off Jalan Imbi, 55100 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-12-08-batch-7.json"
+  },
+  {
+   "name": "Bo.bkk",
+   "city": "Bangkok",
+   "address": "50/3 Soi Atthakan Prasit, Thung Maha Mek, Sathon, Bangkok 10120",
+   "website": null,
+   "batch": "2026-12-08-five-cities.json"
+  },
+  {
+   "name": "Sydny Bagels Charoenkrung",
+   "city": "Bangkok",
+   "address": "11 Charoen Krung 24, Talat Noi, Samphanthawong, Bangkok 10100",
+   "website": null,
+   "batch": "2026-12-08-five-cities.json"
+  },
+  {
+   "name": "Brown Coffee Vann Molyvann House",
+   "city": "Phnom Penh",
+   "address": "245 Mao Tse Toung Blvd, Phnom Penh, Cambodia",
+   "website": null,
+   "batch": "2026-12-08-five-cities.json"
+  },
+  {
+   "name": "Suzie Time Café",
+   "city": "Phnom Penh",
+   "address": "59A Street 350, Phnom Penh, Cambodia",
+   "website": null,
+   "batch": "2026-12-08-five-cities.json"
+  },
+  {
+   "name": "Endless Café",
+   "city": "Phnom Penh",
+   "address": "65 Preah Ang Phanavong St (240), Phnom Penh, Cambodia",
+   "website": null,
+   "batch": "2026-12-08-five-cities.json"
+  },
+  {
+   "name": "Nutty Bakery",
+   "city": "Phnom Penh",
+   "address": "23 Street 446, Phnom Penh, Cambodia",
+   "website": null,
+   "batch": "2026-12-08-five-cities.json"
+  },
+  {
+   "name": "Backyard Cafe",
+   "city": "Phnom Penh",
+   "address": "11B Street 246, Phnom Penh, Cambodia",
+   "website": null,
+   "batch": "2026-12-08-five-cities.json"
+  },
+  {
+   "name": "Lot 369 TTP",
+   "city": "Phnom Penh",
+   "address": "44 Street 155, Phnom Penh, Cambodia",
+   "website": null,
+   "batch": "2026-12-08-five-cities.json"
+  },
+  {
+   "name": "Farmhouse Coffee Space",
+   "city": "Phnom Penh",
+   "address": "78 Street 454, Phnom Penh, Cambodia",
+   "website": null,
+   "batch": "2026-12-08-five-cities.json"
+  },
+  {
+   "name": "BioLAB Coffee & Office",
+   "city": "Siem Reap",
+   "address": "418 Wat Bo Rd, Krong Siem Reap 17254, Cambodia",
+   "website": null,
+   "batch": "2026-12-08-five-cities.json"
+  },
+  {
+   "name": "New Leaf Eatery and Book Cafe",
+   "city": "Siem Reap",
+   "address": "306 Street 9, Old Market Quarter, Siem Reap, Cambodia",
+   "website": null,
+   "batch": "2026-12-08-five-cities.json"
+  },
+  {
+   "name": "Tang Mouy Coffee",
+   "city": "Siem Reap",
+   "address": "7 Makara Street, Wat Damnak Village, Siem Reap, Cambodia",
+   "website": null,
+   "batch": "2026-12-08-five-cities.json"
+  },
+  {
+   "name": "Kanmu",
+   "city": "Siem Reap",
+   "address": "Sombai Road corner Bamboo Street, Wat Damnak Village, Siem Reap, Cambodia",
+   "website": null,
+   "batch": "2026-12-08-five-cities.json"
+  },
+  {
+   "name": "Bao Bao Cafe",
+   "city": "Koh Samui",
+   "address": "203/4 Tambon Mae Nam, Ko Samui, Surat Thani 84330",
+   "website": null,
+   "batch": "2026-12-08-five-cities.json"
+  },
+  {
+   "name": "Zone6 Coworking",
+   "city": "Koh Samui",
+   "address": "27/12-13 Moo 4, Bangrak Beach, Ko Samui, Surat Thani 84320",
+   "website": null,
+   "batch": "2026-12-08-five-cities.json"
+  },
+  {
+   "name": "The Jungle Club",
+   "city": "Koh Samui",
+   "address": "44/11 Soi Panyadee, Bo Phut, Ko Samui, Surat Thani 84320",
+   "website": null,
+   "batch": "2026-12-08-five-cities.json"
+  },
+  {
+   "name": "For Rest Bar",
+   "city": "Koh Samui",
+   "address": "59/42 Ban Bang Makham, Ang Thong, Ko Samui, Surat Thani 84140",
+   "website": null,
+   "batch": "2026-12-08-five-cities.json"
+  },
+  {
+   "name": "Palette Cafe & Studio",
+   "city": "Koh Samui",
+   "address": "Anantara Lawana Koh Samui Resort, 92/1 Moo 2, Bo Phut, Ko Samui, Surat Thani 84320",
+   "website": null,
+   "batch": "2026-12-08-five-cities.json"
+  },
+  {
+   "name": "Cool Cats Coffee",
+   "city": "Kuala Lumpur",
+   "address": "DG1, Plaza Pekeliling, Jalan Tun Razak, Sentul Selatan, 50400 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-12-09-batch-8.json"
+  },
+  {
+   "name": "Smai Bakery",
+   "city": "Kuala Lumpur",
+   "address": "3 Jalan Sang Guna, off Jalan Tun H S Lee, City Centre, 50000 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-12-09-batch-8.json"
+  },
+  {
+   "name": "Koan Bakery & Coffee",
+   "city": "Kuala Lumpur",
+   "address": "33 Jalan Hujan, Taman Overseas Union, 58200 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-12-09-batch-8.json"
+  },
+  {
+   "name": "It's Herbs Sense",
+   "city": "Kuala Lumpur",
+   "address": "Ground Floor, REXKL, 80 Jalan Sultan, City Centre, 50000 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-12-09-batch-8.json"
+  },
+  {
+   "name": "Mizuniwa Aquascape Cafe",
+   "city": "Kuala Lumpur",
+   "address": "5G Jalan Ara SD 7/3b, Bandar Sri Damansara, 52200 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-12-09-batch-8.json"
+  },
+  {
+   "name": "Lazy Couch Cafe",
+   "city": "Kuala Lumpur",
+   "address": "5 Jalan 4/62a, Bandar Menjalara, 52200 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-12-09-batch-8.json"
+  },
+  {
+   "name": "Rough & Round",
+   "city": "Bangkok",
+   "address": "496/4 Song Wat Rd, Samphanthawong, Bangkok 10100",
+   "website": null,
+   "batch": "2026-12-09-batch-8.json"
+  },
+  {
+   "name": "Kurasu Thonglor",
+   "city": "Bangkok",
+   "address": "1109/2 Sukhumvit 57 Road, Khlong Tan Nuea, Watthana, Bangkok 10110",
+   "website": null,
+   "batch": "2026-12-09-batch-8.json"
+  },
+  {
+   "name": "Sauce Coffee at Friend Friend",
+   "city": "Bangkok",
+   "address": "3/F Emporium, 622 Sukhumvit Rd, Khlong Tan, Khlong Toei, Bangkok 10110",
+   "website": null,
+   "batch": "2026-12-09-batch-8.json"
+  },
+  {
+   "name": "Morgen Coffee",
+   "city": "Bangkok",
+   "address": "3/5 Soi Phromsri 1, Khlong Tan Nuea, Watthana, Bangkok 10110",
+   "website": null,
+   "batch": "2026-12-09-batch-8.json"
+  },
+  {
+   "name": "Halfway Brunch & Roastery",
+   "city": "Bangkok",
+   "address": "8 Ngam Duphli Alley, Thung Maha Mek, Sathon, Bangkok 10120",
+   "website": null,
+   "batch": "2026-12-09-batch-8.json"
+  },
+  {
+   "name": "Little Giant",
+   "city": "Bangkok",
+   "address": "452/2 Ratchawithi Rd, Thanon Phaya Thai, Ratchathewi, Bangkok 10400",
+   "website": null,
+   "batch": "2026-12-09-batch-8.json"
+  },
+  {
+   "name": "Thirdbase",
+   "city": "Bangkok",
+   "address": "38 Charoen Chai Alley, Khlong Tan Nuea, Watthana, Bangkok 10110",
+   "website": null,
+   "batch": "2026-12-09-batch-8.json"
+  },
+  {
+   "name": "Edspaze Cafe",
+   "city": "Bangkok",
+   "address": "5 Ratchaphruek Rd, Bang Ramat, Taling Chan, Bangkok 10170",
+   "website": null,
+   "batch": "2026-12-09-batch-8.json"
+  },
+  {
+   "name": "Sweet Sisters Cafe",
+   "city": "Koh Samui",
+   "address": "Baan Bang Kao Road (corner of routes 4173 and 4170), Na Mueang, Ko Samui, Surat Thani 84140",
+   "website": null,
+   "batch": "2026-12-09-batch-8.json"
+  },
+  {
+   "name": "About Cafe",
+   "city": "Koh Samui",
+   "address": "160/1 Moo 1, Mae Nam, Ko Samui, Surat Thani 84330",
+   "website": null,
+   "batch": "2026-12-09-batch-8.json"
+  },
+  {
+   "name": "The Desk Coworking Space",
+   "city": "Phnom Penh",
+   "address": "206 Eo, Preah Norodom Blvd, Chamkar Mon, Phnom Penh",
+   "website": "https://thedeskcambodia.com",
+   "batch": "2026-12-10-cambodia-2.json"
+  },
+  {
+   "name": "Sahaka Coworking Space",
+   "city": "Phnom Penh",
+   "address": "No.17, Street 484, Chamkarmon, Phnom Penh",
+   "website": null,
+   "batch": "2026-12-10-cambodia-2.json"
+  },
+  {
+   "name": "The Atom (Vattanac Capital)",
+   "city": "Phnom Penh",
+   "address": "Vattanac Capital, 66 Preah Monivong Blvd, Phnom Penh",
+   "website": null,
+   "batch": "2026-12-10-cambodia-2.json"
+  },
+  {
+   "name": "The Work Bar Coffee & Lounge",
+   "city": "Phnom Penh",
+   "address": "271 Yothapol Khemarak Phoumin Blvd, Phnom Penh",
+   "website": null,
+   "batch": "2026-12-10-cambodia-2.json"
+  },
+  {
+   "name": "OMO Hub",
+   "city": "Phnom Penh",
+   "address": "76 Street 299, Boeung Kok 2, Tuol Kouk, Phnom Penh 12152",
+   "website": null,
+   "batch": "2026-12-10-cambodia-2.json"
+  },
+  {
+   "name": "Maloop",
+   "city": "Phnom Penh",
+   "address": "209 Ta Phon Street, 12BT, Boeng Tumpun, Phnom Penh",
+   "website": null,
+   "batch": "2026-12-10-cambodia-2.json"
+  },
+  {
+   "name": "The Lighthouse",
+   "city": "Phnom Penh",
+   "address": "C05 Street 10CW, Borey Sopheak Mongkol, Chroy Changvar, Phnom Penh",
+   "website": null,
+   "batch": "2026-12-10-cambodia-2.json"
+  },
+  {
+   "name": "Format Cowork",
+   "city": "Siem Reap",
+   "address": "Siem Reap (near the main tourist area), Cambodia",
+   "website": "https://formatcowork.com/en/",
+   "batch": "2026-12-10-cambodia-2.json"
+  },
+  {
+   "name": "Footprint Cafe Hub",
+   "city": "Siem Reap",
+   "address": "Footprint Cafe, Siem Reap, Cambodia",
+   "website": "https://footprintcafes.org",
+   "batch": "2026-12-10-cambodia-2.json"
+  },
+  {
+   "name": "Ellen Coffee",
+   "city": "Siem Reap",
+   "address": "Siem Reap, Cambodia",
+   "website": null,
+   "batch": "2026-12-10-cambodia-2.json"
+  },
+  {
+   "name": "Romsai",
+   "city": "Siem Reap",
+   "address": "Siem Reap, Cambodia",
+   "website": null,
+   "batch": "2026-12-10-cambodia-2.json"
+  },
+  {
+   "name": "Brown Coffee and Bakery Siem Reap",
+   "city": "Siem Reap",
+   "address": "Siem Reap, Cambodia",
+   "website": null,
+   "batch": "2026-12-10-cambodia-2.json"
+  },
+  {
+   "name": "Snack & Relax",
+   "city": "Siem Reap",
+   "address": "86 Street 26, Wat Bo Village, Siem Reap",
+   "website": null,
+   "batch": "2026-12-10-cambodia-2.json"
+  },
+  {
+   "name": "The Muffin Man",
+   "city": "Siem Reap",
+   "address": "Street 27 corner Wat Bo Road, Wat Bo Village, Siem Reap",
+   "website": null,
+   "batch": "2026-12-10-cambodia-2.json"
+  },
+  {
+   "name": "The Shop Riverside",
+   "city": "Phnom Penh",
+   "address": "#1B Street 102, Daun Penh, Phnom Penh",
+   "website": "https://theshop-cambodia.com",
+   "batch": "2026-12-11-cambodia-3.json"
+  },
+  {
+   "name": "Enso Cafe",
+   "city": "Phnom Penh",
+   "address": "#50B Street 240, Phnom Penh",
+   "website": "https://enso-cafe.com",
+   "batch": "2026-12-11-cambodia-3.json"
+  },
+  {
+   "name": "La Chronique",
+   "city": "Phnom Penh",
+   "address": "Street 135 corner Street 446, Toul Tom Poung, Phnom Penh",
+   "website": "https://www.facebook.com/La.Chroniquecafebistro",
+   "batch": "2026-12-11-cambodia-3.json"
+  },
+  {
+   "name": "Ministry of Cat",
+   "city": "Phnom Penh",
+   "address": "#5 Street 442, Toul Tom Poung, Phnom Penh",
+   "website": "https://ministryofcat.com",
+   "batch": "2026-12-11-cambodia-3.json"
+  },
+  {
+   "name": "Farm to Table",
+   "city": "Phnom Penh",
+   "address": "#16 Street 360, Phnom Penh",
+   "website": "https://www.facebook.com/FarmToTablePP",
+   "batch": "2026-12-11-cambodia-3.json"
+  },
+  {
+   "name": "The Pelican Food Company",
+   "city": "Phnom Penh",
+   "address": "#52B Street 282, Phnom Penh",
+   "website": "https://pelicanfoodcompany.com",
+   "batch": "2026-12-11-cambodia-3.json"
+  },
+  {
+   "name": "Maison Kayser Phnom Penh",
+   "city": "Phnom Penh",
+   "address": "275 Preah Sisowath Quay, Phnom Penh",
+   "website": "https://www.facebook.com/maisonKaysercambodia",
+   "batch": "2026-12-11-cambodia-3.json"
+  },
+  {
+   "name": "Common Grounds Cafe",
+   "city": "Siem Reap",
+   "address": "#719 Mondul 1 Village, Street 14, Krong Siem Reap",
+   "website": "http://commongroundscafes.org/",
+   "batch": "2026-12-11-cambodia-3.json"
+  },
+  {
+   "name": "Sister Srey Cafe",
+   "city": "Siem Reap",
+   "address": "#9 Old Market Bridge area, Mondul 1, Siem Reap",
+   "website": "https://www.facebook.com/sistersreycafe",
+   "batch": "2026-12-11-cambodia-3.json"
+  },
+  {
+   "name": "Brother Bong Cafe",
+   "city": "Siem Reap",
+   "address": "Fluay Vong, Steung Thmey Village, Krong Siem Reap",
+   "website": "https://www.facebook.com/brotherbongcafe/",
+   "batch": "2026-12-11-cambodia-3.json"
+  },
+  {
+   "name": "The Missing Socks Laundry Cafe",
+   "city": "Siem Reap",
+   "address": "#55 Steung Thmey Village, Siem Reap",
+   "website": "https://www.facebook.com/themissingsocks",
+   "batch": "2026-12-11-cambodia-3.json"
+  },
+  {
+   "name": "Peace Cafe Angkor",
+   "city": "Siem Reap",
+   "address": "#115 Boeung Daun Pa Village, Sangkat Slor Kram, Siem Reap",
+   "website": "http://www.peacecafeangkor.org/",
+   "batch": "2026-12-11-cambodia-3.json"
+  },
+  {
+   "name": "Pages Cafe",
+   "city": "Siem Reap",
+   "address": "Street 24, off Wat Bo Road, Siem Reap",
+   "website": "https://pages-siemreap.com",
+   "batch": "2026-12-11-cambodia-3.json"
+  },
+  {
+   "name": "Impact Hub Phnom Penh",
+   "city": "Phnom Penh",
+   "address": "#65 Street 123, Tuol Tompoung 1, Chamkar Mon, Phnom Penh",
+   "website": "https://phnompenh.impacthub.net/",
+   "batch": "2026-12-13-coworkings.json"
+  },
+  {
+   "name": "Colony KLCC",
+   "city": "Kuala Lumpur",
+   "address": "Vipod Residences, 6 Jalan Kia Peng, 50450 Kuala Lumpur",
+   "website": "https://colony.work/",
+   "batch": "2026-12-13-coworkings.json"
+  },
+  {
+   "name": "Colony The MET Mont Kiara",
+   "city": "Kuala Lumpur",
+   "address": "Levels 9 and 10, The MET Corporate Towers, 20 Jalan Dutamas 2, 50480 Kuala Lumpur",
+   "website": "https://colony.work/",
+   "batch": "2026-12-13-coworkings.json"
+  },
+  {
+   "name": "Jerry Petaling Street",
+   "city": "Kuala Lumpur",
+   "address": "Level 11, Bangunan Pak Peng, 69 Jalan Petaling, City Centre, 50000 Kuala Lumpur",
+   "website": "https://www.imjerry.la/petaling-street-coworking-space/",
+   "batch": "2026-12-13-coworkings.json"
+  },
+  {
+   "name": "Jerry Sri Hartamas",
+   "city": "Kuala Lumpur",
+   "address": "No. 74 (Level 2), Jalan 27/70A, Desa Sri Hartamas, 50470 Kuala Lumpur",
+   "website": "https://www.imjerry.la/hartamas-coworking-space/",
+   "batch": "2026-12-13-coworkings.json"
+  },
+  {
+   "name": "Lemon Treehouse Bangsar South",
+   "city": "Kuala Lumpur",
+   "address": "Unit 3A-06, Tower A, Vertical Business Suite, Bangsar South City, No. 8 Jalan Kerinchi, 59200 Kuala Lumpur",
+   "website": "https://lemon-treehouse.com/",
+   "batch": "2026-12-13-coworkings.json"
+  },
+  {
+   "name": "Spaces Canadia Tower",
+   "city": "Phnom Penh",
+   "address": "18/F Canadia Bank Tower, No. 315 Ang Doung St corner Monivong Blvd, Phnom Penh 12202",
+   "website": "https://www.spacesworks.com/en/kh/phnom-penh/phnom-penh/coworking",
+   "batch": "2026-12-13-coworkings.json"
+  },
+  {
+   "name": "Spaces Exchange Square",
+   "city": "Phnom Penh",
+   "address": "Building #19&20, Street 106, 14th Floor, Exchange Square, Phnom Penh 12202",
+   "website": "https://www.spacesworks.com/en/kh/phnom-penh/phnom-penh/coworking",
+   "batch": "2026-12-13-coworkings.json"
+  },
+  {
+   "name": "34EIGHT",
+   "city": "Bangkok",
+   "address": "3/92 Phahonyothin 5 Road, Phaya Thai, Bangkok 10400",
+   "website": null,
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Anytime - Brunch, Focaccia, Coffee",
+   "city": "Bangkok",
+   "address": "215 ซอย สุขุมวิท 21 แขวงคลองเตยเหนือ เขตวัฒนา กรุงเทพมหานคร 10110 ประเทศไทย",
+   "website": null,
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Aribica",
+   "city": "Bangkok",
+   "address": "4, 1 ซอย อารีย์ 1 แขวงพญาไท เขตพญาไท กรุงเทพมหานคร 10400 ประเทศไทย",
+   "website": null,
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Biggie & Tiny",
+   "city": "Bangkok",
+   "address": "873 Thanon Sukhumvit 101/1, 10260, Bangkok",
+   "website": null,
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Bottomless S33",
+   "city": "Bangkok",
+   "address": "7/8 Soi Sukhumvit 33, 10110, Bangkok",
+   "website": "https://linktr.ee/bottomlesss33",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Breve BKK",
+   "city": "Bangkok",
+   "address": "แยก, 549 Soi Sukhumvit 50, 10260, Bangkok",
+   "website": "https://www.brevebkk.com/contact-home",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Brewlab Cafe Ari",
+   "city": "Bangkok",
+   "address": "959/3 ถ. พหลโยธิน แขวงพญาไท เขตพญาไท กรุงเทพมหานคร 10400 ประเทศไทย",
+   "website": null,
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Calm Kraam",
+   "city": "Bangkok",
+   "address": "47 Sukhumvit 27 Rd, แขวงคลองตันเหนือ เขตวัฒนา กรุงเทพมหานคร 10110 ประเทศไทย",
+   "website": null,
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Carwen Cafe",
+   "city": "Bangkok",
+   "address": "396, 398 ถ. พระรามที่ 1 แขวงปทุมวัน เขตปทุมวัน กรุงเทพมหานคร 10330 ประเทศไทย",
+   "website": null,
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Cloud Phranakhon",
+   "city": "Bangkok",
+   "address": "ถ. หน้าพระธาตุ แขวงพระบรมมหาราชวัง เขตพระนคร กรุงเทพมหานคร 10200 ประเทศไทย",
+   "website": "https://linktr.ee/cloudphranakhon",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Collector Cafe, Silom",
+   "city": "Bangkok",
+   "address": "733 Si Lom Rd, 10500, Bangkok",
+   "website": null,
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Everyday and Friends Siam Square Soi 3",
+   "city": "Bangkok",
+   "address": "258/5-6 ยูนิต 16 สยามสแควร์ ซอย 3 แขวงปทุมวัน เขตปทุมวัน กรุงเทพมหานคร 10330 ประเทศไทย",
+   "website": "https://karmakamet.co.th/en/project/everydaykmkm-at-siam-square-soi-3-flagship-stores/",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Flâneur Tea",
+   "city": "Bangkok",
+   "address": "Thanon Pan, Silom, Bang Rak, Bangkok 10500",
+   "website": null,
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "gentia cafe",
+   "city": "Bangkok",
+   "address": "430, 430/1 ล็อก 10 หมอน 1-3 ซอย10 แขวงปทุมวัน เขตปทุมวัน กรุงเทพมหานคร 10330 ประเทศไทย",
+   "website": null,
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "HQ 110 PSK Building",
+   "city": "Bangkok",
+   "address": "110 PSK Building, Soi Inthamara 18, Bangkok 10400",
+   "website": "https://www.regus.com/en/th/bangkok/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "HQ Bangkok Thai Tower",
+   "city": "Bangkok",
+   "address": "108 Rangnam Rd., Bangkok 10400",
+   "website": "https://www.regus.com/en/th/bangkok/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "HQ Blue Chips Building",
+   "city": "Bangkok",
+   "address": "No. 139, Soi Sukhumvit 63 Thong Lor 10, Sukhumvit Road, Khlong Tan Nuea, Wattana, Bangkok 10110",
+   "website": "https://www.regus.com/en/th/bangkok/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "HQ Live Work Asia",
+   "city": "Bangkok",
+   "address": "31 Sukhumvit Soi 26, Bangkok 10110",
+   "website": "https://www.regus.com/en/th/bangkok/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "HQ Phatra Complex Building",
+   "city": "Bangkok",
+   "address": "252 Ratchadaphisek Road, Bangkok 10310",
+   "website": "https://www.regus.com/en/th/bangkok/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "HQ Ratchada One Office Building",
+   "city": "Bangkok",
+   "address": "546 Ratchadaphisek Rd, Bangkok 10900",
+   "website": "https://www.regus.com/en/th/bangkok/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "HQ S.P Building",
+   "city": "Bangkok",
+   "address": "No 388 Phahonyothin Rd, Samsen Nai, Phaya Thai, Bangkok 10400",
+   "website": "https://www.regus.com/en/th/bangkok/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "HQ Sathorn Nakhon Tower",
+   "city": "Bangkok",
+   "address": "No. 100 N Sathon Rd, Bangkok 10500",
+   "website": "https://www.regus.com/en/th/bangkok/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "HQ Serm-Mit Tower",
+   "city": "Bangkok",
+   "address": "159/38, Serm-Mit Tower, Bangkok 10110",
+   "website": "https://www.regus.com/en/th/bangkok/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "HQ SO24",
+   "city": "Bangkok",
+   "address": "51 Sukhumvit 24 Alley, Bangkok 10110",
+   "website": "https://www.regus.com/en/th/bangkok/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "HQ Sukhumvit Hills",
+   "city": "Bangkok",
+   "address": "No.1840, Sukhumvit Hills Building, Bangkok 10260",
+   "website": "https://www.regus.com/en/th/bangkok/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "HQ SV City Tower",
+   "city": "Bangkok",
+   "address": "S.V. City Tower 2, Rama III Rd, Bangkok 10120",
+   "website": "https://www.regus.com/en/th/bangkok/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "HQ Teo Hong Silom Building",
+   "city": "Bangkok",
+   "address": "723 Si Lom, Khwaeng Silom, Bangkok 10500",
+   "website": "https://www.regus.com/en/th/bangkok/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "JustCo Capital Tower (All Seasons Place)",
+   "city": "Bangkok",
+   "address": "9th–11th Floors, 87/1 Wireless Road, Pathumwan, Bangkok 10330",
+   "website": "https://www.justcoglobal.com/en-th/locations/",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "JustCo Gaysorn Amarin",
+   "city": "Bangkok",
+   "address": "No. 496-502 Ploenchit Road, Unit A, 5th Floor, Gaysorn Amarin, Lumpini, Pathumwan, Bangkok 10330",
+   "website": "https://www.justcoglobal.com/en-th/locations/",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "JustCo Jubilee Prestige Tower",
+   "city": "Bangkok",
+   "address": "No.202 Jubilee Prestige Tower, 24th floor, Ratchadaphisek Rd, Khwaeng Huai Khwang, Huai Khwang, Bangkok 10310",
+   "website": "https://www.justcoglobal.com/en-th/locations/",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "KASHIYA",
+   "city": "Bangkok",
+   "address": "Kashiya PHM9+8JG M Towers : เอ็ม ทาวเวอร์ Soi Sukhumvit 35, 10110, Bangkok",
+   "website": null,
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Regus 11/95 Soi Sukhumvit 33",
+   "city": "Bangkok",
+   "address": "11/95 Soi Sukhumvit 33 (Daeng Udom), Bangkok 10110",
+   "website": "https://www.regus.com/en/th/bangkok/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Regus 66 Tower",
+   "city": "Bangkok",
+   "address": "No.2556, Sukhumvit Road, Bangkok 10260",
+   "website": "https://www.regus.com/en/th/bangkok/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Regus AIA Capital Centre",
+   "city": "Bangkok",
+   "address": "89 AIA Capital Center 20/F, Room 2005-2007, Bangkok 10400",
+   "website": "https://www.regus.com/en/th/bangkok/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Regus Central Tower",
+   "city": "Bangkok",
+   "address": "No. 4, 4/5 Central Tower, Rajdamri Road, Bangkok 10330",
+   "website": "https://www.regus.com/en/th/bangkok/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Regus Chartered Square",
+   "city": "Bangkok",
+   "address": "30th Floor, Chartered Square Building, Bangkok 10500",
+   "website": "https://www.regus.com/en/th/bangkok/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Regus Exchange Tower",
+   "city": "Bangkok",
+   "address": "No. 388, Exchange Tower, 42nd Floor, Unit No. 4201-4204, Bangkok 10110",
+   "website": "https://www.regus.com/en/th/bangkok/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Regus Interchange 21",
+   "city": "Bangkok",
+   "address": "Level 32 & 33, Interchange 21, Bangkok 10110",
+   "website": "https://www.regus.com/en/th/bangkok/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Regus KPN Tower",
+   "city": "Bangkok",
+   "address": "719, Rama 9 Road, Bangkapi, Huaykwang, Bangkok 10310",
+   "website": "https://www.regus.com/en/th/bangkok/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Regus M Thai Tower All Seasons Place",
+   "city": "Bangkok",
+   "address": "23/F, M. Thai Tower, All Seasons Place, Bangkok 10330",
+   "website": "https://www.regus.com/en/th/bangkok/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Regus Pearl Bangkok",
+   "city": "Bangkok",
+   "address": "1177, Pearl Bangkok Building, Bangkok 10400",
+   "website": "https://www.regus.com/en/th/bangkok/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Regus Rasa One",
+   "city": "Bangkok",
+   "address": "555 Phahonyothin Road, Bangkok 10900",
+   "website": "https://www.regus.com/en/th/bangkok/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Regus Shinawatra Tower 3",
+   "city": "Bangkok",
+   "address": "No. 1010, Shinawatra Tower III, 32nd Floor, Bangkok 10900",
+   "website": "https://www.regus.com/en/th/bangkok/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Regus Silom Complex",
+   "city": "Bangkok",
+   "address": "191 Silom Complex Building, Silom Road, Bangrak, Bangkok 10500",
+   "website": "https://www.regus.com/en/th/bangkok/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Regus Singha Complex",
+   "city": "Bangkok",
+   "address": "1788 New Petchaburi Road, Bangkok 10310",
+   "website": "https://www.regus.com/en/th/bangkok/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Regus SJ Infinite One Tower",
+   "city": "Bangkok",
+   "address": "20F, SJ Infinite I Business Complex, Bangkok 10900",
+   "website": "https://www.regus.com/en/th/bangkok/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Regus Somerset Thonglor",
+   "city": "Bangkok",
+   "address": "Sukhumvit 55, Klongton Nua, Bangkok 10110",
+   "website": "https://www.regus.com/en/th/bangkok/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Regus Supalai Icon Sathorn",
+   "city": "Bangkok",
+   "address": "No 63 South Sathon Road, Thung Maha Mek, Sathon, Bangkok 10120",
+   "website": "https://www.regus.com/en/th/bangkok/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Regus The Ninth Tower",
+   "city": "Bangkok",
+   "address": "35th floor, 33/4, Tower A Rama 9 Road, Bangkok 10310",
+   "website": "https://www.regus.com/en/th/bangkok/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Regus The Rice Tower",
+   "city": "Bangkok",
+   "address": "1467/8, Phahonyothin Road, The Rice Tower, Bangkok 10400",
+   "website": "https://www.regus.com/en/th/bangkok/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Regus W-District",
+   "city": "Bangkok",
+   "address": "1599, Sukhumvit Road, Phrakhanong, Watthana, Bangkok 10110",
+   "website": "https://www.regus.com/en/th/bangkok/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Spaces Empire Tower",
+   "city": "Bangkok",
+   "address": "M & 27F, 1 Empire Tower, Bangkok 10120",
+   "website": "https://www.regus.com/en/th/bangkok/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Spaces Kingbridge Tower",
+   "city": "Bangkok",
+   "address": "No. 989, Rama 3 Road, Bangpongpang, Yannawa, Bangkok 10120",
+   "website": "https://www.regus.com/en/th/bangkok/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Spaces Phahon 19",
+   "city": "Bangkok",
+   "address": "No. 1687/1 Phahonyothin Road, Bangkok 10900",
+   "website": "https://www.regus.com/en/th/bangkok/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Spaces Suthi Building",
+   "city": "Bangkok",
+   "address": "No.1624, New Petchaburi Road, Makkasan, Ratchathewi, Bangkok 10400",
+   "website": "https://www.regus.com/en/th/bangkok/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Spaces Vanit Place Aree",
+   "city": "Bangkok",
+   "address": "No.304, Phaholyothin Road, Samsen Nai, Phayathai, Bangkok 10400",
+   "website": "https://www.regus.com/en/th/bangkok/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "WeWork T-One Building",
+   "city": "Bangkok",
+   "address": "8 Soi Sukhumvit 40, T-One Building, Bangkok 10110",
+   "website": "https://www.wework.com/buildings/t-one-building--bangkok",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "WeWork The Parq",
+   "city": "Bangkok",
+   "address": "88 Ratchadaphisek Road, The Parq, Floors 7–8, Khlong Toei, Bangkok 10110",
+   "website": "https://www.wework.com/buildings/the-parq--bangkok",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Flo Coffee Roaster Bangrak",
+   "city": "Koh Samui",
+   "address": "55/7 Moo 4, Bangrak, Bo Phut, Koh Samui 84320",
+   "website": "https://linktr.ee/flocoffeesamui",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "King of Bread Bophut",
+   "city": "Koh Samui",
+   "address": "122/11, Bo Phut, Koh Samui 84320",
+   "website": "https://kingofbread.co/find-us/bophut-village/",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "LOCAL Coffee Samui",
+   "city": "Koh Samui",
+   "address": "58/22, Koh Samui 84320",
+   "website": null,
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "London Café | Workspace & Social Hub",
+   "city": "Koh Samui",
+   "address": "2/1, Bo Phut, Koh Samui 84320",
+   "website": null,
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "PauPau Cafe & Roastery",
+   "city": "Koh Samui",
+   "address": "162/88 Moo 2, Chaweng Beach Road, Bo Phut, Koh Samui 84320",
+   "website": "https://paupaucafe.com/",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "SOL Bake.Brew.Bites",
+   "city": "Koh Samui",
+   "address": "24/75, Choeng Mon, Bo Phut, Koh Samui 84320",
+   "website": "https://linktr.ee/solandco",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "The Coffee Club Central Festival Samui",
+   "city": "Koh Samui",
+   "address": "Room 129–130, Floor 1, Central Festival Samui, 209 Moo 2, Bo Phut, Koh Samui 84320",
+   "website": "https://www.thecoffeeclub.co.th/",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "The Coffee Club Fisherman Village Samui",
+   "city": "Koh Samui",
+   "address": "Room D2, Fisherman Village, Bo Phut, Koh Samui 84320",
+   "website": "https://www.thecoffeeclub.co.th/",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Arcc Spaces Gardens North Tower",
+   "city": "Kuala Lumpur",
+   "address": "30F, The Gardens North Tower, Lingkaran Syed Putra, Mid Valley City, 59200 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
+   "website": "https://www.arccspaces.com/centres/gardens-north-tower/",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Bayang Coffee TTDI",
+   "city": "Kuala Lumpur",
+   "address": "52, Jalan Datuk Sulaiman, Taman Tun Dr Ismail, 60000 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
+   "website": null,
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Bean Brothers at The Linc KL",
+   "city": "Kuala Lumpur",
+   "address": "G-1, THE LINC No, 360, Jln Tun Razak, Taman U Thant, 50400 Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+   "website": "https://beanbrothers.my/pages/locations",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Big Black Coffee",
+   "city": "Kuala Lumpur",
+   "address": "3A(First Floor, Lorong Datuk Sulaiman 7, Taman Tun Dr Ismail, 60000 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
+   "website": null,
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "F CAFE",
+   "city": "Kuala Lumpur",
+   "address": "16, Jalan Liku, 1st Floor, Off, Jalan Riong, Bangsar, 59100 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
+   "website": null,
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Fito Bakery Cafe",
+   "city": "Kuala Lumpur",
+   "address": "27-1, Jalan Ara SD 7/3b, 52200, Kuala Lumpur",
+   "website": null,
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "HQ Megan Salak Park",
+   "city": "Kuala Lumpur",
+   "address": "Jalan 2/125E, Taman Desa Petaling, Megan Salak Park, Kuala Lumpur 57100",
+   "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "HQ Menara AmBank",
+   "city": "Kuala Lumpur",
+   "address": "No. 8, Jalan Yap Kwan Seng, Menara AmBank, Kuala Lumpur 50450",
+   "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "HQ Menara Rohas Tecnic",
+   "city": "Kuala Lumpur",
+   "address": "No.9, Jalan P. Ramlee, Menara Rohas Tecnic, Kuala Lumpur 50450",
+   "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Regus Aurora Place Bukit Jalil",
+   "city": "Kuala Lumpur",
+   "address": "Unit 3-03-01, Plaza Bukit Jalil (Aurora Place), Aurora Place Bukit Jalil, Kuala Lumpur 57000",
+   "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Regus D28 Damansara",
+   "city": "Kuala Lumpur",
+   "address": "No. 28, Jalan Damansara, Damansara Heights, D28 Damansara, Kuala Lumpur 50490",
+   "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Regus Kuala Lumpur Sentral",
+   "city": "Kuala Lumpur",
+   "address": "Jalan Stesen Sentral 5, Kuala Lumpur Sentral, Kuala Lumpur 50470",
+   "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Regus Menara Binjai",
+   "city": "Kuala Lumpur",
+   "address": "Suite 8.01, Level 8, Menara Binjai, Menara Binjai, Kuala Lumpur 50450",
+   "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Regus Menara Dungun",
+   "city": "Kuala Lumpur",
+   "address": "Menara Dungun, No. 46 Jalan Dungun, Menara Dungun, Kuala Lumpur 50490",
+   "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Regus Menara IGB",
+   "city": "Kuala Lumpur",
+   "address": "Mid Valley City, Menara IGB, Kuala Lumpur 59200",
+   "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Regus Menara Public Gold",
+   "city": "Kuala Lumpur",
+   "address": "No. 249, Jalan Tun Razak, Imbi, Menara Public Gold, Kuala Lumpur 50400",
+   "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Regus Plaza Mont Kiara",
+   "city": "Kuala Lumpur",
+   "address": "No.2, Jalan Kiara, Mont Kiara, Plaza Mont Kiara, Kuala Lumpur 50480",
+   "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Regus Regal House",
+   "city": "Kuala Lumpur",
+   "address": "No.1, Jalan U Thant, Regal House, Kuala Lumpur 55000",
+   "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Regus Solaris Mont Kiara Block L",
+   "city": "Kuala Lumpur",
+   "address": "2, Jalan Solaris Mont Kiara, Solaris Mont Kiara Block L, Kuala Lumpur 50480",
+   "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Regus The Gardens South Tower",
+   "city": "Kuala Lumpur",
+   "address": "Mid Valley City, The Gardens South Tower, Kuala Lumpur 59200",
+   "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Regus The Horizon",
+   "city": "Kuala Lumpur",
+   "address": "8, Jalan Kerinchi, The Horizon, Kuala Lumpur 59200",
+   "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Regus Tribeca",
+   "city": "Kuala Lumpur",
+   "address": "No 215, Jalan Imbi, Tribeca, Kuala Lumpur 55100",
+   "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Regus Visio Tower",
+   "city": "Kuala Lumpur",
+   "address": "Sunway Visio Tower Lingkaran SV, Sunway Velocity, Visio Tower, Kuala Lumpur 55100",
+   "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Regus Wisma Hamzah Kwong Hing",
+   "city": "Kuala Lumpur",
+   "address": "No.1, Lebuh Ampang, Wisma Hamzah Kwong Hing, Kuala Lumpur 50100",
+   "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Signature Menara Merdeka 118",
+   "city": "Kuala Lumpur",
+   "address": "Signature Menara Merdeka 118, Menara Merdeka 118, Kuala Lumpur 50118",
+   "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Spaces Menara Prestige",
+   "city": "Kuala Lumpur",
+   "address": "No. 1, Jalan Pinang, Menara Prestige, Kuala Lumpur 50450",
+   "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Spaces Platinum Sentral",
+   "city": "Kuala Lumpur",
+   "address": "Lot G02-G07, Level 3, Jalan Stesen Sentral 2, Platinum Sentral, Kuala Lumpur 50470",
+   "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Spaces Republik TTDI",
+   "city": "Kuala Lumpur",
+   "address": "Jalan Tun Mohd Fuad 3, Taman Tun Dr Ismail, Republik TTDI, Kuala Lumpur 60000",
+   "website": "https://www.regus.com/en/my/kuala-lumpur/coworking",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "WORQ KLCC",
+   "city": "Kuala Lumpur",
+   "address": "Level 6, Wisma UOA 2, 21 Jalan Pinang, Kuala Lumpur 50450",
+   "website": "https://worq.space/location/klcc/",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "WORQ Menara Shell @ KL Sentral",
+   "city": "Kuala Lumpur",
+   "address": "Level 10, Menara Shell, 211 Jalan Tun Sambanthan, Kuala Lumpur 50470",
+   "website": "https://worq.space/location/menara-shell-kl-sentral/",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "WORQ TTDI",
+   "city": "Kuala Lumpur",
+   "address": "Lot 3A-01A, Level 3A, Glo Damansara Shopping Mall, 699 Jalan Damansara, Kuala Lumpur 60000",
+   "website": "https://worq.space/location/ttdi/",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "WORQ Well KL Eco City",
+   "city": "Kuala Lumpur",
+   "address": "Level 2, Mercu Aspire Corporate Tower, KL Eco City, Kuala Lumpur 59200",
+   "website": "https://worq.space/location/kl-eco-city/",
+   "batch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Level Up: Social Hub",
+   "city": "Siem Reap",
+   "address": "Plus code 9V24+55X, Krong Siem Reap",
+   "website": null,
+   "batch": "2026-12-14-coworkings-cafes.json"
+  },
+  {
+   "name": "Bang Bang Bakery",
+   "city": "Siem Reap",
+   "address": "Taphul Road, Siem Reap",
+   "website": null,
+   "batch": "2026-12-14-coworkings-cafes.json"
+  },
+  {
+   "name": "The Source Cafe",
+   "city": "Siem Reap",
+   "address": "Taphul Road, Siem Reap 17252",
+   "website": null,
+   "batch": "2026-12-14-coworkings-cafes.json"
+  },
+  {
+   "name": "BROWN Roastery BKK1",
+   "city": "Phnom Penh",
+   "address": "BKK1, Phnom Penh",
+   "website": null,
+   "batch": "2026-12-14-coworkings-cafes.json"
+  },
+  {
+   "name": "Selapak Coffee and Eatery",
+   "city": "Phnom Penh",
+   "address": "Toul Tom Poung, Phnom Penh",
+   "website": null,
+   "batch": "2026-12-14-coworkings-cafes.json"
+  },
+  {
+   "name": "Smart Startup Space",
+   "city": "Phnom Penh",
+   "address": "1st floor, Connexion Building, Koh Pich, Phnom Penh",
+   "website": "https://smart.com.kh/smart-startup-space",
+   "batch": "2026-12-14-coworkings-cafes.json"
+  },
+  {
+   "name": "Hummus House",
+   "city": "Phnom Penh",
+   "address": "Preah Sisowath Quay, Phnom Penh",
+   "website": null,
+   "batch": "2026-12-14-coworkings-cafes.json"
+  },
+  {
+   "name": "Regus Exchange Square",
+   "city": "Phnom Penh",
+   "address": "14th Floor, Building #19&20, Street 106, Exchange Square, Phnom Penh 12202",
+   "website": "https://www.regus.com/en-us/cambodia/phnom-penh/exchange-square-5043",
+   "batch": "2026-12-14-coworkings-cafes.json"
+  },
+  {
+   "name": "UnionSPACE Thong Lo",
+   "city": "Bangkok",
+   "address": "808/2-3 Thong Lo, Khlong Tan Nuea, Watthana, Bangkok 10110",
+   "website": "https://unionspace.co.th/workpod/",
+   "batch": "2026-12-14-coworkings-cafes.json"
+  },
+  {
+   "name": "UnionSPACE Silom",
+   "city": "Bangkok",
+   "address": "Charn Issara Tower 1, Ground Floor, Unit 47, 942 Rama IV Rd, Bang Rak, Bangkok 10500",
+   "website": "https://unionspace.co.th/workpod/",
+   "batch": "2026-12-14-coworkings-cafes.json"
+  },
+  {
+   "name": "Launchpad Silom",
+   "city": "Bangkok",
+   "address": "139 Pan Road, Silom, Bang Rak, Bangkok 10500",
+   "website": "https://www.launchpad.co.th/",
+   "batch": "2026-12-14-coworkings-cafes.json"
+  },
+  {
+   "name": "Ink & Lion Cafe",
+   "city": "Bangkok",
+   "address": "1, 7 Ekkamai 2 Alley, Phra Khanong Nuea, Watthana, Bangkok 10110",
+   "website": null,
+   "batch": "2026-12-14-coworkings-cafes.json"
+  },
+  {
+   "name": "Draftboard",
+   "city": "Bangkok",
+   "address": "26 Chitlom Alley, Chitlom, Bangkok 10330",
+   "website": null,
+   "batch": "2026-12-14-coworkings-cafes.json"
+  },
+  {
+   "name": "Be Productive Lamai",
+   "city": "Koh Samui",
+   "address": "145/1 Maret, Ko Samui, Surat Thani 84310",
+   "website": null,
+   "batch": "2026-12-14-coworkings-cafes.json"
+  },
+  {
+   "name": "Organic Coworking Club Amy Village",
+   "city": "Koh Samui",
+   "address": "99/13 Moo 6, Hat Lamai Road, Maret, Ko Samui, Surat Thani 84310",
+   "website": null,
+   "batch": "2026-12-14-coworkings-cafes.json"
+  },
+  {
+   "name": "A KEEN HOUSE",
+   "city": "Bangkok",
+   "address": "4 Soi Sukjai Sukhumvit 40, Khwaeng Phra Khanong, Khet Khlong Toei, Krung Thep Maha Nakhon 10110, Thailand",
+   "website": null,
+   "batch": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Artis Coffee Bangkok",
+   "city": "Bangkok",
+   "address": "390, 20 Soi Sukhumvit 18, Khwaeng Khlong Toei, Khet Khlong Toei, Krung Thep Maha Nakhon 10110, Thailand",
+   "website": null,
+   "batch": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "BARTELS Sathorn - Sourdough Sandwiches, Coffee & Juicery",
+   "city": "Bangkok",
+   "address": "167, 4-6 Soi Sathon 3, Khwaeng Thung Maha Mek, Khet Sathon, Krung Thep Maha Nakhon 10120, Thailand",
+   "website": "https://www.bartelsinternational.com/",
+   "batch": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "BARTELS Sukhumvit",
+   "city": "Bangkok",
+   "address": "760/1 Sukhumvit Rd, 10110, Bangkok",
+   "website": "https://www.bartelsinternational.com/",
+   "batch": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Better Moon cafe x Refill Station",
+   "city": "Bangkok",
+   "address": "Better Moon Cafe, 2031 Soi Sukhumvit 77/1, 10260, Bangkok",
+   "website": null,
+   "batch": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Aperture",
+   "city": "Kuala Lumpur",
+   "address": "12A, Lorong Datuk Sulaiman 1, Taman Tun Dr Ismail, 60000 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
+   "website": null,
+   "batch": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Beyondto Co.",
+   "city": "Kuala Lumpur",
+   "address": "N-1-5, Plaza Damas, Jalan Sri Hartamas 1, Taman Sri Hartamas, 50480 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
+   "website": "https://www.beyondto.co/",
+   "batch": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Blackbixon Cafe & Restaurant - Jalan Inai",
+   "city": "Kuala Lumpur",
+   "address": "17 Jalan Inai, Off, Jln Imbi, Imbi, 55100 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
+   "website": "https://blackbixoncafe.com/",
+   "batch": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Cafe:in House",
+   "city": "Kuala Lumpur",
+   "address": "Unit 1-01, Mercu, 8, Jalan Cendana, Kampung Baru, 50250 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
+   "website": null,
+   "batch": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Café 247",
+   "city": "Koh Samui",
+   "address": "209 209 / 1-2 หมู่ที่ 2 ตำบล บ่อผุด Tambon Bo Put, Amphoe Ko Samui, Chang Wat Surat Thani 84320, Thailand",
+   "website": null,
+   "batch": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Coffee Farm",
+   "city": "Koh Samui",
+   "address": "9/38 บ่อผุด Tambon Bo Put, Amphoe Ko Samui, Chang Wat Surat Thani 84320, Thailand",
+   "website": null,
+   "batch": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "GOODTHINGS Cafe & Hotel",
+   "city": "Koh Samui",
+   "address": "1/3 Moo 1, Bo Phut, Koh Samui, Surat Thani 84320, Thailand",
+   "website": null,
+   "batch": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "CEO SUITE – Menara Maxis 26th Floor",
+   "city": "Kuala Lumpur",
+   "address": "26th Floor, Menara Maxis, Kuala Lumpur City Centre, Kuala Lumpur 50088, Malaysia",
+   "website": "https://www.ceosuite.com/locations/kuala-lumpur-maxis-26th/",
+   "batch": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "CEO SUITE – Menara Maxis 36th Floor",
+   "city": "Kuala Lumpur",
+   "address": "36th Floor, Menara Maxis, Kuala Lumpur City Centre, Kuala Lumpur 50088, Malaysia",
+   "website": "https://www.ceosuite.com/locations/kuala-lumpur-maxis-36th/",
+   "batch": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Seaview Coworking",
+   "city": "Da Nang",
+   "address": "32 Ha Chuong, Phuoc My, Son Tra, Da Nang",
+   "website": "https://seaviewcoworkingdanang.com",
+   "batch": "2026-12-15-da-nang.json"
+  },
+  {
+   "name": "Coworking Danang",
+   "city": "Da Nang",
+   "address": "28 Tran Van Thanh, Khue My, Ngu Hanh Son, Da Nang",
+   "website": "https://coworkingdanang.com/",
+   "batch": "2026-12-15-da-nang.json"
+  },
+  {
+   "name": "Hana's Coworking",
+   "city": "Da Nang",
+   "address": "69 Bui Ta Han, Khue My, Ngu Hanh Son, Da Nang",
+   "website": "https://hanacoworkingdanang.com",
+   "batch": "2026-12-15-da-nang.json"
+  },
+  {
+   "name": "ACE Coworking",
+   "city": "Da Nang",
+   "address": "12 Tran Van Du, Bac My An, Ngu Hanh Son, Da Nang",
+   "website": "https://acecoworking.vn",
+   "batch": "2026-12-15-da-nang.json"
+  },
+  {
+   "name": "The Embassy Coworking Space",
+   "city": "Da Nang",
+   "address": "83 Tran Phu, Hai Chau, Da Nang",
+   "website": null,
+   "batch": "2026-12-15-da-nang.json"
+  },
+  {
+   "name": "Enosta Space",
+   "city": "Da Nang",
+   "address": "16-18 An Nhon 3, Son Tra, Da Nang",
+   "website": "https://enostaspace.com/co-working/",
+   "batch": "2026-12-15-da-nang.json"
+  },
+  {
+   "name": "HIVE Da Nang",
+   "city": "Da Nang",
+   "address": "48 An Thuong 5, Bac My An, Ngu Hanh Son, Da Nang",
+   "website": "https://hivedanang.carrd.co",
+   "batch": "2026-12-15-da-nang.json"
+  },
+  {
+   "name": "Common Ground Ploenchit",
+   "city": "Bangkok",
+   "address": "Canvas Building, Phloen Chit Road, Lumphini, Pathum Wan, Bangkok 10330",
+   "website": "https://thehive.com/thailand/ploenchit/",
+   "batch": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Industrious Park Silom",
+   "city": "Bangkok",
+   "address": "Levels 29–30, Park Silom, 1 Convent Road, Silom, Bang Rak, Bangkok 10500",
+   "website": "https://www.industriousoffice.com/en-GB/locations/1-convent-road-silom-bangrak-bangkok",
+   "batch": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "The Urban Office Quant Sukhumvit 25",
+   "city": "Bangkok",
+   "address": "Level 6, Quant Building, 2 Soi Sukhumvit 25, Khlong Toei Nuea, Watthana, Bangkok 10110",
+   "website": "https://www.theurbanoffice.com/locations/",
+   "batch": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "The Urban Office Summer Point",
+   "city": "Bangkok",
+   "address": "Level 2, Summer Point Building, 7 Sukhumvit 69 Road, Phra Khanong Nuea, Watthana, Bangkok 10110",
+   "website": "https://www.theurbanoffice.com/locations/",
+   "batch": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "HQ SPE Tower",
+   "city": "Bangkok",
+   "address": "10th floor, SPE Tower, 252 Phahonyothin Road, Sam Sen Nai, Phaya Thai, Bangkok 10400",
+   "website": "https://www.spacesworks.com/en/th/phaya-thai/coworking",
+   "batch": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "cocon coworking space",
+   "city": "Bangkok",
+   "address": "3/F The Seasons Mall, 899 Phahonyothin Road, Phaya Thai, Bangkok 10400",
+   "website": null,
+   "batch": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Chosan Coffee",
+   "city": "Koh Samui",
+   "address": "127/78 Moo 3, Maret, Koh Samui, Surat Thani 84310",
+   "website": null,
+   "batch": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Double T Samui",
+   "city": "Koh Samui",
+   "address": "215/19 Moo 3, Mae Nam, Koh Samui, Surat Thani 84320",
+   "website": null,
+   "batch": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "ACCEA CAFÉ Plaza Sentral",
+   "city": "Kuala Lumpur",
+   "address": "Unit 4-1-1, Block 4 Level 1, Plaza Sentral, Jalan Stesen Sentral 5, Kuala Lumpur 50470",
+   "website": "https://cafe.accea.com.my/",
+   "batch": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "The Hive Bukit KL",
+   "city": "Kuala Lumpur",
+   "address": "68 Kuala Lumpur–Seremban Expressway, Taman Bukit, Kuala Lumpur 57100",
+   "website": "https://commonground.work/malaysia/bukit-kl/",
+   "batch": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Common Ground Damansara Heights",
+   "city": "Kuala Lumpur",
+   "address": "Level 16 Penthouse 16-1, Wisma UOA Damansara II, 6 Changkat Semantan, Bukit Damansara, Kuala Lumpur 50490",
+   "website": "https://commonground.work/malaysia/damansara-heights/",
+   "batch": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Common Ground Mont Kiara",
+   "city": "Kuala Lumpur",
+   "address": "Levels 13 and 13A, Wisma Mont Kiara, 1 Jalan Kiara, Mont Kiara, Kuala Lumpur 50480",
+   "website": "https://commonground.work/mont-kiara/",
+   "batch": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Common Ground KLCC",
+   "city": "Kuala Lumpur",
+   "address": "Level 6, Menara Darussalam, 12 Jalan Pinang, Kuala Lumpur 50450",
+   "website": "https://commonground.work/malaysia/klcc/",
+   "batch": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Common Ground Bangsar South",
+   "city": "Kuala Lumpur",
+   "address": "Levels 1 and 2, Tower 3, Avenue 7, Horizon 2, Bangsar South City, Kuala Lumpur 59200",
+   "website": "https://www.commonground.work/malaysia/bangsar-south/",
+   "batch": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Colony KL Eco City",
+   "city": "Kuala Lumpur",
+   "address": "Levels 16–20, Boutique Office 1 (B-O1-D), Menara 2, 3 Jalan Bangsar, KL Eco City, Kuala Lumpur 59200",
+   "website": "https://colony.work/",
+   "batch": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json"
+  },
+  {
+   "name": "Daughters of Cambodia Cafe",
+   "city": "Phnom Penh",
+   "address": "321 Preah Sisowath Quay, Phnom Penh",
+   "website": null,
+   "batch": "2026-12-16-cambodia-friends.json"
+  },
+  {
+   "name": "The Village Bakery Cafe",
+   "city": "Siem Reap",
+   "address": "575 Hap Guan Street, Siem Reap",
+   "website": null,
+   "batch": "2026-12-16-cambodia-friends.json"
+  },
+  {
+   "name": "Fame Cafe Wat Bo",
+   "city": "Siem Reap",
+   "address": "Wat Bo Street, Siem Reap",
+   "website": null,
+   "batch": "2026-12-16-cambodia-friends.json"
+  },
+  {
+   "name": "Cafista Siem Reap",
+   "city": "Siem Reap",
+   "address": "Wat Bo Road, Siem Reap",
+   "website": null,
+   "batch": "2026-12-16-cambodia-friends.json"
+  },
+  {
+   "name": "1961 Coffee and Art Space",
+   "city": "Siem Reap",
+   "address": "9VC7+6FW, Siem Reap",
+   "website": null,
+   "batch": "2026-12-16-cambodia-friends.json"
+  },
+  {
+   "name": "Jumrok Cafe",
+   "city": "Siem Reap",
+   "address": "Street 27, Siem Reap",
+   "website": null,
+   "batch": "2026-12-16-cambodia-friends.json"
+  },
+  {
+   "name": "Coworking Space Da Nang Airport",
+   "city": "Da Nang",
+   "address": "208 Nguyen Tri Phuong, Thac Gian, Thanh Khe, Da Nang",
+   "website": "https://www.csdn.coffee/",
+   "batch": "2026-12-16-cambodia-friends.json"
+  },
+  {
+   "name": "Nomads Coworking Da Nang",
+   "city": "Da Nang",
+   "address": "57A Le Loi, Thach Thang, Hai Chau, Da Nang",
+   "website": null,
+   "batch": "2026-12-16-cambodia-friends.json"
+  },
+  {
+   "name": "JustCo Samyan Mitrtown",
+   "city": "Bangkok",
+   "address": "944 Rama 4 Road, Floor 24-27, Mitrtown Office Tower, Wangmai, Pathumwan, Bangkok 10330",
+   "website": "https://www.justcoglobal.com/districts/samyan/",
+   "batch": "2026-12-16-cambodia-friends.json"
+  },
+  {
+   "name": "Merchant's Lane",
+   "city": "Kuala Lumpur",
+   "address": "150 Jalan Petaling, 50000 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-12-20-osm-pins.json"
+  },
+  {
+   "name": "Pokok KL",
+   "city": "Kuala Lumpur",
+   "address": "Block B, MAHSA Avenue, Jalan Ilmu, 59100 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-12-20-osm-pins.json"
+  },
+  {
+   "name": "Breakfast Thieves",
+   "city": "Kuala Lumpur",
+   "address": "29-5 Jalan Riong, Bangsar, 59100 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-12-20-osm-pins.json"
+  },
+  {
+   "name": "Transparent Coffee",
+   "city": "Kuala Lumpur",
+   "address": "Sam Mansion Flat, Jalan Tuba, Kampung Attap, 50460 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-12-20-osm-pins.json"
+  },
+  {
+   "name": "VCR",
+   "city": "Kuala Lumpur",
+   "address": "2 Jalan Galloway, Bukit Bintang, 50150 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-12-20-osm-pins.json"
+  },
+  {
+   "name": "LOKL Coffee Co",
+   "city": "Kuala Lumpur",
+   "address": "30 Jalan Tun H.S. Lee, 50000 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-12-20-osm-pins.json"
+  },
+  {
+   "name": "Superluna KL",
+   "city": "Kuala Lumpur",
+   "address": "Lot G-01, KLEC Mall, 3 Jalan Bangsar, 59200 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-12-20-osm-pins.json"
+  },
+  {
+   "name": "Bean Brothers KL",
+   "city": "Kuala Lumpur",
+   "address": "G-1, The LINC, 360 Jalan Tun Razak, 50400 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-12-20-osm-pins.json"
+  },
+  {
+   "name": "Feeka Coffee Roasters",
+   "city": "Kuala Lumpur",
+   "address": "19 Jalan Mesui, 50200 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-12-20-osm-pins.json"
+  },
+  {
+   "name": "Pucks Coffee",
+   "city": "Kuala Lumpur",
+   "address": "180 Jalan Tun H.S. Lee, 50000 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-12-20-osm-pins.json"
+  },
+  {
+   "name": "Kofi by 77",
+   "city": "Kuala Lumpur",
+   "address": "Shoplot 7, Vista Kiara, 3 Jalan Kiara, 50480 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-12-20-osm-pins.json"
+  },
+  {
+   "name": "Collective",
+   "city": "Kuala Lumpur",
+   "address": "E-GF-01, Block E, The Five @ KPD, Jalan Dungun, 50490 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-12-20-osm-pins.json"
+  },
+  {
+   "name": "Coffee Collective Samui",
+   "city": "Koh Samui",
+   "address": "70/38 Moo 1, Maenam, Ko Samui, Surat Thani 84330",
+   "website": null,
+   "batch": "2026-12-20-osm-pins.json"
+  },
+  {
+   "name": "Monkey Coffee Cup",
+   "city": "Kuala Lumpur",
+   "address": "117, Jalan Aminuddin Baki, Taman Tun Dr Ismail, 60000 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-12-20-osm-pins.json"
+  },
+  {
+   "name": "Urban Daybreak",
+   "city": "Kuala Lumpur",
+   "address": "11, Jalan Telawi 5, Bangsar, 59100 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-12-20-osm-pins.json"
+  },
+  {
+   "name": "Since Then",
+   "city": "Kuala Lumpur",
+   "address": "6, Jalan Liku, Bangsar, 59100 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-12-20-osm-pins.json"
+  },
+  {
+   "name": "Doña Bakehouse",
+   "city": "Kuala Lumpur",
+   "address": "L1-01, TSLAW Tower, 39 Jalan Kamuning, Imbi, 55100 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-12-20-osm-pins.json"
+  },
+  {
+   "name": "Mingle Cafe",
+   "city": "Kuala Lumpur",
+   "address": "55 Jalan Sultan, City Centre, 50000 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-12-20-osm-pins.json"
+  },
+  {
+   "name": "Lachér Patisserie",
+   "city": "Kuala Lumpur",
+   "address": "LG 01-02, Menara The MET, Jalan Dutamas 2, Mont Kiara, 50480 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-12-20-osm-pins.json"
+  },
+  {
+   "name": "Grumpy Bagels",
+   "city": "Kuala Lumpur",
+   "address": "5, Jalan Kamuning, off Jalan Imbi, 55100 Kuala Lumpur",
+   "website": null,
+   "batch": "2026-12-20-osm-pins.json"
+  },
+  {
+   "name": "About Cafe",
+   "city": "Koh Samui",
+   "address": "160/1 Moo 1, Mae Nam, Ko Samui, Surat Thani 84330",
+   "website": null,
+   "batch": "2026-12-20-osm-pins.json"
+  },
+  {
+   "name": "Impact Hub Phnom Penh",
+   "city": "Phnom Penh",
+   "address": "#65 Street 123, Tuol Tompoung 1, Chamkar Mon, Phnom Penh",
+   "website": "https://phnompenh.impacthub.net/",
+   "batch": "2026-12-20-osm-pins.json"
+  },
+  {
+   "name": "Colony KLCC",
+   "city": "Kuala Lumpur",
+   "address": "Vipod Residences, 6 Jalan Kia Peng, 50450 Kuala Lumpur",
+   "website": "https://colony.work/",
+   "batch": "2026-12-20-osm-pins.json"
+  },
+  {
+   "name": "F CAFE",
+   "city": "Kuala Lumpur",
+   "address": "16, Jalan Liku, 1st Floor, Off, Jalan Riong, Bangsar, 59100 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
+   "website": null,
+   "batch": "2026-12-20-osm-pins.json"
+  },
+  {
+   "name": "Aperture",
+   "city": "Kuala Lumpur",
+   "address": "12A, Lorong Datuk Sulaiman 1, Taman Tun Dr Ismail, 60000 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
+   "website": null,
+   "batch": "2026-12-20-osm-pins.json"
+  },
+  {
+   "name": "Cafe:in House",
+   "city": "Kuala Lumpur",
+   "address": "Unit 1-01, Mercu, 8, Jalan Cendana, Kampung Baru, 50250 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
+   "website": null,
+   "batch": "2026-12-20-osm-pins.json"
+  },
+  {
+   "name": "Coworking Danang",
+   "city": "Da Nang",
+   "address": "28 Tran Van Thanh, Khue My, Ngu Hanh Son, Da Nang",
+   "website": "https://coworkingdanang.com/",
+   "batch": "2026-12-20-osm-pins.json"
+  }
+ ],
+ "reviewPath": "reconciliation-2026-12-26.json",
+ "previousReviewPaths": [
+  "reconciliation-2026-12-23.json",
+  "reconciliation-2026-12-24.json",
+  "reconciliation-2026-12-25.json"
+ ]
 }

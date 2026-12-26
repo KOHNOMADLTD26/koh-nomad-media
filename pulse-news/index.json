@@ -1,6 +1,273 @@
 {
- "updated": "2026-12-25T06:00:00Z",
+ "updated": "2026-12-26T06:00:00Z",
  "articles": [
+  {
+   "slug": "news-2026-12-26-things-todo-app-chatgpt-claude",
+   "published": "2026-12-26",
+   "reviewed": "26 December 2026",
+   "title": "Your to-do list can now talk to ChatGPT and Claude",
+   "description": "Things, a favourite Apple to-do app, opens up to AI assistants in public beta. What it does, and what to check before you connect it.",
+   "intro": "You talk through a plan with an AI, then retype every step into your to-do app. Things now offers a way to skip that second part.",
+   "image": "https://images.pexels.com/photos/3832031/pexels-photo-3832031.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "sections": [
+    {
+     "heading": "What is new",
+     "paragraphs": [
+      "Things, which Apple named its Mac App of the Year for 2026, has added support for MCP, the standard that lets AI apps use other tools. In public beta, an assistant such as ChatGPT or Claude can create to-dos, organise projects and see what is scheduled or done.",
+      "There are two ways to connect. A local server runs on your Mac and gives the AI full access to your Things data. A cloud server works with mobile AI apps too; TechCrunch reports that it cannot read your Things data, only add or edit items during a chat. You need Things 3.26."
+     ]
+    },
+    {
+     "heading": "What it means for you",
+     "paragraphs": [
+      "The useful moment is the end of a conversation. Ask for the plan as dated tasks and send them to your list while the idea is fresh.",
+      "Not on Things? Todoist, Notion, Asana and ClickUp support MCP too, so check the tool you already pay for before you switch. We have not tested this beta ourselves."
+     ],
+     "links": [
+      {
+       "label": "More from Pulse",
+       "href": "/guides"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Check whether your current to-do app supports MCP",
+    "Choose the connection with the least access you need",
+    "Read what the AI added before you rely on it"
+   ],
+   "sources": [
+    {
+     "label": "TechCrunch – Popular to-do app Things now works with ChatGPT and Claude",
+     "href": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+    }
+   ]
+  },
+  {
+   "slug": "news-2026-12-26-spain-delivery-riders-strike-glovo-uber-eats",
+   "published": "2026-12-26",
+   "reviewed": "26 December 2026",
+   "title": "Spain's delivery riders strike over Christmas and New Year",
+   "description": "Glovo, Uber Eats and Just Eat riders in Spain stopped for 33 hours, with a second strike set for 1 January. The lesson for small food businesses.",
+   "intro": "If your restaurant depends on delivery apps, a strike on a holiday shows how much of your day is in someone else's hands.",
+   "image": "https://images.pexels.com/photos/4392040/pexels-photo-4392040.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "sections": [
+    {
+     "heading": "What is happening",
+     "paragraphs": [
+      "The union CCOO called a strike from midnight on 25 December to 9am on 26 December. A second one is planned from midnight on 1 January to 9am on 2 January. The union says the call covers more than 45,000 workers.",
+      "Riders are asking for €0.26 per kilometre for the full distance of each order, plus extra pay for night work and bad weather. They also want clear rules on how the apps assign orders. CCOO accuses Glovo of suspending service in some areas and has complained to the labour inspectorate."
+     ]
+    },
+    {
+     "heading": "What it means for you",
+     "paragraphs": [
+      "In Spain over New Year? Book a table or shop for food before the evening of 31 December instead of counting on an app.",
+      "If you run a café or a small kitchen anywhere, keep one way for customers to order from you directly. A phone number, a message line or a pick-up shelf is enough to start."
+     ],
+     "links": [
+      {
+       "label": "More from Pulse",
+       "href": "/guides"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "In Spain, plan your 1 January meals ahead",
+    "Give customers one direct way to order",
+    "Work out what share of your sales comes from one app"
+   ],
+   "sources": [
+    {
+     "label": "Euronews – Spain's food delivery strike hits Glovo, Uber Eats and Just Eat at Christmas",
+     "href": "https://www.euronews.com/2026/12/25/spains-food-delivery-strike-hits-glovo-uber-eats-and-just-eat-at-christmas-threatens-new-y"
+    },
+    {
+     "label": "Demócrata – How the strike affects Glovo, Uber Eats and Just Eat",
+     "href": "https://www.democrata.es/en/economy/strike-delivery-riders-christmas-glovo-uber-eats-just-eat/"
+    }
+   ]
+  },
+  {
+   "slug": "news-2026-12-26-card-skimmers-300-payment-pages",
+   "published": "2026-12-26",
+   "reviewed": "26 December 2026",
+   "title": "Card thieves are hiding inside real payment pages",
+   "description": "Researchers found a card-stealing loader on more than 300 genuine payment pages. How to pay more safely, and what to check if you sell online.",
+   "intro": "We are taught to look for fake websites. This time the websites are real, and the theft happens while you type.",
+   "image": "https://images.pexels.com/photos/8938663/pexels-photo-8938663.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "sections": [
+    {
+     "heading": "What researchers found",
+     "paragraphs": [
+      "Guardio Labs found a hidden loader it calls PartyLine on more than 300 payment pages in eight countries. They include pages for parking fines, utility bills, property taxes, tickets and a platform used by over 220 furniture stores.",
+      "The code waits for the card field to appear, then brings in a small program that copies the card number, expiry date and security code. It can also take your name, email, phone and address when the form asks for them."
+     ]
+    },
+    {
+     "heading": "What it means for you",
+     "paragraphs": [
+      "You cannot spot this by looking at the page, so limit what a stolen card is worth. A virtual card, a low spending limit and instant payment alerts all help.",
+      "Selling online? Review every outside script on your checkout page. Guardio's advice is that a checkout page has no reason to open a WebRTC connection (a browser channel made for live calls), so treat one as an incident."
+     ],
+     "links": [
+      {
+       "label": "More from Pulse",
+       "href": "/guides"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Pay with a virtual card or a low-limit card",
+    "Turn on instant alerts for every payment",
+    "If you sell online, remove checkout scripts you do not need"
+   ],
+   "sources": [
+    {
+     "label": "The Hacker News – Hackers plant card-skimming loaders on 300+ payment pages",
+     "href": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
+    }
+   ]
+  },
+  {
+   "slug": "news-2026-12-26-iberia-lost-luggage-data-breach",
+   "published": "2026-12-26",
+   "reviewed": "26 December 2026",
+   "title": "Iberia's lost luggage system was hacked. Watch your inbox",
+   "description": "Names, ticket numbers and routes of some Iberia passengers were exposed. How to tell a real airline message from a scam.",
+   "intro": "A lost bag is stressful enough. For some Iberia passengers, the file about that bag has now been seen by someone else.",
+   "image": "https://images.pexels.com/photos/15923462/pexels-photo-15923462.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "sections": [
+    {
+     "heading": "What was exposed",
+     "paragraphs": [
+      "Someone got into the system Iberia uses to manage lost luggage. The airline began emailing affected customers on 24 December. It says very few people are concerned, but has not given a number.",
+      "The data includes names, emails, phone numbers, ticket numbers, routes, baggage tags and delivery locations. Iberia says that, so far, passwords and card details do not appear to be affected. It has reported the case to the data protection authority."
+     ]
+    },
+    {
+     "heading": "What it means for you",
+     "paragraphs": [
+      "The risk is a very believable message. Someone who knows your flight and your bag tag can write \"your suitcase is ready, pay the delivery fee\" and sound exactly right.",
+      "The same habit works for every airline: do not use the link in the message. Open the airline's app or type its address yourself, then look up your baggage file there."
+     ],
+     "links": [
+      {
+       "label": "More from Pulse",
+       "href": "/guides"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Never pay a baggage fee from a link in a message",
+    "Check your bag's status in the airline's own app",
+    "Do not post photos of your baggage tag or boarding pass"
+   ],
+   "sources": [
+    {
+     "label": "Euronews – Iberia cyberattack exposes passenger data in lost luggage system breach",
+     "href": "https://www.euronews.com/2026/12/25/iberia-cyberattack-exposes-passenger-data-in-lost-luggage-system-breach"
+    }
+   ]
+  },
+  {
+   "slug": "news-2026-12-26-bangkok-new-year-roads-m6-free-tolls",
+   "published": "2026-12-26",
+   "reviewed": "26 December 2026",
+   "title": "Leaving Bangkok for New Year? Free tolls and the days to avoid",
+   "description": "The full M6 motorway is open for free, tolls drop over New Year, and 30 December will be the busiest day out. Plan your trip.",
+   "intro": "Millions of cars leave Bangkok at this time of year. Choosing the right day matters more than choosing the right road.",
+   "image": "https://images.pexels.com/photos/10630324/pexels-photo-10630324.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "sections": [
+    {
+     "heading": "The dates and the roads",
+     "paragraphs": [
+      "Thailand's Transport Ministry expects about 399,000 vehicles to leave Bangkok on 30 December, the busiest day out. The peak coming back is 3 January, with about 390,000.",
+      "The full 196 km of the M6 motorway, from Bang Pa-in to Nakhon Ratchasima, opened on 25 December. It is free, day and night, during a trial for four-wheel vehicles only, with an 80 km/h limit. Motorways 7, 9 and 81 are toll-free from 30 December to 4 January. Three city expressways are free on 31 December and 1 January only."
+     ]
+    },
+    {
+     "heading": "What it means for you",
+     "paragraphs": [
+      "Going to Khao Yai or the northeast by car? The M6 passes Pak Chong, the gateway to the national park. Motorbikes are not allowed on it.",
+      "If your dates are flexible, travel before 30 December and come back after 3 January. If you stay in Bangkok, allow extra time to reach the airport or the bus station on those two days."
+     ],
+     "links": [
+      {
+       "label": "More from Pulse",
+       "href": "/guides"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Avoid leaving Bangkok on 30 December",
+    "Avoid coming back on 3 January",
+    "Save the highway police number: 1193"
+   ],
+   "sources": [
+    {
+     "label": "The Thaiger – New Year 2027 traffic: 12 routes out of Bangkok, M6 opens, tolls free",
+     "href": "https://thethaiger.com/hot-news/transport/new-year-2027-traffic-alternative-routes-bangkok"
+    },
+    {
+     "label": "The Nation – Drivers can use all 196km of the M6 toll-free from Dec 25",
+     "href": "https://www.nationthailand.com/news/40075003"
+    }
+   ]
+  },
+  {
+   "slug": "news-2026-12-26-the-brief",
+   "published": "2026-12-26",
+   "reviewed": "26 December 2026",
+   "title": "The Brief, 26 December",
+   "description": "Today's Pulse in one minute: AI to-do lists, a delivery strike, card theft, an airline breach and Bangkok's New Year roads.",
+   "intro": "The day after Christmas, in five short stories.",
+   "sections": [
+    {
+     "heading": "Today in 5 links",
+     "paragraphs": [
+      "AI: your to-do list joins the chat. Business: riders in Spain stop work. Security: card theft on real websites. Travel: Iberia passengers should watch their inbox. Asia: when to leave Bangkok."
+     ],
+     "links": [
+      {
+       "label": "Things meets ChatGPT and Claude",
+       "href": "/guides/news-2026-12-26-things-todo-app-chatgpt-claude"
+      },
+      {
+       "label": "Delivery riders strike in Spain",
+       "href": "/guides/news-2026-12-26-spain-delivery-riders-strike-glovo-uber-eats"
+      },
+      {
+       "label": "Card thieves on real payment pages",
+       "href": "/guides/news-2026-12-26-card-skimmers-300-payment-pages"
+      },
+      {
+       "label": "Iberia's lost luggage breach",
+       "href": "/guides/news-2026-12-26-iberia-lost-luggage-data-breach"
+      },
+      {
+       "label": "New Year roads out of Bangkok",
+       "href": "/guides/news-2026-12-26-bangkok-new-year-roads-m6-free-tolls"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Turn on alerts for your bank card",
+    "Pick your New Year travel day",
+    "Check airline messages before you click"
+   ],
+   "sources": [
+    {
+     "label": "KOH NOMAD – Pulse",
+     "href": "https://koh-nomad.app/guides"
+    }
+   ]
+  },
   {
    "slug": "news-2026-12-25-dutch-court-meta-smart-glasses",
    "published": "2026-12-25",

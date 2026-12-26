@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-25T06:00:00Z",
+ "updated": "2026-12-26T06:00:00Z",
  "startups": [
+  {
+   "id": "2026-12-25-comilla",
+   "date": "2026-12-25",
+   "name": "Comilla",
+   "tagline": "Type on your Mac by mouthing the words",
+   "why": "Dictate in a quiet café or on a train without making a sound. It reads your lips on your own Mac, and it is free with open source app code. English only.",
+   "url": "https://comilla.app",
+   "domain": "comilla.app",
+   "tag": "Dictation",
+   "intent": "Work",
+   "source": {
+    "label": "Product Hunt · 25 Dec",
+    "href": "https://www.producthunt.com/products/comilla"
+   }
+  },
+  {
+   "id": "2026-12-25-pushary",
+   "date": "2026-12-25",
+   "name": "Pushary",
+   "tagline": "AI agents ask you before the big steps",
+   "why": "If an AI agent works while you are out, it can ask your phone before it sends an email or spends money. You tap yes or no.",
+   "url": "https://pushary.com",
+   "domain": "pushary.com",
+   "tag": "AI agents",
+   "intent": "Work",
+   "source": {
+    "label": "Product Hunt · 25 Dec",
+    "href": "https://www.producthunt.com/products/pushary"
+   }
+  },
+  {
+   "id": "2026-12-25-hey-mint",
+   "date": "2026-12-25",
+   "name": "HeyMint",
+   "tagline": "A free voice assistant in your Mac's notch",
+   "why": "Ask out loud to find a file, answer a message or take meeting notes. It is open source and runs with your own free Gemini key.",
+   "url": "https://hey-mint.pages.dev",
+   "domain": "hey-mint.pages.dev",
+   "tag": "Voice",
+   "intent": "Work",
+   "source": {
+    "label": "Product Hunt · 25 Dec",
+    "href": "https://www.producthunt.com/products/hey-mint"
+   }
+  },
+  {
+   "id": "2026-12-25-diffkind",
+   "date": "2026-12-25",
+   "name": "Diffkind",
+   "tagline": "Spots API calls that are about to break",
+   "why": "If your product relies on outside services, it warns you when a change could break your code. You can scan a public project for free.",
+   "url": "https://diffkind.com",
+   "domain": "diffkind.com",
+   "tag": "Dev tools",
+   "intent": "Grow",
+   "source": {
+    "label": "Product Hunt · 25 Dec",
+    "href": "https://www.producthunt.com/products/diffkind"
+   }
+  },
   {
    "id": "2026-12-24-21st",
    "date": "2026-12-24",

@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "command": "social_saved_sync",
+  "requestedBy": "Founder",
+  "generatedAt": "2026-12-23T00:26:55Z",
+  "items": [
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Phnom Penh",
+        "url": "https://palacegateapp.com/meeting-space/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Palace Gate Hotel & Residence by EHM",
+        "aliases": [
+          "Palace Gate Hotel & Residence"
+        ],
+        "city": "Phnom Penh",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Chaktomuk",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "No. 10B, St. 264, Sangkat Chaktomuk, Khan Doun Penh, Phnom Penh, Cambodia",
+        "latitude": 11.5584437,
+        "longitude": 104.9315412,
+        "verificationUrl": "https://palacegateapp.com/meeting-space/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5453788624",
+        "website": "https://palacegateapp.com/",
+        "officialInstagram": null,
+        "email": "info@palacegateapp.com",
+        "description": "The hotel offers meeting rooms on Street 264 for business meetings and larger events.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Phnom Penh",
+        "url": "https://patio-hotel.com/map-contact-us.php",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Patio Hotel & Urban Resort",
+        "aliases": [
+          "Patio Hotel"
+        ],
+        "city": "Phnom Penh",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "BKK1",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "134Z, St. 51 (Pasteur), BKK1, Phnom Penh, Cambodia",
+        "latitude": 11.5544493,
+        "longitude": 104.92681695,
+        "verificationUrl": "https://patio-hotel.com/facilities.php",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/373415419",
+        "website": "https://patio-hotel.com/",
+        "officialInstagram": null,
+        "email": "info@patio-hotel.com",
+        "description": "Patio sits on Pasteur Street in BKK1, just behind the Independence Monument. A business centre is available on site.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Phnom Penh",
+        "url": "https://www.aquariushotel.asia/en/home/location",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Aquarius Hotel & Urban Resort",
+        "aliases": [
+          "Aquarius Hotel"
+        ],
+        "city": "Phnom Penh",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Chakto Mukh",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "No. 5, St. 240, Sangkat Chakto Mukh, Khan Daun Penh, Phnom Penh, Cambodia",
+        "latitude": 11.5594717,
+        "longitude": 104.9264786,
+        "verificationUrl": "https://www.aquariushotel.asia/en/home/meetingroom",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4320846092",
+        "website": "https://www.aquariushotel.asia/",
+        "officialInstagram": null,
+        "email": "info@aquariushotel.asia",
+        "description": "This hotel on Street 240 is within walking distance of the Royal Palace and the National Museum. The meeting room is reserved for hotel guests.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Phnom Penh",
+        "url": "https://hmgrandcentralhotel.com/contact/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "HM Grand Central Hotel",
+        "aliases": [],
+        "city": "Phnom Penh",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Beuong Reang",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "42, Street 208, Village II, Sangkat Beuong Reang, Khan Daun Penh, Phnom Penh, Cambodia",
+        "latitude": 11.5611167,
+        "longitude": 104.9227754,
+        "verificationUrl": "https://hmgrandcentralhotel.com/about-us/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6461420628",
+        "website": "https://hmgrandcentralhotel.com/",
+        "officialInstagram": null,
+        "email": "info@hmgrandcentralhotel.com",
+        "description": "The hotel has an on-site restaurant on Samdach Chakrei Ponn Street in Daun Penh. Guests can use the hotel business centre.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Phnom Penh",
+        "url": "https://www.centralmansions.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Central Mansions",
+        "aliases": [],
+        "city": "Phnom Penh",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Wat Phnom",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "1A, Street 102, Wat Phnom, Daun Penh, Phnom Penh, Cambodia",
+        "latitude": 11.5740646,
+        "longitude": 104.9192755,
+        "verificationUrl": "https://www.centralmansions.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3296461023",
+        "website": "https://www.centralmansions.com/",
+        "officialInstagram": null,
+        "email": "info@centralmansions.com",
+        "description": "Central Mansions combines serviced apartments with a meeting room and an all-day café and bistro.",
+        "confidence": "HIGH"
+      }
+    }
+  ]
+}

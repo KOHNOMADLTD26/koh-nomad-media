@@ -1,0 +1,2149 @@
+{
+  "date": "2026-12-26",
+  "main": "84c99de4cbf13b18e75d0ca8d7418e685e735587",
+  "previous": "reconciliation-2026-12-25.json",
+  "previousHead": "c4ccd50d7db8f41bb756389ebf9a7faa29050a14",
+  "scope": "Indices de l’instantané original. Les préfixes Radar servent au rapprochement en lecture seule. Résoudre l’UUID complet avant toute écriture. Aucun nouvel ID créé. Les sources incluent des essais inaccessibles et des guides, sans valeur de validation à eux seuls. Recherches en anglais et thaï. Conserver le verrou CONTACTED même sans boîte visible.",
+  "rows": [
+    {
+      "row": 0,
+      "ref": "2026-11-22-work-places-2.json#/items/0",
+      "name": "Shaloba Boutique Coffee",
+      "address": "2052/7-9, 2F Salil Riverside Hotel, Charoen Krung 72/1, Wat Phraya Krai, Bang Kho Laem, Bangkok 10120",
+      "city": "Bangkok",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": "aa0d5527",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "final": "EMAIL_PUBLIC_GRAND_PUBLIC",
+      "reason": "Boîte business publique hors automatisation.",
+      "sources": [
+        "https://www.shaloba.com/",
+        "https://www.instagram.com/shaloba.bkk/",
+        "https://baantukdinhotel.com/shaloba/",
+        "https://mpresso.co.th/coffee-story/",
+        "https://www.lemon8-app.com/%40iam.mai.siriboonp/7243280037363991042?region=jp",
+        "https://us.trip.com/moments/detail/bangkok-191-135146573/"
+      ],
+      "radarLookup": {
+        "prefix": "aa0d5527",
+        "requiresExactId": true
+      }
+    },
+    {
+      "row": 1,
+      "ref": "2026-11-22-work-places-2.json#/items/1",
+      "name": "Hansa River House",
+      "address": "1616 Song Wat Road, Samphanthawong, Bangkok 10100",
+      "city": "Bangkok",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": "b589de77",
+      "radar": "CONTACTED",
+      "emailPresent": false,
+      "publicSlug": null,
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "reason": "Déjà contacté sans e-mail affiché, conserver le verrou.",
+      "sources": [
+        "https://www.instagram.com/hansariverhouse/",
+        "https://www.thai2night.com/venue/hansa-river-house",
+        "https://bangkok.biz/business/hansa-river-house",
+        "https://sayhithailand.com/view-restaurants/?pro_id=1778"
+      ],
+      "radarLookup": {
+        "prefix": "b589de77",
+        "requiresExactId": true
+      }
+    },
+    {
+      "row": 2,
+      "ref": "2026-11-22-work-places-2.json#/items/2",
+      "name": "Before Sunset",
+      "address": "2F The Deck, 40/1 Pratu Nok Yung Alley, Phra Nakhon, Bangkok 10200",
+      "city": "Bangkok",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": "4c9eadfb",
+      "radar": "CONTACTED",
+      "emailPresent": false,
+      "publicSlug": null,
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "reason": "Déjà contacté sans e-mail affiché, conserver le verrou.",
+      "sources": [
+        "https://www.instagram.com/beforesunset.bkk/",
+        "https://www.findglocal.com/TH/Bangkok-Yai/110499901872303/Before-Sunset",
+        "https://www.waze.com/live-map/directions/th/krung-thep-maha-nakhon/before-sunset?to=place.ChIJ28Sybv2Z4jARwGxmuwOJbso",
+        "https://app.fourgle.com/contents/64142b54193cd5279b4bc148",
+        "https://www.thailandtravel.or.jp/after-sunrise/",
+        "https://www.khaosanroad.com/places/before-sunset",
+        "https://www.cafestory.in.th/reviews/archive-2024-07-02-before-sunset"
+      ],
+      "radarLookup": {
+        "prefix": "4c9eadfb",
+        "requiresExactId": true
+      }
+    },
+    {
+      "row": 3,
+      "ref": "2026-11-22-work-places-2.json#/items/3",
+      "name": "Floral Café at Napasorn",
+      "address": "67 Chakkraphet Road, Wang Burapha Phirom, Phra Nakhon, Bangkok 10200",
+      "city": "Bangkok",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": "5b543e11",
+      "radar": "CONTACTED",
+      "emailPresent": false,
+      "publicSlug": null,
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "reason": "Déjà contacté sans e-mail affiché, conserver le verrou.",
+      "sources": [
+        "https://www.instagram.com/floralcafe_napasorn/",
+        "https://www.bangkokdesignweek.com/bkkdw2026/program/153768",
+        "https://www.thailandtravel.or.jp/floral-cafe-at-napasorn/",
+        "https://tourismproduct.tourismthailand.org/wp-content/uploads/2022/10/The-Little-Flower.pdf#page=9",
+        "https://www.helloexplorerguide.com/food-2/i/82372748/floral-cafe-napasorn",
+        "https://www.tripniceday.com/en/place/floral-caf%C3%A9-at-napasorn"
+      ],
+      "radarLookup": {
+        "prefix": "5b543e11",
+        "requiresExactId": true
+      }
+    },
+    {
+      "row": 4,
+      "ref": "2026-11-22-work-places-2.json#/items/4",
+      "name": "Hands and Heart Coffee Roasters",
+      "address": "155 Soi Pridi Banomyong 25, Khlong Tan Nuea, Watthana, Bangkok 10110",
+      "city": "Bangkok",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": "cd7b7f37",
+      "radar": "CONTACTED",
+      "emailPresent": false,
+      "publicSlug": null,
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "reason": "Déjà contacté sans e-mail affiché, conserver le verrou.",
+      "sources": [
+        "https://www.instagram.com/handsandheart_coffeeroasters/",
+        "https://www.bkkbrew.com/shop/hands-and-heart-coffee-roasters",
+        "https://bkkbrew.com/shop/hands-and-heart-coffee-roasters",
+        "https://www.wongnai.com/restaurants/294014Jr-hands-and-heart-coffee-roasters",
+        "https://wanderlog.com/bn/list/geoCategory/1523656/bangkok-%E0%A6%8F%E0%A6%B0-%E0%A6%B8%E0%A6%B0-%E0%A6%95%E0%A6%AF%E0%A6%AB",
+        "https://themomentum.co/15-cafes-offering-coffee-delivery/",
+        "https://foodparadise.network/2024/10/28/best-coffee-shops-in-bangkok/"
+      ],
+      "radarLookup": {
+        "prefix": "cd7b7f37",
+        "requiresExactId": true
+      }
+    },
+    {
+      "row": 5,
+      "ref": "2026-11-22-work-places-2.json#/items/5",
+      "name": "Gallery Drip Coffee",
+      "address": "BACC, 939 Rama I Road, Wang Mai, Pathum Wan, Bangkok 10330",
+      "city": "Bangkok",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": "de0f8ec6",
+      "radar": "CONTACTED",
+      "emailPresent": false,
+      "publicSlug": null,
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "reason": "Déjà contacté sans e-mail affiché, conserver le verrou.",
+      "sources": [
+        "https://www.instagram.com/gallerydripcoffee/",
+        "https://www.bacc.or.th/directories/61890",
+        "https://www.bkkbrew.com/brand/gallery-drip-coffee",
+        "https://www.bacc.or.th/en/directories/62255",
+        "https://www.tripniceday.com/en/place/gallery-drip-coffee-%E0%B8%A7%E0%B8%B1%E0%B8%87%E0%B8%9A%E0%B8%B9%E0%B8%A3%E0%B8%9E%E0%B8%B2%E0%B8%A0%E0%B8%B4%E0%B8%A3%E0%B8%A1%E0%B8%A2%E0%B9%8C",
+        "https://www.walk-talk-photo.com/post/family-photos-in-bangkok-with-kids"
+      ],
+      "radarLookup": {
+        "prefix": "de0f8ec6",
+        "requiresExactId": true
+      }
+    },
+    {
+      "row": 6,
+      "ref": "2026-11-22-work-places-2.json#/items/6",
+      "name": "Luka Café",
+      "address": "64/3 Pan Road, Silom, Bang Rak, Bangkok 10500",
+      "city": "Bangkok",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": null,
+      "radar": null,
+      "emailPresent": null,
+      "publicSlug": null,
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "reason": "Luka non isolé par enseigne dans le filtre Bangkok.",
+      "sources": [
+        "https://www.instagram.com/luka.bangkok/",
+        "https://lukabangkok.com/",
+        "https://page.line.me/862xdnfk",
+        "https://thesmartlocal.co.th/luka-cafe-bangkok/",
+        "https://www.eventpop.me/e/88658?aff=evp",
+        "https://www.eventpop.me/e/88361?aff=evp"
+      ]
+    },
+    {
+      "row": 14,
+      "ref": "2026-11-22-work-places.json#/items/1",
+      "name": "Onibus Coffee Bangkok",
+      "address": "Central Park, Rama IV Road, Silom, Bang Rak, Bangkok 10500",
+      "city": "Bangkok",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": "7d6377d3",
+      "radar": "CONTACTED",
+      "emailPresent": false,
+      "publicSlug": null,
+      "final": "EMAIL_PUBLIC_GRAND_PUBLIC",
+      "reason": "Boîte business publique hors automatisation.",
+      "sources": [
+        "https://linktr.ee/onibuscoffee.bkk",
+        "https://www.instagram.com/onibuscoffee_bkk/",
+        "https://www.specialtycoffeemap.com/coffeeshop/onibus-coffee-bangkok_qHrZN1t",
+        "https://www.bkkbrew.com/shop/onibus-coffee",
+        "https://bangkok.biz/business/onibus-coffee-bangkok",
+        "https://bangkokgotme.com/venues/onibus-coffee-bangkok"
+      ],
+      "radarLookup": {
+        "prefix": "7d6377d3",
+        "requiresExactId": true
+      }
+    },
+    {
+      "row": 17,
+      "ref": "2026-11-22-work-places.json#/items/4",
+      "name": "Roast8ry BKK",
+      "address": "25/1 Anuwong Road, Samphanthawong, Bangkok 10100",
+      "city": "Bangkok",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": "478f0fea",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "reason": "Roast BKK et Roast8ry distincts. Ne pas reprendre la boîte du premier.",
+      "sources": [
+        "https://www.instagram.com/roast8ry_bkk/",
+        "https://www.roastbkk.com/contact/",
+        "https://www.roastbkk.com/location/emquartier/",
+        "https://www.youtube.com/watch?v=6eofNW8sr10",
+        "https://bangkok.biz/business/roast8ry-bkk",
+        "https://repository.dusit.ac.th/collections/cc606f01-a90c-4499-8a53-6dc9cba38fbc"
+      ],
+      "radarLookup": {
+        "prefix": "478f0fea",
+        "requiresExactId": true
+      }
+    },
+    {
+      "row": 32,
+      "ref": "2026-11-22-work-places.json#/items/19",
+      "name": "L.O.T. Samui",
+      "address": "Nathon, next to Siam Commercial Bank, Ang Thong, Ko Samui, Surat Thani 84140",
+      "city": "Koh Samui",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": "a46b8292",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "reason": "Aucun e-mail officiel attribuable avec certitude à L.O.T. Samui à cette adresse. Recherche ouverte.",
+      "sources": [
+        "https://www.instagram.com/l.o.t.samui/",
+        "https://th.trip.com/hotels/koh-samui-hotel-detail-2192861/lotus-samui/",
+        "https://lotussamui.com/wp-content/uploads/2022/11/Lotus-Samui-wedding-package-2023.pdf#page=6",
+        "https://th.trip.com/moments/detail/koh-samui-566-133885488/",
+        "https://www.trip.com/moments/poi-nathon-beach-146252067/",
+        "https://my.trip.com/travel-guide/destination/nathon-2032115/?locale=en-my",
+        "https://sa.trip.com/moments/poi-wat-samret-56061563/"
+      ],
+      "radarLookup": {
+        "prefix": "a46b8292",
+        "requiresExactId": true
+      }
+    },
+    {
+      "row": 33,
+      "ref": "2026-11-22-work-places.json#/items/20",
+      "name": "Wonderwall Cafe",
+      "address": "239 Ang Thong Road, Ang Thong, Ko Samui, Surat Thani 84140",
+      "city": "Koh Samui",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": "1ae74b4b",
+      "radar": "CONTACTED",
+      "emailPresent": false,
+      "publicSlug": "wonderwall-cafe",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "reason": "Déjà contacté sans e-mail affiché, conserver le verrou.",
+      "sources": [
+        "https://www.instagram.com/wonderwall_samui/",
+        "https://samui-map.info/listing/wonderwall-cafe/",
+        "https://es.restaurantguru.com/WONDERWALL-CAFE-Ko-Samui",
+        "https://wonderwall-cafe.grubbio.com/",
+        "https://coool.cafe/cafe/wonderwall-cafe-ko-samui",
+        "https://hk.trip.com/moments/theme/destination-koh-samui-566-restaurant-993134/?page=37"
+      ],
+      "radarLookup": {
+        "prefix": "1ae74b4b",
+        "requiresExactId": true
+      }
+    },
+    {
+      "row": 35,
+      "ref": "2026-11-22-work-places.json#/items/22",
+      "name": "Roastery Village",
+      "address": "45 Moo 1, Mae Nam, Ko Samui, Surat Thani 84330",
+      "city": "Koh Samui",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": "8af790a6",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "final": "EMAIL_PUBLIC_GRAND_PUBLIC",
+      "reason": "Boîte officielle Bophut. Vérifier le lien avec 45 Moo 1 Mae Nam.",
+      "sources": [
+        "https://roasteryvillage.com/contact.html",
+        "https://www.instagram.com/roasteryvillage_samui/",
+        "https://roasteryvillage.com/",
+        "https://roasteryvillage.com/people.html",
+        "https://rvprocass.my.canva.site/rv-samui",
+        "https://www.tripadvisor.com/Restaurant_Review-g293918-d23816073-Reviews-Roastery_Village-Ko_Samui_Surat_Thani_Province.html",
+        "https://bigmapthailand.com/highlights/16256/"
+      ],
+      "radarLookup": {
+        "prefix": "8af790a6",
+        "requiresExactId": true
+      }
+    },
+    {
+      "row": 36,
+      "ref": "2026-11-22-work-places.json#/items/23",
+      "name": "Cats Cafe Samui Coffee & Co-Working",
+      "address": "Bophut, Ko Samui, Surat Thani 84320",
+      "city": "Koh Samui",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": null,
+      "radar": null,
+      "emailPresent": null,
+      "publicSlug": null,
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "reason": "Bophut seul ne permet pas d’identifier cette enseigne.",
+      "sources": [
+        "https://www.instagram.com/catscafesamui/",
+        "https://www.andabout.com/place/cats-cafe-samui-coffee-co-working-3321",
+        "https://communikitty.com/catlas/cats-cafe-samui",
+        "https://autoreserve.com/en/restaurants/NBrsUtEtv8F32Xo4RqoR",
+        "https://southeastasiatoday.com/thailand/15-best-cafes-in-koh-samui/",
+        "https://wanderlog.com/es/list/geoCategory/9784/los-mejores-desayunos-y-brunch-en-bophut",
+        "https://life-samui.com/blog-samui-children"
+      ]
+    },
+    {
+      "row": 37,
+      "ref": "2026-11-22-work-places.json#/items/24",
+      "name": "HERE Coffee and Eatery",
+      "address": "Route 4169, Ko Samui, Surat Thani",
+      "city": "Koh Samui",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": null,
+      "radar": null,
+      "emailPresent": null,
+      "publicSlug": null,
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "reason": "Route 4169 insuffisante pour relier les mentions de groupe.",
+      "sources": [
+        "https://www.instagram.com/herecoffeeandeatery/",
+        "https://samui-map.info/listing/here-slow-bar-coffee/",
+        "https://www.samuiairport.com/cafe",
+        "https://www.findglocal.com/TH/Ko-Samui/106701301097718/HERE-Coffee-and-Eatery",
+        "https://samuiservices.com/listing/here-slow-bar-coffee",
+        "https://wanderlog.com/it/list/geoCategory/1806980",
+        "https://wanderlog.com/list/geoCategory/1806980/best-spots-for-croissants-in-bophut"
+      ]
+    },
+    {
+      "row": 45,
+      "ref": "2026-11-30-work-places.json#/items/7",
+      "name": "Khan Space",
+      "address": "83/87 Moo 2, Bo Phut, Ko Samui, Surat Thani 84320",
+      "city": "Koh Samui",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": "04718866",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "reason": "Aucun e-mail officiel attribuable avec certitude à Khan Space à cette adresse. Recherche ouverte.",
+      "sources": [
+        "https://www.instagram.com/khanspace_official/",
+        "https://www.coworker.com/thailand/koh-samui/khan-space",
+        "https://www.samuiairport.com/en/hotel",
+        "https://www.officeriders.com/nl/building/1639164-coworkingruimtes-koh-samui-khan-space",
+        "https://www.bigmaptravel.com/samui/places/trinity-clinic",
+        "https://khanspaceltd.com.cutestat.com/",
+        "https://www.findglocal.com/LB/Tripoli/149782-32"
+      ],
+      "radarLookup": {
+        "prefix": "04718866",
+        "requiresExactId": true
+      }
+    },
+    {
+      "row": 46,
+      "ref": "2026-11-30-work-places.json#/items/8",
+      "name": "Izzy's Coffee",
+      "address": "H26C+JH6, Bo Phut, Ko Samui, Surat Thani 84320",
+      "city": "Koh Samui",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": null,
+      "radar": null,
+      "emailPresent": null,
+      "publicSlug": null,
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "reason": "Izzy’s Specialty Coffee au 105/105 reste à comparer au plus code.",
+      "sources": [
+        "https://www.instagram.com/izzy.coffee/",
+        "https://izzyscoffeesamui.com/visit.html",
+        "https://www.izzyscoffeesamui.com/",
+        "https://samui-map.info/listing/izzys-coffee/",
+        "https://aseannow.com/index.php?sh...ic=19681&st=30%29",
+        "https://izzyscoffee.dropzite.com/",
+        "https://koh-nomad.app/guides/digital-nomad-koh-samui"
+      ]
+    },
+    {
+      "row": 68,
+      "ref": "2026-12-08-batch-7.json#/items/0",
+      "name": "Pinki's Deli",
+      "address": "Room 108, 1st floor, 7/1 Soi Sukhumvit 63, Khlong Tan Nuea, Watthana, Bangkok 10110",
+      "city": "Bangkok",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": "34406163",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "reason": "The Side Project cite Earth Ekkamai mais donne une adresse de bureau Chidlom. Pas de point OSM identifié.",
+      "sources": [
+        "https://www.instagram.com/pinkisdeli.bkk/",
+        "https://fridaybangkok.com/v/pinki-deli",
+        "https://www.timeout.com/bangkok/th/restaurants/pinkis-deli",
+        "https://www.timeout.com/bangkok/restaurants/pinkis-deli",
+        "https://www.thesideproject.studio/",
+        "https://brunchgowhere.com/brunch/bangkok/thonglor-ekkamai/all-day-deli-brunch-pinkis-deli",
+        "https://beanywhere.co/bangkok/restaurants/pinki-s-deli-ekkamai-r8jojlc5pe5c-44b1caac-629b-4957-9a81-22a0b7d9d9f1"
+      ],
+      "radarLookup": {
+        "prefix": "34406163",
+        "requiresExactId": true
+      }
+    },
+    {
+      "row": 71,
+      "ref": "2026-12-08-batch-7.json#/items/3",
+      "name": "Greenlight Cafe",
+      "address": "3/28 Moo 1, Fisherman's Village, Bo Phut, Ko Samui, Surat Thani 84320",
+      "city": "Koh Samui",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": "b9a40213",
+      "radar": "CONTACTED",
+      "emailPresent": true,
+      "publicSlug": "greenlight-cafe",
+      "final": "DÉJÀ_RENSEIGNÉ",
+      "reason": "E-mail affiché, CONTACTED. Ne pas réinviter.",
+      "sources": [
+        "https://www.instagram.com/greenlightcafebarsamui/",
+        "https://www.greenlightsamui.com/contact/",
+        "https://greenlightsamui.com/contact/",
+        "https://www.greenlightsamui.com/restaurant/",
+        "https://greenlightsamui.com/restaurant/",
+        "https://www.arrivalguides.com/en/Travelguide/KOHSAMUI/cafes/greenlight-cafe-128239"
+      ],
+      "radarLookup": {
+        "prefix": "b9a40213",
+        "requiresExactId": true
+      }
+    },
+    {
+      "row": 72,
+      "ref": "2026-12-08-batch-7.json#/items/4",
+      "name": "Boy's Organic Coffee",
+      "address": "30/5 Ban Thongkrut, Taling Ngam, Ko Samui, Surat Thani 84140",
+      "city": "Koh Samui",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": "dc8a6d00",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "reason": "Aucun e-mail officiel attribuable avec certitude à Boy's Organic Coffee à cette adresse. Recherche ouverte.",
+      "sources": [
+        "https://www.arrivalguides.com/en/Travelguide/KOHSAMUI/cafes/boy-s-organic-coffee-39143",
+        "https://www.arrivalguides.com/en/Travelguide/Kohsamui/cafes/boy-s-organic-coffee-39143",
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g1925994-d3431949-Reviews-Boy_s_Organic_Coffee-Taling_Ngam_Ko_Samui_Surat_Thani_Province.html",
+        "https://www.tripadvisor.com.sg/Restaurant_Review-g1925994-d3431949-Reviews-Boy_s_Organic_Coffee-Taling_Ngam_Ko_Samui_Surat_Thani_Province.html"
+      ],
+      "radarLookup": {
+        "prefix": "dc8a6d00",
+        "requiresExactId": true
+      }
+    },
+    {
+      "row": 91,
+      "ref": "2026-12-08-five-cities.json#/items/13",
+      "name": "Bao Bao Cafe",
+      "address": "203/4 Tambon Mae Nam, Ko Samui, Surat Thani 84330",
+      "city": "Koh Samui",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": "5628ec0f",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "reason": "Point 7114441885 au 203/4. E-mail lu dans un annuaire uniquement.",
+      "sources": [
+        "https://www.goatsontheroad.com/coworking-spaces-in-koh-samui-cafes/",
+        "https://baobao.cafe/",
+        "https://www.thaithurkic.com/bao-bao-asian-eatery-098-831-7657",
+        "https://baobao.cafe/about",
+        "https://www.tripadvisor.com/Restaurant_Review-g1182465-d15632341-Reviews-Bao_Bao_Asian_Eatery-Mae_Nam_Ko_Samui_Surat_Thani_Province.html",
+        "https://profile.pics/comedy-cheat-codes",
+        "https://leisuredoc.auroratravel.asia/Upload/files/thailand-restaurant-95205082025-330.pdf#page=6",
+        "https://www.openstreetmap.org/node/7114441885"
+      ],
+      "radarLookup": {
+        "prefix": "5628ec0f",
+        "requiresExactId": true
+      }
+    },
+    {
+      "row": 92,
+      "ref": "2026-12-08-five-cities.json#/items/14",
+      "name": "Zone6 Coworking",
+      "address": "27/12-13 Moo 4, Bangrak Beach, Ko Samui, Surat Thani 84320",
+      "city": "Koh Samui",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": "9c506e1d",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "reason": "Aucun e-mail officiel attribuable avec certitude à Zone6 Coworking à cette adresse. Recherche ouverte.",
+      "sources": [
+        "https://www.goatsontheroad.com/coworking-spaces-in-koh-samui-cafes/",
+        "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/thailand/samui/contact/",
+        "https://www.kayak.sg/Ko-Samui-Hotels-2W-Beach-Hostel-Koh-Samui.2230503.ksp",
+        "https://www.momondo.com/hotels/ko-samui/Zone6-Coworking-Beach-Apartment.mhd2230503.ksp",
+        "https://www.trip.com/hotels/koh-samui-hotel-detail-2511082/zone6-coworking-beach-apartment/",
+        "https://www.kayak.ae/Ko-Samui-Hotels-2W-Beach-Hostel-Koh-Samui.2230503.ksp",
+        "https://www.zenhotels.com/hotel/en-vn/thailand/ko_samui/mid6382131/2w_beach_hostel_koh_samui/"
+      ],
+      "radarLookup": {
+        "prefix": "9c506e1d",
+        "requiresExactId": true
+      }
+    },
+    {
+      "row": 93,
+      "ref": "2026-12-08-five-cities.json#/items/15",
+      "name": "The Jungle Club",
+      "address": "44/11 Soi Panyadee, Bo Phut, Ko Samui, Surat Thani 84320",
+      "city": "Koh Samui",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": "d17894d3",
+      "radar": "CONTACTED",
+      "emailPresent": true,
+      "publicSlug": "the-jungle-club-samui",
+      "final": "DÉJÀ_RENSEIGNÉ",
+      "reason": "E-mail affiché, CONTACTED. Ne pas réinviter.",
+      "sources": [
+        "https://www.goatsontheroad.com/coworking-spaces-in-koh-samui-cafes/",
+        "https://www.jungleclubsamui.com/contact/",
+        "https://www.jungleclubsamui.com/",
+        "https://old.jungleclubsamui.com/contact.html",
+        "https://old.jungleclubsamui.com/"
+      ],
+      "radarLookup": {
+        "prefix": "d17894d3",
+        "requiresExactId": true
+      }
+    },
+    {
+      "row": 94,
+      "ref": "2026-12-08-five-cities.json#/items/16",
+      "name": "For Rest Bar",
+      "address": "59/42 Ban Bang Makham, Ang Thong, Ko Samui, Surat Thani 84140",
+      "city": "Koh Samui",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": "4adb6171",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "reason": "Adresse de contact trouvée sur annuaire uniquement.",
+      "sources": [
+        "https://www.goatsontheroad.com/coworking-spaces-in-koh-samui-cafes/",
+        "https://samui-map.info/listing/for-rest-bar/",
+        "https://www.thaithurkic.com/for-rest-bar-063-624-6498",
+        "https://triptap.com/places/th/surat-thani/ko-samui/for-rest-bar-t01750fb",
+        "https://wanderlog.com/el/list/geoCategory/311203/best-spots-for-lunch-in-ang-thong"
+      ],
+      "radarLookup": {
+        "prefix": "4adb6171",
+        "requiresExactId": true
+      }
+    },
+    {
+      "row": 95,
+      "ref": "2026-12-08-five-cities.json#/items/17",
+      "name": "Palette Cafe & Studio",
+      "address": "Anantara Lawana Koh Samui Resort, 92/1 Moo 2, Bo Phut, Ko Samui, Surat Thani 84320",
+      "city": "Koh Samui",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": "a47a0026",
+      "radar": "CONTACTED",
+      "emailPresent": true,
+      "publicSlug": "palette-cafe-and-studio",
+      "final": "DÉJÀ_RENSEIGNÉ",
+      "reason": "E-mail affiché, CONTACTED. Ne pas réinviter.",
+      "sources": [
+        "https://www.anantara.com/en/lawana-koh-samui/restaurants/palette-cafe-and-studio",
+        "https://samui-map.info/listing/palette-cafe-studio/",
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g676072-d26997664-Reviews-Palette_cafe_Studio-Chaweng_Bophut_Ko_Samui_Surat_Thani_Province.html",
+        "https://www.tripadvisor.com/Restaurant_Review-g676072-d26997664-Reviews-Palette_cafe_Studio-Chaweng_Bophut_Ko_Samui_Surat_Thani_Province.html"
+      ],
+      "radarLookup": {
+        "prefix": "a47a0026",
+        "requiresExactId": true
+      }
+    },
+    {
+      "row": 103,
+      "ref": "2026-12-09-batch-8.json#/items/7",
+      "name": "Kurasu Thonglor",
+      "address": "1109/2 Sukhumvit 57 Road, Khlong Tan Nuea, Watthana, Bangkok 10110",
+      "city": "Bangkok",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": "bef42b1f",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "final": "PRO_VALIDÉ",
+      "reason": "Kurasu Thailand confirme le partenariat et le 1109/2. Le point Stand ne prouve pas cette succursale. Déjà proposé #75.",
+      "sources": [
+        "https://www.timeout.com/bangkok/restaurants/bangkoks-best-new-cafes-of-2025",
+        "https://kurasubkk.com/pages/kurasu-coffee-partner-program",
+        "https://kurasubkk.com/",
+        "https://kurasubkk.com/th",
+        "https://www.youtube.com/channel/UCJdYE3usfPMnvaSk4xnBjLA",
+        "https://kurasubkk.com/th/pages/visit-our-cafe"
+      ],
+      "proposedEmail": "bkk@kurasu.kyoto",
+      "radarLookup": {
+        "prefix": "bef42b1f",
+        "requiresExactId": true
+      }
+    },
+    {
+      "row": 110,
+      "ref": "2026-12-09-batch-8.json#/items/14",
+      "name": "Sweet Sisters Cafe",
+      "address": "Baan Bang Kao Road (corner of routes 4173 and 4170), Na Mueang, Ko Samui, Surat Thani 84140",
+      "city": "Koh Samui",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": "986c5047",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "reason": "Deux fiches Sweet Sisters, une à la route 4170. Vérifier le carrefour et le titulaire.",
+      "sources": [
+        "https://www.arrivalguides.com/en/Travelguide/KOHSAMUI/cafes/sweet-sisters-cafe-128236",
+        "https://www.thaithurkic.com/sweet-sisters-cafe-065-953-8832",
+        "https://www.arrivalguides.com/en/Travelguide/Kohsamui/cafes/sweet-sisters-cafe-128236",
+        "https://www.travelfish.org/eatandmeet_profile/thailand/southern_thailand/surat_thani/ko_samui/2671"
+      ],
+      "radarLookup": {
+        "prefix": "986c5047",
+        "requiresExactId": true
+      }
+    },
+    {
+      "row": 111,
+      "ref": "2026-12-09-batch-8.json#/items/15",
+      "name": "About Cafe",
+      "address": "160/1 Moo 1, Mae Nam, Ko Samui, Surat Thani 84330",
+      "city": "Koh Samui",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": "448f4036",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": "about-cafe",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "reason": "Aucun e-mail officiel attribuable avec certitude à About Cafe à cette adresse. Recherche ouverte.",
+      "sources": [
+        "https://www.arrivalguides.com/en/Travelguide/KOHSAMUI/cafes/about-cafe-128238",
+        "https://islandspots.io/koh-samui/venues/about-cafe-koh-samui",
+        "https://autoreserve.com/en/restaurants/7r6NWhcP7KkrRa6qF198",
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g1182465-d3373327-Reviews-or150-About_Cafe_Koh_Samui-Mae_Nam_Ko_Samui_Surat_Thani_Province.html",
+        "https://thailandio.com/coffee/koh-samui"
+      ],
+      "radarLookup": {
+        "prefix": "448f4036",
+        "requiresExactId": true
+      }
+    },
+    {
+      "row": 174,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/28",
+      "name": "JustCo Capital Tower (All Seasons Place)",
+      "address": "9th–11th Floors, 87/1 Wireless Road, Pathumwan, Bangkok 10330",
+      "city": "Bangkok",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": "325c8f30",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "reason": "Boîte Bangkok réservée JustCo Silom Edge depuis le 17. Ne pas dupliquer #75.",
+      "sources": [
+        "https://www.justcoglobal.com/en-th/locations/",
+        "https://www.justcoglobal.com/en-th/centre/justco-capital-tower-all-seasons-place/",
+        "https://www.youtube.com/watch?v=ccLmf0gdKaA",
+        "https://www.justcoglobal.com/wp-content/uploads/2024/10/TH_MRES_Brochure.pdf#page=9"
+      ],
+      "radarLookup": {
+        "prefix": "325c8f30",
+        "requiresExactId": true
+      }
+    },
+    {
+      "row": 175,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/29",
+      "name": "JustCo Gaysorn Amarin",
+      "address": "No. 496-502 Ploenchit Road, Unit A, 5th Floor, Gaysorn Amarin, Lumpini, Pathumwan, Bangkok 10330",
+      "city": "Bangkok",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": null,
+      "radar": null,
+      "emailPresent": null,
+      "publicSlug": null,
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "reason": "Destinataire JustCo Bangkok bloqué, branche non rapprochée.",
+      "sources": [
+        "https://www.justcoglobal.com/en-th/locations/",
+        "https://www.justcoglobal.com/en-th/centre/justco-gaysorn-amarin/",
+        "https://www.justcoglobal.com/wp-content/uploads/2024/10/TH_MRES_Brochure.pdf#page=9",
+        "https://www.justcoglobal.com/th-th/centre/justco-gaysorn-amarin/",
+        "https://gblassets.com/",
+        "https://www.justcoglobal.com/th/en/campaign/gaysorn-amarin/"
+      ]
+    },
+    {
+      "row": 176,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/30",
+      "name": "JustCo Jubilee Prestige Tower",
+      "address": "No.202 Jubilee Prestige Tower, 24th floor, Ratchadaphisek Rd, Khwaeng Huai Khwang, Huai Khwang, Bangkok 10310",
+      "city": "Bangkok",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": null,
+      "radar": null,
+      "emailPresent": null,
+      "publicSlug": null,
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "reason": "Destinataire JustCo Bangkok bloqué, branche non rapprochée.",
+      "sources": [
+        "https://www.justcoglobal.com/en-th/locations/",
+        "https://www.justcoglobal.com/wp-content/uploads/2025/01/TH-2025-Q1-Enterprise-Office-Availability-website.pdf#page=19",
+        "https://www.myclubmarriott.com/hotel/hoteldetail/en/jubilee-prestige-hotel-ratchadapisek",
+        "https://janus.justcoglobal.com/wp-content/uploads/2024/10/TH_MRES_Brochure.pdf#page=25",
+        "https://www.justcoglobal.com/en-th/campaign/private-office-jubilee-prestige-tower/",
+        "https://rubberdesk.com/th/office/24th-floor-no-202-jubilee-prestige-tower-thanon-ratchadaphisek/c1fed2190994a/99592e2fd0a4b",
+        "https://office-frontend.vercel.app/en/c/justco-jubilee-prestige-tower"
+      ]
+    },
+    {
+      "row": 205,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/59",
+      "name": "Flo Coffee Roaster Bangrak",
+      "address": "55/7 Moo 4, Bangrak, Bo Phut, Koh Samui 84320",
+      "city": "Koh Samui",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": "3993ec20",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "reason": "Aucun e-mail officiel attribuable avec certitude à Flo Coffee Roaster Bangrak à cette adresse. Recherche ouverte.",
+      "sources": [
+        "https://linktr.ee/flocoffeesamui",
+        "https://thirddesk.co/thailand/koh-samui/flo-coffee-roaster-bangrak",
+        "https://www.top-rated.online/cities/Baan%2BBang%2BRak/place/p/17447946/Flo%2BCoffee%2BRoaster%2B%28Bangrak%29",
+        "https://www.wongnai.com/restaurants/447614cv-flo-coffee-roaster",
+        "https://aztraveling.net/cafes/26-best-coffee-shops-in-koh-samui/",
+        "https://wanderlog.com/ms/list/geoCategory/291053",
+        "https://wanderlog.com/da/list/geoCategory/291053"
+      ],
+      "radarLookup": {
+        "prefix": "3993ec20",
+        "requiresExactId": true
+      }
+    },
+    {
+      "row": 207,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/61",
+      "name": "LOCAL Coffee Samui",
+      "address": "58/22, Koh Samui 84320",
+      "city": "Koh Samui",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": "4e7b3e48",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "reason": "Local Coffee and Eatery sur annuaire, identité de la branche non démontrée.",
+      "sources": [
+        "https://thirddesk.co/thailand/koh-samui/local-coffee-samui",
+        "https://kohsamui.fr/e-torismes/local-coffee-and-eatery/",
+        "https://linktr.ee/localcoffeeeaterysamui",
+        "https://www.samuibeachclub.com/venues/the-local-coffee-eatery",
+        "https://worldcafemap.com/en/thailand/ko-samui/hours/open-7-days"
+      ],
+      "radarLookup": {
+        "prefix": "4e7b3e48",
+        "requiresExactId": true
+      }
+    },
+    {
+      "row": 208,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/62",
+      "name": "London Café | Workspace & Social Hub",
+      "address": "2/1, Bo Phut, Koh Samui 84320",
+      "city": "Koh Samui",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": "25dc6ca3",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "reason": "Aucun e-mail officiel attribuable avec certitude à London Café | Workspace & Social Hub à cette adresse. Recherche ouverte.",
+      "sources": [
+        "https://thirddesk.co/thailand/koh-samui/aelndrin-khaef-aeond-okh-ewirkhkingseps",
+        "https://www.andabout.com/place/london-cafe-workspace-social-hub-1566",
+        "https://www.sistersonsamui.org/sandy-desks-and-ocean-views-koh-samuis-best-beachy-coworking-spaces/",
+        "https://bestcoworkings.com/coworking/thailand/koh-samui/london-caf-workspace-social-hub-koh-samui",
+        "https://southeastasiatoday.com/thailand/15-best-cafes-in-koh-samui/",
+        "https://london-lounge-cafe-workspace-social-hub.grubbio.com/",
+        "https://worldcafemap.com/en/thailand/ko-samui/hours/open-7-days"
+      ],
+      "radarLookup": {
+        "prefix": "25dc6ca3",
+        "requiresExactId": true
+      }
+    },
+    {
+      "row": 209,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/63",
+      "name": "PauPau Cafe & Roastery",
+      "address": "162/88 Moo 2, Chaweng Beach Road, Bo Phut, Koh Samui 84320",
+      "city": "Koh Samui",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": "c2379ee7",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": "paupau-cafe-and-roastery",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "reason": "Aucun e-mail officiel attribuable avec certitude à PauPau Cafe & Roastery à cette adresse. Recherche ouverte.",
+      "sources": [
+        "https://paupaucafe.com/",
+        "https://twork-app.com/thailand/ko-samui/paupau-cafe-bo-put-ko-samui-district",
+        "https://yandex.com/maps/org/paupau_cafe/94917591724/",
+        "https://www.wongnai.com/restaurants/1547780rE-paupau-cafe",
+        "https://thailandnavigator.com/directory/paupau-cafe-roastery-chaweng-koh-samui",
+        "https://thailandnavigator.com/guides/50-cafes-and-bakeries-on-koh-samui",
+        "https://thailandnavigator.com/categories/coffee-shops"
+      ],
+      "radarLookup": {
+        "prefix": "c2379ee7",
+        "requiresExactId": true
+      }
+    },
+    {
+      "row": 210,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/64",
+      "name": "SOL Bake.Brew.Bites",
+      "address": "24/75, Choeng Mon, Bo Phut, Koh Samui 84320",
+      "city": "Koh Samui",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": "34147325",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "reason": "Aucun e-mail officiel attribuable avec certitude à SOL Bake.Brew.Bites à cette adresse. Recherche ouverte.",
+      "sources": [
+        "https://linktr.ee/solandco",
+        "https://thirddesk.co/thailand/koh-samui/sol-bake-brew-bites",
+        "https://www.instagram.com/sol_bites/",
+        "https://th.linkedin.com/company/solandcosamui",
+        "https://www.linkedin.com/company/solandcosamui",
+        "https://www.khaosanroad.com/places/sol-bake-brew-bites",
+        "https://www.yumpu.com/en/document/view/71282846/fah-thai-magazine-issue-may-jun-2025",
+        "https://geronimo-ai.com/best-cafes/koh-samui-thailand/sol-bakebrewbites"
+      ],
+      "radarLookup": {
+        "prefix": "34147325",
+        "requiresExactId": true
+      }
+    },
+    {
+      "row": 212,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/66",
+      "name": "The Coffee Club Fisherman Village Samui",
+      "address": "Room D2, Fisherman Village, Bo Phut, Koh Samui 84320",
+      "city": "Koh Samui",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": null,
+      "radar": null,
+      "emailPresent": null,
+      "publicSlug": null,
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "reason": "Central Festival déjà contacté chez Minor. Pas de nouvelle adresse attribuée à Fisherman Village.",
+      "sources": [
+        "https://www.thecoffeeclub.co.th/",
+        "https://thirddesk.co/thailand/koh-samui/the-coffee-club-fisherman-village-samui",
+        "https://samui-map.info/listing/the-coffee-club/",
+        "https://kohsamui.fr/e-torismes/1219/",
+        "https://yandex.com/maps/org/the_coffee_club_fisherman_village_samui/2366733602/",
+        "https://aztraveling.net/cafes/26-best-coffee-shops-in-koh-samui/",
+        "https://storejobs.minorfood.com/en/JobsSearch/Search/?ddlPagePerList=&ddlSearchDis=&ddlSearchJobAmphoe=&ddlSearchJobProvince=&lat=undefined&lng=undefined&rbBrand=CC&storeCode=&txtSearchAllDis=",
+        "https://www.createtravel.tv/things-to-do/koh-samui/?order=abc"
+      ]
+    },
+    {
+      "row": 253,
+      "ref": "2026-12-14-coworkings-cafes.json#/items/10",
+      "name": "UnionSPACE Thong Lo",
+      "address": "808/2-3 Thong Lo, Khlong Tan Nuea, Watthana, Bangkok 10110",
+      "city": "Bangkok",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": null,
+      "radar": null,
+      "emailPresent": null,
+      "publicSlug": null,
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "reason": "UnionSPACE Ekkamai déjà contacté. Pas de duplication de sales.",
+      "sources": [
+        "https://unionspace.co.th/workpod/",
+        "https://instagram.com/unionspace.th",
+        "https://unionspace.co.th/contact-US/",
+        "https://unionspace.co.th/contactUS/",
+        "https://unionspace.com/contact-us.php",
+        "https://unionspace.co.th/thong-lo.php",
+        "https://voffice.co.id/en/locations/thong-lo"
+      ]
+    },
+    {
+      "row": 254,
+      "ref": "2026-12-14-coworkings-cafes.json#/items/11",
+      "name": "UnionSPACE Silom",
+      "address": "Charn Issara Tower 1, Ground Floor, Unit 47, 942 Rama IV Rd, Bang Rak, Bangkok 10500",
+      "city": "Bangkok",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": null,
+      "radar": null,
+      "emailPresent": null,
+      "publicSlug": null,
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "reason": "UnionSPACE Ekkamai déjà contacté. Pas de duplication de sales.",
+      "sources": [
+        "https://unionspace.co.th/workpod/",
+        "https://instagram.com/unionspace.th",
+        "https://unionspace.co.th/contact-US/",
+        "https://unionspace.com/contact-us.php",
+        "https://unionspace.co.th/business-solutions/",
+        "https://unionspace.co.th/contactUS/"
+      ]
+    },
+    {
+      "row": 255,
+      "ref": "2026-12-14-coworkings-cafes.json#/items/13",
+      "name": "Launchpad Silom",
+      "address": "139 Pan Road, Silom, Bang Rak, Bangkok 10500",
+      "city": "Bangkok",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": "fc3356dc",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "final": "DOUBLON",
+      "reason": "Même site et 139 Pan Road que Launchpad Serviced Office, ID 5e28f4b6… CONTACTED. Conserver les deux historiques.",
+      "sources": [
+        "https://www.launchpad.co.th/",
+        "https://www.instagram.com/launchpad139_official/",
+        "https://launchpad.co.th/contact/",
+        "https://launchpad.co.th/",
+        "https://launchpad.co.th/th/%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%E0%B9%81%E0%B8%A3%E0%B8%81/",
+        "https://www.thecoworkingspaces.com/space/launchpad-bangkok",
+        "https://launchpad.co.th/services/event-space/"
+      ],
+      "radarLookup": {
+        "prefix": "fc3356dc",
+        "requiresExactId": true
+      }
+    },
+    {
+      "row": 256,
+      "ref": "2026-12-14-coworkings-cafes.json#/items/17",
+      "name": "Ink & Lion Cafe",
+      "address": "1, 7 Ekkamai 2 Alley, Phra Khanong Nuea, Watthana, Bangkok 10110",
+      "city": "Bangkok",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": "d008f98c",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "reason": "Adresse grand public trouvée sur annuaire sans preuve officielle.",
+      "sources": [
+        "https://roadbook.com/bangkok/city-guide/best-co-working-spaces-bangkok-thailand/",
+        "https://instagram.com/inkandlioncafe",
+        "https://www.thaithurkic.com/ink-lion-cafe-02-002-6874",
+        "https://bkkbrew.com/shop/ink-and-lion",
+        "https://www.novacircle.com/spots/th/khet-suan-luang/ink-lion-cafe-aaabfc",
+        "https://wanderlog.com/pa/list/geoCategory/1523656/bangkok-%E0%A8%B5%E0%A8%9A-%E0%A8%B8%E0%A8%AD-%E0%A8%A4-%E0%A8%B5%E0%A8%A7%E0%A8%86-%E0%A8%95%E0%A8%AB"
+      ],
+      "radarLookup": {
+        "prefix": "d008f98c",
+        "requiresExactId": true
+      }
+    },
+    {
+      "row": 257,
+      "ref": "2026-12-14-coworkings-cafes.json#/items/18",
+      "name": "Draftboard",
+      "address": "26 Chitlom Alley, Chitlom, Bangkok 10330",
+      "city": "Bangkok",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": "4ab43215",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "reason": "Aucun e-mail officiel attribuable avec certitude à Draftboard à cette adresse. Recherche ouverte.",
+      "sources": [
+        "https://roadbook.com/bangkok/city-guide/best-co-working-spaces-bangkok-thailand/",
+        "https://www.britishcouncil.or.th/sites/default/files/british_council_-_layout_-_v3_-_20190213-compressed_0.pdf#page=57",
+        "https://www.thecoworkingspaces.com/space/draft-board-bangkok",
+        "https://www.jobthai.com/th/company/230314",
+        "https://room.baanlaesuan.com/30244/commercial/cool-co-working-spaces-in-bangkok",
+        "https://www.thecoworkingspaces.com/space/tta-space-by-draftboard",
+        "https://e-research.siam.edu/wp-content/uploads/2022/01/Liberal-Arts-Tourism-and-Hospitality-Industry-2020-coop-Regulations-and-Practices-for-Hygiene-of-The-TTA-Space-by.pdf#page=83"
+      ],
+      "radarLookup": {
+        "prefix": "4ab43215",
+        "requiresExactId": true
+      }
+    },
+    {
+      "row": 258,
+      "ref": "2026-12-14-coworkings-cafes.json#/items/20",
+      "name": "Be Productive Lamai",
+      "address": "145/1 Maret, Ko Samui, Surat Thani 84310",
+      "city": "Koh Samui",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": "92a0903f",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "reason": "Be Productive déjà contacté. Comparer le site de Lamai avant tout rattachement.",
+      "sources": [
+        "https://freakingnomads.com/workspace/be-productive",
+        "https://beproductive.place/",
+        "https://desksnear.me/locations/be-productive/be-productive-lamai",
+        "https://slowtravelnews.com/2024/02/04/10-best-coworking-spaces-in-koh-samui-cafes-goats-on-the-road/",
+        "https://www.tedinthailand.com/koh-samui/digital-nomad-guide",
+        "https://junmuaythai.com/the-gym"
+      ],
+      "radarLookup": {
+        "prefix": "92a0903f",
+        "requiresExactId": true
+      }
+    },
+    {
+      "row": 259,
+      "ref": "2026-12-14-coworkings-cafes.json#/items/21",
+      "name": "Organic Coworking Club Amy Village",
+      "address": "99/13 Moo 6, Hat Lamai Road, Maret, Ko Samui, Surat Thani 84310",
+      "city": "Koh Samui",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": "582551db",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "reason": "Aucun e-mail officiel attribuable avec certitude à Organic Coworking Club Amy Village à cette adresse. Recherche ouverte.",
+      "sources": [
+        "https://freakingnomads.com/workspace/organic-coworking-club-amy-village",
+        "https://bestcoworkings.com/coworking/thailand/koh-samui/organic-coworking-club-amy-village-koh-samui",
+        "https://coool.cafe/cafe/organic-coworking-club-amy-village-ko-samui",
+        "https://www.coworker.com/thailand/koh-samui/organic-coworking-club-amy-village",
+        "https://bestcoworkings.com/coworking/thailand/koh-samui/desk-and-chair-co-working-space-koh-samui"
+      ],
+      "radarLookup": {
+        "prefix": "582551db",
+        "requiresExactId": true
+      }
+    },
+    {
+      "row": 261,
+      "ref": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json#/items/1",
+      "name": "Artis Coffee Bangkok",
+      "address": "390, 20 Soi Sukhumvit 18, Khwaeng Khlong Toei, Khet Khlong Toei, Krung Thep Maha Nakhon 10110, Thailand",
+      "city": "Bangkok",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": "e9d2af63",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "reason": "Extrait indexé du site au 390/20, ouverture directe impossible. Deux points OSM 4198101406 et 6163747815, fiche Artis Coffee publique, ne pas doubler #75.",
+      "sources": [
+        "https://thirddesk.co/thailand/bangkok/artis-coffee-bangkok",
+        "https://www.artis-coffee.com/contact-us/",
+        "https://www.artis-coffee.com/location/",
+        "https://www.artis-coffee.com/",
+        "https://www.openstreetmap.org/node/4198101406",
+        "https://www.openstreetmap.org/node/6163747815"
+      ],
+      "radarLookup": {
+        "prefix": "e9d2af63",
+        "requiresExactId": true
+      }
+    },
+    {
+      "row": 262,
+      "ref": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json#/items/2",
+      "name": "BARTELS Sathorn - Sourdough Sandwiches, Coffee & Juicery",
+      "address": "167, 4-6 Soi Sathon 3, Khwaeng Thung Maha Mek, Khet Sathon, Krung Thep Maha Nakhon 10120, Thailand",
+      "city": "Bangkok",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": "3636b53a",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "reason": "Boîte commune citée par des guides sans validation officielle de Sathorn.",
+      "sources": [
+        "https://www.bartelsinternational.com/",
+        "https://thirddesk.co/thailand/bangkok/bartels-sathorn-sourdough-sandwiches-coffee-juicery",
+        "https://lnk.bio/bartels/about",
+        "https://eatoutmap.com/en/thailand/sathon/bartels-sathorn-sourdough-sandwiches-coffee-and-juicery",
+        "https://lnk.bio/bartels/contact-us",
+        "https://bangkokgotme.com/venues/bartels-sathorn-sourdough-sandwiches-coffee-juicery",
+        "https://wanderlog.com/list/geoCategory/1513141/os-melhores-lugares-para-falafel-em-banguecoque"
+      ],
+      "radarLookup": {
+        "prefix": "3636b53a",
+        "requiresExactId": true
+      }
+    },
+    {
+      "row": 263,
+      "ref": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json#/items/3",
+      "name": "BARTELS Sukhumvit",
+      "address": "760/1 Sukhumvit Rd, 10110, Bangkok",
+      "city": "Bangkok",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": null,
+      "radar": null,
+      "emailPresent": null,
+      "publicSlug": null,
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "reason": "Boîte commune citée par des guides sans validation officielle de Sukhumvit.",
+      "sources": [
+        "https://www.bartelsinternational.com/",
+        "https://thirddesk.co/thailand/bangkok/bartels-sukhumvit",
+        "https://lnk.bio/bartels/about",
+        "https://www.bartelsinternational.com/brand",
+        "https://franchise.bartelsinternational.com/",
+        "https://www.tripadvisor.com/Restaurant_Review-g293916-d22928505-Reviews-BARTELS_Sukhumvit_Sourdough_Sandwiches_Coffee_Juicery-Bangkok.html",
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g293916-d22928505-Reviews-BARTELS_Sukhumvit_Sourdough_Sandwiches_Coffee_Juicery-Bangkok.html",
+        "https://www.tripadvisor.com.au/Restaurant_Review-g293916-d22928505-Reviews-BARTELS_Sukhumvit_Sourdough_Sandwiches_Coffee_Juicery-Bangkok.html"
+      ]
+    },
+    {
+      "row": 264,
+      "ref": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json#/items/4",
+      "name": "Better Moon cafe x Refill Station",
+      "address": "Better Moon Cafe, 2031 Soi Sukhumvit 77/1, 10260, Bangkok",
+      "city": "Bangkok",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": "14101596",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "final": "EMAIL_PUBLIC_GRAND_PUBLIC",
+      "reason": "Boîte business publique hors automatisation.",
+      "sources": [
+        "https://bettermoon.space/landing",
+        "https://thirddesk.co/thailand/bangkok/better-moon-cafe-x-refill-station",
+        "https://www.wongnai.com/news/better-moon-x-refill-station",
+        "https://rkcmpd-eria.org/private-sector-platform/thailand-s-first-zero-waste-bulk-store-refill-station",
+        "https://www.refillstationbkk.com/refill-cycle",
+        "https://adaymagazine.com/shop-better-moon-cafe-and-refill-station",
+        "https://www.kokotel.com/bangkok-sukhumvit-50/location/"
+      ],
+      "radarLookup": {
+        "prefix": "14101596",
+        "requiresExactId": true
+      }
+    },
+    {
+      "row": 269,
+      "ref": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json#/items/9",
+      "name": "Café 247",
+      "address": "209 209 / 1-2 หมู่ที่ 2 ตำบล บ่อผุด Tambon Bo Put, Amphoe Ko Samui, Chang Wat Surat Thani 84320, Thailand",
+      "city": "Koh Samui",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": "860f6096",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "reason": "COSI Samui à vérifier comme opérateur de Café 247. Ne pas affecter la boîte de l’hôtel.",
+      "sources": [
+        "https://thirddesk.co/thailand/koh-samui/cafe-247",
+        "https://samui-map.info/listing/cafe-247/",
+        "https://www.andabout.com/place/cafe-247-4204",
+        "https://cafe-247.localoria.com/",
+        "https://www.centarahotelsresorts.com/cosihotels/th/czsc?ved=2ahUKEwjppeLMzeaUAxV9HgYAHTMSChAQyK4DegUIAxCtBA",
+        "https://cdn.centarahotelsresorts.com/pdf/bookshelf/centara-travel-industry-guide-en.pdf#page=35",
+        "https://www.centarahotelsresorts.com/cosihotels/es/czsc?sa=X&ved=0CJAFEMiuA2oXChMIiJHDoZDGlAMVAAAAAB0AAAAAEB8"
+      ],
+      "radarLookup": {
+        "prefix": "860f6096",
+        "requiresExactId": true
+      }
+    },
+    {
+      "row": 270,
+      "ref": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json#/items/10",
+      "name": "Coffee Farm",
+      "address": "9/38 บ่อผุด Tambon Bo Put, Amphoe Ko Samui, Chang Wat Surat Thani 84320, Thailand",
+      "city": "Koh Samui",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": "32e53560",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "reason": "Aucun e-mail officiel attribuable avec certitude à Coffee Farm à cette adresse. Recherche ouverte.",
+      "sources": [
+        "https://thirddesk.co/thailand/koh-samui/coffee-farm",
+        "https://www.thaithurkic.com/coffee-farm_9O-098-935-8228",
+        "https://www.thaithurkic.com/coffee-farm_24-093-538-5885",
+        "https://www.tripadvisor.com.au/Restaurant_Review-g1179396-d7375015-Reviews-Coffee_Farm-Bophut_Ko_Samui_Surat_Thani_Province.html",
+        "https://ae.trip.com/restaurant/thailand/koh-samui/detail/coffee-farm-27493769/"
+      ],
+      "radarLookup": {
+        "prefix": "32e53560",
+        "requiresExactId": true
+      }
+    },
+    {
+      "row": 271,
+      "ref": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json#/items/11",
+      "name": "GOODTHINGS Cafe & Hotel",
+      "address": "1/3 Moo 1, Bo Phut, Koh Samui, Surat Thani 84320, Thailand",
+      "city": "Koh Samui",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": "4ab74c76",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "reason": "Comparer GoodThings Koh Samui à la fiche du 1/3 Moo 1, contact sur guide uniquement.",
+      "sources": [
+        "https://thirddesk.co/thailand/koh-samui/goodthings-cafe-and-hotel",
+        "https://restaurantguru.com/GOODTHINGS-Cafe-Fishermans-Village-Koh-Samui-Ko-Samui",
+        "https://www.helloexplorerguide.com/food/i/82961372/goodthings",
+        "https://www.andabout.com/place/goodthings-cafe-hotel-2025",
+        "https://thaistay99.com/stay/goodthings-cafe-hotel-fisherman-village-bophut/",
+        "https://www.lodging-world.com/th/hotels/goodthings-cafe-hotel-in-bophut-913072997",
+        "https://www.skyscanner.co.in/hotels/thailand/surat-thani-hotels/goodthings-cafe-%26-hotel/ht-222436694"
+      ],
+      "radarLookup": {
+        "prefix": "4ab74c76",
+        "requiresExactId": true
+      }
+    },
+    {
+      "row": 283,
+      "ref": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json#/items/3",
+      "name": "The Urban Office Quant Sukhumvit 25",
+      "address": "Level 6, Quant Building, 2 Soi Sukhumvit 25, Khlong Toei Nuea, Watthana, Bangkok 10110",
+      "city": "Bangkok",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": "aa5763d6",
+      "radar": "CONTACTED",
+      "emailPresent": true,
+      "publicSlug": "the-urban-office-quant-sukhumvit-25",
+      "final": "DÉJÀ_RENSEIGNÉ",
+      "reason": "E-mail affiché, CONTACTED. Ne pas réinviter.",
+      "sources": [
+        "https://www.theurbanoffice.com/locations/",
+        "https://www.theurbanoffice.com/contact-us.html",
+        "https://www.theurbanoffice.com/contact/",
+        "https://www.theurbanoffice.com/book-a-visit/",
+        "https://www.amchamthailand.com/wp-content/uploads/2025/02/02_T-AB_February_2025.pdf#page=22",
+        "https://www.strictlythailand.com/listing/the-urban-office",
+        "https://office-frontend.vercel.app/en/c/the-urban-office-quant-building"
+      ],
+      "radarLookup": {
+        "prefix": "aa5763d6",
+        "requiresExactId": true
+      }
+    },
+    {
+      "row": 284,
+      "ref": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json#/items/4",
+      "name": "The Urban Office Summer Point",
+      "address": "Level 2, Summer Point Building, 7 Sukhumvit 69 Road, Phra Khanong Nuea, Watthana, Bangkok 10110",
+      "city": "Bangkok",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": null,
+      "radar": null,
+      "emailPresent": null,
+      "publicSlug": null,
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "reason": "Quant déjà contacté et boîte commune Urban Office sur fiche protégée.",
+      "sources": [
+        "https://www.theurbanoffice.com/locations/",
+        "https://www.theurbanoffice.com/contact-us.html",
+        "https://www.theurbanoffice.com/contact/",
+        "https://www.theurbanoffice.com/book-a-visit/",
+        "https://www.theurbanoffice.com/coworking-spaces/",
+        "https://www.theurbanoffice.com/serviced-offices/"
+      ]
+    },
+    {
+      "row": 287,
+      "ref": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json#/items/7",
+      "name": "Chosan Coffee",
+      "address": "127/78 Moo 3, Maret, Koh Samui, Surat Thani 84310",
+      "city": "Koh Samui",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": "85977294",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "reason": "Aucun e-mail officiel attribuable avec certitude à Chosan Coffee à cette adresse. Recherche ouverte.",
+      "sources": [
+        "https://www.workfromanywhere.co/cities/koh-samui/coworking/",
+        "https://www.wongnai.com/restaurants/3261323wN-chosan-coffee",
+        "https://samui-map.info/listing/chosan-coffee/",
+        "https://restaurantguru.com/Chosan-Coffee-Ko-Samui",
+        "https://www.roomies.com/rooms/795611",
+        "https://www.realtor.com/realestateandhomes-detail/3140-Lai-Rd_Honolulu_HI_96816_M97148-71078",
+        "https://www.limerick.ie/sites/default/files/media/documents/2018-08/Heritage_Week_Event_Guide_2018.pdf#page=163"
+      ],
+      "radarLookup": {
+        "prefix": "85977294",
+        "requiresExactId": true
+      }
+    },
+    {
+      "row": 288,
+      "ref": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json#/items/8",
+      "name": "Double T Samui",
+      "address": "215/19 Moo 3, Mae Nam, Koh Samui, Surat Thani 84320",
+      "city": "Koh Samui",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": "0bf29912",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "reason": "Aucun e-mail officiel attribuable avec certitude à Double T Samui à cette adresse. Recherche ouverte.",
+      "sources": [
+        "https://www.workfromanywhere.co/cities/koh-samui/coworking/",
+        "https://www.wongnai.com/restaurants/2004511xs-double-t-samui",
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g1182465-d28026424-Reviews-Double_T_Samui-Mae_Nam_Ko_Samui_Surat_Thani_Province.html",
+        "https://www.tripadvisor.ca/Restaurant_Review-g1182465-d28026424-Reviews-Double_T_Samui-Mae_Nam_Ko_Samui_Surat_Thani_Province.html",
+        "https://www.tripadvisor.com.au/Restaurant_Review-g1182465-d28026424-Reviews-Double_T_Samui-Mae_Nam_Ko_Samui_Surat_Thani_Province.html"
+      ],
+      "radarLookup": {
+        "prefix": "0bf29912",
+        "requiresExactId": true
+      }
+    },
+    {
+      "row": 304,
+      "ref": "2026-12-16-cambodia-friends.json#/items/12",
+      "name": "JustCo Samyan Mitrtown",
+      "address": "944 Rama 4 Road, Floor 24-27, Mitrtown Office Tower, Wangmai, Pathumwan, Bangkok 10330",
+      "city": "Bangkok",
+      "initial": "SANS_EMAIL_FLUX",
+      "canonicalId": null,
+      "radarIdPrefix": "7c42d487",
+      "radar": "CONTACTED",
+      "emailPresent": true,
+      "publicSlug": "justco-samyan-mitrtown",
+      "final": "DÉJÀ_RENSEIGNÉ",
+      "reason": "E-mail affiché, CONTACTED. Ne pas réinviter.",
+      "sources": [
+        "https://www.justcoglobal.com/districts/samyan/",
+        "https://www.justcoglobal.com/en-th/centre/justco-samyan-mitrtown/",
+        "https://www.justcoglobal.com/wp-content/uploads/2025/01/TH-2025-Q1-Enterprise-Office-Availability-website.pdf#page=19",
+        "https://www.youtube.com/watch?v=R8Bbw54SJA8",
+        "https://www.cmprice.com/market/category_detail.php?cate_id=425309702"
+      ],
+      "radarLookup": {
+        "prefix": "7c42d487",
+        "requiresExactId": true
+      }
+    }
+  ],
+  "pendingRows": [
+    13,
+    16,
+    38,
+    39,
+    40,
+    69,
+    70,
+    78,
+    79,
+    102,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    177,
+    178,
+    179,
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    260,
+    274,
+    275,
+    276,
+    277,
+    278,
+    279,
+    280,
+    285,
+    286,
+    302,
+    303
+  ],
+  "remaining": {
+    "Bangkok": 72,
+    "DaNangOutsideGrid": 9
+  },
+  "red": [],
+  "consumerOnly": [
+    {
+      "ref": "2026-11-22-work-places-2.json#/items/0",
+      "publicBusinessEmail": "Shaloba.bkk@gmail.com",
+      "source": "https://www.shaloba.com/",
+      "auto": false
+    },
+    {
+      "ref": "2026-11-22-work-places.json#/items/1",
+      "publicBusinessEmail": "onibuscoffee.bkk@gmail.com",
+      "source": "https://linktr.ee/onibuscoffee.bkk",
+      "auto": false
+    },
+    {
+      "ref": "2026-11-22-work-places.json#/items/22",
+      "publicBusinessEmail": "bd.roastery@gmail.com",
+      "source": "https://roasteryvillage.com/contact.html",
+      "auto": false
+    },
+    {
+      "ref": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json#/items/4",
+      "publicBusinessEmail": "77.1bettermoon@gmail.com",
+      "source": "https://bettermoon.space/landing",
+      "auto": false
+    }
+  ],
+  "proposals": "review/2026-12-26-rattrapage.json",
+  "integrated": 0,
+  "eligibleConfirmed": null,
+  "radar": {
+    "checked": "26/12 matin Kuala Lumpur. Filtre par ville, décompte des ID distincts dans les résultats lus. Liens affichés sans garantie de publication.",
+    "cities": [
+      {
+        "city": "Bangkok",
+        "rows": 260,
+        "emailDisplayed": 77,
+        "publicLink": 153,
+        "stageReplied": 0
+      },
+      {
+        "city": "Koh Samui",
+        "rows": 142,
+        "emailDisplayed": 30,
+        "publicLink": 83,
+        "stageReplied": 0
+      },
+      {
+        "city": "Kuala Lumpur",
+        "rows": 172,
+        "emailDisplayed": 53,
+        "publicLink": 80,
+        "stageReplied": 5
+      },
+      {
+        "city": "Siem Reap",
+        "rows": 95,
+        "emailDisplayed": 29,
+        "publicLink": 60,
+        "stageReplied": 0
+      },
+      {
+        "city": "Phnom Penh",
+        "rows": 100,
+        "emailDisplayed": 26,
+        "publicLink": 66,
+        "stageReplied": 0
+      }
+    ],
+    "recent": [
+      {
+        "name": "Breakfast Thieves",
+        "city": "Kuala Lumpur",
+        "radar": "CONTACTED",
+        "emailPresent": true,
+        "titleVerified": true
+      },
+      {
+        "name": "Doña Bakehouse",
+        "city": "Kuala Lumpur",
+        "radar": "CONTACTED",
+        "emailPresent": true,
+        "titleVerified": true
+      },
+      {
+        "name": "Ksana Central Park",
+        "city": "Bangkok",
+        "radar": "CONTACTED",
+        "emailPresent": true,
+        "titleVerified": true
+      },
+      {
+        "name": "The Bean Embassy",
+        "city": "Siem Reap",
+        "radar": "CONTACTED",
+        "emailPresent": true,
+        "titleVerified": true
+      },
+      {
+        "name": "Kopenhagen Coffee Mont Kiara",
+        "city": "Kuala Lumpur",
+        "radar": "CONTACTED",
+        "emailPresent": true,
+        "titleVerified": true
+      },
+      {
+        "name": "Greenlight Cafe",
+        "city": "Koh Samui",
+        "radar": "CONTACTED",
+        "emailPresent": true,
+        "titleVerified": true
+      },
+      {
+        "name": "The Jungle Club",
+        "city": "Koh Samui",
+        "radar": "CONTACTED",
+        "emailPresent": true,
+        "titleVerified": true
+      },
+      {
+        "name": "Palette Cafe & Studio",
+        "city": "Koh Samui",
+        "radar": "CONTACTED",
+        "emailPresent": true,
+        "titleVerified": true
+      },
+      {
+        "name": "The Atom (Vattanac Capital)",
+        "city": "Phnom Penh",
+        "radar": "CONTACTED",
+        "emailPresent": true,
+        "titleVerified": true
+      },
+      {
+        "name": "ZenicHub",
+        "city": "Bangkok",
+        "radar": "CONTACTED",
+        "emailPresent": true,
+        "titleVerified": true
+      },
+      {
+        "name": "Chill Inn CoWorking",
+        "city": "Koh Samui",
+        "radar": "CONTACTED",
+        "emailPresent": true,
+        "titleVerified": true,
+        "note": "Partie locale différente, conserver la valeur CRM."
+      },
+      {
+        "name": "Lub d Bangkok Siam",
+        "city": "Bangkok",
+        "radar": "CONTACTED",
+        "emailPresent": true,
+        "titleVerified": true
+      },
+      {
+        "name": "Lub d Siem Reap",
+        "city": "Siem Reap",
+        "radar": "CONTACTED",
+        "emailPresent": true,
+        "titleVerified": true
+      },
+      {
+        "name": "Lub d Koh Samui Chaweng Beach",
+        "city": "Koh Samui",
+        "radar": "CONTACTED",
+        "emailPresent": true,
+        "titleVerified": true
+      },
+      {
+        "name": "Jaya House River Park",
+        "city": "Siem Reap",
+        "radar": "CONTACTED",
+        "emailPresent": true,
+        "titleVerified": true
+      },
+      {
+        "name": "Reservoir, Yoga and Wellness Retreat",
+        "city": "Siem Reap",
+        "radar": "CONTACTED",
+        "emailPresent": true,
+        "titleVerified": true
+      },
+      {
+        "name": "Angkor Village Hotel",
+        "city": "Siem Reap",
+        "radar": "CONTACTED",
+        "emailPresent": true,
+        "titleVerified": true
+      },
+      {
+        "name": "Ostro Hotel",
+        "city": "Phnom Penh",
+        "radar": "CONTACTED",
+        "emailPresent": true,
+        "titleVerified": true
+      },
+      {
+        "name": "PODs The Backpackers Home & Cafe",
+        "city": "Kuala Lumpur",
+        "radar": null,
+        "emailPresent": null,
+        "titleVerified": false,
+        "note": "PODs non rapproché. URL de vérification HTTP."
+      },
+      {
+        "name": "YMCA of Kuala Lumpur Hostel",
+        "city": "Kuala Lumpur",
+        "radar": "CONTACTED",
+        "emailPresent": true,
+        "titleVerified": true
+      },
+      {
+        "name": "The Library Koh Samui",
+        "city": "Koh Samui",
+        "radar": "TARGET Protected",
+        "emailPresent": true,
+        "titleVerified": false
+      },
+      {
+        "name": "Movylodge Hostel",
+        "city": "Bangkok",
+        "radar": "CONTACTED",
+        "emailPresent": true,
+        "titleVerified": true
+      },
+      {
+        "name": "ROYS Hotel Bangkok",
+        "city": "Bangkok",
+        "radar": "CONTACTED",
+        "emailPresent": true,
+        "titleVerified": true
+      },
+      {
+        "name": "IR-ON Hotel",
+        "city": "Bangkok",
+        "radar": "CONTACTED",
+        "emailPresent": true,
+        "titleVerified": true
+      },
+      {
+        "name": "Artino Hotel",
+        "city": "Bangkok",
+        "radar": "CONTACTED",
+        "emailPresent": true,
+        "titleVerified": true
+      },
+      {
+        "name": "W22 by Burasari",
+        "city": "Bangkok",
+        "radar": "CONTACTED",
+        "emailPresent": true,
+        "titleVerified": true
+      },
+      {
+        "name": "The Path Siam",
+        "city": "Bangkok",
+        "radar": "CONTACTED",
+        "emailPresent": true,
+        "titleVerified": true
+      },
+      {
+        "name": "AT EASE Saladaeng",
+        "city": "Bangkok",
+        "radar": "CONTACTED",
+        "emailPresent": true,
+        "titleVerified": true
+      },
+      {
+        "name": "Hotel Sapin",
+        "city": "Bangkok",
+        "radar": "TARGET",
+        "emailPresent": true,
+        "titleVerified": true,
+        "note": "Candidat provisoire visible"
+      },
+      {
+        "name": "Phra Nakhon Poshtel",
+        "city": "Bangkok",
+        "radar": "TARGET",
+        "emailPresent": true,
+        "titleVerified": true,
+        "note": "Candidat provisoire visible"
+      },
+      {
+        "name": "Maryoo Samui Hotel",
+        "city": "Koh Samui",
+        "radar": "TARGET",
+        "emailPresent": true,
+        "titleVerified": true,
+        "note": "Candidat provisoire visible"
+      }
+    ],
+    "global": {
+      "acceptedUTC": 0,
+      "cap": 20,
+      "failed": 0,
+      "sending": 0,
+      "stuck": 2,
+      "contacted": 126,
+      "optOut": 4,
+      "heldDashboard": 0,
+      "lastAcceptance": "2026-12-25T01:31:57.89092Z",
+      "provisionalInvitations": 4,
+      "provisionalFollowUps": 7,
+      "blocked": [
+        "ClubCo FOLLOW_UP SENDING 2026-12-17T10:16:19Z",
+        "JustCo Silom Edge INVITATION SENDING 2026-12-17T08:00:57Z",
+        "Cape Away FOLLOW_UP FAILED ACCEPTANCE_UNCONFIRMED 2026-12-18T06:00:42Z",
+        "Craftsman NON_BUSINESS_RECIPIENT"
+      ],
+      "action": "Ne rien relancer ni réinitialiser. Rapprocher les preuves fournisseur du registre avant décision."
+    },
+    "publicChecks": {
+      "base": "https://koh-nomad.app/places/",
+      "rendered404": [
+        "bab-cafe-at-the-parq",
+        "foojohn-jazz-club-building",
+        "lenvol-art-space-vol-de-nuit",
+        "rim-rooftop"
+      ],
+      "titleMatched": [
+        "the-atom-vattanac-capital",
+        "the-desk-coworking-space",
+        "cape-away-beach-club-koh-samui",
+        "craftsman-roastery",
+        "hotel-sapin",
+        "phra-nakhon-poshtel",
+        "maryoo-samui-hotel",
+        "wonderwall-cafe",
+        "sweet-sisters",
+        "about-cafe",
+        "goodthings-koh-samui",
+        "lub-d-koh-samui-chaweng-beach",
+        "palette-cafe-and-studio",
+        "greenlight-cafe",
+        "paupau-cafe-and-roastery",
+        "mantra-work-lounge",
+        "the-jungle-club-samui",
+        "izzy-s-specialty-coffee",
+        "be-productive-koh-samui",
+        "the-coffee-club-central-festival-samui",
+        "clubco-bangkok",
+        "unionspace-ekkamai-61",
+        "wonderwall",
+        "unionspace-63-ekkamai",
+        "justco-samyan-mitrtown",
+        "lub-d-bangkok-siam",
+        "justco-one-city-centre",
+        "the-urban-office-quant-sukhumvit-25",
+        "justco-silom-edge",
+        "the-coffee-club",
+        "artis-coffee",
+        "zenichub",
+        "at-ease-saladaeng",
+        "roys-hotel-bangkok",
+        "w22-by-burasari",
+        "ksana-central-park",
+        "artino-hotel",
+        "movylodge-hostel",
+        "the-path-siam",
+        "ir-on-hotel",
+        "chill-inn-coworking-koh-samui",
+        "reservoir-yoga-and-wellness-retreat",
+        "angkor-village-hotel",
+        "dona-bakehouse",
+        "kopenhagen-coffee-mont-kiara",
+        "the-bean-embassy",
+        "ymca-of-kuala-lumpur-hostel",
+        "jaya-house-river-park",
+        "lub-d-siem-reap",
+        "ostro-hotel",
+        "breakfast-thieves"
+      ],
+      "passportVerified": false,
+      "fix": "https://github.com/KOHNOMADLTD26/koh-nomad/pull/751"
+    }
+  },
+  "wake": {
+    "run": 51860119491,
+    "job": 160332893647,
+    "logUTC": "2026-12-25T22:52:04Z",
+    "reported": {
+      "sent": 0,
+      "failed": 0,
+      "bound": null
+    },
+    "radar": "23:00Z STOPPED Daily cap reached. 00:00Z RUNNING depuis 00:16:52Z le 26.",
+    "execution": "non confirmée",
+    "reason": "Aucune corrélation certaine et aucune clôture visible. #64 hors production."
+  },
+  "pinReview": [
+    "Mantra Work Lounge CONTACTED. Ne pas importer #83 sous alias.",
+    "Atlas et Pinki’s sans correspondance OSM probante.",
+    "Kurasu Bangkok Stand 10685524661 ne prouve pas le site 1109/2."
+  ],
+  "cambodia": [
+    {
+      "name": "Sinaka Angkor Hotel",
+      "contact": "https://www.sinakaangkorhotel.com/contact-us/",
+      "workChecked": "https://www.sinakaangkorhotel.com/facilities/meetings/",
+      "osm": "https://www.openstreetmap.org/node/2216721828",
+      "decision": "Salle avec projecteur et Wi-Fi confirmée. Le point OSM porte le même nom mais le domaine historique Golden Dynasty correspond aussi à Hotel 20th Street. Vérifier avant activation.",
+      "priorPinMatched": false,
+      "contactPatternSeenOnRecheck": true,
+      "imported": false
+    },
+    {
+      "name": "Royal Angkor Resort",
+      "contact": "https://www.royalangkorresort.com/contact-us.html",
+      "workChecked": "https://www.royalangkorresort.com/meeting-event.html",
+      "osm": "https://www.openstreetmap.org/node/5023362512",
+      "decision": "GPS + WORK, contrôles Radar en attente",
+      "priorPinMatched": true,
+      "contactPatternSeenOnRecheck": true,
+      "imported": false
+    },
+    {
+      "name": "J7 Hotel",
+      "contact": "https://www.j7hotel.com/contact/",
+      "workChecked": "https://www.j7hotel.com/in-house-experiences/",
+      "osm": null,
+      "decision": "Pas de point OSM attribuable avec certitude",
+      "priorPinMatched": false,
+      "contactPatternSeenOnRecheck": true,
+      "imported": false
+    },
+    {
+      "name": "Angkor Howard Hotel",
+      "contact": "https://angkorhowardhotel.com/contact-us/",
+      "workChecked": "https://angkorhowardhotel.com/meetings-events/",
+      "osm": "https://www.openstreetmap.org/node/567338359",
+      "decision": "GPS + WORK, contrôles Radar en attente",
+      "priorPinMatched": true,
+      "contactPatternSeenOnRecheck": true,
+      "imported": false
+    },
+    {
+      "name": "Ta Prohm Hotel",
+      "contact": "https://www.taprohmhotel.com/contact-us.html",
+      "workChecked": "https://www.taprohmhotel.com/facilities.html",
+      "osm": "https://www.openstreetmap.org/way/222045636",
+      "decision": "GPS + WORK, contrôles Radar en attente",
+      "priorPinMatched": true,
+      "contactPatternSeenOnRecheck": true,
+      "imported": false
+    },
+    {
+      "name": "New York Hotel Phnom Penh",
+      "contact": "https://www.newyorkhotel.com.kh/about-us/contact-location/",
+      "workChecked": "https://www.newyorkhotel.com.kh/",
+      "osm": "https://www.openstreetmap.org/way/404360310",
+      "decision": "GPS + WORK, contrôles Radar en attente",
+      "priorPinMatched": true,
+      "contactPatternSeenOnRecheck": true,
+      "imported": false
+    },
+    {
+      "name": "Wyndham Grand Phnom Penh Capital",
+      "contact": "https://www.wyndhamgrandphnompenhcapital.com/en/meeting",
+      "workChecked": "https://www.wyndhamgrandphnompenhcapital.com/en/meeting",
+      "osm": "https://www.openstreetmap.org/way/620755376",
+      "decision": "GPS + WORK, contrôles Radar en attente",
+      "priorPinMatched": true,
+      "contactPatternSeenOnRecheck": true,
+      "imported": false
+    },
+    {
+      "name": "Penh House",
+      "contact": "https://penhhouse.asia/",
+      "workChecked": "https://penhhouse.asia/",
+      "osm": "https://www.openstreetmap.org/way/997312761",
+      "decision": "GPS + WORK, vérifier voisin Planta avant toute activation",
+      "priorPinMatched": true,
+      "contactPatternSeenOnRecheck": false,
+      "imported": false
+    },
+    {
+      "name": "Indra Hotel",
+      "contact": "https://www.indrahotel.asia/",
+      "workChecked": "https://www.indrahotel.asia/",
+      "osm": null,
+      "decision": "Pas de point OSM attribuable avec certitude",
+      "priorPinMatched": false,
+      "contactPatternSeenOnRecheck": true,
+      "imported": false
+    },
+    {
+      "name": "Ohana Phnom Penh Palace Hotel",
+      "contact": "https://ohanahotelpp.com/contact-us/",
+      "workChecked": "https://ohanahotelpp.com/meetings-and-events/",
+      "osm": "https://www.openstreetmap.org/node/8345641793",
+      "decision": "GPS + WORK, contrôles Radar en attente",
+      "priorPinMatched": true,
+      "contactPatternSeenOnRecheck": true,
+      "imported": false
+    },
+    {
+      "name": "Angkor Land Urban Boutique",
+      "contact": "https://angkorland.org/contact/",
+      "workChecked": "https://angkorland.org/meetings-events/",
+      "osm": "https://www.openstreetmap.org/node/4716745923",
+      "decision": "Loan SiemReap en name:en, identité à confirmer",
+      "priorPinMatched": false,
+      "contactPatternSeenOnRecheck": true,
+      "imported": false
+    },
+    {
+      "name": "The Grange Siem Reap",
+      "contact": "https://grangesiemreap.com/contact-us/",
+      "workChecked": "https://www.grangesiemreap.com/",
+      "osm": null,
+      "decision": "Pas de point OSM attribuable avec certitude",
+      "priorPinMatched": false,
+      "contactPatternSeenOnRecheck": true,
+      "imported": false
+    },
+    {
+      "name": "King Rock Boutique Hotel",
+      "contact": "https://www.kingrockboutique.com/contact.html",
+      "workChecked": "https://www.kingrockresidence.com/facilities/meeting-event.html",
+      "osm": "https://www.openstreetmap.org/way/504916458",
+      "decision": "Salle confirmée pour le complexe Boutique Hotel & Residence. Le bâtiment OSM désigne Hotel and SPA. Confirmer le bâtiment exact avant activation.",
+      "priorPinMatched": false,
+      "contactPatternSeenOnRecheck": true,
+      "imported": false
+    },
+    {
+      "name": "Savada Angkor Boutique Hotel",
+      "contact": "https://www.savadaangkor.com/contact-us.html",
+      "workChecked": "https://www.savadaangkor.com/",
+      "osm": null,
+      "decision": "Pas de point OSM attribuable avec certitude",
+      "priorPinMatched": false,
+      "contactPatternSeenOnRecheck": true,
+      "imported": false
+    },
+    {
+      "name": "Palace Gate Hotel & Residence by EHM",
+      "contact": "https://palacegateapp.com/meeting-space/",
+      "workChecked": "https://palacegateapp.com/meeting-space/",
+      "osm": "https://www.openstreetmap.org/node/5453788624",
+      "decision": "GPS + WORK, contrôles Radar en attente",
+      "priorPinMatched": true,
+      "contactPatternSeenOnRecheck": true,
+      "imported": false
+    },
+    {
+      "name": "Patio Hotel & Urban Resort",
+      "contact": "https://patio-hotel.com/map-contact-us.php",
+      "workChecked": "https://patio-hotel.com/facilities.php",
+      "osm": "https://www.openstreetmap.org/way/373415419",
+      "decision": "GPS + WORK, contrôles Radar en attente",
+      "priorPinMatched": true,
+      "contactPatternSeenOnRecheck": true,
+      "imported": false
+    },
+    {
+      "name": "Aquarius Hotel & Urban Resort",
+      "contact": "https://www.aquariushotel.asia/en/home/location",
+      "workChecked": "https://www.aquariushotel.asia/en/home/meetingroom",
+      "osm": "https://www.openstreetmap.org/node/4320846092",
+      "decision": "GPS + WORK, contrôles Radar en attente",
+      "priorPinMatched": true,
+      "contactPatternSeenOnRecheck": true,
+      "imported": false
+    },
+    {
+      "name": "Arison Hotel",
+      "contact": "https://www.arisonhotel.com/contact-us/",
+      "workChecked": "https://www.arisonhotel.com/",
+      "osm": null,
+      "decision": "Pas de point OSM attribuable avec certitude",
+      "priorPinMatched": false,
+      "contactPatternSeenOnRecheck": true,
+      "imported": false
+    },
+    {
+      "name": "HM Grand Central Hotel",
+      "contact": "https://hmgrandcentralhotel.com/contact/",
+      "workChecked": "https://hmgrandcentralhotel.com/about-us/",
+      "osm": "https://www.openstreetmap.org/node/6461420628",
+      "decision": "GPS + WORK, contrôles Radar en attente",
+      "priorPinMatched": true,
+      "contactPatternSeenOnRecheck": true,
+      "imported": false
+    },
+    {
+      "name": "Central Mansions",
+      "contact": "https://www.centralmansions.com/",
+      "workChecked": "https://www.centralmansions.com/",
+      "osm": "https://www.openstreetmap.org/node/3296461023",
+      "decision": "GPS + WORK, contrôles Radar en attente",
+      "priorPinMatched": true,
+      "contactPatternSeenOnRecheck": false,
+      "imported": false
+    }
+  ]
+}

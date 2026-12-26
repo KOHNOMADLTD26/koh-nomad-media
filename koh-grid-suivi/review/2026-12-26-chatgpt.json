@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "command": "social_saved_sync",
+  "requestedBy": "Founder",
+  "generatedAt": "2026-12-26T00:24:33Z",
+  "items": [
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.riversidebangkok.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Riverside Hotel",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bang Phlat",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "195 Ratchawithi 21 Alley, Bang Yi Khan, Bang Phlat, Bangkok 10700, Thailand",
+        "latitude": 13.78003795,
+        "longitude": 100.4997372,
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/342575448",
+        "verificationUrl": "https://www.riversidebangkok.com/",
+        "website": "https://www.riversidebangkok.com/",
+        "officialInstagram": null,
+        "email": "sale@riversidebangkok.com",
+        "description": "Riverside Hotel Bangkok offers equipped seminar and meeting rooms for groups of 80 to 700, with classroom and theatre seating options.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.royalriverhotel.com/th/quotationrequest.php",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Royal River Hotel",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bang Phlat",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "219 Soi Charansanitwong 66/1, Charansanitwong Road, Bang Phlat, Bangkok 10700, Thailand",
+        "latitude": 13.7832929,
+        "longitude": 100.50119725,
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/342577787",
+        "verificationUrl": "https://www.royalriverhotel.com/co-workingspace/",
+        "website": "https://www.royalriverhotel.com/",
+        "officialInstagram": null,
+        "email": "catering@royalriverhotel.com",
+        "description": "The hotel’s Share Space offers private and shared work areas, meeting rooms, Wi-Fi and printing.",
+        "confidence": "HIGH"
+      }
+    }
+  ]
+}

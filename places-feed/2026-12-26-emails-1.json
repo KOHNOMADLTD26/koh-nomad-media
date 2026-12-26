@@ -1,0 +1,640 @@
+{
+  "version": 1,
+  "command": "social_saved_sync",
+  "requestedBy": "Founder",
+  "generatedAt": "2026-12-26T01:10:00.000Z",
+  "items": [
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.sivatelbangkok.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Sivatel Bangkok",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Ploenchit",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "53 Witthayu Road, Lumphini, Pathum Wan, Bangkok 10330, Thailand",
+        "latitude": 13.7447102,
+        "longitude": 100.5480782,
+        "verificationUrl": "https://www.sivatelbangkok.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/331967757",
+        "website": "https://www.sivatelbangkok.com/",
+        "officialInstagram": null,
+        "email": "info@sivatelbangkok.com",
+        "description": "Hotel about a 5-minute walk from Phloen Chit BTS station.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.wyndhambangkokqueen.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Wyndham Bangkok Queen Convention Centre",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Khlong Toei",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "388, 1 Phai Singto Alley, Khlong Toei, Bangkok 10110, Thailand",
+        "latitude": 13.7232536,
+        "longitude": 100.5614232,
+        "verificationUrl": "https://www.wyndhambangkokqueen.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1383963470",
+        "website": "https://www.wyndhambangkokqueen.com/",
+        "officialInstagram": null,
+        "email": "info@wyndhambangkokqueen.com",
+        "description": "Hotel in Khlong Toei, close to the Queen Sirikit National Convention Center.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.nighthotels.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Night Hotel Bangkok Sukhumvit 15",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Asok",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "10 Sukhumvit Soi 15, Khlong Toei Nuea, Watthana, Bangkok 10110, Thailand",
+        "latitude": 13.7405388,
+        "longitude": 100.5587485,
+        "verificationUrl": "https://www.nighthotels.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/330243408",
+        "website": "https://www.nighthotels.com/",
+        "officialInstagram": null,
+        "email": "info.bkk@nighthotels.com",
+        "description": "City hotel on Sukhumvit Soi 15, in the Asok area.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.galleriatenbangkok.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Galleria 10 Sukhumvit",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Sukhumvit",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "21 Sukhumvit Soi 10, Sukhumvit Road, Khlong Toei, Bangkok 10110, Thailand",
+        "latitude": 13.7369306,
+        "longitude": 100.557307,
+        "verificationUrl": "https://www.galleriatenbangkok.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/330253789",
+        "website": "https://www.galleriatenbangkok.com/",
+        "officialInstagram": null,
+        "email": "enquiry@galleriatenbangkok.com",
+        "description": "City hotel on Sukhumvit Soi 10.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.myhotelratchada.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "My Hotel Ratchada CMYK",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Huai Khwang",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "225/4 Pracharajbumpen Soi 5, Pracharajbumpen Road, Huai Khwang, Bangkok 10310, Thailand",
+        "latitude": 13.7789938,
+        "longitude": 100.575886,
+        "verificationUrl": "https://www.myhotelratchada.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3718445438",
+        "website": "https://www.myhotelratchada.com/",
+        "officialInstagram": null,
+        "email": "gso@my.co.th",
+        "description": "City hotel in Huai Khwang, near Ratchada.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.amberboutiquesilom.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Amber Boutique Silom",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Silom",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "200 Silom Soi 14, Silom Road, Suriyawong, Bang Rak, Bangkok 10500, Thailand",
+        "latitude": 13.725943,
+        "longitude": 100.5247824,
+        "verificationUrl": "https://www.amberboutiquesilom.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/322941261",
+        "website": "https://www.amberboutiquesilom.com/",
+        "officialInstagram": null,
+        "email": "info@amberboutiquesilom.com",
+        "description": "Boutique hotel on Silom Soi 14.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://therayabangkok.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Raya Surawong",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Surawong",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "24-30 Surawong Road, Si Phraya, Bang Rak, Bangkok 10500, Thailand",
+        "latitude": 13.7304374,
+        "longitude": 100.5328016,
+        "verificationUrl": "https://therayabangkok.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11389946415",
+        "website": "https://therayabangkok.com/",
+        "officialInstagram": null,
+        "email": "contact@therayabangkok.com",
+        "description": "Hotel on Surawong Road, in the Bang Rak business district.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://abloombangkok.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Abloom Exclusive Serviced Apartments",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Ari",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "5/36 Soi Phahonyothin 3, Phaya Thai, Bangkok 10400, Thailand",
+        "latitude": 13.7732144,
+        "longitude": 100.5412231,
+        "verificationUrl": "https://abloombangkok.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6154875112",
+        "website": "https://abloombangkok.com/",
+        "officialInstagram": null,
+        "email": "rsvn@abloombangkok.com",
+        "description": "Serviced apartments on Soi Phahonyothin 3.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.tinideekhaosan.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Tinidee Trendy",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Khaosan",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "42 Ram Buttri Alley, Phra Nakhon, Bangkok 10200, Thailand",
+        "latitude": 13.7598777,
+        "longitude": 100.4976856,
+        "verificationUrl": "https://www.tinideekhaosan.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/234366117",
+        "website": "https://www.tinideekhaosan.com/",
+        "officialInstagram": null,
+        "email": "tndbk.rsvn@tinidee.com",
+        "description": "Hotel on Ram Buttri Alley, in the Khaosan area.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.s15hotel.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "S15 Hotel",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Asok",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "217 Sukhumvit 15, Khlong Toei Nuea, Watthana, Bangkok 10110, Thailand",
+        "latitude": 13.7388684,
+        "longitude": 100.5583445,
+        "verificationUrl": "https://www.s15hotel.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/340659397",
+        "website": "https://www.s15hotel.com/",
+        "officialInstagram": null,
+        "email": "info@s15hotel.com",
+        "description": "Hotel on Sukhumvit Soi 15.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.thedawin.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Dawin Hotel",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Nana",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "35/1 Soi Sukhumvit 4, Sukhumvit Road, Khlong Toei, Bangkok 10110, Thailand",
+        "latitude": 13.7384136,
+        "longitude": 100.5532927,
+        "verificationUrl": "https://www.thedawin.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/330253790",
+        "website": "https://www.thedawin.com/",
+        "officialInstagram": null,
+        "email": "booking@thedawin.com",
+        "description": "City hotel on Sukhumvit Soi 4.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.ariyasom.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Ariyasomvilla",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Ploenchit",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "65 Soi Sukhumvit 1, Khlong Toei Nuea, Watthana, Bangkok 10110, Thailand",
+        "latitude": 13.7478804,
+        "longitude": 100.5515915,
+        "verificationUrl": "https://www.ariyasom.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/271102923",
+        "website": "https://www.ariyasom.com/",
+        "officialInstagram": null,
+        "email": "info@ariyasom.com",
+        "description": "Boutique hotel just off Sukhumvit Road, near Bumrungrad Hospital.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.aspenbangkok.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Aspen Suites",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Nana",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "65/1 Sukhumvit 2, Khlong Toei, Bangkok 10110, Thailand",
+        "latitude": 13.7380962,
+        "longitude": 100.5523608,
+        "verificationUrl": "https://www.aspenbangkok.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1290402023",
+        "website": "https://www.aspenbangkok.com/",
+        "officialInstagram": null,
+        "email": "reservations@aspenbangkok.com",
+        "description": "Suites hotel on Sukhumvit Soi 2.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://citrussuitessukhumvit.com",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Citrus Suites Sukhumvit 6",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Nana",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "25/1 Sukhumvit 6 Alley, Khlong Toei, Bangkok 10110, Thailand",
+        "latitude": 13.7389581,
+        "longitude": 100.5535351,
+        "verificationUrl": "https://citrussuitessukhumvit.com",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1310886097",
+        "website": "https://citrussuitessukhumvit.com",
+        "officialInstagram": null,
+        "email": "enquiry@citrussuitessukhumvit.com",
+        "description": "Suites hotel on Sukhumvit Soi 6.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Siem Reap",
+        "url": "https://apsaracentrepole.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Apsara Centrepole Hotel",
+        "aliases": [],
+        "city": "Siem Reap",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Old Market",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "522 Sok San Road, Svay Dangkum, Siem Reap, Cambodia",
+        "latitude": 13.3540556,
+        "longitude": 103.8530205,
+        "verificationUrl": "https://apsaracentrepole.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/1675686498",
+        "website": "https://apsaracentrepole.com/",
+        "officialInstagram": null,
+        "email": "book@apsaracentrepole.com",
+        "description": "Hotel in the Old Market area of Siem Reap.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Siem Reap",
+        "url": "https://grandbayon.com",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Grand Bayon Siem Reap Hotel",
+        "aliases": [],
+        "city": "Siem Reap",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Svay Dangkum",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Off Sok San Road, Steung Thmey Village, Svay Dangkum, Siem Reap 17252, Cambodia",
+        "latitude": 13.3558911,
+        "longitude": 103.8485274,
+        "verificationUrl": "https://grandbayon.com",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6970932740",
+        "website": "https://grandbayon.com",
+        "officialInstagram": null,
+        "email": "info@grandbayonhotel.com",
+        "description": "Hotel just off Sok San Road.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Siem Reap",
+        "url": "https://bokreangkor.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Bokre Angkor Hostel",
+        "aliases": [],
+        "city": "Siem Reap",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Svay Dangkum",
+        "category": "hostel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "363 Taphul Village, Svay Dangkum, Siem Reap, Cambodia",
+        "latitude": 13.3636291,
+        "longitude": 103.8523762,
+        "verificationUrl": "https://bokreangkor.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/10296357157",
+        "website": "https://bokreangkor.com/",
+        "officialInstagram": null,
+        "email": "reservation@bokreangkor.com",
+        "description": "Hostel in Taphul Village, central Siem Reap.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Phnom Penh",
+        "url": "https://palacegatepp.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Palace Gate Hotel & Resort",
+        "aliases": [],
+        "city": "Phnom Penh",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Riverside",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "44 Sothearos Boulevard, Chey Chumneas, Daun Penh, Phnom Penh, Cambodia",
+        "latitude": 11.56237,
+        "longitude": 104.9335497,
+        "verificationUrl": "https://palacegatepp.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5188403628",
+        "website": "https://palacegatepp.com/",
+        "officialInstagram": null,
+        "email": "info@palacegatepp.com",
+        "description": "Hotel on Sothearos Boulevard, in Daun Penh.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Phnom Penh",
+        "url": "https://www.thepavilion.asia/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Pavilion",
+        "aliases": [
+          "Pavillion"
+        ],
+        "city": "Phnom Penh",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Daun Penh",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "227 Preah Ang Yukanthor Street (19), Phnom Penh, Cambodia",
+        "latitude": 11.5589494,
+        "longitude": 104.9298625,
+        "verificationUrl": "https://www.thepavilion.asia/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/1823804101",
+        "website": "https://www.thepavilion.asia/",
+        "officialInstagram": null,
+        "email": "reservation@thepavilion.asia",
+        "description": "Boutique hotel on Street 19, in central Phnom Penh.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://www.cascadetara.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Cascade Tara",
+        "aliases": [],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Na Mueang",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "20/1 Moo 2, Na Mueang, Koh Samui, Surat Thani 84140, Thailand",
+        "latitude": 9.4658063,
+        "longitude": 99.9860397,
+        "verificationUrl": "https://www.cascadetara.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13437904609",
+        "website": "https://www.cascadetara.com/",
+        "officialInstagram": null,
+        "email": "reservations@cascadetara.com",
+        "description": "Hotel in the Na Mueang area of Koh Samui.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://www.thekalasamui.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Kala",
+        "aliases": [],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Chaweng Noi",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "210/8 Bo Put, Koh Samui, Surat Thani 84310, Thailand",
+        "latitude": 9.4886822,
+        "longitude": 100.0634388,
+        "verificationUrl": "https://www.thekalasamui.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/1146634109",
+        "website": "https://www.thekalasamui.com/",
+        "officialInstagram": null,
+        "email": "info@thekalasamui.com",
+        "description": "Resort set into the cliffs above Chaweng Noi Bay.",
+        "confidence": "HIGH"
+      }
+    }
+  ]
+}

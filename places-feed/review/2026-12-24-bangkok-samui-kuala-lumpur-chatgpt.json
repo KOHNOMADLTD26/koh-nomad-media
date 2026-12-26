@@ -1,0 +1,458 @@
+{
+  "version": 1,
+  "command": "social_saved_sync",
+  "requestedBy": "ChatGPT",
+  "generatedAt": "2026-12-24T07:59:50.529Z",
+  "items": [
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://atlasworkspace.io/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Atlas Workspace",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Khlong Toei",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "18 Ratchadaphisek Rd, Khlong Toei, Bangkok 10110",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://atlasworkspace.io/",
+        "coordinatesSourceUrl": null,
+        "website": "https://atlasworkspace.io/",
+        "email": "hello@atlasworkspace.io",
+        "officialInstagram": null,
+        "description": "Shared desks, day access and meeting rooms advertised by operator.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://zenichub.com/en/faq",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "ZenicHub",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Khlong Toei",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "170/72 Ocean Tower 1, 23rd floor, Ratchadaphisek Rd, Khlong Toei, Bangkok 10110",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://zenichub.com/en/faq",
+        "coordinatesSourceUrl": null,
+        "website": "https://zenichub.com/en/faq",
+        "email": "info@zenichub.com",
+        "officialInstagram": null,
+        "description": "Operator offers hot desks and day access, with work facilities near Asoke.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.eighteen-coworking.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Eighteen Coworking",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Khlong Toei",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "762/9–762/11, 4th floor, Soi Sukhumvit 32, Khlong Tan, Khlong Toei, Bangkok 10110",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.eighteen-coworking.com/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.eighteen-coworking.com/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Operator advertises desk day access, internet, call booths and meeting room.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://antaresoffices.com/coworking-space/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Antares Serviced Offices",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Phrom Phong",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "RSU Tower, 7th, 9th and 10th floors, 571 Sukhumvit Road, Bangkok 10110",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://antaresoffices.com/coworking-space/",
+        "coordinatesSourceUrl": null,
+        "website": "https://antaresoffices.com/coworking-space/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Operator lists flexible shared desk and dedicated desk products; professional inbox from chamber directory not treated as first-party.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.glowfishworkplace.com/branch/glowfish-asoke/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Glowfish Asoke",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Watthana",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Asoke Tower Building, Asok Alley, Khlong Toei Nuea, Watthana, Bangkok",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.glowfishworkplace.com/branch/glowfish-asoke/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.glowfishworkplace.com/branch/glowfish-asoke/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Operator advertises offices and collaboration space. Shared brand mailbox already appears in open review; do not reuse for outreach. Address supported by https://www.glowfishworkplace.com/contact/.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://stratahouse.co/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Strata House",
+        "aliases": [],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bo Phut",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Patra Building, 118/4 Moo 1, Bo Phut, Koh Samui, Surat Thani 84320",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://stratahouse.co/",
+        "coordinatesSourceUrl": null,
+        "website": "https://stratahouse.co/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Coworking floor and laptop-friendly café in the same operator location; single venue record. Public contact form; legal-terms inbox not used.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://www.chillinnthailand.com/co-working",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Chill Inn CoWorking",
+        "aliases": [],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Koh Samui",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "438/118, Koh Samui, Surat Thani 84310, Thailand",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.chillinnthailand.com/co-working",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.chillinnthailand.com/co-working",
+        "email": "samui@chillinnthailand.com",
+        "officialInstagram": null,
+        "description": "Operator lists coworking desks, fast internet, meeting rooms and café; general Samui operator inbox.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://www.mantrasamui.com/worklounge",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Mantra Samui Resort Work Lounge",
+        "aliases": [],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Mae Nam",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "9/123–124 Moo 1, Mae Nam, Koh Samui, Surat Thani 84330",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.mantrasamui.com/worklounge",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.mantrasamui.com/worklounge",
+        "email": "enquiries@mantrasamui.com",
+        "officialInstagram": null,
+        "description": "Operator advertises paid workspace access for visitors. Adults-only resort; do not mark family-friendly. Address: https://www.mantrasamui.com/post/mantra-samui-resort-location.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://workspacedojo.com/choose-your-way-of-coworking/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "DOJO Coworking KL",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Golden Triangle",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Level 1, Menara Amplewest, 6 Jalan P. Ramlee, 50250 Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://workspacedojo.com/choose-your-way-of-coworking/",
+        "coordinatesSourceUrl": null,
+        "website": "https://workspacedojo.com/choose-your-way-of-coworking/",
+        "email": "hello@workspacedojo.com",
+        "officialInstagram": null,
+        "description": "Operator advertises flexible desk access. Homepage https://workspacedojo.com/ independently shows same mailbox spelling.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.opiscoworking.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "OPiS Coworking",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Taman Desa",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Wisma JAG, Jalan Desa Utama, Taman Desa, 58100 Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.opiscoworking.com/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.opiscoworking.com/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Operator advertises flexible desks and office spaces; footer mailbox formatting inconsistent so no email recorded.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.justcoglobal.com/en-my/centre/justco-menara-hap-seng-3/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "JustCo Menara Hap Seng 3",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Golden Triangle",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Level 23, No. 1 & 3, Jalan P. Ramlee, 50250 Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.justcoglobal.com/en-my/centre/justco-menara-hap-seng-3/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.justcoglobal.com/en-my/centre/justco-menara-hap-seng-3/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Official branch page; hot-desk passes offered by operator. Do not use general JustCo inbox for multiple branches.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://worq.space/location/sunway-putra/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "WORQ Sunway Putra",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Chow Kit",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Level 4-1, Sunway Putra Mall, 100 Jalan Putra, Chow Kit, 50350 Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://worq.space/location/sunway-putra/",
+        "coordinatesSourceUrl": null,
+        "website": "https://worq.space/location/sunway-putra/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Operator advertises hot desks and flexible coworking. Address confirmed by https://worq.space/location/. Shared chain contact intentionally not duplicated.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://worq.space/location/kl-gateway/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "WORQ KL Gateway",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Kampung Kerinchi",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Unit 3.07, Level 3, KL Gateway Mall, 2 Jalan Kerinchi, Kampung Kerinchi, 59200 Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://worq.space/location/kl-gateway/",
+        "coordinatesSourceUrl": null,
+        "website": "https://worq.space/location/kl-gateway/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Branch-specific site advertises desks and on-demand work access.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://worq.space/location/bangsar/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "WORQ Bangsar Menara UOA",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Bangsar",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Level 9, Tower B, Menara UOA Bangsar, 5 Jalan Bangsar Utama 1, Bangsar, 59000 Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://worq.space/location/bangsar/",
+        "coordinatesSourceUrl": null,
+        "website": "https://worq.space/location/bangsar/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Branch-specific website advertises flexible workspace and desk access.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://worq.space/location/kl-sentral/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "WORQ 1 Sentrum",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Brickfields",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Level 20, Menara 1 Sentrum, 201 Jalan Tun Sambanthan, Brickfields, 50470 Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://worq.space/location/kl-sentral/",
+        "coordinatesSourceUrl": null,
+        "website": "https://worq.space/location/kl-sentral/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Separate street number from previously indexed Menara Shell branch (211 Jalan Tun Sambanthan); verify both branches remain active and no relocation before import.",
+        "confidence": "MEDIUM"
+      }
+    }
+  ]
+}

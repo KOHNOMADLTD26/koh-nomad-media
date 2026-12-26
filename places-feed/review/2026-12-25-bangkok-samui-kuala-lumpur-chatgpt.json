@@ -1,0 +1,1208 @@
+{
+  "version": 1,
+  "command": "social_saved_sync",
+  "requestedBy": "ChatGPT",
+  "generatedAt": "2026-12-25T07:13:16.076Z",
+  "items": [
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://twork-app.com/thailand/bangkok/bichaya-thanon-naret-khet-bang-rak",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Bichaya",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bang Rak",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "230/7 Thanon Naret, Bang Rak, Bangkok 10500",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://twork-app.com/thailand/bangkok/bichaya-thanon-naret-khet-bang-rak",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Reported fast Wi-Fi but few outlets; suitable for brief laptop sessions.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://twork-app.com/thailand/bangkok/naplab-chula-6-pathum-wan",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "NapLab Chula",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Pathum Wan",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "759 Soi Chulalongkorn 6, Pathum Wan, Bangkok 10330",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://twork-app.com/thailand/bangkok/naplab-chula-6-pathum-wan",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Dedicated desks and outlets, Wi-Fi and quiet workspace reported.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://twork-app.com/thailand/bangkok/bendi-brunch-cafe-thanon-phra-sumen-khet-phra-nakhon",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "BENDI Brunch & Cafe",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Phra Nakhon",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "148 Thanon Phra Sumen, Phra Nakhon, Bangkok 10200",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://twork-app.com/thailand/bangkok/bendi-brunch-cafe-thanon-phra-sumen-khet-phra-nakhon",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Laptop stays with Wi-Fi and power outlets documented.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://twork-app.com/thailand/bangkok/the-quarter-bangkok-poshtel-coworking-phaya-thai-road-khet-ratchathewi",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Quarter Bangkok Poshtel & Coworking",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Ratchathewi",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "501/1 Phaya Thai Road, Ratchathewi, Bangkok 10400",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://twork-app.com/thailand/bangkok/the-quarter-bangkok-poshtel-coworking-phaya-thai-road-khet-ratchathewi",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Coworking tables and quiet Wi-Fi workspace reported.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://twork-app.com/thailand/bangkok/grey-ray-cafe-more-ratchaprarop-road-khet-phaya-thai",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "GREY RAY Café & More",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Phaya Thai",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "86/7 Ratchaprarop Road, Phaya Thai, Bangkok 10400",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://twork-app.com/thailand/bangkok/grey-ray-cafe-more-ratchaprarop-road-khet-phaya-thai",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Coworking room and Wi-Fi reported; limited outlet availability.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://twork-app.com/thailand/bangkok/smur-cafe-thanon-rama-iv-pathum-wan",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "smur café",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Pathum Wan",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "1891 Rama IV Road, Pathum Wan, Bangkok 10330",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://twork-app.com/thailand/bangkok/smur-cafe-thanon-rama-iv-pathum-wan",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Laptop sessions, Wi-Fi and sockets documented.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://twork-app.com/thailand/bangkok/joy-of-life-cafe-si-lom-road-khet-bang-rak",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Joy of Life Cafe",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bang Rak",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "2 Si Lom Road, Bang Rak, Bangkok 10500",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://twork-app.com/thailand/bangkok/joy-of-life-cafe-si-lom-road-khet-bang-rak",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Community report of Wi-Fi and sockets for longer work sessions.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://twork-app.com/thailand/bangkok/a-clay-cafe-soi-sathon-8-khet-bang-rak",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "A Clay Cafe",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bang Rak",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "50 Soi Sathon 8, Bang Rak, Bangkok",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://twork-app.com/thailand/bangkok/a-clay-cafe-soi-sathon-8-khet-bang-rak",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Reported Wi-Fi, outlets and spacious tables.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://twork-app.com/thailand/bangkok/the-old-school-specialty-coffee-soi-charoen-nakhon-18-khet-khlong-san",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Old School Specialty Coffee",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Khlong San",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "306 Soi Charoen Nakhon 18, Khlong San, Bangkok 10600",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://twork-app.com/thailand/bangkok/the-old-school-specialty-coffee-soi-charoen-nakhon-18-khet-khlong-san",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Reported Wi-Fi and sockets in a quiet workspace.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://twork-app.com/thailand/bangkok/abba-bangkok-thanon-rama-iv-khet-bang-rak",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "ABBA BANGKOK",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bang Rak",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "754 Rama IV Road, Bang Rak, Bangkok 10500",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://twork-app.com/thailand/bangkok/abba-bangkok-thanon-rama-iv-khet-bang-rak",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Reported Wi-Fi and a quieter area for working.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://twork-app.com/thailand/bangkok/white-flower-cafe-soi-chula-40-pathum-wan",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "White Flower Cafe Chula 40",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Pathum Wan",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "350 Soi Chula 40, Pathum Wan, Bangkok 10330",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://twork-app.com/thailand/bangkok/white-flower-cafe-soi-chula-40-pathum-wan",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Reported Wi-Fi and comfortable seats for work.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://twork-app.com/thailand/bangkok/baan-saen-saep-rama-i-road-pathum-wan",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Baan Saen Saep",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Pathum Wan",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "2 Rama I Road, Pathum Wan, Bangkok 10330",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://twork-app.com/thailand/bangkok/baan-saen-saep-rama-i-road-pathum-wan",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Community reports fast Wi-Fi and quiet laptop sessions.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://twork-app.com/malaysia/kuala-lumpur/mountbatten-cafe-jalan-tun-perak-kuala-lumpur",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "MountBatten Cafe",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "City Centre",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "58 Jalan Tun Perak, City Centre, Kuala Lumpur 50050",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://twork-app.com/malaysia/kuala-lumpur/mountbatten-cafe-jalan-tun-perak-kuala-lumpur",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Wi-Fi and large tables reported, outlets limited.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://twork-app.com/malaysia/kuala-lumpur/the-messengers-by-jwc-jalan-bukit-bintang-kuala-lumpur",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Messengers by JWC",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Bukit Bintang",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "181 Jalan Bukit Bintang, Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://twork-app.com/malaysia/kuala-lumpur/the-messengers-by-jwc-jalan-bukit-bintang-kuala-lumpur",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Community reports quiet study and laptop use inside bookstore.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://twork-app.com/malaysia/kuala-lumpur/starbucks-kuchai-lama-jalan-kuchai-maju-11-kuala-lumpur",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Starbucks Kuchai Lama",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Kuchai Lama",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "1 Jalan Kuchai Maju 11, Kuala Lumpur 58200",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://twork-app.com/malaysia/kuala-lumpur/starbucks-kuchai-lama-jalan-kuchai-maju-11-kuala-lumpur",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Branch-specific report of Wi-Fi and power outlets.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.malaymail.com/news/eat-drink/2026/09/19/batman-betty-boop-and-bountiful-bakes-general-store-in-kuchai-lama-offers-collectibles-crafts-and-coffee-in-a-community-cafe/235728",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "General Store",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Kuchai Lama",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "1-3 Dataran Loka, Jalan Kuchai Lama, Taman Continental, Kuala Lumpur 58200",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.cafefolome.com/blog/work-sip-repeat-top-10-work-cafes-in-kl-pj/",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Editorial visit identifies it as a laptop spot with outlets.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.cafefolome.com/blog/work-sip-repeat-top-10-work-cafes-in-kl-pj/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Air Day Coffee",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Bukit Seputeh",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "GF17, Jalan Syed Putra, Bukit Seputeh, Kuala Lumpur 50460",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.cafefolome.com/blog/work-sip-repeat-top-10-work-cafes-in-kl-pj/",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Editorial guide reports a calm setting for laptop sessions.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.cafefolome.com/blog/work-sip-repeat-top-10-work-cafes-in-kl-pj/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "SunSan Bake",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Old Klang Road",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "216 Jalan Pisang, Taman Shanghai, Kuala Lumpur 58100",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.cafefolome.com/blog/work-sip-repeat-top-10-work-cafes-in-kl-pj/",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Editorial guide recommends working from the café.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://havensamui.com/Directories/starbucks/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Starbucks Haven Samui",
+        "aliases": [],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Chaweng",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Level 1, Haven Samui, 888 Chaweng Beach Road, Koh Samui 84320",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://havensamui.com/Directories/starbucks/",
+        "coordinatesSourceUrl": null,
+        "website": "https://havensamui.com/Directories/starbucks/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Mall operator confirms comfortable café seating and work use with Wi-Fi.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.wongnai.com/restaurants/2526206tl-artlab-craft-cafe-%E0%B8%88%E0%B8%95%E0%B8%B8%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Passionrista Coffee & Brunch Ladprao",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Chatuchak",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "24/30 Soi Lat Phrao 21, Lane 2, Chom Phon, Chatuchak, Bangkok 10900",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://twork-app.com/thailand/bangkok/passionrista-coffee-brunch-ladprao-soi-chom-phon-khet-chatuchak",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.passionrista.com/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Laptop work and Wi-Fi documented; branch address corroborated by Wongnai and Restaurant Guru.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://twork-app.com/thailand/bangkok/starbucks-one-bangkok-tower-3",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Starbucks One Bangkok Tower 3",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Pathum Wan",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "One Bangkok Tower 3, Witthayu Road, Pathum Wan, Bangkok 10330",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://twork-app.com/thailand/bangkok/starbucks-one-bangkok-tower-3",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.starbucks.co.th/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Branch-specific reports of outlets and extended laptop stays.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://twork-app.com/thailand/bangkok/pacamara-coffee-roasters-north-sathorn-north-sathon-road-khet-bang-rak",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Pacamara Coffee Roasters North Sathorn",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bang Rak",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "18 North Sathon Road, Bang Rak, Bangkok 10500",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://twork-app.com/thailand/bangkok/pacamara-coffee-roasters-north-sathorn-north-sathon-road-khet-bang-rak",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Reported tables, outlets and Wi-Fi after ordering.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://wanderlog.com/place/details/7434357",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Overtime Coffee KL Trillion",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Ampang Park",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "G-3, KL Trillion, 338 Jalan Tun Razak, Kampung Datuk Keramat, Kuala Lumpur 50400",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://wanderlog.com/place/details/7434357",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Reported Wi-Fi and plug points for laptop work; also documented by Twork.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://twork-app.com/malaysia/kuala-lumpur/kosa-coffee-avenue-k-jalan-ampang-kuala-lumpur",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Kosa Coffee Avenue K",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "KLCC",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Avenue K, 156 Jalan Ampang, Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://twork-app.com/malaysia/kuala-lumpur/kosa-coffee-avenue-k-jalan-ampang-kuala-lumpur",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Community reports Wi-Fi and laptop seating, limited sockets.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.bigkl.com/dining/piccadilly-cafe-jalan-tun-perak/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Piccadilly Cafe",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "City Centre",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "62–64 Jalan Tun Perak, City Centre, Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://twork-app.com/malaysia/kuala-lumpur/piccadilly-cafe-jalan-tun-perak-kuala-lumpur",
+        "coordinatesSourceUrl": null,
+        "website": "https://bio.link/piccadillycafe",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Laptop use and Wi-Fi reported; current address corroborated by its profile.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://shopklcc.com/shop/reborn-coffee-the-exchange-trx",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Reborn Coffee The Exchange TRX",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "TRX",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Lot 2.62, The Exchange TRX, 106 Lingkaran TRX, Imbi, Kuala Lumpur 55188",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://twork-app.com/malaysia/kuala-lumpur/reborn-coffee-the-exchange-trx-lingkaran-trx-kuala-lumpur",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Community reports Wi-Fi and space for laptop work.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://twork-app.com/malaysia/kuala-lumpur/starbucks-avenue-k-kuala-lumpur",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Starbucks Avenue K",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "KLCC",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Avenue K, 156 Jalan Ampang, Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://twork-app.com/malaysia/kuala-lumpur/starbucks-avenue-k-kuala-lumpur",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Branch-specific report of Wi-Fi and laptop outlets.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://sipshappycafe.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Sips Happy Cafe",
+        "aliases": [],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Chaweng",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "14 Moo 2, Bo Put, Koh Samui, Surat Thani 84320",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://page.line.me/415kirpn",
+        "coordinatesSourceUrl": null,
+        "website": "https://sipshappycafe.com/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Official business page lists Wi-Fi and power outlets; confirm extended laptop stays before recommending.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://twork-app.com/thailand/bangkok/hangar-33-coworking-x-cafe-24-hrs-thanon-chaeng-watthana-khet-bang-khen",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "HANGAR 33 Coworking x Cafe",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bang Khen",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "76/33 Laksi Square, Chaeng Watthana Road, Anusawari, Bang Khen, Bangkok 10220",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.wongnai.com/restaurants/462758Wt-hangar-33",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Hourly upstairs coworking reported by Wongnai and laptop users; hours need confirmation.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/work-cafe-bangkok-bank-zuellig-house-branch",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Work Café Bangkok Bank Zuellig House Branch",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bang Rak",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Zuellig House, Si Lom Road, PGHP+H8X, Bang Rak, Bangkok 10500",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.bangkokbank.com/en/About-Us/News-and-Media/News-Detail?ID=FEF8C80D-B3A1-4D61-8AD5-3E3FDBB37E47&Tag=New",
+        "coordinatesSourceUrl": null,
+        "website": "https://beanscoffeeroaster.com/pages/locations",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Bank confirms designated work café; Wi-Fi reportedly needs Thai phone number.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://nomadmap.app/cafes/ko-samui-thecaffeinesamui",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Caffeine Samui",
+        "aliases": [],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bo Put",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "91/6 Thawi Rat Phakdi Road, Bo Put, Koh Samui 84320",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://nomadmap.app/cafes/ko-samui-thecaffeinesamui",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Remote-work directory reports Wi-Fi and laptop seating.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://laptopfriendlycafe.com/cafes/ko-samui/lolamui-caf",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Lolamui Café",
+        "aliases": [],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Maret",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "F26Q+8X7, Maret, Koh Samui 84310",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://laptopfriendlycafe.com/cafes/ko-samui/lolamui-caf",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Laptop use and power outlets reported; mixed Wi-Fi speed.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://twork-app.com/malaysia/kuala-lumpur/antipodean-jalan-peel-kuala-lumpur",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Antipodean Sunway Velocity Two",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Maluri",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "VS1-G-05, Sunway Velocity Two, Jalan Peel, Maluri, Kuala Lumpur 55100",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.sunwayvelocitymall.com/directory/antipodean",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Mall confirms this branch; Twork Jalan Peel entry reports laptop tables, Wi-Fi and quiet periods. Distinct from Bangsar.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.eatdrinkkl.com/venues/sevencups-sunway-velocity-kl",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Sevencups Sunway Velocity",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Maluri",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "5-03L, Level 5, Commune, Sunway Velocity Mall, Lingkaran SV, Maluri, Kuala Lumpur 55100",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://twork-app.com/malaysia/kuala-lumpur/sevencups-at-sunway-velocity-lingkaran-sv-kuala-lumpur",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Reported laptop use and Wi-Fi; unit confirmed by Maybank and local café directory.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://twork-app.com/malaysia/kuala-lumpur",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "ZUS Coffee Sunway Velocity Two",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Maluri",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "VS1-G-01, Sunway Velocity Two, Jalan Peel, Seksyen 90, Kuala Lumpur 55100",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://zuscoffee.com/2023/10/17/zus-coffee-sunway-velocity-two/",
+        "coordinatesSourceUrl": null,
+        "website": "https://zuscoffee.com/2023/10/17/zus-coffee-sunway-velocity-two/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Official branch address; Twork city review reports laptop use with occasionally slow Wi-Fi.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://sunwaysuperapp.com.my/merchants?location=sunway-velocity-mall&location_category=mall",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Coffee Bean & Tea Leaf Sunway Velocity",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Maluri",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "G-73 Sunway Velocity Mall, Lingkaran SV, Kuala Lumpur 55100",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://twork-app.com/malaysia/kuala-lumpur/the-coffee-bean-tea-leaf-lingkaran-sunway-velocity-kuala-lumpur",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Reported laptop work and Wi-Fi; mall merchant directory confirms unit G-73.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://sunwaysuperapp.com.my/merchants?location=sunway-velocity-mall&location_category=mall",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Tim Hortons Sunway Velocity",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Maluri",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "G04 & G05 Sunway Velocity Mall, Lingkaran SV, Kuala Lumpur 55100",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://twork-app.com/malaysia/kuala-lumpur",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Branch listed with community Wi-Fi and work suitability reports; Sunway merchant directory confirms unit.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://sunwaysuperapp.com.my/merchants?location=sunway-velocity-mall&location_category=mall",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Tous Les Jours Sunway Velocity",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Maluri",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "1-89 Sunway Velocity Mall, Lingkaran SV, Kuala Lumpur 55100",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://twork-app.com/malaysia/kuala-lumpur/tous-les-jours-cafe-sunway-velocity-lingkaran-sunway-velocity-kuala-lumpur",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Reported laptop seats and outlets; Wi-Fi can be patchy. Sunway merchant directory confirms unit.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://sunwaysuperapp.com.my/merchants?location=sunway-velocity-mall&location_category=mall",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Starbucks Sunway Velocity",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Maluri",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "G-27 Sunway Velocity Mall, Lingkaran SV, Kuala Lumpur 55100",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://twork-app.com/malaysia/kuala-lumpur",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Branch-specific report of work seating and Wi-Fi; Sunway merchant directory confirms unit.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.traveloka.com/en-my/explore/destination/the-cozy-side-of-trx-cafes-worth-visiting-acc/1010472",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "arest Cafe The Exchange TRX",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "TRX",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Lot GS.02.0, Ground Level, The Exchange TRX, Persiaran TRX, Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://twork-app.com/malaysia/kuala-lumpur/arest-cafe-the-exchange-trx-persiaran-trx-kuala-lumpur",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Wi-Fi and outlets reported; frequently busy, suitable for shorter sessions. Mall lot corroborated by Traveloka.",
+        "confidence": "MEDIUM"
+      }
+    }
+  ]
+}

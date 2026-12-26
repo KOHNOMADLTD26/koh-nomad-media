@@ -1,17 +1,54 @@
 name: Réveil du site (import lieux + e-mails auto)
-# Le site n'importe le flux places-feed et n'envoie les invitations/relances
-# que lorsqu'on l'appelle. Ce réveil gratuit l'appelle toutes les heures,
-# même sans visiteur. Dépôt public = minutes Actions gratuites.
+# A scheduled call is a request, not proof that outreach completed.
 on:
   schedule:
     - cron: "17 * * * *"
   workflow_dispatch:
+permissions: {}
+concurrency:
+  group: koh-site-wake
+  cancel-in-progress: false
 jobs:
   wake:
     runs-on: ubuntu-latest
     timeout-minutes: 3
     steps:
-      - name: Appeler founder-batches
+      - name: Appeler founder-batches une seule fois et contrôler la réponse
         run: |
-          curl -fsS -m 120 https://koh-nomad.app/api/internal/founder-batches \
-            | python3 -c "import json,sys;d=json.load(sys.stdin);o=d.get('outreach') or {};print('sent',len(o.get('sent') or []),'failed',len(o.get('failed') or []),'bound',o.get('bound'))"
+          set -euo pipefail
+          start=$(date -u +%s)
+          body=$(mktemp)
+          trap 'rm -f "$body"' EXIT
+          curl -fsS -m 120 https://koh-nomad.app/api/internal/founder-batches -o "$body"
+          python3 - "$body" "$start" <<'PY'
+          import json, sys
+          from datetime import datetime, timezone
+
+          def check(payload, start):
+              result = payload.get("outreach") if isinstance(payload, dict) else None
+              if not isinstance(result, dict) or result.get("error") or not result.get("at"):
+                  raise ValueError("missing or inconclusive server run")
+              when = datetime.fromisoformat(str(result["at"]).replace("Z", "+00:00"))
+              if when.tzinfo is None or not start <= when.timestamp() <= datetime.now(timezone.utc).timestamp() + 5:
+                  raise ValueError("stale or invalid server run")
+              sent, failed, bound = (result.get(k) for k in ("sent", "failed", "bound"))
+              if not isinstance(sent, list) or not isinstance(failed, list) or type(bound) is not int or bound < 0:
+                  raise ValueError("invalid counters")
+              if any(not isinstance(x, dict) or x.get("kind") not in ("INVITATION", "FOLLOW_UP") for x in sent):
+                  raise ValueError("invalid delivery kind")
+              if type(result.get("dailyLimitReached")) is not bool or "note" not in result:
+                  raise ValueError("missing cap or completion status")
+              if len(sent) > 20 or any(not isinstance(x.get("name"), str) or not x["name"].strip() for x in sent):
+                  raise ValueError("invalid delivery evidence")
+              invites = sum(x["kind"] == "INVITATION" for x in sent)
+              print("invitations", invites, "follow-ups", len(sent)-invites, "failed", len(failed), "bound", bound, "daily_cap", result.get("dailyLimitReached") is True)
+              if failed or result.get("note"):
+                  raise ValueError("review ledger")
+
+          if __name__ == "__main__":
+              try:
+                  with open(sys.argv[1], encoding="utf-8") as stream:
+                      check(json.load(stream), int(sys.argv[2]))
+              except (OSError, TypeError, ValueError, OverflowError):
+                  sys.exit("Unconfirmed or interrupted run. Check the delivery ledger. Do not retry automatically.")
+          PY

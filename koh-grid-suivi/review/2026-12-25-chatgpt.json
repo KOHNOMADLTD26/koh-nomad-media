@@ -1,0 +1,102 @@
+{
+ "version": 1,
+ "command": "social_saved_sync",
+ "requestedBy": "Founder",
+ "generatedAt": "2026-12-25T00:39:05Z",
+ "items": [
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.bestwesternchatuchak.com/contact-us",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Best Western Chatuchak",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Chatuchak",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "18 Kamphaeng Phet Road, Chatuchak, Chatuchak, Bangkok 10900, Thailand",
+    "latitude": 13.7978784,
+    "longitude": 100.5466263,
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11680171970",
+    "verificationUrl": "https://www.bestwesternchatuchak.com/meetings-events",
+    "website": "https://www.bestwesternchatuchak.com/",
+    "officialInstagram": null,
+    "email": "info@bestwesternchatuchak.com",
+    "description": "The hotel has a sixth-floor meeting room for up to 150 people and a larger conference venue near Chatuchak Market.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.elizabethhotelthailand.com/en/venues",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Elizabeth Hotel Bangkok",
+    "aliases": [
+     "Elisabeth Hôtel"
+    ],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Phaya Thai",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "169/51 Pradiphat Road, Sam Sen Nai, Phaya Thai, Bangkok 10400, Thailand",
+    "latitude": 13.7920316,
+    "longitude": 100.5433913,
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/14452138903",
+    "verificationUrl": "https://www.elizabethhotelthailand.com/en/venues",
+    "website": "https://www.elizabethhotelthailand.com/",
+    "officialInstagram": null,
+    "email": "admin@elizabethhotelthailand.com",
+    "description": "Three event spaces on Pradiphat Road host business meetings, conferences and group events.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://sudapalace.net/location.html",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Suda Palace Hotel",
+    "aliases": [
+     "The Suda Palace"
+    ],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Phaya Thai",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "24 Intra-mara 1, Sutisa Road, Samsennai, Payathai, Bangkok 10400, Thailand",
+    "latitude": 13.78938885,
+    "longitude": 100.55091855,
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/272538061",
+    "verificationUrl": "https://www.sudapalace.net/meeting.php",
+    "website": "https://sudapalace.net/",
+    "officialInstagram": null,
+    "email": "info@sudapalacehotel.com",
+    "description": "The hotel near Saphan Khwai BTS has a flexible seminar room for groups of up to 500 people.",
+    "confidence": "HIGH"
+   }
+  }
+ ]
+}

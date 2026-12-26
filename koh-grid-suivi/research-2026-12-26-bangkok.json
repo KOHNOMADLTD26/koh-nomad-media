@@ -1,0 +1,434 @@
+{
+  "date": "2026-12-26",
+  "cell": "8764a4bacffffff",
+  "status": "started",
+  "source": "OpenStreetMap contributors, Geofabrik Thailand 2026-12-24T21:21:14Z. H3 r7. Centres des emprises pour les ways.",
+  "screening": "40 objets extraits. Revue partielle. 719 entrées du manifeste et 140 entrées de propositions, recherche de noms et alias, domaines, adresses et proximité à 150 m environ. Aucun rapprochement direct pour les deux propositions. Contrôle final des opérateurs et de Radar en attente.",
+  "proposal": "review/2026-12-26-chatgpt.json",
+  "imported": 0,
+  "objects": [
+    {
+      "name": "Resort Bang Phlat",
+      "latitude": 13.7900649,
+      "longitude": 100.5028076,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3706275349",
+      "type": "guest_house",
+      "website": "http://www.resortbangphlat.com",
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Marina House",
+      "latitude": 13.7878235,
+      "longitude": 100.5049858,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3706287896",
+      "type": "apartment",
+      "website": "http://marinahouse.bangpladliving.com/",
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "",
+      "latitude": 13.7828027,
+      "longitude": 100.4999367,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4069652618",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Krua Apsorn",
+      "latitude": 13.7740652,
+      "longitude": 100.5062486,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4532223605",
+      "type": "restaurant",
+      "website": "http://www.kruaapsorn.com/",
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Suan Parichat",
+      "latitude": 13.7812768,
+      "longitude": 100.5138308,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5455401623",
+      "type": "apartment",
+      "website": "https://the-parichat-apartment.business.site/",
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "",
+      "latitude": 13.7843194,
+      "longitude": 100.5137218,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5467041321",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Pizza Hut",
+      "latitude": 13.7776001,
+      "longitude": 100.5104774,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6239145089",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "UMA Residence",
+      "latitude": 13.7843077,
+      "longitude": 100.5129404,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6239152442",
+      "type": "hotel",
+      "website": null,
+      "sources": [
+        "https://www.trip.com/hotels/bangkok-hotel-detail-1530599/uma-residence/?adult=1&city=359&from_page=list&link=button&module=list",
+        "https://au.trip.com/hotels/dusit-hotel-detail-1530599/uma-residence/"
+      ],
+      "decision": "À revoir"
+    },
+    {
+      "name": "PunThai Coffee",
+      "latitude": 13.7742873,
+      "longitude": 100.506784,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6391889304",
+      "type": "cafe",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Sam Sen",
+      "latitude": 13.7803516,
+      "longitude": 100.5095118,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6391901312",
+      "type": "cafe",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Lazio",
+      "latitude": 13.7841077,
+      "longitude": 100.5124478,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6391901314",
+      "type": "apartment",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Starbucks",
+      "latitude": 13.7899489,
+      "longitude": 100.5153603,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6391901400",
+      "type": "cafe",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Food courts",
+      "latitude": 13.7857016,
+      "longitude": 100.5122362,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6391901690",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Café Amazon",
+      "latitude": 13.7778985,
+      "longitude": 100.5099618,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/8602550989",
+      "type": "cafe",
+      "website": "https://www.cafe-amazon.com",
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Starbucks",
+      "latitude": 13.7788069,
+      "longitude": 100.5077877,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/8614458344",
+      "type": "cafe",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Inthanin",
+      "latitude": 13.792791,
+      "longitude": 100.5053063,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/10897820705",
+      "type": "cafe",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Café Amazon",
+      "latitude": 13.7883228,
+      "longitude": 100.5019482,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12441240301",
+      "type": "cafe",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "MK Restaurants",
+      "latitude": 13.7882931,
+      "longitude": 100.5021233,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12441247603",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Santa Fé",
+      "latitude": 13.7880589,
+      "longitude": 100.5019324,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12441247701",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "So Vegan",
+      "latitude": 13.787773,
+      "longitude": 100.5020897,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12441247801",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Narita Izakaya Charan 78",
+      "latitude": 13.7938314,
+      "longitude": 100.5060739,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12484646160",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Chubby 9",
+      "latitude": 13.7863834,
+      "longitude": 100.497671,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12772546801",
+      "type": "guest_house",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Good noodle soup",
+      "latitude": 13.7856281,
+      "longitude": 100.4953938,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12772547503",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Kimhon Café and Restaurant",
+      "latitude": 13.7863349,
+      "longitude": 100.4976865,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12772547601",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "",
+      "latitude": 13.779002,
+      "longitude": 100.5107976,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12998518360",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Casa le Damuz Hometel",
+      "latitude": 13.791128,
+      "longitude": 100.5074659,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13656611828",
+      "type": "hotel",
+      "website": "https://casaledamuz.com",
+      "sources": [
+        "https://casaledamuzhometel.com/",
+        "https://casaledamuzhometel.com/the-9-stories/b5/"
+      ],
+      "decision": "Gmail OSM non confirmé en lecture directe."
+    },
+    {
+      "name": "Wonton noodles Bangrabue",
+      "latitude": 13.7892962,
+      "longitude": 100.5149329,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13872532051",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Bluefin",
+      "latitude": 13.78577625,
+      "longitude": 100.51334320000001,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/155967093",
+      "type": "guest_house",
+      "website": "https://bluefinguesthouse.webs.com/",
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "",
+      "latitude": 13.7816235,
+      "longitude": 100.49643665,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/245925194",
+      "type": "hotel",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "โรงแรมแก้วเจ้าจอม",
+      "latitude": 13.77713735,
+      "longitude": 100.51001074999999,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/272560770",
+      "type": "hotel",
+      "website": null,
+      "sources": [
+        "https://prod.centarahotelsresorts.com/ar/media/54076/download#page=20",
+        "https://www.bumrungrad.com/patient-services/hotels-granted-corporate-rate-for-bumrungrad-hospital/hotel-booking-form"
+      ],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Riverside Hotel",
+      "latitude": 13.78003795,
+      "longitude": 100.4997372,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/342575448",
+      "type": "hotel",
+      "website": "https://www.riversidebangkok.com/",
+      "sources": [
+        "https://www.riversidebangkok.com/",
+        "https://dancham.or.th/wp-content/uploads/2026/06/Danish-Thai-2026-A2-OP_compressed.pdf#page=114"
+      ],
+      "decision": "Revue hors import"
+    },
+    {
+      "name": "The Royal River Hotel",
+      "latitude": 13.7832929,
+      "longitude": 100.50119725,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/342577787",
+      "type": "hotel",
+      "website": "https://www.royalriverhotel.com/",
+      "sources": [
+        "https://www.royalriverhotel.com/meeting/",
+        "https://www.royalriverhotel.com/th/quotationrequest.php"
+      ],
+      "decision": "Revue hors import"
+    },
+    {
+      "name": "The Siam",
+      "latitude": 13.781437,
+      "longitude": 100.50538145,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/348424065",
+      "type": "hotel",
+      "website": "https://www.thesiamhotel.com/",
+      "sources": [
+        "https://www.thesiamhotel.com/meetings-in-bangkok",
+        "https://www.thesiamhotel.com/?trk=article-ssr-frontend-pulse_little-text-block"
+      ],
+      "decision": "HOLD. Radar cf5ee7dc… Protected, exclu."
+    },
+    {
+      "name": "",
+      "latitude": 13.782380400000001,
+      "longitude": 100.5011752,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/404694168",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Royal River Park",
+      "latitude": 13.7860601,
+      "longitude": 100.5079632,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1312215724",
+      "type": "hotel",
+      "website": null,
+      "sources": [
+        "https://prodigy.co.th/wp-content/uploads/2025/03/Invitation-AGM-2025-EN.pdf#page=51",
+        "https://www.royalriverhotel.com/co-workingspace/"
+      ],
+      "decision": "Ne pas attribuer la boîte du Royal River Hotel."
+    },
+    {
+      "name": "โรงแรมสวนดุสิตเพลส",
+      "latitude": 13.775272950000002,
+      "longitude": 100.5106868,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1414099240",
+      "type": "hotel",
+      "website": null,
+      "sources": [
+        "https://www.glotels.com/TH/Bangkok/397656767519774/The-Suan-Dusit-Place"
+      ],
+      "decision": "À revoir"
+    },
+    {
+      "name": "",
+      "latitude": 13.78019065,
+      "longitude": 100.51137875,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1414563969",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "",
+      "latitude": 13.78005285,
+      "longitude": 100.51132305,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1414563970",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "",
+      "latitude": 13.7789192,
+      "longitude": 100.5109142,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1414564001",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Bansai",
+      "latitude": 13.77919985,
+      "longitude": 100.5102964,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1415307966",
+      "type": "cafe",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    }
+  ]
+}

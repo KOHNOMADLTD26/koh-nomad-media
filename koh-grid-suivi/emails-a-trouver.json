@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22",
- "note": "Lieux déjà dans le flux SANS e-mail public. Trouver l'e-mail pro sur le site officiel, puis le renvoyer dans un lot places-feed (même nom/ville/adresse = le site complète la fiche).",
+ "updated": "2026-12-26",
+ "note": "Instantané des lignes sans e-mail dans le flux d’origine. Consulter le rapprochement avant toute recherche. Aucun envoi manuel. Ne pas réimporter une ligne déjà renseignée ou protégée.",
  "count": 332,
  "places": [
   {
@@ -2327,5 +2327,11 @@
    "website": "https://coworkingdanang.com/",
    "batch": "2026-12-20-osm-pins.json"
   }
+ ],
+ "reviewPath": "reconciliation-2026-12-26.json",
+ "previousReviewPaths": [
+  "reconciliation-2026-12-23.json",
+  "reconciliation-2026-12-24.json",
+  "reconciliation-2026-12-25.json"
  ]
 }

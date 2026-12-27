@@ -1,0 +1,614 @@
+{
+ "version": 1,
+ "command": "social_saved_sync",
+ "requestedBy": "Founder",
+ "generatedAt": "2026-12-27T01:10:00.000Z",
+ "items": [
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.novotelbangkoksukhumvit20.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Novotel Bangkok Sukhumvit 20",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Sukhumvit",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "19/9 Soi Sukhumvit 20, Sukhumvit Road, Khlong Toei, Bangkok 10110, Thailand",
+    "latitude": 13.7315162,
+    "longitude": 100.5642845,
+    "verificationUrl": "https://www.novotelbangkoksukhumvit20.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/329919874",
+    "website": "https://www.novotelbangkoksukhumvit20.com/",
+    "officialInstagram": null,
+    "email": "h9343-re@accor.com",
+    "description": "Modern hotel on Sukhumvit 20, near Asok BTS station and EmQuartier.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.paradoxhotels.com/bangkok",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Paradox Bangkok Sukhumvit",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Sukhumvit",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "4 Sukhumvit 15, Sukhumvit Road, Khlong Toei Nuea, Watthana, Bangkok 10110, Thailand",
+    "latitude": 13.7394483,
+    "longitude": 100.5584533,
+    "verificationUrl": "https://www.paradoxhotels.com/bangkok",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/340660796",
+    "website": "https://www.paradoxhotels.com/bangkok",
+    "officialInstagram": null,
+    "email": "info@paradoxbangkok.com",
+    "description": "Hotel with 268 rooms and suites, near Asok BTS station and Terminal 21.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.cloudonsaladaeng.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "CLOUD on Saladaeng",
+    "aliases": [
+     "CLOUD on SALA DAENG"
+    ],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Silom",
+    "category": "hostel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "71/2 Soi Saladaeng 1/1, Saladaeng Road, Bang Rak, Bangkok 10500, Thailand",
+    "latitude": 13.7265942,
+    "longitude": 100.538043,
+    "verificationUrl": "https://www.cloudonsaladaeng.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1224946034",
+    "website": "https://www.cloudonsaladaeng.com/",
+    "officialInstagram": null,
+    "email": "info@cloudonsaladaeng.com",
+    "description": "Chinese-inspired boutique hostel in the Silom-Sathorn area, near Sala Daeng BTS station.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.arizehotel.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Arize Hotel Sukhumvit",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Sukhumvit",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "8/8 Sukhumvit 26, Khlong Toei, Bangkok 10110, Thailand",
+    "latitude": 13.7286914,
+    "longitude": 100.5703765,
+    "verificationUrl": "https://www.arizehotel.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4789222090",
+    "website": "https://www.arizehotel.com/",
+    "officialInstagram": null,
+    "email": "reservations@arizehotel.com",
+    "description": "City hotel on Sukhumvit 26 in Bangkok.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.bestwesternsukhumvit2hotel.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Best Western Sukhumvit 2",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Sukhumvit",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "89 Sukhumvit Road, Soi 2, Khlong Toei, Bangkok 10110, Thailand",
+    "latitude": 13.7392136,
+    "longitude": 100.5521578,
+    "verificationUrl": "https://www.bestwesternsukhumvit2hotel.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1290405004",
+    "website": "https://www.bestwesternsukhumvit2hotel.com/",
+    "officialInstagram": null,
+    "email": "info@bestwesternsukhumvit2hotel.com",
+    "description": "Hotel on Sukhumvit Soi 2 in Bangkok.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.riverviewbkk.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "River View Residence",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Talat Noi",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "768 Trok Vanich 2, Song Wat Road, Talat Noi, Samphanthawong, Bangkok 10100, Thailand",
+    "latitude": 13.7343445,
+    "longitude": 100.5119461,
+    "verificationUrl": "https://www.riverviewbkk.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/512181026",
+    "website": "https://www.riverviewbkk.com/",
+    "officialInstagram": null,
+    "email": "info@riverviewbkk.com",
+    "description": "Riverside stay in Chinatown with a rooftop restaurant and bar.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.wyndhamgardensukhumvitbangkok.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Wyndham Garden Bangkok Sukhumvit 42",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Ekkamai",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "19 Sukhumvit 42, Phra Khanong, Khlong Toei, Bangkok 10110, Thailand",
+    "latitude": 13.7166965,
+    "longitude": 100.5849542,
+    "verificationUrl": "https://www.wyndhamgardensukhumvitbangkok.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12813719165",
+    "website": "https://www.wyndhamgardensukhumvitbangkok.com/",
+    "officialInstagram": null,
+    "email": "info@wyndhamgardensukhumvitbangkok.com",
+    "description": "103-room hotel about a 10-minute walk from Ekkamai BTS station.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.ramadasukhumvitbangkok.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Ramada by Wyndham Bangkok Sukhumvit 87",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "On Nut",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "9 Sukhumvit 87 Alley, Bang Chak, Phra Khanong, Bangkok 10260, Thailand",
+    "latitude": 13.7017432,
+    "longitude": 100.6037086,
+    "verificationUrl": "https://www.ramadasukhumvitbangkok.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/332038790",
+    "website": "https://www.ramadasukhumvitbangkok.com/",
+    "officialInstagram": null,
+    "email": "info@ramadasukhumvitbangkok.com",
+    "description": "Hotel and serviced residences near On Nut BTS station.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.cassia.com/thailand/cassia-rama-9-bangkok",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Cassia Rama 9 Bangkok",
+    "aliases": [
+     "Cassia Rama 9 Bangkok Hotel"
+    ],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Rama 9",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "395/1063 Rama 9 Road, Bang Kapi, Huai Khwang, Bangkok 10310, Thailand",
+    "latitude": 13.7555859,
+    "longitude": 100.5835592,
+    "verificationUrl": "https://www.cassia.com/thailand/cassia-rama-9-bangkok",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12343316413",
+    "website": "https://www.cassia.com/thailand/cassia-rama-9-bangkok",
+    "officialInstagram": null,
+    "email": "info@cassiarama9bangkok.com",
+    "description": "Loft-style serviced apartment hotel, a few minutes from Phra Ram 9 MRT station.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://tamuhotel.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "TAMU Hotel & Suites",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Kampung Baru",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "120 Jalan Raja Abdullah, Kampong Bharu, 50300 Kuala Lumpur, Malaysia",
+    "latitude": 3.1634016,
+    "longitude": 101.7024882,
+    "verificationUrl": "https://tamuhotel.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/718099418",
+    "website": "https://tamuhotel.com/",
+    "officialInstagram": null,
+    "email": "info@tamuhotel.com",
+    "description": "Business-class hotel in Kampong Bharu, close to KLCC.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://theruma.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "The RuMa Hotel & Residences",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "KLCC",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "7 Jalan Kia Peng, 50450 Kuala Lumpur, Malaysia",
+    "latitude": 3.1524155,
+    "longitude": 101.7143738,
+    "verificationUrl": "https://theruma.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/868421989",
+    "website": "https://theruma.com/",
+    "officialInstagram": null,
+    "email": "information@theruma.com",
+    "description": "Hotel and residences near KLCC and the Petronas Twin Towers.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://boreiangkor.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Borei Angkor Resort & Spa",
+    "aliases": [
+     "Borei Angkor Resort"
+    ],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "National Road 6",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "National Road 6, Banteay Chas, Siem Reap, Cambodia",
+    "latitude": 13.359863,
+    "longitude": 103.8669021,
+    "verificationUrl": "https://boreiangkor.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/323319995",
+    "website": "https://boreiangkor.com/",
+    "officialInstagram": null,
+    "email": "info@boreiangkor.com",
+    "description": "Resort and spa on National Road 6 in Siem Reap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.regencyangkor.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Regency Angkor Hotel",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Charles de Gaulle",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Vithei Charles de Gaulle, Phum Mondul III, Khum Slorkram, Siem Reap, Cambodia",
+    "latitude": 13.3731292,
+    "longitude": 103.8621757,
+    "verificationUrl": "https://www.regencyangkor.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/502822320",
+    "website": "https://www.regencyangkor.com/",
+    "officialInstagram": null,
+    "email": "ec@regencyangkor.com",
+    "description": "Hotel with dining, spa and meeting facilities in Siem Reap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://sensoryparkhotel.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Sensory Park Urban Hotel",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "BKK1",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "32 Samdach Louis Em Street (282), Boeung Keng Kang 1, Phnom Penh, Cambodia",
+    "latitude": 11.5542418,
+    "longitude": 104.9224932,
+    "verificationUrl": "https://sensoryparkhotel.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11389069169",
+    "website": "https://sensoryparkhotel.com/",
+    "officialInstagram": null,
+    "email": "stay@sensoryparkhotel.com",
+    "description": "Hotel with 78 rooms and suites in central Phnom Penh.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://phnompenhhotel.com.kh/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Phnom Penh Hotel",
+    "aliases": [],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Daun Penh",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "53 Monivong Boulevard, Sangkat Srah Chok, Khan Daun Penh, Phnom Penh, Cambodia",
+    "latitude": 11.5788112,
+    "longitude": 104.9155979,
+    "verificationUrl": "https://phnompenhhotel.com.kh/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/relation/4167882",
+    "website": "https://phnompenhhotel.com.kh/",
+    "officialInstagram": null,
+    "email": "info@phnompenhhotel.com.kh",
+    "description": "Hotel on Monivong Boulevard in central Phnom Penh.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.silavadeeresort.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Silavadee Pool Spa Resort",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Lamai",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "208/66 Moo 4, Maret, Koh Samui, Surat Thani 84310, Thailand",
+    "latitude": 9.4678837,
+    "longitude": 100.0703519,
+    "verificationUrl": "https://www.silavadeeresort.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/528060225",
+    "website": "https://www.silavadeeresort.com/",
+    "officialInstagram": null,
+    "email": "reservations@silavadeeresort.com",
+    "description": "Clifftop resort with 80 rooms, including pool villas, above Laem Nan beach.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://napasaisamui.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Napasai Samui",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Maenam",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "65/10 Baan Tai, Maenam, Koh Samui, Surat Thani 84330, Thailand",
+    "latitude": 9.5839047,
+    "longitude": 99.9735566,
+    "verificationUrl": "https://napasaisamui.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/1825110209",
+    "website": "https://napasaisamui.com/",
+    "officialInstagram": null,
+    "email": "reservationsnks@napasaisamui.com",
+    "description": "Residential resort with oceanfront pool residences in Maenam.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.ampersandresort.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Ampersand Resort",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Bophut",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "9/132 Moo 5, Bophut, Koh Samui, Surat Thani 84320, Thailand",
+    "latitude": 9.5899618,
+    "longitude": 100.0664845,
+    "verificationUrl": "https://www.ampersandresort.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11471954869",
+    "website": "https://www.ampersandresort.com/",
+    "officialInstagram": null,
+    "email": "res@ampersandresort.com",
+    "description": "24-room seaside resort with a lobby lounge and beach bar.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://samuizazen.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Zazen Boutique Resort & Spa",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Bophut",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "177 Moo 1, Bophut, Koh Samui, Surat Thani 84320, Thailand",
+    "latitude": 9.5667744,
+    "longitude": 100.0181522,
+    "verificationUrl": "https://samuizazen.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/1204107934",
+    "website": "https://samuizazen.com/",
+    "officialInstagram": null,
+    "email": "reservation@samuizazen.com",
+    "description": "Boutique beachfront resort on Bophut Bay, founded in 2000.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.baybeachkohsamui.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Bay Beach Resort",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Choeng Mon",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "24/3 Moo 5, Choeng Mon Beach, Koh Samui, Surat Thani 84320, Thailand",
+    "latitude": 9.5715507,
+    "longitude": 100.0818666,
+    "verificationUrl": "https://www.baybeachkohsamui.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1353922481",
+    "website": "https://www.baybeachkohsamui.com/",
+    "officialInstagram": null,
+    "email": "info@baybeachkohsamui.com",
+    "description": "Beachfront hotel on Choeng Mon Beach with a 30-meter pool and restaurant.",
+    "confidence": "HIGH"
+   }
+  }
+ ]
+}

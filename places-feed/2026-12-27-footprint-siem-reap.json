@@ -1,0 +1,42 @@
+{
+ "version": 1,
+ "command": "social_saved_sync",
+ "requestedBy": "Founder",
+ "generatedAt": "2026-12-27T11:30:00.000Z",
+ "items": [
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.openstreetmap.org/node/6242042385",
+    "creator": "OpenStreetMap",
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Footprint Cafe Hub",
+    "aliases": [
+     "Footprint Cafes",
+     "Footprint Cafés",
+     "Footprint Cafes Siem Reap",
+     "Footprint Cafes Co-working hub"
+    ],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Wat Bo",
+    "category": "cafe",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "26 Street 26, Wat Bo, Siem Reap",
+    "latitude": 13.3542744,
+    "longitude": 103.8583087,
+    "verificationUrl": "https://www.tripadvisor.com/Restaurant_Review-g297390-d11824204-Reviews-Footprint_Cafes_Siem_Reap-Siem_Reap_Siem_Reap_Province.html",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6242042385",
+    "website": "https://footprintcafes.org",
+    "officialInstagram": null,
+    "description": "Café on Street 26 near the river, with a coworking floor upstairs.",
+    "confidence": "HIGH"
+   }
+  }
+ ]
+}

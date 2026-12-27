@@ -1,6 +1,70 @@
 {
- "updated": "2026-12-26T06:00:00Z",
+ "updated": "2026-12-27T06:00:00Z",
  "startups": [
+  {
+   "id": "2026-12-26-second-brain-for-ai",
+   "date": "2026-12-26",
+   "name": "Second Brain for AI",
+   "tagline": "One memory shared by Claude, ChatGPT and Cursor",
+   "why": "Save a fact once and find it from any of your AI tools. Open source, and your notes stay in your own Cloudflare account. Some technical setup needed.",
+   "url": "https://github.com/rahilp/second-brain-cloudflare",
+   "domain": "github.com",
+   "tag": "AI memory",
+   "intent": "Work",
+   "rank": 2,
+   "source": {
+    "label": "Product Hunt · #2 on 26 Dec",
+    "href": "https://www.producthunt.com/products/second-brain-cloudflare"
+   }
+  },
+  {
+   "id": "2026-12-26-loglane",
+   "date": "2026-12-26",
+   "name": "Loglane",
+   "tagline": "Open source logs, traces and alerts for apps and AI agents",
+   "why": "See what breaks in your app and what your AI agents cost, with alerts by email or Slack. Host it yourself on Cloudflare or use their hosted version.",
+   "url": "https://polylane.com",
+   "domain": "polylane.com",
+   "tag": "Monitoring",
+   "intent": "Work",
+   "rank": 4,
+   "source": {
+    "label": "Product Hunt · #4 on 26 Dec",
+    "href": "https://www.producthunt.com/products/polylane"
+   }
+  },
+  {
+   "id": "2026-12-26-solidcraft",
+   "date": "2026-12-26",
+   "name": "SolidCraft",
+   "tagline": "Free 3D CAD for Windows, Mac, Linux and the browser",
+   "why": "Design a part, a stand or a product prototype without a paid CAD licence. Open source, and it exports standard STEP files a workshop can use.",
+   "url": "https://solidcraft.io/",
+   "domain": "solidcraft.io",
+   "tag": "3D design",
+   "intent": "Work",
+   "rank": 6,
+   "source": {
+    "label": "Product Hunt · #6 on 26 Dec",
+    "href": "https://www.producthunt.com/products/solidcraft"
+   }
+  },
+  {
+   "id": "2026-12-26-thinkrail",
+   "date": "2026-12-26",
+   "name": "ThinkRail",
+   "tagline": "A free coding workspace where AI agents work side by side",
+   "why": "Run several coding chats at once, each in its own copy of your project, and review the changes before you keep them. Open source, for Mac, Windows and Linux.",
+   "url": "https://thinkrail.ai",
+   "domain": "thinkrail.ai",
+   "tag": "Coding",
+   "intent": "Work",
+   "rank": 7,
+   "source": {
+    "label": "Product Hunt · #7 on 26 Dec",
+    "href": "https://www.producthunt.com/products/thinkrail"
+   }
+  },
   {
    "id": "2026-12-25-comilla",
    "date": "2026-12-25",

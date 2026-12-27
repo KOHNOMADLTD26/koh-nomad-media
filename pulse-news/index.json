@@ -1,6 +1,280 @@
 {
- "updated": "2026-12-26T06:00:00Z",
+ "updated": "2026-12-27T06:00:00Z",
  "articles": [
+  {
+   "slug": "news-2026-12-27-ai-safety-researchers-leaving-labs",
+   "published": "2026-12-27",
+   "reviewed": "27 December 2026",
+   "title": "Why AI safety researchers keep leaving the big labs",
+   "description": "At least 16 researchers and engineers have left or been pushed out of major AI labs since February. What worries them, and how to depend on AI wisely.",
+   "intro": "The people paid to slow AI down are walking out. If your work runs on these tools, their reasons are worth two minutes.",
+   "image": "https://images.pexels.com/photos/19165510/pexels-photo-19165510.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "sections": [
+    {
+     "heading": "What is happening",
+     "paragraphs": [
+      "TechCrunch counts at least 16 researchers and engineers who have quit or been pushed out of major AI labs since February 2026, including OpenAI, Anthropic and Google DeepMind. It calls the trend \"pace-quitting\": leaving because AI is moving faster than the safety work around it.",
+      "Several of them raise the same concern, that competition and profit leave too little room for safety. Some have joined METR, an independent group that evaluates AI models. The labs are responding too: Anthropic tested a 14-day waiting period before using new models to advance AI capabilities, and Sam Altman has proposed a new US federal agency."
+     ]
+    },
+    {
+     "heading": "What it means for you",
+     "paragraphs": [
+      "This does not mean you should stop using AI at work. It does mean that rules, features and access can change quickly, so avoid building your whole business on one provider.",
+      "Keep a person in charge of anything that spends money, signs or sends in your name. That rule holds whichever lab is right."
+     ],
+     "links": [
+      {
+       "label": "More from Pulse",
+       "href": "/guides"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "List the tasks that rely on a single AI tool",
+    "Test a second tool on your most important one",
+    "Keep human approval for payments and contracts"
+   ],
+   "sources": [
+    {
+     "label": "TechCrunch – 2026 was the year AI pace-quitting became a thing",
+     "href": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+    }
+   ]
+  },
+  {
+   "slug": "news-2026-12-27-europe-new-unicorns-2026",
+   "published": "2026-12-27",
+   "reviewed": "27 December 2026",
+   "title": "Europe made more than 50 new unicorns in 2026. Look where they are",
+   "description": "From AI and defence to tutoring and salon bookings: what the list of new billion-dollar European startups says about where money is going.",
+   "intro": "A unicorn is a private startup valued at $1 billion or more. Europe added a long list of them this year, and they are not all chatbots.",
+   "image": "https://images.pexels.com/photos/6804068/pexels-photo-6804068.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "sections": [
+    {
+     "heading": "Who made the list",
+     "paragraphs": [
+      "TechCrunch published its list of new European unicorns on 25 December. We counted 57 names. The UK leads by a wide margin, followed by Germany, with others from Belgium to Serbia.",
+      "AI, robotics, energy and defence take many of the places. But the list also has everyday businesses: Preply, for language tutoring, raised $150 million at a $1.2 billion valuation. Fresha, a booking marketplace, raised $80 million at a valuation above $1 billion. Granola, which takes meeting notes with AI, raised $125 million at about $1.5 billion."
+     ]
+    },
+    {
+     "heading": "What it means for you",
+     "paragraphs": [
+      "You do not need to be in San Francisco to build something big, and you do not need to build an AI model either. Lessons, bookings and meeting notes are ordinary problems that people pay to solve every week.",
+      "A valuation is not a profit, though. For a small business, paying customers this month are a better signal than any headline."
+     ],
+     "links": [
+      {
+       "label": "More from Pulse",
+       "href": "/guides"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Write down one task your customers repeat every week",
+    "Ask five of them what they pay to solve it today",
+    "Watch the sectors that hire if you freelance"
+   ],
+   "sources": [
+    {
+     "label": "TechCrunch – A look back at the European unicorns of 2026",
+     "href": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/"
+    }
+   ]
+  },
+  {
+   "slug": "news-2026-12-27-bitcoin-50000-christmas-etf-inflows",
+   "published": "2026-12-27",
+   "reviewed": "27 December 2026",
+   "title": "Bitcoin touched $50,000 on Christmas Day. The year still looks rough",
+   "description": "Bitcoin passed $50,000 for the first time since 10 December as fund money came back. The numbers behind the bounce, and the ones it hides.",
+   "intro": "A green Christmas for crypto, after a very red autumn. Both parts of that sentence matter.",
+   "image": "https://images.pexels.com/photos/40887893/pexels-photo-40887893.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "sections": [
+    {
+     "heading": "What moved",
+     "paragraphs": [
+      "Bitcoin traded at $50,286 on 25 December, its first time above $50,000 since 10 December, according to FinanceFeeds. It had fallen below $41,000 the weekend before.",
+      "US spot bitcoin funds took in $281.7 million on Christmas Eve, Cointelegraph reports. That was just enough to turn the short week positive, at $7.6 million. December as a whole is still about $1.7 billion in the red, after record outflows of $6.2 billion in November.",
+      "At the Christmas price, bitcoin was down about 42% since the start of 2026."
+     ]
+    },
+    {
+     "heading": "What it means for you",
+     "paragraphs": [
+      "One strong day does not make a trend. Trading is thin during the holidays, which can make moves look bigger, and US stock markets only reopen on Monday 28 December.",
+      "If clients pay you in crypto, decide in advance how much you convert and when, so a holiday price swing does not decide your rent. This is news and context, not financial advice."
+     ],
+     "links": [
+      {
+       "label": "More from Pulse",
+       "href": "/guides"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Keep the money for your next bills out of volatile assets",
+    "Set your conversion rule before you get paid",
+    "Compare the monthly picture, not only the daily move"
+   ],
+   "sources": [
+    {
+     "label": "FinanceFeeds – Bitcoin price breaks above $50,000 on Christmas Day",
+     "href": "https://financefeeds.com/bitcoin-price-50000-christmas-day/"
+    },
+    {
+     "label": "Cointelegraph – Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+     "href": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses"
+    }
+   ]
+  },
+  {
+   "slug": "news-2026-12-27-portugal-ryanair-ground-staff-strike",
+   "published": "2026-12-27",
+   "reviewed": "27 December 2026",
+   "title": "Flying Ryanair in Portugal? Ground staff strike on 27 and 28 December",
+   "description": "A 48-hour strike by Ryanair ground handling workers in Portugal starts today, with 86 flights protected. What to do if you are flying.",
+   "intro": "The pilots and cabin crew are not the ones on strike today. The people who handle check-in, bags and boarding are.",
+   "image": "https://images.pexels.com/photos/34629933/pexels-photo-34629933.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "sections": [
+    {
+     "heading": "What is happening",
+     "paragraphs": [
+      "Ryanair ground handling workers in Portugal are called out for 48 hours, on Sunday 27 and Monday 28 December. A separate refusal of overtime started on 25 December and is planned until 31 January 2027.",
+      "The government ordered minimum services covering 86 flights over the two days. The union Sitava says that is more than 30% of the airline's operation. It is asking for more than the 2% pay rise on offer.",
+      "EasyJet cabin crew have also called a strike in Portugal, from 30 December to 3 January, according to AirHelp."
+     ]
+    },
+    {
+     "heading": "What it means for you",
+     "paragraphs": [
+      "A protected flight can still run late, so travel with hand luggage if you can and get to the airport early. Do not cancel the ticket yourself: if the airline cancels, you can normally choose between a refund and another flight.",
+      "Cash compensation is less certain when a strike involves ground handlers. Keep your receipts and boarding pass, then ask the airline in writing."
+     ],
+     "links": [
+      {
+       "label": "More from Pulse",
+       "href": "/guides"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Check your flight status in the airline app before you leave",
+    "Pack medicine, chargers and your laptop in hand luggage",
+    "Keep every receipt if you are delayed"
+   ],
+   "sources": [
+    {
+     "label": "Observador – Trabalhadores do handling da Ryanair arrancam greve",
+     "href": "https://observador.pt/2026/12/25/trabalhadores-do-handling-da-ryanair-arrancam-greve-ate-final-do-ano/"
+    },
+    {
+     "label": "Observador – Sitava critica serviços mínimos",
+     "href": "https://observador.pt/2026/12/24/sitava-critica-servicos-minimos-definidos-pelo-goveno-para-greve-da-ryanair/"
+    },
+    {
+     "label": "AirHelp – Portugal holiday strikes",
+     "href": "https://www.airhelp.com/en-int/flight-disruptions/easyjet-ryanair-groundlink-portugal-holiday-strikes-21122026/"
+    }
+   ]
+  },
+  {
+   "slug": "news-2026-12-27-thailand-new-year-venue-safety-checks",
+   "published": "2026-12-27",
+   "reviewed": "27 December 2026",
+   "title": "Thailand checks bars, hotels and rooftops before New Year 2027",
+   "description": "Fire exits, crowd limits, fireworks and ID: what Thai authorities will look at from 31 December to 3 January, and how to pick a safe party.",
+   "intro": "Counting down on a Bangkok rooftop or in a Samui beach bar? Expect more inspections this year, and know what a safe venue looks like.",
+   "image": "https://images.pexels.com/photos/11262197/pexels-photo-11262197.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "sections": [
+    {
+     "heading": "What is changing",
+     "paragraphs": [
+      "The Thai government has announced nationwide safety checks at entertainment venues, hotels and other places to stay. They run from 31 December 2026 to 3 January 2027.",
+      "Venues must keep emergency exits unlocked and clear, respect their maximum capacity, and keep alarms, fire equipment and backup power working. Hotels have to watch crowds on rooftops, balconies and around pools.",
+      "Controls on fireworks and sky lanterns will be tighter, especially indoors and near venues. Police will also look at drugs, weapons, alcohol sold outside permitted hours and guests under 20 in nightlife venues."
+     ]
+    },
+    {
+     "heading": "What it means for you",
+     "paragraphs": [
+      "Carry ID, because venues may ask your age. Expect a queue at busy rooftops, and book ahead if a view matters to you.",
+      "When you arrive, take ten seconds to find two ways out. If the exit is blocked or the room is packed, choose another place."
+     ],
+     "links": [
+      {
+       "label": "More from Pulse",
+       "href": "/guides"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Book your New Year venue and ask about its capacity",
+    "Find two exits when you arrive",
+    "Leave sky lanterns and fireworks to the organisers"
+   ],
+   "sources": [
+    {
+     "label": "VietnamPlus – Thailand steps up security checks ahead of New Year 2027",
+     "href": "https://en.vietnamplus.vn/thailand-steps-up-security-checks-ahead-of-new-year-2027-post357900.vnp"
+    }
+   ]
+  },
+  {
+   "slug": "news-2026-12-27-the-brief",
+   "published": "2026-12-27",
+   "reviewed": "27 December 2026",
+   "title": "The Brief, 27 December",
+   "description": "Today's Pulse in one minute: AI departures, Europe's new unicorns, bitcoin at $50,000, a strike in Portugal and New Year checks in Thailand.",
+   "intro": "A quiet Sunday, five short stories.",
+   "sections": [
+    {
+     "heading": "Today in 5 links",
+     "paragraphs": [
+      "AI: safety researchers are leaving the big labs. Business: Europe's new billion-dollar startups. Money: a Christmas bounce for bitcoin. Travel: Ryanair ground staff strike in Portugal. Asia: Thailand checks its party venues."
+     ],
+     "links": [
+      {
+       "label": "Why AI researchers are leaving",
+       "href": "/guides/news-2026-12-27-ai-safety-researchers-leaving-labs"
+      },
+      {
+       "label": "Europe's new unicorns",
+       "href": "/guides/news-2026-12-27-europe-new-unicorns-2026"
+      },
+      {
+       "label": "Bitcoin back at $50,000",
+       "href": "/guides/news-2026-12-27-bitcoin-50000-christmas-etf-inflows"
+      },
+      {
+       "label": "Ryanair ground strike in Portugal",
+       "href": "/guides/news-2026-12-27-portugal-ryanair-ground-staff-strike"
+      },
+      {
+       "label": "Thailand's New Year safety checks",
+       "href": "/guides/news-2026-12-27-thailand-new-year-venue-safety-checks"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Check your flight if you travel through Portugal",
+    "Book your New Year venue",
+    "Test a backup for your main AI tool"
+   ],
+   "sources": [
+    {
+     "label": "KOH NOMAD – Pulse",
+     "href": "https://koh-nomad.app/guides"
+    }
+   ]
+  },
   {
    "slug": "news-2026-12-26-things-todo-app-chatgpt-claude",
    "published": "2026-12-26",

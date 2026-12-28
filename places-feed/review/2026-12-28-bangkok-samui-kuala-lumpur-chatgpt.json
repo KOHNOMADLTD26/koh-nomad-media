@@ -1,0 +1,1808 @@
+{
+  "version": 1,
+  "command": "social_saved_sync",
+  "requestedBy": "ChatGPT",
+  "generatedAt": "2026-12-28T07:55:02.634Z",
+  "items": [
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/bite-and-bond",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Bite and Bond",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "35 ตรอก นาวา แขวงเสาชิงช้า เขตพระนคร กรุงเทพมหานคร 10200 ประเทศไทย",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/bite-and-bond",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor reports indicate laptop use; confirm current seating policies and Wi-Fi.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/courtside-coffee-and-meeting-room",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Courtside coffee and meeting room",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "55 ซอยเจริญกรุง 63 แขวงยานนาวา, Yannawa, เขตสาทร กรุงเทพมหานคร 10120, Thailand",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/courtside-coffee-and-meeting-room",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor reports indicate laptop use; confirm current seating policies and Wi-Fi.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/f-i-x-ekkamai",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "F.I.X. Ekkamai",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "1004 พระโขนง Khet Khlong Toei, Krung Thep Maha Nakhon 10110, Thailand",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/f-i-x-ekkamai",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor reports indicate laptop use; confirm current seating policies and Wi-Fi.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/greydient-and-them-coffee-cafe-space",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Greydient & Them - coffee cafe space",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "6, 25 ถ. รัชดาภิเษก แขวงคลองเตย เขตคลองเตย กรุงเทพมหานคร 10110 ประเทศไทย",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/greydient-and-them-coffee-cafe-space",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor reports indicate laptop use; confirm current seating policies and Wi-Fi.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/gusion-coffee-49",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Gusion Coffee 49",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "เหนือ, 26 Sukhumvit 49, Khwaeng Khlong Tan Nuea, Khet Khlong Toei, Krung Thep Maha Nakhon 10110, Thailand",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/gusion-coffee-49",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor reports indicate laptop use; confirm current seating policies and Wi-Fi.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/herringbone",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Herringbone",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "26, 1 Soi Sukhumvit 53, Khwaeng Khlong Tan Nuea, Watthana, Krung Thep Maha Nakhon 10110, Thailand",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/herringbone",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Laptop use and Wi-Fi reported; noise may make calls difficult.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/coffee-madness-by-kafo",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Coffee Madness by Kafo",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "163 Chakrabongse Rd, Khwaeng Chana Songkhram, Khet Phra Nakhon, Krung Thep Maha Nakhon 10200, Thailand",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/coffee-madness-by-kafo",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor reports indicate laptop use; confirm current seating policies and Wi-Fi.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/cone-number-9-coffee-clay",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Cone Number 9 : Coffee & Clay",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Cone Number 9 HQ เลขที่ 281/7, ซ. สุขุมวิท 63 แขวงคลองตันเหนือ เขตวัฒนา กรุงเทพมหานคร 10110, Thailand",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/cone-number-9-coffee-clay",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "A shared workspace is documented; verify availability and day access.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/nob-cafe",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "NOB café",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "(โครงการบ้านสีลม) Si Lom Rd, Si Lom, Khet Bang Rak, Krung Thep Maha Nakhon 10500, Thailand",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/nob-cafe",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor reports indicate laptop use; confirm current seating policies and Wi-Fi.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/laliart-coffee-i-u-i",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Laliart Coffee ลิลู ละเลียด",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "18 ซอย อารีย์สัมพันธ์ 10 แขวงพญาไท เขตพญาไท กรุงเทพมหานคร 10400 ประเทศไทย",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/laliart-coffee-i-u-i",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor reports indicate laptop use; confirm current seating policies and Wi-Fi.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/little-ghost-cafe",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Little Ghost Cafe",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "14, 1 Sukhumvit 36, Klongtoei, Khet Khlong Toei, Krung Thep Maha Nakhon 10110, Thailand",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/little-ghost-cafe",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor reports indicate laptop use; confirm current seating policies and Wi-Fi.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/mali-brew-and-chill",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Mali Brew & Chill",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "5 ถ. ศิริพงษ์ แขวงสำราญราษฎร์ เขตพระนคร กรุงเทพมหานคร 10200 ประเทศไทย",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/mali-brew-and-chill",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor reports indicate laptop use and usable Wi-Fi; check current terms.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/nico-nico-cafe-brunch-place",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "NICO NICO - Café & Brunch Place",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "555, ตึก DM Home ถ. ทองหล่อ แขวง คลองเตยเหนือ เขตวัฒนา กรุงเทพมหานคร 10110 ประเทศไทย",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/nico-nico-cafe-brunch-place",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor reports indicate laptop use; confirm current seating policies and Wi-Fi.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/kaze-coffee",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Kaze Coffee",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "17 Soi Pramuan, Si Lom, Khet Bang Rak, Krung Thep Maha Nakhon 10500, Thailand",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/kaze-coffee",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor reports indicate laptop use; confirm current seating policies and Wi-Fi.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/japan-pastry-cafe-jpc-marche-thonglor",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Japan Pastry Cafe (JPC) Marché Thonglor",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Marche' Thonglor ชั้น G โซน B ซอยสุขุมวิท 55 (ทองหล่อ) คลองตันเหนือ Watthana, Krung Thep Maha Nakhon 10110, Thailand",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/japan-pastry-cafe-jpc-marche-thonglor",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Reports indicate laptop use and electrical outlets; confirm current Wi-Fi and seating.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/just-a-drink-maybe-bagel-coffee-shop",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Just A Drink Maybe - Bagel Coffee Shop",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "37 Soi Silom 9, Si Lom, Khet Bang Rak, Krung Thep Maha Nakhon 10500, Thailand",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/just-a-drink-maybe-bagel-coffee-shop",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor reports indicate laptop use and usable Wi-Fi; check current terms.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/some-time-blue-cafe",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "some time blue cafe",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "55/5 ซอย พหลโยธิน 2 แขวงสามเสนใน เขตพญาไท กรุงเทพมหานคร 10400 ประเทศไทย",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/some-time-blue-cafe",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor reports indicate laptop use; confirm current seating policies and Wi-Fi.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/pulse-phra-arthit",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Pulse Phra-Arthit",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "100/6 Thanon Phra Athit, Khwaeng Chana Songkhram, Khet Phra Nakhon, Krung Thep Maha Nakhon 10200, Thailand",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/pulse-phra-arthit",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor reports indicate laptop use; confirm current seating policies and Wi-Fi.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/ren-cafe-and-goods-matcha-coffee-and-dessert",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "REN - Cafe & Goods - Matcha, Coffee and Dessert",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "1111 ถ. เจริญกรุง Khwaeng Si Phraya, Khet Bang Rak, Krung Thep Maha Nakhon 10500, Thailand",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/ren-cafe-and-goods-matcha-coffee-and-dessert",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor reports indicate laptop use; confirm current seating policies and Wi-Fi.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/post-cafe",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Post Café",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "1547 Phahon Yothin Road, Phaya Thai, Khet Phaya Thai, Krung Thep Maha Nakhon 10400, Thailand",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/post-cafe",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Reports indicate laptop use and electrical outlets; confirm current Wi-Fi and seating.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/prismz-cafe-by-benzthonglor",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "PrismZ Cafe by Benzthonglor",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "540/2 Soi Thong Lo 18, Khwaeng Khlong Tan Nuea, Watthana, Krung Thep Maha Nakhon 10110, Thailand",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/prismz-cafe-by-benzthonglor",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor reports indicate laptop use; confirm current seating policies and Wi-Fi.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/stockroom",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "STOCKROOM",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "119 80 Soi Phetchaburi 18, Khwaeng Thanon Phetchaburi, Khet Ratchathewi, Krung Thep Maha Nakhon 10400, Thailand",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/stockroom",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor reports indicate laptop use and usable Wi-Fi; check current terms.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/the-baristro-market-place-thonglor",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Baristro Market Place Thonglor",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "โครงการ มาร์เก็ต เพลส, 323 Soi Thong Lo, Khwaeng Khlong Tan Nuea, Watthana, Krung Thep Maha Nakhon 10110, Thailand",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/the-baristro-market-place-thonglor",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor reports indicate laptop use; confirm current seating policies and Wi-Fi.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/thyme-coffee-and-bakery-asoke",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Thyme Coffee & Bakery Asoke",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "55 5 ซอย สุขุมวิท 21 แขวงคลองตัน เขตวัฒนา กรุงเทพมหานคร 10110 ประเทศไทย",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/thyme-coffee-and-bakery-asoke",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor reports indicate laptop use; confirm current seating policies and Wi-Fi.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/yolo-cafe-15",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "YOLO Cafe @ 15",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "No. 75, 1 Sukhumvit 15, Khwaeng Khlong Toei Nuea, Watthana, Krung Thep Maha Nakhon 10110, Thailand",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/yolo-cafe-15",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor reports indicate laptop use; confirm current seating policies and Wi-Fi.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/togeta-coffee-flagship-store-silom",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Togeta Coffee Flagship Store (Silom)",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Unit 101, ทูเกต้า คอฟฟี่ ตึก Zuellig House, ถ.สีลม แขวงสีลม เขตบางรัก กรุงเทพมหานคร 10500 ประเทศไทย",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/togeta-coffee-flagship-store-silom",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor reports indicate laptop use and usable Wi-Fi; check current terms.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/two-eight-squared-coffee",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Two Eight Squared Coffee",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "33 ซ. อารีย์ 3 แขวงพญาไท เขตพญาไท กรุงเทพมหานคร 10400 ประเทศไทย",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/two-eight-squared-coffee",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor reports indicate laptop use; confirm current seating policies and Wi-Fi.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/ucc-coffee-roastery",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "UCC Coffee Roastery",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "MF Floor, Gateway Ekamai, 982/22 Sukhumvit Rd, Prakanong, Khet Khlong Toei, Krung Thep Maha Nakhon 10110, Thailand",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/ucc-coffee-roastery",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor reports indicate laptop use; confirm current seating policies and Wi-Fi.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://thirddesk.co/malaysia/kuala-lumpur/jing-si-books-cafe",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Jing-Si Books & Cafe",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Kuala Lumpur",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "LG-01, Lower Ground Floor, Wisma Bukit Bintang,, 28, Jln Bukit Bintang, Bukit Bintang, 55100 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/malaysia/kuala-lumpur/jing-si-books-cafe",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor reports indicate laptop use and usable Wi-Fi; check current terms.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://thirddesk.co/malaysia/kuala-lumpur/kafei-dian-petaling-street-kl",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Kafei Dian (Petaling Street KL)",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Kuala Lumpur",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "16, Jalan Panggong, City Centre, 50000 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/malaysia/kuala-lumpur/kafei-dian-petaling-street-kl",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor reports indicate laptop use; confirm current seating policies and Wi-Fi.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://thirddesk.co/malaysia/kuala-lumpur/kopi-dan-studio",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Kopi dan Studio",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Kuala Lumpur",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "27A, Lorong Datuk Sulaiman 7, Taman Tun Dr Ismail, 60000 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/malaysia/kuala-lumpur/kopi-dan-studio",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor reports indicate laptop use; confirm current seating policies and Wi-Fi.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://thirddesk.co/malaysia/kuala-lumpur/lorem-ipsum-coworking-bangsar",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Lorem Ipsum Coworking Bangsar",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Kuala Lumpur",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "23 (1st and 2nd Floor, Jalan Telawi 2, Bangsar, 59100 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://book.remotework.com.my/workspaces/lorem-ipsum",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Workspace booking listing confirms coworking desks and the physical address.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://thirddesk.co/malaysia/kuala-lumpur/tim-hortons-bangsar-telawi",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Tim Hortons Bangsar Telawi",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Kuala Lumpur",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "No.49(Ground Floor, Jln Telawi 3, Bangsar Baru, 59100 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/malaysia/kuala-lumpur/tim-hortons-bangsar-telawi",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor reports indicate laptop use; confirm current seating policies and Wi-Fi.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://thirddesk.co/malaysia/kuala-lumpur/oasis-coworking-by-the-timber-space",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Oasis Coworking by The Timber Space",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Kuala Lumpur",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "1-1 Jalan 26/70A, Desa Sri Hartamas, 50480 Kuala Lumpur, Malaysia",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.oasiskl.co/day-pass",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.oasiskl.co/",
+        "email": "oasis@thetimberspace.com",
+        "officialInstagram": null,
+        "description": "Operator confirms hot desks, day admission and Wi-Fi.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://thirddesk.co/malaysia/kuala-lumpur/podgy-kurau",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "PODGY Kurau",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Kuala Lumpur",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "5, Lorong Kurau, Bangsar, 59100 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/malaysia/kuala-lumpur/podgy-kurau",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Reports indicate laptop use and electrical outlets; confirm current Wi-Fi and seating.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://thirddesk.co/malaysia/kuala-lumpur/mill-bakery-cafe",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Mill Bakery Cafe",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Kuala Lumpur",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "35, Jalan 23/70a, Desa Sri Hartamas, 50480 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/malaysia/kuala-lumpur/mill-bakery-cafe",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor reports indicate laptop use; confirm current seating policies and Wi-Fi.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://thirddesk.co/malaysia/kuala-lumpur/yew-yew-coffee-chinatown-kl",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Yew Yew Coffee @Chinatown KL",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Kuala Lumpur",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "1st Floor, FB1, Bangunan Ka Yin, 63-D, Jalan Sultan, City Centre, 50000 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/malaysia/kuala-lumpur/yew-yew-coffee-chinatown-kl",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor reports indicate laptop use; confirm current seating policies and Wi-Fi.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.chowchercof.com/contact.html",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Chowchercof Ladprao 16",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Chatuchak",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "66/11 Soi Lat Phrao 16, Chom Phon, Chatuchak, Bangkok 10900",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.chowchercof.com/meeting-home.html",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.chowchercof.com/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Official site confirms meeting/work rooms; guide reports laptop use.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.openrice.com/en/bangkok/r-oakland-cafe-khlong-khwang-fusion-r1457966",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Oakland Cafe x Restaurant",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Phasi Charoen",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "132 Ratchamontri Road, Khlong Khwang, Phasi Charoen, Bangkok 10160",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thaicafes.com/en/cafe/oakland-cafe-x-restaurant-kanchanaphisek-phutthamonthon-bangkok",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Work guide reports seating for laptops and groups, with Wi-Fi and plugs.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://bangkok.biz/business/baanpuen-cafe-and-creative-space",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "BaanPuen Café & Creative Space",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok Noi",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "122/2 Charan Sanit Wong Road, Arun Amarin, Bangkok Noi, Bangkok 10700",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thaicafes.com/en/cafe/baanpuen-cafe-and-creative-space-mrt-bang-yi-khan",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Work guide reports Wi-Fi and seating suitable for laptop sessions.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://wanderlog.com/place/details/3958393/lazebkk",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "LAZE BKK",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Phaya Thai",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "59, 61 Sutthisan Winitchai Road, Samsen Nai, Phaya Thai, Bangkok 10400",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thaicafes.com/en/cafe/laze-bkk-bts-saphan-khwai",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Suitable for shorter laptop visits; guide reports Wi-Fi but no reliable charging.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.timeout.com/bangkok/restaurants/table-talk-cafe",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Table Talk Cafe",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok Noi",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "629/67 Charan Sanit Wong Road, Bang Khun Non, Bangkok Noi, Bangkok",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://siamgood.com/bangkok/cafes/work-friendly-cafes/",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Work guide includes this café; confirm Wi-Fi, outlet access and rules.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/cupc-coffee-creation-cafe-khaosan",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "CupC Coffee Creation Cafe Khaosan",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "214 Thanon Tanao, Wat Bowon Niwet, Phra Nakhon, Bangkok 10200",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/cupc-coffee-creation-cafe-khaosan",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Recent visitor reports laptop work; Wi-Fi and sockets remain unverified.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/sip-scene-coffee",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Sip Scene Coffee",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "72 Prachathipatai Road, Ban Phan Thom, Phra Nakhon, Bangkok 10200",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/sip-scene-coffee",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor reports laptop use, but seating is limited.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/i-i-u-u-i-25",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "V/S COFFEE Sukhumvit 25",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "2 Soi Sukhumvit 25, Khlong Toei Nuea, Watthana, Bangkok 10110",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/i-i-u-u-i-25",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Guide describes a shared work table and laptop users.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/glig-cafe",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "GLIG CAFE",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "219 Soi Sukhumvit 49/13, Khlong Tan Nuea, Watthana, Bangkok 10110",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/glig-cafe",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor report supports reading and laptop use.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/goodfellas-thong-lo-cafe",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Goodfellas Thong Lo Cafe",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "1039-1041 Sukhumvit 55, Khlong Tan Nuea, Watthana, Bangkok 10110",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/goodfellas-thong-lo-cafe",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Short laptop sessions and Wi-Fi reported; can be busy.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/black-cat-cafe",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Black Cat Cafe Ari",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "1 Soi Ari 1, Phaya Thai, Bangkok 10400",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/black-cat-cafe",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor report indicates laptop use; verify charging and Wi-Fi.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/1-2-bangkok-brew-sathorn",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "1:2 Bangkok brew Sathorn",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "77 Naradhiwat Rajanagarindra Road, Si Lom, Bang Rak, Bangkok 10500",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/1-2-bangkok-brew-sathorn",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Laptop use reported; limited seats, so best for brief visits.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://kafeo.io/cafe/thirtytwo-coffee",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "ThirtyTwo Coffee",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Kuala Lumpur",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "32-02 Plaza Usahawan Crystalville, Jalan Danau Niaga 1, Setapak, Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://kafeo.io/cafe/thirtytwo-coffee",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Listing identifies café with coworking, Wi-Fi and laptop seating.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://kafeo.io/cafe/tangga-kl",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Tangga KL",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Kuala Lumpur",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "3A Jalan Sin Chew Kee, Bukit Bintang, Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://kafeo.io/cafe/tangga-kl",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Listing notes Wi-Fi, laptop suitability and a coworking event.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://kafeo.io/cafe/wisdom-books-cafe",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Wisdom Books & Cafe",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Kuala Lumpur",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "12A, 2nd Floor, Jalan Jernai, Medan Idaman, 53100 Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://kafeo.io/cafe/wisdom-books-cafe",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Book café listing reports laptop use and Wi-Fi.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://kafeo.io/cafe/ten-kl",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Ten KL Glo Damansara",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Kuala Lumpur",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "G.23 Level G, Glo Damansara, 699 Jalan Damansara, TTDI, Kuala Lumpur 60000",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://kafeo.io/cafe/ten-kl",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Guide lists Wi-Fi and laptop suitability.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://kafeo.io/cafe/pelisky",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Pelíšky",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Kuala Lumpur",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Lot M-6, Mezzanine Floor, The Robertson, 2 Jalan Robertson, Bukit Bintang, Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://kafeo.io/cafe/pelisky",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Listing describes coworking-friendly café; Wi-Fi and plugs.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://thirddesk.co/malaysia/kuala-lumpur/plump",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Plump",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Kuala Lumpur",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "29-1 Lorong Datuk Sulaiman 7, TTDI, Kuala Lumpur 60000",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/malaysia/kuala-lumpur/plump",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor reports laptop use; verify rules and connections.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://thirddesk.co/malaysia/kuala-lumpur/peep-coffee",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Peep Coffee",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Kuala Lumpur",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Inside Vernakular Store, 33 Jalan Telawi 3, Bangsar, Kuala Lumpur 59100",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/malaysia/kuala-lumpur/peep-coffee",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor reports laptop use; connectivity unverified.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://www.yumpu.com/en/document/view/71282797/fah-thai-magazine-issue-jul-aug-2025",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Nomad Brunch & Brew",
+        "aliases": [],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Choeng Mon",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "24/76 Moo 5, Bophut, Choeng Mon, Koh Samui, Surat Thani 84320",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/koh-samui/nomad-brunch-and-brew",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Work guide and visitor report indicate laptop use; verify current conditions.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://www.khaosanroad.com/places/cat-cafe-by-catworld",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "CatWorld Cat Cafe & Coworking",
+        "aliases": [],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bo Phut",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "222/2 Tambon Bo Put, Koh Samui, Surat Thani 84320",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://catworld-samui.com/cat-cafe-koh-samui",
+        "coordinatesSourceUrl": null,
+        "website": "https://catworld-samui.com/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Operator advertises coworking desks, Wi-Fi and charging. Entry conditions apply.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://www.agoda.com/nomad-stay-h78371002/hotel/koh-samui-th.html",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Nomad Stay Hostel & Co-working",
+        "aliases": [],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Chaweng",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "115/72 Moo 6, Thawi Rat Phakdi Road, Chaweng, Koh Samui, Surat Thani 84320",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.workfromanywhere.co/cities/koh-samui/coworking/",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Dedicated shared workspace reported in hostel; verify public day-use access.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://www.tripadvisor.com/Restaurant_Review-g1905502-d12884992-Reviews-The_Road_Less_Travelled_Cafe_Bistro-Ang_Thong_Ko_Samui_Surat_Thani_Province.html",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Road Less Travelled Cafe Bistro",
+        "aliases": [],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Nathon",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "11/2–11/3 Moo 3, Ang Thong, Koh Samui, Surat Thani 84140",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.goatsontheroad.com/coworking-spaces-in-koh-samui-cafes/",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Travel guide and visitor review report laptop use and Wi-Fi.",
+        "confidence": "MEDIUM"
+      }
+    }
+  ]
+}

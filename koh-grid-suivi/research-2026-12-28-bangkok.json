@@ -1,0 +1,1274 @@
+{
+  "date": "2026-12-28",
+  "cell": "8764a4b33ffffff",
+  "status": "started",
+  "source": "OpenStreetMap contributors via Geofabrik Thailand 2026-12-26T21:21:21Z, H3 r7. Centre de l’emprise pour les ways.",
+  "scope": "109 objets extraits, vérification partielle. 761 lignes indexées, 247 propositions des branches consultées. Noms, alias, villes, adresses, sites, destinataires et proximité GPS. Vérification finale des identités, des exclusions et des liens privés en attente.",
+  "proposal": "review/2026-12-28-chatgpt.json",
+  "imported": 0,
+  "deferred": [
+    {
+      "reason": "Numéro OSM 1633/2 et numéro officiel 1, faire confirmer la correspondance. Hors lot.",
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.forum-park.com/contact",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Forum Park Hotel",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Sathon",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "1 Soi Chan 2 Road, Thungwatdon, Sathorn, Bangkok 10120, Thailand",
+        "latitude": 13.7070248,
+        "longitude": 100.5358115,
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/481996223",
+        "verificationUrl": "https://www.forum-park.com/meeting-party",
+        "website": "https://www.forum-park.com/",
+        "officialInstagram": null,
+        "email": "reservation@forum-park.com",
+        "description": "The Sathorn hotel hosts meetings and seminars for groups of 20 to 200.",
+        "confidence": "HIGH"
+      }
+    }
+  ],
+  "objects": [
+    {
+      "name": "Heritage Hotel",
+      "latitude": 13.7176464,
+      "longitude": 100.5254721,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/476307466",
+      "type": "hotel",
+      "website": null,
+      "sources": [
+        "https://www.theheritagesathorn.com/contact.html",
+        "https://www.theheritagesathorn.com/",
+        "https://www.theheritagesathorn.com/location.html",
+        "https://www.theheritagesathorn.com/index.html"
+      ],
+      "decision": "Même groupe possible que H2. Vérifier le bâtiment et le lieu de travail."
+    },
+    {
+      "name": "Forum Park Hotel",
+      "latitude": 13.7070248,
+      "longitude": 100.5358115,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/481996223",
+      "type": "hotel",
+      "website": null,
+      "sources": [
+        "https://www.forum-park.com/contact",
+        "https://www.forum-park.com/",
+        "https://www.forum-park.com/wedding/",
+        "https://www.traveloka.com/en-my/hotel/thailand/forum-park-hotel-3000010040433"
+      ],
+      "decision": "Adresse à rapprocher. Voir deferred."
+    },
+    {
+      "name": "Starbucks Coffee",
+      "latitude": 13.7010325,
+      "longitude": 100.5367391,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/1685813584",
+      "type": "cafe",
+      "website": "https://www.starbucks.com/",
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Hsien Yong",
+      "latitude": 13.7073169,
+      "longitude": 100.5208961,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/2971704212",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "MK Restaurants",
+      "latitude": 13.7068287,
+      "longitude": 100.5219926,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/2989071779",
+      "type": "restaurant",
+      "website": "https://www.mkrestaurant.com/",
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Starbucks Coffee",
+      "latitude": 13.7069329,
+      "longitude": 100.5220758,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/2989071780",
+      "type": "cafe",
+      "website": "https://www.starbucks.com/",
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Olive Keeper",
+      "latitude": 13.714961,
+      "longitude": 100.533088,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/2994382133",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "H2 Hostel",
+      "latitude": 13.7136777,
+      "longitude": 100.5268223,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/2995448632",
+      "type": "hostel",
+      "website": "https://www.h2bkk.com/",
+      "sources": [
+        "https://www.theheritagehotelsgroup.com/h2bkk/location.html",
+        "https://www.h2bkk.com/contact.html",
+        "https://www.theheritagehotelsgroup.com/h2bkk/contact.html",
+        "https://www.h2bkk.com/location.html"
+      ],
+      "decision": "Wi-Fi seul insuffisant. Vérifier la marque H2 Bangkok et le groupe Heritage."
+    },
+    {
+      "name": "Charlie's Steak",
+      "latitude": 13.705811,
+      "longitude": 100.5354939,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3337360554",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "หยูง้วน",
+      "latitude": 13.7121815,
+      "longitude": 100.5268236,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3337365910",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Kogane",
+      "latitude": 13.7053023,
+      "longitude": 100.5322915,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3337888505",
+      "type": "cafe",
+      "website": null,
+      "sources": [
+        "https://www.glowfishworkplace.com/product/event-space/",
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g293916-d25434098-Reviews-Circle_Cafe_Co_Working_Space-Bangkok.html",
+        "https://www.glowfishworkplace.com/branch/glowfish-sathorn/",
+        "https://liquidspace.com/th/bangkok/bangkok/regus-bangkok-supalai-icon-sathorn/day-desk"
+      ],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Ebisu Shabu",
+      "latitude": 13.7067016,
+      "longitude": 100.5364811,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3337916001",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "ครัวเมืองลุง",
+      "latitude": 13.7053746,
+      "longitude": 100.5339892,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3339706493",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Starbucks Coffee",
+      "latitude": 13.7009901,
+      "longitude": 100.5371611,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3431325819",
+      "type": "cafe",
+      "website": "https://www.starbucks.com/",
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Chatrium Residence",
+      "latitude": 13.702198,
+      "longitude": 100.5374393,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4293188789",
+      "type": "hotel",
+      "website": null,
+      "sources": [
+        "https://www.chatrium.com/contact",
+        "https://www.chatrium.com/chatriumbangkoksathon/contact",
+        "https://www.tourismthailand.org/Accommodation/chatrium-residence-sathon-bangkok",
+        "https://www.download.chatrium.com/chr-brochure.pdf#page=10"
+      ],
+      "decision": "Source officielle et téléphone concordants. Écarter le domaine fautif OSM. Proposition hors index."
+    },
+    {
+      "name": "The Garment Restaurant",
+      "latitude": 13.7004706,
+      "longitude": 100.5343544,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4789222094",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "",
+      "latitude": 13.700914,
+      "longitude": 100.5380588,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4792570641",
+      "type": "apartment",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Lumpini Water Cliff Building: D",
+      "latitude": 13.7002608,
+      "longitude": 100.5385165,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4792570642",
+      "type": "apartment",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Nai Kao Noodles",
+      "latitude": 13.6974478,
+      "longitude": 100.5319709,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5038255739",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "tita irene",
+      "latitude": 13.7109213,
+      "longitude": 100.5234844,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5248419424",
+      "type": "apartment",
+      "website": null,
+      "sources": [
+        "https://iwoffice.com/",
+        "https://www.urbanahospitality.com/urbana-sathorn/meeting.php",
+        "https://liquidspace.com/th/bangkok/bangkok/regus-bangkok-supalai-icon-sathorn/day-desk",
+        "https://www.glowfishworkplace.com/product/event-space/"
+      ],
+      "decision": "À revoir"
+    },
+    {
+      "name": "All Good in the Hood",
+      "latitude": 13.71617,
+      "longitude": 100.5279883,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5391542525",
+      "type": "cafe",
+      "website": null,
+      "sources": [
+        "https://www.wongnai.com/restaurants/217349OV-all-good-in-the-hood-casual-cafe",
+        "https://www.bkmagazine.com/restaurant/all-good-hood/",
+        "https://mapstr.com/place/kZkxjNY53Kg",
+        "https://www.bkmagazine.com/restaurants/news/bangkok-best-new-cafes/?fb_comment_id=1014929925274260_1351696454930937"
+      ],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Nara restaurant",
+      "latitude": 13.700178,
+      "longitude": 100.5353441,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5392791523",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Boon's residence (right location)",
+      "latitude": 13.7144971,
+      "longitude": 100.5325407,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5397520421",
+      "type": "apartment",
+      "website": null,
+      "sources": [
+        "https://angloinfo.com/bangkok/directory/moving/renting-property/bangkok-boons-residence-7440",
+        "https://www.hotels1000.com/TH/Bangkok/189240557800072/Boon%27s-Residence-Service-Apartment",
+        "https://zmyhome.com/apartment/5418",
+        "https://www.renthub.in.th/en/luxx-room-15-mins-from-bts-chong-nonsi"
+      ],
+      "decision": "À revoir"
+    },
+    {
+      "name": "The Animal Cafe",
+      "latitude": 13.6998535,
+      "longitude": 100.5338689,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5773106156",
+      "type": "cafe",
+      "website": null,
+      "sources": [
+        "https://www.jobthai.com/en/company/201486",
+        "https://www.aspirantsg.com/bangkok-pet-cafes/",
+        "https://www.wongnai.com/reviews/f588cc0ebe884e28a06244841419e27b",
+        "https://thaicafes.com/en/blog/choose-bangkok-cafe-deep-work-zoom-meetings"
+      ],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Arno's Butcher & Eatery",
+      "latitude": 13.7049264,
+      "longitude": 100.5364475,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6017486852",
+      "type": "restaurant",
+      "website": "https://www.arnosgroup.com/",
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Flawless Sathorn Residence",
+      "latitude": 13.7177943,
+      "longitude": 100.5241341,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6320945685",
+      "type": "hotel",
+      "website": null,
+      "sources": [
+        "https://propertyhub.in.th/en/condo-for-rent/project-flawless-sathorn-residence",
+        "https://www.home.co.th/condo/flawless-sathorn-residence-6427",
+        "https://propertyhub.in.th/en/condo-for-sale/project-flawless-sathorn-residence",
+        "https://propertyhub.in.th/en/listings/condo-for-rent-at-flawless-sathorn-residence-soi-sathorn-15-yaek-1-price-8-000-thb-if-interested-please-contact-mptservice---6603833"
+      ],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Bangkok Garden Apartment & Serviced Apartments",
+      "latitude": 13.7017781,
+      "longitude": 100.5357985,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6940419785",
+      "type": "apartment",
+      "website": null,
+      "sources": [
+        "https://www.bangkokgarden.com/",
+        "https://www.bangkokgarden.com/faq/",
+        "https://www.bangkokgarden.com/sathorn-location-nearby-places.html",
+        "https://angloinfo.com/bangkok/directory/moving/renting-property/bangkok-bangkok-garden-apartment-7065"
+      ],
+      "decision": "Relation City Realty et ClubCo à contrôler. Un guide sur le coworking ne suffit pas."
+    },
+    {
+      "name": "HAS Cafe",
+      "latitude": 13.7130322,
+      "longitude": 100.5270167,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6959716485",
+      "type": "cafe",
+      "website": "https://www.facebook.com/HAS-Cafe-510830296099703/",
+      "sources": [
+        "https://thaicafes.com/en/blog/choose-bangkok-cafe-deep-work-zoom-meetings",
+        "https://expat.bangkok.go.th/expat/workplace",
+        "https://www.glowfishworkplace.com/product/meeting-room/",
+        "https://sathorn.hubbathailand.com/bookings/2"
+      ],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Lot Chong Singapore Pichet",
+      "latitude": 13.7128195,
+      "longitude": 100.5267205,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/8262802117",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "อาเหมยซีฟู้ด",
+      "latitude": 13.7130974,
+      "longitude": 100.526734,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/8262816717",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "",
+      "latitude": 13.7162636,
+      "longitude": 100.5237172,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/8262816718",
+      "type": "restaurant",
+      "website": "http://anis-bistro.businnes.site",
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Casa Mexicana",
+      "latitude": 13.7012488,
+      "longitude": 100.5375299,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/10690581699",
+      "type": "restaurant",
+      "website": "https://www.casamexicanabkk.com/",
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Se7en Cups",
+      "latitude": 13.7138457,
+      "longitude": 100.5276896,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/10875139005",
+      "type": "cafe",
+      "website": null,
+      "sources": [
+        "https://bangkok.biz/business/7cups",
+        "https://eatzap.app/eat/th/bangkok/876618-se7en-cups/",
+        "https://expat.bangkok.go.th/expat/workplace",
+        "https://iwoffice.com/meeting-room/"
+      ],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Thongchai Pad Thai",
+      "latitude": 13.7122601,
+      "longitude": 100.5266563,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/10880887705",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Brothers & Sister",
+      "latitude": 13.6994315,
+      "longitude": 100.529713,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11167354587",
+      "type": "cafe",
+      "website": null,
+      "sources": [
+        "https://www.wongnai.com/restaurants/238387bk-brothers-sister-cafe",
+        "https://www.wongnai.com/reviews/e6f3f1a54fd746a2b87637126390fdf1",
+        "https://th.trip.com/moments/detail/bangkok-191-136678572/",
+        "https://www.glowfishworkplace.com/branch/glowfish-sathorn/"
+      ],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Marabica Cafe",
+      "latitude": 13.7000782,
+      "longitude": 100.5344847,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11167478329",
+      "type": "cafe",
+      "website": null,
+      "sources": [
+        "https://www.wongnai.com/restaurants/151258PM-marabica-cafe",
+        "https://www.thaithurkic.com/marabica-cafe-083-548-1478",
+        "https://www.ryoiireview.com/restaurant/view/1573",
+        "https://www.bkmagazine.com/restaurants/bangkok-restaurant-reviews/marabica-cafe/"
+      ],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Mamiya Yakiniku",
+      "latitude": 13.6999513,
+      "longitude": 100.5342416,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11167478330",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Fuji",
+      "latitude": 13.6983846,
+      "longitude": 100.5381739,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11275228372",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Katsuya",
+      "latitude": 13.698442,
+      "longitude": 100.5378655,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11275228373",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Jones' Salad",
+      "latitude": 13.698382,
+      "longitude": 100.5377287,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11275228374",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Chabuton Ramen",
+      "latitude": 13.698085,
+      "longitude": 100.5380157,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11275228379",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Starbucks",
+      "latitude": 13.6974022,
+      "longitude": 100.537439,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11275228384",
+      "type": "cafe",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Hua Seng Hong",
+      "latitude": 13.6986192,
+      "longitude": 100.5379003,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11275228392",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "CoCo Ichibanya",
+      "latitude": 13.6985254,
+      "longitude": 100.5380639,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11275228393",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Sushi Seki",
+      "latitude": 13.697853,
+      "longitude": 100.5381524,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11275228400",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Kub Kao' Kub Pla",
+      "latitude": 13.6978661,
+      "longitude": 100.5379593,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11275228401",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Mezzo Coffee",
+      "latitude": 13.6978661,
+      "longitude": 100.537785,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11275228408",
+      "type": "cafe",
+      "website": null,
+      "sources": [
+        "https://www.mezzo.co/en/contact",
+        "https://www.mezzo.co/en/about-us",
+        "https://www.mezzo.co/th/contact",
+        "https://uat.mezzo.co/en/about-us"
+      ],
+      "decision": "À revoir"
+    },
+    {
+      "name": "AKA",
+      "latitude": 13.6975846,
+      "longitude": 100.5371305,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11275228429",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Spaghetti Factory",
+      "latitude": 13.6975169,
+      "longitude": 100.537219,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11275228430",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Santa Fe' Steak House",
+      "latitude": 13.6975221,
+      "longitude": 100.5373451,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11275228431",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Sizzler",
+      "latitude": 13.6978244,
+      "longitude": 100.5380291,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11275228432",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "YOU&I",
+      "latitude": 13.6977227,
+      "longitude": 100.5381229,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11275228433",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "On The Table",
+      "latitude": 13.6978921,
+      "longitude": 100.5373317,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11275228435",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "BBQ Plaza",
+      "latitude": 13.6985175,
+      "longitude": 100.537675,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11275228436",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Tha Siam",
+      "latitude": 13.6982648,
+      "longitude": 100.5374202,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11275228437",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Sukishi",
+      "latitude": 13.6985149,
+      "longitude": 100.537793,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11275228438",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Yayoi",
+      "latitude": 13.6980902,
+      "longitude": 100.5376401,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11275228439",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "MK",
+      "latitude": 13.6985524,
+      "longitude": 100.5379966,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11275228440",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Starbucks",
+      "latitude": 13.6980172,
+      "longitude": 100.5371815,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11275228444",
+      "type": "cafe",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Koi Thé",
+      "latitude": 13.6977775,
+      "longitude": 100.5371949,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11275228445",
+      "type": "cafe",
+      "website": null,
+      "sources": [
+        "https://www.tripadvisor.com/Restaurant_Review-g293916-d12345194-Reviews-Koi_Restaurant_Lounge_Bangkok-Bangkok.html",
+        "https://www.tripadvisor.com.sg/Restaurant_Review-g293916-d12345194-Reviews-Koi_Restaurant_Lounge_Bangkok-Bangkok.html",
+        "https://www.tripadvisor.ca/Restaurant_Review-g293916-d12345194-Reviews-Koi_Restaurant_Lounge_Bangkok-Bangkok.html",
+        "https://en.tripadvisor.com.hk/Restaurant_Review-g293916-d12345194-Reviews-Koi_Restaurant_Lounge_Bangkok-Bangkok.html"
+      ],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Ootoya",
+      "latitude": 13.6981683,
+      "longitude": 100.5378628,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11275228447",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "แหลมเจริญ",
+      "latitude": 13.6979729,
+      "longitude": 100.5379057,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11275228448",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Momo Paradise",
+      "latitude": 13.6974986,
+      "longitude": 100.5377474,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11275228449",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Bonchon Chicken",
+      "latitude": 13.697496,
+      "longitude": 100.5375516,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11275228450",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Hoshi",
+      "latitude": 13.6980328,
+      "longitude": 100.5381283,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11275228451",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Nescafe Street Cafe Sathupradit",
+      "latitude": 13.6981399,
+      "longitude": 100.5315704,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11387882951",
+      "type": "cafe",
+      "website": "https://www.facebook.com/NescafeStreetCafeSathupradit",
+      "sources": [
+        "https://www.worldrestro.com/en/place/nescafe-street-cafe-sathupradit",
+        "https://eatzap.app/eat/th/bangkok/877682-nescafe-street-cafe-sathupradit/",
+        "https://www.nestleprofessional.co.th/brands/nescafe-street-cafe/branches",
+        "https://stillopen.now/bangkok/nescafe-street-cafe-sathupradit-n11387882951"
+      ],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Café Amazon",
+      "latitude": 13.7025439,
+      "longitude": 100.522082,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11515854648",
+      "type": "cafe",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Fu Mala",
+      "latitude": 13.7025515,
+      "longitude": 100.5226056,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11515854659",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "วาฟเฟิล ฮ่องกง",
+      "latitude": 13.7026027,
+      "longitude": 100.5225371,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11515854661",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Sencha",
+      "latitude": 13.7026217,
+      "longitude": 100.522516,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11515854662",
+      "type": "cafe",
+      "website": null,
+      "sources": [
+        "https://www.glowfishworkplace.com/branch/glowfish-sathorn/",
+        "https://www.chatrium.com/chatriumbangkoksathon/events/meeting/summer",
+        "https://www.glowfishworkplace.com/product/meeting-room/",
+        "https://iwoffice.com/meeting-room/"
+      ],
+      "decision": "À revoir"
+    },
+    {
+      "name": "ส้มตำสาธุ ซ.10",
+      "latitude": 13.7013019,
+      "longitude": 100.5301485,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11553727662",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Hia Wan Khao Tom Pla",
+      "latitude": 13.7077429,
+      "longitude": 100.5194876,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11609542328",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "V# Vietnamese Café",
+      "latitude": 13.71177,
+      "longitude": 100.5268915,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12050426864",
+      "type": "cafe",
+      "website": null,
+      "sources": [
+        "https://elibrary.tceb.or.th/getattachment/4c9d19fe-b64f-4c7a-be12-5577e9e7642c/6422.aspx#page=16",
+        "https://www.tripadvisor.com/Restaurant_Review-g293916-d5426815-Reviews-V_Cafe_And_Restaurant-Bangkok.html",
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g293916-d5426815-Reviews-V_Cafe_And_Restaurant-Bangkok.html",
+        "https://www.glowfishworkplace.com/product/meeting-room/"
+      ],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Jomhod Delivery Chan-Sathu branch",
+      "latitude": 13.7040866,
+      "longitude": 100.5302518,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12350375334",
+      "type": "restaurant",
+      "website": "https://www.facebook.com/jomhodchansathu",
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Pad Pad",
+      "latitude": 13.7161944,
+      "longitude": 100.5274448,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12430333701",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Mikka Cafe",
+      "latitude": 13.7172286,
+      "longitude": 100.5270942,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12430333902",
+      "type": "cafe",
+      "website": null,
+      "sources": [
+        "https://kvillagebangkok.com/portfolio-items/mikka/",
+        "https://www.wongnai.com/restaurants/709829LN-mikka-caf%C3%A9-bakery-supreme-complex",
+        "https://www.restaurants10.com/TH/Bangkok/101691498857599/Cafe-Mikka-%E0%B8%8B%E0%B8%AD%E0%B8%A2%E0%B8%A3%E0%B8%B9%E0%B9%80%E0%B8%9A%E0%B8%B5%E0%B8%A2",
+        "https://salehere.co.th/mikka-cafe/branches"
+      ],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Ting Tai Fu",
+      "latitude": 13.7061116,
+      "longitude": 100.5281778,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13146331348",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Veg Japan",
+      "latitude": 13.7086503,
+      "longitude": 100.515087,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13146590781",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Va Presto (The Up)",
+      "latitude": 13.700941,
+      "longitude": 100.540628,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13172616423",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "One Chan Cafe",
+      "latitude": 13.7070567,
+      "longitude": 100.5359845,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13363223001",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Gai Fan",
+      "latitude": 13.6976891,
+      "longitude": 100.5378319,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13368756701",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Café Amazon",
+      "latitude": 13.6976651,
+      "longitude": 100.5375015,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13368757401",
+      "type": "cafe",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Nittaya Kai Yang",
+      "latitude": 13.6976312,
+      "longitude": 100.5375389,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13373383702",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Blue Coffee",
+      "latitude": 13.6979457,
+      "longitude": 100.5372232,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13373489501",
+      "type": "cafe",
+      "website": null,
+      "sources": [
+        "https://www.worldresourcesthailand.com/contact-5",
+        "https://www.lemon8-app.com/%40cookie.ckck/7326348840389771778?region=th",
+        "https://thaicafes.com/en/blog/choose-bangkok-cafe-deep-work-zoom-meetings",
+        "https://www.lemon8-app.com/%40cookie.ckck/7326348840389771778?region=us"
+      ],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Kruabangna",
+      "latitude": 13.6983522,
+      "longitude": 100.537931,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/14074644903",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "สวนอาหารเพ็ญ",
+      "latitude": 13.7064934,
+      "longitude": 100.53670965,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/327213066",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Sathorn Saint View",
+      "latitude": 13.7159797,
+      "longitude": 100.523445,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/354485762",
+      "type": "hotel",
+      "website": null,
+      "sources": [
+        "https://www.thaiapartment.com/apartment/sathorn-saint-view-serviced-apartment-sathon-2896",
+        "https://www.glowfishworkplace.com/branch/glowfish-sathorn/",
+        "https://www.glowfishworkplace.com/product/event-space/",
+        "https://www.soidb.com/bangkok/serviced-apartment/sathorn-saint-view.html"
+      ],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Lumpini Water Cliff Building D",
+      "latitude": 13.7002658,
+      "longitude": 100.53852674999999,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/486682599",
+      "type": "apartment",
+      "website": null,
+      "sources": [],
+      "decision": "Way presque superposé au nœud 4792570642, ne pas créer deux entrées."
+    },
+    {
+      "name": "Craftsman",
+      "latitude": 13.69887645,
+      "longitude": 100.5288676,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1204952881",
+      "type": "cafe",
+      "website": null,
+      "sources": [
+        "https://shop.line.me/%40craftsmanbangkok/product/1005614971",
+        "https://www.craftsmanbangkok.com/service-page/small-meeting-room-20-sq-m-8-hours",
+        "https://www.thaichamber.org/public/upload/article/files/%E0%B9%80%E0%B8%AD%E0%B8%81%E0%B8%AA%E0%B8%B2%E0%B8%A3%20HOREC/2026/NEW/Approved%20Contractor%20List_010326.pdf#page=2",
+        "https://thaichamber.org/public/upload/article/files/Approved%20Contractor%20List_20-01-2025%20%282nd%29.pdf#page=1"
+      ],
+      "decision": "Ne pas confondre avec Craftsman Roastery déjà en erreur."
+    },
+    {
+      "name": "Nara Suite Residence",
+      "latitude": 13.70004985,
+      "longitude": 100.5341122,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1204961956",
+      "type": "apartment",
+      "website": null,
+      "sources": [
+        "https://www.trip.com/hotels/yan-nawa-hotel-detail-702253/nara-suite-residence-bangkok/",
+        "https://narasuite.weebly.com/gallery.html",
+        "https://www.thaihotels.com/hotels/nara-suite-residence-bangkok-hotel-253629",
+        "https://karta.com/bangkok-bangkok-province-thailand/stay/nara-suite-residence-bangkok/"
+      ],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Sortrel",
+      "latitude": 13.7143662,
+      "longitude": 100.53441434999999,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1217408317",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Kaprow Pung Kung",
+      "latitude": 13.71075,
+      "longitude": 100.53881720000001,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1223396630",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "",
+      "latitude": 13.710593,
+      "longitude": 100.53859,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1223397202",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "",
+      "latitude": 13.71061915,
+      "longitude": 100.53862785,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1223397203",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "",
+      "latitude": 13.7106453,
+      "longitude": 100.5386657,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1223397204",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "",
+      "latitude": 13.7106715,
+      "longitude": 100.53870359999999,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1223397205",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "House1194",
+      "latitude": 13.69856425,
+      "longitude": 100.5280008,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1238743741",
+      "type": "guest_house",
+      "website": null,
+      "sources": [
+        "https://www.thaiapartment.com/apartment/house1194-4512",
+        "https://www.house1194bangkok.com/sathu20/",
+        "https://www.thaiapartment.com/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%A5%E0%B8%B0%E0%B9%80%E0%B8%AD%E0%B8%B5%E0%B8%A2%E0%B8%94%E0%B8%AB%E0%B9%89%E0%B8%AD%E0%B8%87-A-045120-06",
+        "https://www.thaiapartment.com/roomdetail-A-045120-02"
+      ],
+      "decision": "À revoir"
+    },
+    {
+      "name": "1150 Villa",
+      "latitude": 13.699372199999999,
+      "longitude": 100.5272119,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1238762364",
+      "type": "hotel",
+      "website": null,
+      "sources": [
+        "https://www.trip.com/hotels/bangkok-hotel-detail-700685/at-1150-villa/",
+        "https://www.agoda.com/1150-villa/hotel/bangkok-th.html",
+        "https://www.teawtourthai.com/bangkok/?code=4078",
+        "https://iwoffice.com/"
+      ],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Penguin's Cafe",
+      "latitude": 13.699421000000001,
+      "longitude": 100.5272994,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1238762365",
+      "type": "cafe",
+      "website": null,
+      "sources": [
+        "https://www.thaicafes.com/en/blog/choose-bangkok-cafe-deep-work-zoom-meetings",
+        "https://expat.bangkok.go.th/expat/workplace",
+        "https://www.glowfishworkplace.com/product/meeting-room/",
+        "https://www.glowfishworkplace.com/branch/glowfish-sathorn/"
+      ],
+      "decision": "À revoir"
+    },
+    {
+      "name": "",
+      "latitude": 13.698881400000001,
+      "longitude": 100.5279007,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1238762375",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Krua Krok Yai",
+      "latitude": 13.69867705,
+      "longitude": 100.5281717,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1238762380",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Krua Prapas",
+      "latitude": 13.70311225,
+      "longitude": 100.52993095,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1239855453",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "",
+      "latitude": 13.7019788,
+      "longitude": 100.53005145,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1243096965",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Phochana Sathorn Tai",
+      "latitude": 13.7030939,
+      "longitude": 100.52183185,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1265144377",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "ข้าวราดแกง",
+      "latitude": 13.703171,
+      "longitude": 100.52172795,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1265144381",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Kuay Jap Je Ngo",
+      "latitude": 13.7031903,
+      "longitude": 100.52170195,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1265144382",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "โอชินข้าวมันไก่",
+      "latitude": 13.70294205,
+      "longitude": 100.5220195,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1265144385",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "Nai Keng",
+      "latitude": 13.702963650000001,
+      "longitude": 100.52199235,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1265144386",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    },
+    {
+      "name": "ก๋วยเตี๋ยวลูกชิ้นปลา นายใบ้",
+      "latitude": 13.70085615,
+      "longitude": 100.52867455,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1268434891",
+      "type": "restaurant",
+      "website": null,
+      "sources": [],
+      "decision": "À revoir"
+    }
+  ]
+}

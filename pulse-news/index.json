@@ -1,6 +1,295 @@
 {
- "updated": "2026-12-28T05:55:00Z",
+ "updated": "2026-12-29T05:45:11Z",
  "articles": [
+  {
+   "slug": "news-2026-12-29-gemini-cryptography-guardrails",
+   "published": "2026-12-29",
+   "reviewed": "29 December 2026",
+   "title": "Google will stop Gemini from helping to break encryption",
+   "description": "Google is blocking Gemini requests aimed at breaking widely used cryptography. What changes, what still works, and what to do now.",
+   "intro": "The locks that protect your bank, your messages and your files are now an AI safety topic. Google just drew a line.",
+   "image": "https://images.pexels.com/photos/36740854/pexels-photo-36740854.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "sections": [
+    {
+     "heading": "What Google changed",
+     "paragraphs": [
+      "Google says its latest Gemini models will refuse requests aimed at breaking widely used cryptographic schemes, TechCrunch reports. Its generative AI policy will also ban that use in plain words. The first models covered are called Carbon and Neon.",
+      "The context matters. Research from Anthropic and OpenAI reported weaknesses in some of the cryptography that protects the internet. Both companies said there is no immediate threat to the public. Nine large tech companies, including Apple, Microsoft and Google, have said they are working to speed up the move to post-quantum cryptography, which is built to resist future attacks.",
+      "Google says only a small number of very specific requests should be affected, and admits that Gemini may sometimes refuse harmless ones."
+     ]
+    },
+    {
+     "heading": "What it means for you",
+     "paragraphs": [
+      "If you only use apps, there is no need to panic. Your main job is the usual one: install updates quickly, because that is how stronger encryption reaches your phone and laptop.",
+      "If you build software, Google says Gemini can still help you move code to post-quantum cryptography and use security libraries. If a legitimate request is refused, rephrase it around the defensive task."
+     ],
+     "links": [
+      {
+       "label": "More from Pulse",
+       "href": "/guides"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Turn on automatic updates on your phone and laptop",
+    "Ask your developer which encryption libraries your product uses",
+    "Keep a second AI tool ready for work that gets refused"
+   ],
+   "sources": [
+    {
+     "label": "TechCrunch – Google says it's adding guardrails to prevent Gemini from weakening cryptography",
+     "href": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    }
+   ]
+  },
+  {
+   "slug": "news-apps-2026-12-29-doomscrolling-alternatives",
+   "published": "2026-12-29",
+   "reviewed": "29 December 2026",
+   "title": "5 apps to open instead of doomscrolling on your next trip",
+   "description": "Radio Garden, Libby, Drops, Seterra and Finch: five apps from TechCrunch's list that suit life on the move, with what is free and what is not.",
+   "intro": "Long layover, slow bus, quiet evening in a new city. These apps give you something back for the time.",
+   "image": "https://images.pexels.com/photos/11398246/pexels-photo-11398246.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "sections": [
+    {
+     "heading": "Five that fit a nomad's phone",
+     "paragraphs": [
+      "TechCrunch published a list of ten apps to replace endless scrolling. We picked the five that make the most sense when you travel. We have not tested them ourselves, and nobody paid to be here.",
+      "Radio Garden lets you tap a dot on a map and listen to live radio from that place, with more than 25,000 stations. It is free, with an ad-free plan at $2.99 a month. Libby lends e-books, audiobooks and magazines from your public library at no cost, but you need a library card.",
+      "Drops teaches vocabulary in more than 45 languages. The free version gives you five minutes a day, and unlimited access costs $11.99 a month. Seterra is a free set of over 300 map games. Finch is a free self-care app where small daily goals look after a virtual pet.",
+      "All five are on iOS and Android. Prices are those listed by TechCrunch and may differ in your country."
+     ]
+    },
+    {
+     "heading": "What it means for you",
+     "paragraphs": [
+      "The easiest swap is the one already on your home screen. Put one of these where your social app sits today, and move the social app into a folder.",
+      "For a new country, Drops and Radio Garden make a good pair: a few words of the language, then the local station while you unpack."
+     ],
+     "links": [
+      {
+       "label": "More from Pulse",
+       "href": "/guides"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Pick one app, not five",
+    "Sort out your library card before you leave home",
+    "Check the price in your own app store before you subscribe"
+   ],
+   "sources": [
+    {
+     "label": "TechCrunch – Tired of doomscrolling? Try these apps instead",
+     "href": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/"
+    }
+   ]
+  },
+  {
+   "slug": "news-2026-12-29-asian-stocks-cuba-strikes-oil",
+   "published": "2026-12-29",
+   "reviewed": "29 December 2026",
+   "title": "Asian stocks rise after US strikes on Cuba shake Wall Street",
+   "description": "Tokyo, Seoul and Hong Kong gained on Tuesday while oil edged up. The numbers, the context and what to watch in the last days of 2026.",
+   "intro": "A tense Monday in New York, a calmer Tuesday in Asia. Here is where markets stand as the year ends.",
+   "image": "https://images.pexels.com/photos/16594724/pexels-photo-16594724.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "sections": [
+    {
+     "heading": "The numbers",
+     "paragraphs": [
+      "Asian markets were higher in Tuesday trading, in figures published at 04:17 UTC. Japan's Nikkei 225 was up 0.7% at 60,377.70, South Korea's Kospi rose 1.2% and Hong Kong's Hang Seng gained 1.1%.",
+      "On Monday, Wall Street slipped as technology shares fell after US strikes on Cuba. The S&P 500 lost 0.2%, the Dow 0.1% and the Nasdaq 0.4%, after the Nasdaq had been down 1.2% early in the day.",
+      "Brent crude rose 1.1% to $88.98 a barrel. The 10-year US Treasury yield stood at 5.03%. The Federal Reserve raised rates in December, and markets expect another increase in January."
+     ]
+    },
+    {
+     "heading": "What it means for you",
+     "paragraphs": [
+      "If you earn in one currency and spend in another, look at exchange rates before stock indexes. The report put the euro at $1.0668 and the dollar at 162.71 yen.",
+      "Holiday trading is usually thin, so moves can look bigger than they are. The Fed publishes the minutes of its December meeting on Wednesday. This is news and context, not financial advice."
+     ],
+     "links": [
+      {
+       "label": "More from Pulse",
+       "href": "/guides"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Check the exchange rate before you pay a large bill abroad",
+    "Watch for the Fed minutes on Wednesday",
+    "Avoid rushed money decisions on a headline day"
+   ],
+   "sources": [
+    {
+     "label": "AP via WFTV – Asian shares advance despite losses in U.S. technology stocks after strikes on Cuba",
+     "href": "https://www.wftv.com/news/business/asian-shares-advance/XYQATFWN3I6JNKSOUYLHPABKVA/"
+    }
+   ]
+  },
+  {
+   "slug": "news-2026-12-29-cuba-strikes-caribbean-flights",
+   "published": "2026-12-29",
+   "reviewed": "29 December 2026",
+   "title": "Flying near Cuba this week? What the airspace closure changes",
+   "description": "US strikes on Cuba led to cancelled Havana flights and longer Caribbean routes. Which airlines are affected and how to protect your trip.",
+   "intro": "Even if Cuba is not on your ticket, your flight may cross its airspace. Here is what we know so far.",
+   "image": "https://images.pexels.com/photos/41287102/pexels-photo-41287102.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "sections": [
+    {
+     "heading": "What happened",
+     "paragraphs": [
+      "After US strikes on a military facility and a naval shipyard in Cuba, the US aviation regulator, the FAA, barred US airlines from Cuban airspace until 9 a.m. local time on Tuesday 29 December. It could be extended again, so check before you leave. Europe's aviation safety agency, EASA, recommends that airlines avoid the Havana region until 4 January 2027, The Rio Times reports.",
+      "American Airlines and Aeroméxico cancelled their Cuba flights on 28 December, and Delta cancelled its Miami to Havana round trip. Viva Aerobus suspended its Cuba flights until further notice.",
+      "The effect goes beyond Cuba. Southwest's travel waiver for 28 December covers Cancún, Aruba, Grand Cayman, Montego Bay and San José in Costa Rica. Delta and United warned that detours could make some flights longer."
+     ]
+    },
+    {
+     "heading": "What it means for you",
+     "paragraphs": [
+      "If you fly between North America and the Caribbean, Central America or South America, expect possible delays even when your flight is confirmed. Leave a wide margin before any connection.",
+      "Waivers differ by airline and by date. Aeroméxico lets passengers booked on 28 December rebook free on the same route until 1 January, and Viva Aerobus offers refunds on request. Read your airline's own page before you cancel anything yourself."
+     ],
+     "links": [
+      {
+       "label": "More from Pulse",
+       "href": "/guides"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Check your flight status in the airline's app before you leave",
+    "Look for a travel waiver before paying a change fee",
+    "Ask your insurer in writing how it treats military events"
+   ],
+   "sources": [
+    {
+     "label": "USA TODAY via Yahoo – US strikes on Cuba disrupt flights. Which destinations are affected?",
+     "href": "https://travel.yahoo.com/news/articles/us-strikes-cuba-disrupt-flights-161654025.html"
+    },
+    {
+     "label": "The Rio Times – Aeroméxico cancels all Havana flights after US strike",
+     "href": "https://www.riotimesonline.com/aeromexico-cancels-havana-flights-after-us-strike/"
+    }
+   ]
+  },
+  {
+   "slug": "news-2026-12-29-malaysia-arrival-card-health-declaration",
+   "published": "2026-12-29",
+   "reviewed": "29 December 2026",
+   "title": "Malaysia adds a health declaration to its arrival card on 1 January",
+   "description": "From 1 January 2027, Malaysia's digital arrival card has a second part. Who must fill it in, when, and where, before you land in Kuala Lumpur.",
+   "intro": "Landing in Kuala Lumpur in the new year? There is one more form to complete before you fly.",
+   "image": "https://images.pexels.com/photos/26619981/pexels-photo-26619981.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "sections": [
+    {
+     "heading": "What changes on 1 January",
+     "paragraphs": [
+      "Malaysia's Ministry of Home Affairs announced on 16 December that the Malaysia Digital Arrival Card, or MDAC, will have two parts from 1 January 2027: the travel information you already give, and a new health declaration.",
+      "The timing stays the same. You submit it within the three days before you arrive. Travellers with a chip passport can use the MyNIISe app, and everyone covered can use the NIISe web portal. Families can register children and dependants together.",
+      "Permanent residents, long-term pass holders and holders of diplomatic or official passports only need the health part. Human Resources Online reports that Singapore passport holders, exempt until now, are included."
+     ]
+    },
+    {
+     "heading": "What it means for you",
+     "paragraphs": [
+      "If you live in Kuala Lumpur on a long-term pass, this concerns you too: you skip the travel part but not the health part.",
+      "The rollout is described as phased, and Visas News notes that some details, such as the exact health questions, had not been published when the change was announced. Start from the Immigration Department's website, imi.gov.my, rather than an advert or a paid look-alike site."
+     ],
+     "links": [
+      {
+       "label": "More from Pulse",
+       "href": "/guides"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Fill in the card within three days before landing",
+    "Save a screenshot of the confirmation",
+    "Allow extra time at immigration in early January"
+   ],
+   "sources": [
+    {
+     "label": "Human Resources Online – Malaysia's digital arrival card requirement kicks in on 1 January 2027",
+     "href": "https://humanresourcesonline.net/malaysia-s-digital-arrival-card-requirement-kicks-in-on-1-january-2027-what-travellers-need-to-know"
+    },
+    {
+     "label": "Visas News – Malaysia to add health declaration to digital arrival card",
+     "href": "https://visasnews.com/en/malaysia-to-add-health-declaration-to-digital-arrival-card-mdac-starting-january-1-2027/"
+    }
+   ]
+  },
+  {
+   "slug": "news-2026-12-29-the-brief",
+   "published": "2026-12-29",
+   "reviewed": "29 December 2026",
+   "title": "The Brief, 29 December",
+   "description": "Today in five stories: Gemini and encryption, apps for travellers, Asian markets, flights near Cuba and Malaysia's new arrival form.",
+   "intro": "Five stories, two minutes. Open the ones that touch your work or your next trip.",
+   "sections": [
+    {
+     "heading": "Today on Pulse",
+     "paragraphs": [
+      "Google is stopping Gemini from helping to break encryption. We also picked five apps to open instead of doomscrolling.",
+      "Asian stocks rose after a nervous Monday on Wall Street. Flights around Cuba remain disrupted, and Malaysia adds a health declaration to its arrival card on 1 January."
+     ],
+     "links": [
+      {
+       "label": "Google will stop Gemini from helping to break encryption",
+       "href": "/guides/news-2026-12-29-gemini-cryptography-guardrails"
+      },
+      {
+       "label": "5 apps to open instead of doomscrolling on your next trip",
+       "href": "/guides/news-apps-2026-12-29-doomscrolling-alternatives"
+      },
+      {
+       "label": "Asian stocks rise after US strikes on Cuba shake Wall Street",
+       "href": "/guides/news-2026-12-29-asian-stocks-cuba-strikes-oil"
+      },
+      {
+       "label": "Flying near Cuba this week? What the airspace closure changes",
+       "href": "/guides/news-2026-12-29-cuba-strikes-caribbean-flights"
+      },
+      {
+       "label": "Malaysia adds a health declaration to its arrival card on 1 January",
+       "href": "/guides/news-2026-12-29-malaysia-arrival-card-health-declaration"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Flying near the Caribbean? Check your flight status",
+    "Going to Malaysia? Prepare the new arrival form"
+   ],
+   "sources": [
+    {
+     "label": "TechCrunch – Google says it's adding guardrails to prevent Gemini from weakening cryptography",
+     "href": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    },
+    {
+     "label": "TechCrunch – Tired of doomscrolling? Try these apps instead",
+     "href": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/"
+    },
+    {
+     "label": "AP via WFTV – Asian shares advance despite losses in U.S. technology stocks after strikes on Cuba",
+     "href": "https://www.wftv.com/news/business/asian-shares-advance/XYQATFWN3I6JNKSOUYLHPABKVA/"
+    },
+    {
+     "label": "USA TODAY via Yahoo – US strikes on Cuba disrupt flights. Which destinations are affected?",
+     "href": "https://travel.yahoo.com/news/articles/us-strikes-cuba-disrupt-flights-161654025.html"
+    },
+    {
+     "label": "Human Resources Online – Malaysia's digital arrival card requirement kicks in on 1 January 2027",
+     "href": "https://humanresourcesonline.net/malaysia-s-digital-arrival-card-requirement-kicks-in-on-1-january-2027-what-travellers-need-to-know"
+    }
+   ]
+  },
   {
    "slug": "news-2026-12-28-ai-chatbots-medical-advice-pushback",
    "published": "2026-12-28",

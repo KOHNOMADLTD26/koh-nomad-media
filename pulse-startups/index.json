@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-28T05:55:00Z",
+ "updated": "2026-12-29T05:45:11Z",
  "startups": [
+  {
+   "id": "2026-12-28-ai-engineering-from-scratch",
+   "date": "2026-12-28",
+   "name": "AI Engineering from Scratch",
+   "tagline": "542 free lessons that take you from basics to production AI",
+   "why": "For freelancers who want to add AI skills without paying for a course. Free and open source, so you can go at your own pace.",
+   "url": "https://aiengineeringfromscratch.com/",
+   "domain": "aiengineeringfromscratch.com",
+   "tag": "Learning",
+   "intent": "Grow",
+   "rank": 1,
+   "source": {
+    "label": "Product Hunt · #1 on 28 Dec",
+    "href": "https://www.producthunt.com/products/ai-engineering-from-scratch"
+   }
+  },
+  {
+   "id": "2026-12-28-conjuro",
+   "date": "2026-12-28",
+   "name": "Conjuro",
+   "tagline": "Turns client calls into tasks, then into invoices",
+   "why": "For freelancers who forget to bill small extras. It links what a client asks for to the invoice you send.",
+   "url": "https://conjuro.app",
+   "domain": "conjuro.app",
+   "tag": "Freelance",
+   "intent": "Work",
+   "rank": 2,
+   "source": {
+    "label": "Product Hunt · #2 on 28 Dec",
+    "href": "https://www.producthunt.com/products/conjuro"
+   }
+  },
+  {
+   "id": "2026-12-28-aiwritebook",
+   "date": "2026-12-28",
+   "name": "AIWriteBook",
+   "tagline": "Write, edit, format and distribute a book in one place",
+   "why": "For anyone turning experience into an e-book. Read and correct every page yourself before you publish.",
+   "url": "https://aiwritebook.com",
+   "domain": "aiwritebook.com",
+   "tag": "Writing",
+   "intent": "Work",
+   "rank": 3,
+   "source": {
+    "label": "Product Hunt · #3 on 28 Dec",
+    "href": "https://www.producthunt.com/products/aiwritebook"
+   }
+  },
+  {
+   "id": "2026-12-28-gordon-world-model",
+   "date": "2026-12-28",
+   "name": "Gordon World Model",
+   "tagline": "Tests your online checkout with AI agents before launch",
+   "why": "For small shops: find out where an AI shopping agent gets stuck in your checkout before real customers do.",
+   "url": "https://withgordon.ai/models",
+   "domain": "withgordon.ai",
+   "tag": "E-commerce",
+   "intent": "Work",
+   "rank": 4,
+   "source": {
+    "label": "Product Hunt · #4 on 28 Dec",
+    "href": "https://www.producthunt.com/products/gordon-world-model"
+   }
+  },
+  {
+   "id": "2026-12-28-notclass",
+   "date": "2026-12-28",
+   "name": "NotClass",
+   "tagline": "An AI tutor on a whiteboard that makes you do the thinking",
+   "why": "For learning on the road: it is designed to guide you to the answer rather than hand it over.",
+   "url": "https://notclass.com",
+   "domain": "notclass.com",
+   "tag": "Learning",
+   "intent": "Grow",
+   "rank": 9,
+   "source": {
+    "label": "Product Hunt · #9 on 28 Dec",
+    "href": "https://www.producthunt.com/products/notclass"
+   }
+  },
   {
    "id": "2026-12-27-blood-browser",
    "date": "2026-12-27",

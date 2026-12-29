@@ -1,0 +1,454 @@
+{
+  "date": "2026-12-29",
+  "cell": "8764a484effffff",
+  "status": "started",
+  "city": "Bangkok",
+  "source": "© OpenStreetMap contributors, ODbL, Geofabrik Thailand 2026-12-28T21:21:02Z. Pour les chemins, centre des limites du bâtiment.",
+  "scope": "40 objets filtrés. Recherche incomplète des cafés et restaurants. 3 propositions hors import, aucune activation. 782 entrées indexées et 311 propositions examinées. Pas de correspondance directe sur les trois propositions par nom, alias, adresse, domaine, courriel, OSM ou proximité immédiate. Vérification Radar et opérateurs encore requise.",
+  "batch": "review/2026-12-29-chatgpt.json",
+  "places": [
+    {
+      "name": "Patra Place",
+      "type": "hotel",
+      "latitude": 13.7462462,
+      "longitude": 100.6085348,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/317050266",
+      "sources": [
+        "https://www.travelagewest.com/Hotels/Bangkok/The-Patra/Meetings-Events-p55157171",
+        "https://www.meetings-conventions-asia.com/Meeting-Event-Venues/Bangkok/Convention-Hotel/The-Patra-p55734605",
+        "https://www.holidaycheck.ch/hi/hotel-patra-place-rama-9/c2a220b9-b93b-3b84-a104-260ffe8e99c2"
+      ],
+      "decision": "Deux points voisins, même établissement probable. WORK à préciser."
+    },
+    {
+      "name": "",
+      "type": "restaurant",
+      "latitude": 13.7366198,
+      "longitude": 100.5982997,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/1658905514",
+      "sources": [],
+      "decision": "À examiner"
+    },
+    {
+      "name": "",
+      "type": "restaurant",
+      "latitude": 13.735417,
+      "longitude": 100.5982405,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/1658981127",
+      "sources": [],
+      "decision": "À examiner"
+    },
+    {
+      "name": "",
+      "type": "restaurant",
+      "latitude": 13.7347762,
+      "longitude": 100.5978106,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/1661935673",
+      "sources": [],
+      "decision": "À examiner"
+    },
+    {
+      "name": "Starbucks Coffee",
+      "type": "cafe",
+      "latitude": 13.7521056,
+      "longitude": 100.6098586,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3431296260",
+      "sources": [],
+      "decision": "À examiner"
+    },
+    {
+      "name": "Starbucks Coffee",
+      "type": "cafe",
+      "latitude": 13.7430536,
+      "longitude": 100.6010588,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3930464071",
+      "sources": [],
+      "decision": "À examiner"
+    },
+    {
+      "name": "Pizza Hut",
+      "type": "restaurant",
+      "latitude": 13.7526459,
+      "longitude": 100.6097664,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3937604840",
+      "sources": [],
+      "decision": "À examiner"
+    },
+    {
+      "name": "MK Restaurants",
+      "type": "restaurant",
+      "latitude": 13.7528189,
+      "longitude": 100.6096113,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3937642166",
+      "sources": [],
+      "decision": "À examiner"
+    },
+    {
+      "name": "S&P",
+      "type": "restaurant",
+      "latitude": 13.7524741,
+      "longitude": 100.6099109,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3937642169",
+      "sources": [],
+      "decision": "À examiner"
+    },
+    {
+      "name": "Supalai City Resort Ramkhamhaeng",
+      "type": "guest_house",
+      "latitude": 13.7523477,
+      "longitude": 100.610975,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4128421567",
+      "sources": [],
+      "decision": "À examiner"
+    },
+    {
+      "name": "Thomson Residence",
+      "type": "hotel",
+      "latitude": 13.7535198,
+      "longitude": 100.6082848,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4243824089",
+      "sources": [
+        "https://www.thomsonbangkok.com/meetings-events-huamark?pgid=juw2cy4w-571176fa-00e8-4975-9ec7-c23b85b6982b",
+        "https://www.thomsonbangkok.com/?lang=th",
+        "https://www.thomsonbangkok.com/ramkhamhaeng-rooms?lang=th"
+      ],
+      "decision": "Identité, adresse, contact ou WORK incomplet"
+    },
+    {
+      "name": "Kimhouse",
+      "type": "hotel",
+      "latitude": 13.7543656,
+      "longitude": 100.6143893,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4270888589",
+      "sources": [
+        "https://www.thomsonbangkok.com/meetings-events-huamark",
+        "https://admiral.travel/en/countries/thailanda/bangkok/kim-house",
+        "https://www.momondo.com/hotels/bangkok/Kimhouse.mhd2357541.ksp"
+      ],
+      "decision": "Identité, adresse, contact ou WORK incomplet"
+    },
+    {
+      "name": "Pattanakarn life complex",
+      "type": "hotel",
+      "latitude": 13.738783,
+      "longitude": 100.6140644,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4450401391",
+      "sources": [
+        "https://mapdee.com/en/real-estate-listings/pattanakarn-life-complex-condo-for-rent-25-sqm-4728",
+        "https://bangkok.worldplaces.me/review/90754576-pattanakarn-life-complex.html",
+        "https://www.hongpak.in.th/rooms/54948-pattanakarn-life-complex"
+      ],
+      "decision": "Identité, adresse, contact ou WORK incomplet"
+    },
+    {
+      "name": "",
+      "type": "restaurant",
+      "latitude": 13.7502576,
+      "longitude": 100.6078097,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4451986890",
+      "sources": [],
+      "decision": "À examiner"
+    },
+    {
+      "name": "woraburi hotel",
+      "type": "hotel",
+      "latitude": 13.7410739,
+      "longitude": 100.6185017,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4627494090",
+      "sources": [
+        "https://www.thomsonbangkok.com/meetings-events-huamark?pgid=juw2cy4w-571176fa-00e8-4975-9ec7-c23b85b6982b",
+        "https://www.woraburi-sukhumvit.com/location.html",
+        "https://www.woraburi-sukhumvit.com/cn/contact.html"
+      ],
+      "decision": "Identité, adresse, contact ou WORK incomplet"
+    },
+    {
+      "name": "Chua Kim Heng",
+      "type": "restaurant",
+      "latitude": 13.740642,
+      "longitude": 100.60141,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4630729989",
+      "sources": [],
+      "decision": "À examiner"
+    },
+    {
+      "name": "The Hub Cafe and Eatery",
+      "type": "restaurant",
+      "latitude": 13.7427231,
+      "longitude": 100.6189926,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4784305721",
+      "sources": [
+        "https://www.eventbanana.com/Seeker/VenueDetail/2421/the-hub-cafe-and-eatery",
+        "https://www.wongnai.com/articles/the-hub-cafe-and-eatery-2"
+      ],
+      "decision": "À examiner"
+    },
+    {
+      "name": "Patra",
+      "type": "hotel",
+      "latitude": 13.7466607,
+      "longitude": 100.6087031,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4867303021",
+      "sources": [
+        "https://www.thepatrahotel.com/",
+        "https://www.travelagewest.com/Hotels/Bangkok/The-Patra/Meetings-Events-p55157171",
+        "https://www.meetings-conventions-asia.com/Meeting-Event-Venues/Bangkok/Convention-Hotel/The-Patra-p55734605"
+      ],
+      "decision": "Deux points voisins, même établissement probable. WORK à préciser."
+    },
+    {
+      "name": "Yuya Coffee",
+      "type": "cafe",
+      "latitude": 13.7528357,
+      "longitude": 100.6111976,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5236981622",
+      "sources": [
+        "https://mapcarta.com/N5236981622",
+        "https://www.lemon8-app.com/%40ppair.ir/7490784706326413831?region=us",
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g293916-d28671245-Reviews-Yoo_Cafe_Deli-Bangkok.html"
+      ],
+      "decision": "Identité, adresse, contact ou WORK incomplet"
+    },
+    {
+      "name": "Nipa Apartment",
+      "type": "apartment",
+      "latitude": 13.7472218,
+      "longitude": 100.6127201,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6008057085",
+      "sources": [
+        "https://nipa.cloud/doc/nipacloud_privacy_policy-en.pdf#page=12",
+        "https://nipa.cloud/doc/nipacloud_privacy_policy-en.pdf#page=13",
+        "https://www.hongpak.in.th/en/apartments/bang-kapi-bangkok/price-3000-5000/with-key-card/"
+      ],
+      "decision": "Identité, adresse, contact ou WORK incomplet"
+    },
+    {
+      "name": "Tempo One Condo",
+      "type": "apartment",
+      "latitude": 13.7500702,
+      "longitude": 100.6122213,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6008057685",
+      "sources": [],
+      "decision": "À examiner"
+    },
+    {
+      "name": "Ram 12 Condominium",
+      "type": "apartment",
+      "latitude": 13.7493539,
+      "longitude": 100.6127098,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6008063085",
+      "sources": [],
+      "decision": "À examiner"
+    },
+    {
+      "name": "ร้านลาบ 101",
+      "type": "restaurant",
+      "latitude": 13.7501662,
+      "longitude": 100.6094029,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6008066385",
+      "sources": [],
+      "decision": "À examiner"
+    },
+    {
+      "name": "Tawan deng esan",
+      "type": "restaurant",
+      "latitude": 13.7386277,
+      "longitude": 100.6056508,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6467545070",
+      "sources": [],
+      "decision": "À examiner"
+    },
+    {
+      "name": "Miss Pailyn Cafe",
+      "type": "cafe",
+      "latitude": 13.7543404,
+      "longitude": 100.6146683,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6763140985",
+      "sources": [
+        "https://www.wongnai.com/restaurants/916755Rw-miss-pailyn-coffee-house",
+        "https://th.near-place.com/cafe-nearby-cafe-amazon-mhawithyalayramkhahaeng-2086-soi-ramkhamhaeng-24-yaek-18-hua-mak-bang-kapi",
+        "https://www.deskimo.com/thailand/location/spacebar-office-huamak"
+      ],
+      "decision": "Identité, adresse, contact ou WORK incomplet"
+    },
+    {
+      "name": "Buddies Café & Restaurant",
+      "type": "restaurant",
+      "latitude": 13.741238,
+      "longitude": 100.6132369,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12309632101",
+      "sources": [],
+      "decision": "À examiner"
+    },
+    {
+      "name": "Blissfull Coffee Roasters",
+      "type": "cafe",
+      "latitude": 13.7448092,
+      "longitude": 100.6025175,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13343859601",
+      "sources": [
+        "https://www.jobpub.com/companyjob.asp?cid=7736",
+        "https://yandex.com/maps/org/blissfull_coffee_roasters_private_/243715393352/",
+        "https://www.office4day.com/places/blissfull-coffee-roasters-private"
+      ],
+      "decision": "Identité, adresse, contact ou WORK incomplet"
+    },
+    {
+      "name": "Coffee 2K",
+      "type": "cafe",
+      "latitude": 13.7417203,
+      "longitude": 100.6013632,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13350691101",
+      "sources": [
+        "https://makanhalalguide.com/shop/detail/729",
+        "https://page.line.me/789cszjh?oat__id=7242405&openQrModal=true",
+        "https://page.line.me/789cszjh"
+      ],
+      "decision": "Identité, adresse, contact ou WORK incomplet"
+    },
+    {
+      "name": "BB House Khlongtan",
+      "type": "hotel",
+      "latitude": 13.7413302,
+      "longitude": 100.6009131,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13461500264",
+      "sources": [
+        "https://www.google.com/travel/hotels/entity/ChoItOe18c3Uu4blARoNL2cvMTFjMzd6cnl5OBAB?ts=CAEaBAoCGgAqBAoAGgA",
+        "https://www.google.co.th/travel/hotels/entity/ChoItOe18c3Uu4blARoNL2cvMTFjMzd6cnl5OBAB?ap=SAGaAQA&g2lb=4181926%2C4208993%2C4209587%2C4207631%2C4215917&gl=jp&hl=en&q=hotel+around+the+ambassador+bangkok+hotel+sukhumvit+soi+11&rp=OAFAAMICHCIaDQA0CEYSEwi6lvfks7aQAxUDq6sHHRWJMnc&tcfs=EjUKCS9tLzA4cnRibhIOU3VraHVtdml0IFJvYWQaGAoKMjAxOC0xMi0xMxIKMjAxOC0xMi0xNCIYCgoyMDE4LTEyLTEzEgoyMDE4LTEyLTE0UgA&ts=CAEaPwofEhsKCS9tLzA4cnRibjoOU3VraHVtdml0IFJvYWQaABIcEhQKBwjqDxALGAISBwjqDxALGAkYBzICEAA4ASoJCgU6A0pQWRoA&un=0",
+        "https://www.google.co.th/travel/hotels/entity/ChoItOe18c3Uu4blARoNL2cvMTFjMzd6cnl5OBAB?ap=MABIAZoBALoBBnByaWNlcw&g2lb=4181926%2C4208993%2C4209587%2C4207631%2C4215917&gl=jp&hl=en&rp=OAHCAhwiGg0A0FpFEhMIzNfYxL3MjQMV7hiHAx2figjW&tcfs=EjUKCS9tLzA4cnRibhIOU3VraHVtdml0IFJvYWQaGAoKMjAxOC0xMi0xMxIKMjAxOC0xMi0xNCIYCgoyMDE4LTEyLTEzEgoyMDE4LTEyLTE0UgA&ts=CAEaPQofEhsKCS9tLzA4cnRibjoOU3VraHVtdml0IFJvYWQaABIaEhQKBwjqDxAKGAcSBwjqDxAKGAwYBTICEAAqCQoFOgNKUFkaAA&un=0"
+      ],
+      "decision": "Identité, adresse, contact ou WORK incomplet"
+    },
+    {
+      "name": "",
+      "type": "hotel",
+      "latitude": 13.7484695,
+      "longitude": 100.5979458,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13817611814",
+      "sources": [],
+      "decision": "À examiner"
+    },
+    {
+      "name": "ROYS Hotel Bangkok",
+      "type": "hotel",
+      "latitude": 13.748492,
+      "longitude": 100.5979523,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13817611815",
+      "sources": [],
+      "decision": "Déjà contacté, deux objets OSM"
+    },
+    {
+      "name": "Rice It Chick",
+      "type": "restaurant",
+      "latitude": 13.753209,
+      "longitude": 100.6090728,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/14078560362",
+      "sources": [],
+      "decision": "À examiner"
+    },
+    {
+      "name": "SureStay Hotel",
+      "type": "hotel",
+      "latitude": 13.7433492,
+      "longitude": 100.5992571,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/14405017606",
+      "sources": [
+        "https://www.bestwestern.com/en-us/book/hotel/bangkok/surestay-plus-by-best-western-ramkhamhaeng-airport-rail-link/99942/amenities",
+        "https://www.bestwestern.com/en-us/book/hotel/bangkok/surestay-plus-by-best-western-ramkhamhaeng-airport-rail-link/99942/meeting-events",
+        "https://anyflip.com/lrwrz/lsih/basic",
+        "https://www.bestwestern.com/en-us/book/hotel/bangkok/surestay-plus-by-best-western-ramkhamhaeng-airport-rail-link/99942",
+        "https://www.bestwestern.com/en-us/book/hotel/bangkok/surestay-plus-by-best-western-ramkhamhaeng-airport-rail-link/99942/amenities"
+      ],
+      "decision": "Identité, adresse, contact ou WORK incomplet"
+    },
+    {
+      "name": "Alberry Palace",
+      "type": "hotel",
+      "latitude": 13.73473985,
+      "longitude": 100.60139960000001,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/153174623",
+      "sources": [
+        "https://www.thomsonbangkok.com/meetings-events-huamark?pgid=juw2cy4w-571176fa-00e8-4975-9ec7-c23b85b6982b",
+        "https://miceoss.tceb.or.th/city_venue/bangkok/",
+        "https://www.scparkhotel.com/meeting-rooms"
+      ],
+      "decision": "Identité, adresse, contact ou WORK incomplet"
+    },
+    {
+      "name": "Refill Now",
+      "type": "hostel",
+      "latitude": 13.73492465,
+      "longitude": 100.6008746,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/153174628",
+      "sources": [
+        "https://refillnow.in.th/location/",
+        "https://mapcarta.com/32549392",
+        "https://www.tiket.com/en-us/hotel/thailand/refill-now-hostel-405001622294797227",
+        "https://refillnow.in.th/",
+        "https://refillnow.in.th/booking/"
+      ],
+      "decision": "Grand public, voir registre séparé"
+    },
+    {
+      "name": "Nasa Bangkok",
+      "type": "hotel",
+      "latitude": 13.742915450000002,
+      "longitude": 100.6020079,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/253320959",
+      "sources": [
+        "https://www.nasabangkokhotel.com/",
+        "https://www.trip.com/hotels/bangkok-hotel-detail-996749/nasa-bangkok-airport-rail-link-ramkhamhang/?adult=1&checkin=2026-06-02&checkout=2026-06-03&city=359&from_page=list&link=button&module=list",
+        "https://nasa-bangkok.com/meeting-room/"
+      ],
+      "decision": "Hors import, vérifier les gardes et l’opérateur"
+    },
+    {
+      "name": "ROYS Hotel Bangkok",
+      "type": "hotel",
+      "latitude": 13.748474049999999,
+      "longitude": 100.59794005,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/331966756",
+      "sources": [],
+      "decision": "Déjà contacté, deux objets OSM"
+    },
+    {
+      "name": "All Seasons Huamark",
+      "type": "hotel",
+      "latitude": 13.75322445,
+      "longitude": 100.60844665,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/390638807",
+      "sources": [
+        "https://www.allhandsdesign.com/theseason/index.php",
+        "https://huamark.metro.police.go.th/contact/place/",
+        "https://www.hotelsdirectbooking.com/hotels/the-seasons-bangkok-huamark/"
+      ],
+      "decision": "Preuve sur domaine de prestataire insuffisante"
+    },
+    {
+      "name": "The Quarter Ramkhamhaeng by UHG",
+      "type": "hotel",
+      "latitude": 13.7538693,
+      "longitude": 100.61007000000001,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/390638808",
+      "sources": [
+        "https://quarterramkhamhaeng.com/",
+        "https://www.quarterramkhamhaeng.com/index.php",
+        "https://www.boxing.org.tw/wp-content/uploads/2026/01/2.Boxing2026-World-Boxing-U19-Future-Cup-Handbook.pdf#page=11"
+      ],
+      "decision": "Hors import, vérifier les gardes et l’opérateur"
+    },
+    {
+      "name": "Al Meroz Hotel",
+      "type": "hotel",
+      "latitude": 13.7463217,
+      "longitude": 100.60371685,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/795573464",
+      "sources": [
+        "https://www.almerozhotel.com/contact",
+        "https://www.almerozhotel.com/th/contact",
+        "https://www.almerozhotel.com/"
+      ],
+      "decision": "Hors import, vérifier les gardes et l’opérateur"
+    }
+  ]
+}

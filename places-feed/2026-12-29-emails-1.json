@@ -1,0 +1,654 @@
+{
+ "version": 1,
+ "command": "social_saved_sync",
+ "requestedBy": "Founder",
+ "generatedAt": "2026-12-29T01:15:00.000Z",
+ "items": [
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://bangkok.grandnikko.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Grand Nikko Bangkok Sathorn",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Sathorn",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "117 South Sathorn Road, Thung Maha Mek, Sathorn, Bangkok 10120",
+    "latitude": 13.7226663,
+    "longitude": 100.5351996,
+    "verificationUrl": "https://bangkok.grandnikko.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1490078933",
+    "website": "https://bangkok.grandnikko.com/",
+    "officialInstagram": null,
+    "email": "info@bangkok.grandnikko.com",
+    "description": "Hotel on South Sathorn Road in central Bangkok.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://belairebangkok.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "BelAire Bangkok",
+    "aliases": [
+     "BelAire"
+    ],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Sukhumvit",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "16 Sukhumvit Road Soi 5, Bangkok 10110",
+    "latitude": 13.7442131,
+    "longitude": 100.5547663,
+    "verificationUrl": "https://belairebangkok.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1456989872",
+    "website": "https://belairebangkok.com/",
+    "officialInstagram": null,
+    "email": "info@belairebangkok.com",
+    "description": "155-room hotel on Sukhumvit Soi 5.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://urbanasathorn.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Urbana Sathorn",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Sathorn",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "55 South Sathorn Road, Thung Maha Mek, Sathorn, Bangkok 10120",
+    "latitude": 13.72294,
+    "longitude": 100.5360398,
+    "verificationUrl": "https://urbanasathorn.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/332660411",
+    "website": "https://urbanasathorn.com/",
+    "officialInstagram": null,
+    "email": "rsvn@urbanasathorn.com",
+    "description": "Stay on South Sathorn Road, in the Sathorn business district.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.scparkhotel.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "SC Park Hotel",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Wang Thonglang",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "474 Soi Ramkhamhaeng 39 (Thepleela 1), Phlapphla, Wang Thonglang, Bangkok 10310",
+    "latitude": 13.7676944,
+    "longitude": 100.6031389,
+    "verificationUrl": "https://www.scparkhotel.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4221556892",
+    "website": "https://www.scparkhotel.com/",
+    "officialInstagram": null,
+    "email": "rsvn@scparkhotel.com",
+    "description": "Hotel off Ramkhamhaeng 39 in eastern Bangkok.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://baiyokesuite.baiyokehotel.com/contact.html",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Baiyoke Suite Hotel",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Pratunam",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "130 Soi Ratchaprarop 1, Ratchaprarop Road, Ratchathewi, Bangkok 10400",
+    "latitude": 13.7528942,
+    "longitude": 100.5396364,
+    "verificationUrl": "https://baiyokesuite.baiyokehotel.com/contact.html",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/2340521136",
+    "website": "https://baiyokesuite.baiyokehotel.com/contact.html",
+    "officialInstagram": null,
+    "email": "baiyokesuite@baiyoke.co.th",
+    "description": "Hotel in the Pratunam shopping area, next to the Airport Rail Link.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.shanghaimansion.com/contact-us/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Shanghai Mansion Bangkok",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Chinatown",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "479-481 Yaowaraj Road, Samphanthawong, Bangkok 10100",
+    "latitude": 13.7397107,
+    "longitude": 100.5112057,
+    "verificationUrl": "https://www.shanghaimansion.com/contact-us/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/2753744885",
+    "website": "https://www.shanghaimansion.com/contact-us/",
+    "officialInstagram": null,
+    "email": "inquiry@shanghaimansion.com",
+    "description": "Hotel on Yaowarat Road in Chinatown, near Wat Mangkon MRT.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://thedavisbangkok.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "The Davis Bangkok",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Phrom Phong",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "88 Sukhumvit 24, Khlong Tan, Khlong Toei, Bangkok 10110",
+    "latitude": 13.7218655,
+    "longitude": 100.5662691,
+    "verificationUrl": "https://thedavisbangkok.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/176195934",
+    "website": "https://thedavisbangkok.com/",
+    "officialInstagram": null,
+    "email": "reserve@davisbangkok.net",
+    "description": "Hotel on Sukhumvit 24.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://grandecentrepointsurawong.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Grande Centre Point Surawong",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Bang Rak",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "299 Surawong Road, Bang Rak, Bangkok 10500",
+    "latitude": 13.7258905,
+    "longitude": 100.519392,
+    "verificationUrl": "https://grandecentrepointsurawong.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1339825513",
+    "website": "https://grandecentrepointsurawong.com/",
+    "officialInstagram": null,
+    "email": "surawong@gcphotels.com",
+    "description": "Hotel on Surawong Road in Bang Rak.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.lebua.com/state-tower",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "lebua at State Tower",
+    "aliases": [
+     "Lebua at State Tower"
+    ],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Silom",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "1055 Silom Road, Bang Rak, Bangkok 10500",
+    "latitude": 13.7215404,
+    "longitude": 100.5168757,
+    "verificationUrl": "https://www.lebua.com/state-tower",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/257066461",
+    "website": "https://www.lebua.com/state-tower",
+    "officialInstagram": null,
+    "email": "rsvn@lebua.com",
+    "description": "Hotel in the State Tower on Silom Road.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.aleenta.com/en/akyra-bangkok-by-aleenta/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "The akyra Bangkok 11",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Sukhumvit",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "65 Soi Sukhumvit 11, Khlong Toei Nuea, Watthana, Bangkok 10110",
+    "latitude": 13.7478315,
+    "longitude": 100.5562275,
+    "verificationUrl": "https://www.aleenta.com/en/akyra-bangkok-by-aleenta/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/14077923854",
+    "website": "https://www.aleenta.com/en/akyra-bangkok-by-aleenta/",
+    "officialInstagram": null,
+    "email": "fom.ak11@theakyra.com",
+    "description": "Hotel by Aleenta on Sukhumvit Soi 11.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.hotelmaya.com.my/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Hotel Maya Kuala Lumpur",
+    "aliases": [
+     "Maya Hotel"
+    ],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "KLCC",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "138 Jalan Ampang, 50450 Kuala Lumpur",
+    "latitude": 3.1586497,
+    "longitude": 101.7080652,
+    "verificationUrl": "https://www.hotelmaya.com.my/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4625396045",
+    "website": "https://www.hotelmaya.com.my/",
+    "officialInstagram": null,
+    "email": "info.my@kinhotel.com",
+    "description": "City-centre hotel on Jalan Ampang.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.banyantree.com/en/malaysia/kuala-lumpur",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Banyan Tree Kuala Lumpur",
+    "aliases": [
+     "Banyan Tree Hotel"
+    ],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Bukit Bintang",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "2 Jalan Conlay, 50450 Kuala Lumpur",
+    "latitude": 3.150231,
+    "longitude": 101.7138394,
+    "verificationUrl": "https://www.banyantree.com/en/malaysia/kuala-lumpur",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6174785991",
+    "website": "https://www.banyantree.com/en/malaysia/kuala-lumpur",
+    "officialInstagram": null,
+    "email": "kualalumpur@banyantree.com",
+    "description": "Hotel on Jalan Conlay in central Kuala Lumpur.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.furama.com/bukitbintang",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Furama Bukit Bintang",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Bukit Bintang",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "136 Jalan Changkat Thambi Dollah, 55100 Kuala Lumpur",
+    "latitude": 3.1400591,
+    "longitude": 101.7103968,
+    "verificationUrl": "https://www.furama.com/bukitbintang",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/253594619",
+    "website": "https://www.furama.com/bukitbintang",
+    "officialInstagram": null,
+    "email": "bukitbintang@furama.com",
+    "description": "Hotel in the Bukit Bintang district.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.bandaragroup.com/bandara-samui-resort/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Bandara Spa Resort & Pool Villas Samui",
+    "aliases": [
+     "Bandara Resort & Spa"
+    ],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Bophut",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "178/2 Moo 1, Bophut, Koh Samui, Surat Thani 84320",
+    "latitude": 9.5608013,
+    "longitude": 100.0235537,
+    "verificationUrl": "https://www.bandaragroup.com/bandara-samui-resort/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4207887890",
+    "website": "https://www.bandaragroup.com/bandara-samui-resort/",
+    "officialInstagram": null,
+    "email": "stay@bandarasamui.com",
+    "description": "Resort with pool villas in Bophut.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.rummanaresort.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Rummana Boutique Resort",
+    "aliases": [
+     "Rummana"
+    ],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Lamai",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "124/10 Moo 3, Maret, Koh Samui, Surat Thani 84310",
+    "latitude": 9.4543446,
+    "longitude": 100.0384614,
+    "verificationUrl": "https://www.rummanaresort.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/189814968",
+    "website": "https://www.rummanaresort.com/",
+    "officialInstagram": null,
+    "email": "reservation@rummanaresort.com",
+    "description": "Boutique resort in Maret, on the Lamai side of Koh Samui.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.chawengregent.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Chaweng Regent Beach Resort",
+    "aliases": [
+     "Chaweng Regent"
+    ],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Chaweng",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "155/4 Chaweng Beach, Koh Samui, Surat Thani 84320",
+    "latitude": 9.5326992,
+    "longitude": 100.0668494,
+    "verificationUrl": "https://www.chawengregent.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1015251813",
+    "website": "https://www.chawengregent.com/",
+    "officialInstagram": null,
+    "email": "usmrsvn@chawengregent.com",
+    "description": "Beach resort on Chaweng Beach.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.vivavacationresort.com/contact.html",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Viva Vacation Resort",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Lipa Noi",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "19/4 Moo 3, Lipa Noi, Koh Samui, Surat Thani 84140",
+    "latitude": 9.5118365,
+    "longitude": 99.9362054,
+    "verificationUrl": "https://www.vivavacationresort.com/contact.html",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4160361090",
+    "website": "https://www.vivavacationresort.com/contact.html",
+    "officialInstagram": null,
+    "email": "info@vivavacationresort.com",
+    "description": "Resort in Lipa Noi, on the west coast of Koh Samui.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://tembo-samui.com",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Tembo Beach Club & Resort",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Bangrak",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "23/2 Moo 4, Bangrak Beach, Bophut, Koh Samui, Surat Thani 84320",
+    "latitude": 9.5569278,
+    "longitude": 100.0534095,
+    "verificationUrl": "https://tembo-samui.com",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/416617340",
+    "website": "https://tembo-samui.com",
+    "officialInstagram": null,
+    "email": "info@tembo-samui.com",
+    "description": "Beach club and boutique resort on Bangrak Beach.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.taprohmhotel.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Ta Prohm Hotel",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Old Market",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Pokambor Avenue, Mondul I, Sangkat Svay Dangkum, Siem Reap",
+    "latitude": 13.3531521,
+    "longitude": 103.8542603,
+    "verificationUrl": "https://www.taprohmhotel.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/222045636",
+    "website": "https://www.taprohmhotel.com/",
+    "officialInstagram": null,
+    "email": "info@taprohmhotel.com",
+    "description": "Hotel on Pokambor Avenue in Siem Reap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.angkortempora.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Angkor Tempora Boutique",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Sala Kamreuk",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "125 Thmor Meas Road, Sala Kamraeuk, Siem Reap",
+    "latitude": 13.3444517,
+    "longitude": 103.8634446,
+    "verificationUrl": "https://www.angkortempora.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1206869245",
+    "website": "https://www.angkortempora.com/",
+    "officialInstagram": null,
+    "email": "info@angkortempora.com",
+    "description": "Boutique hotel in Sala Kamreuk.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.waka-villa.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Waka Villa Private Resort & Spa",
+    "aliases": [
+     "Waka Villa - Private Resort & Spa"
+    ],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Sala Kamreuk",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "100 Palm Street, Sala Kamreuk, Siem Reap",
+    "latitude": 13.344282,
+    "longitude": 103.8651894,
+    "verificationUrl": "https://www.waka-villa.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/323276024",
+    "website": "https://www.waka-villa.com/",
+    "officialInstagram": null,
+    "email": "info@waka-villa.com",
+    "description": "Private resort and spa in Sala Kamreuk.",
+    "confidence": "HIGH"
+   }
+  }
+ ]
+}

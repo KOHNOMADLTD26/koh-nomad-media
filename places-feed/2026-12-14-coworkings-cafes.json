@@ -577,36 +577,6 @@
     {
       "source": {
         "platform": "other",
-        "collection": "Kuala Lumpur",
-        "url": "https://infinity8.com.my/locations/reserve-trx",
-        "creator": null,
-        "postKind": "OTHER"
-      },
-      "candidate": {
-        "name": "INFINITY8 Reserve TRX",
-        "aliases": [],
-        "city": "Kuala Lumpur",
-        "country": "Malaysia",
-        "timezone": "Asia/Kuala_Lumpur",
-        "area": "Tun Razak Exchange",
-        "category": "coworking",
-        "mode": "WORK",
-        "track": "extraordinary",
-        "address": "Level 23, Menara Exchange 106, Lingkaran TRX, Tun Razak Exchange, 55188 Kuala Lumpur",
-        "latitude": null,
-        "longitude": null,
-        "verificationUrl": "https://infinity8.com.my/locations/reserve-trx",
-        "coordinatesSourceUrl": null,
-        "website": "https://infinity8.com.my/locations/reserve-trx",
-        "officialInstagram": null,
-        "email": "infosales@infinity8.com.my",
-        "description": "Premium coworking on level 23 of Exchange 106 with city views.",
-        "confidence": "HIGH"
-      }
-    },
-    {
-      "source": {
-        "platform": "other",
         "collection": "Koh Samui",
         "url": "https://freakingnomads.com/workspace/be-productive",
         "creator": null,

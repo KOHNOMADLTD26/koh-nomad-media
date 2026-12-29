@@ -1,9 +1,9 @@
 {
  "produit": "The 100 · Abundance Collection (10 nouveaux livres)",
  "prix": "$11 jusqu'au 31/01/2027 puis $29 (e-book) ; workbook $9.99",
- "lancement": null,
+ "lancement": "2026-12-30",
  "lancement_prevu": "2026-12-27",
- "condition": "NE RIEN POSTER tant que les 10 pages https://koh-nomad.app/the-100/<titre> ne s'ouvrent pas avec l'achat (migrations 20261225130000/130100 + Publish Lovable, puis 1er affichage de chaque page). Claude passe alors `lancement` à la date du jour et ajoute les posts LinkedIn à linkedin/queue.json et l'article Pulse au flux. Un livre par jour, ordre conseillé : Gratitude, Affirmations, Money, Calm, Manifestation, Positive, Belief, Self-Worth, Brain, Letting Go. Offre $11 jusqu'au 31/01 : si le lancement glisse, garder tous les posts avant le 31/01.",
+ "condition": "EN VENTE (10 pages /the-100/<titre> vérifiées en ligne le 29/12/2026 : $11 jusqu'au 31/01 puis $29). Lancement 30/12, un livre par jour.",
  "liens": {
   "lien": "https://koh-nomad.app/library"
  },
@@ -15,8 +15,8 @@
     "Pulse"
    ],
    "media": [],
-   "texte": "Article Pulse « The Abundance Collection » : à AJOUTER au flux pulse-news le jour du lancement (brouillon : calendrier/campagnes/abundance-collection/pulse-article.json, published = date du jour).",
-   "note": "Pas avant que les 10 pages /the-100/<titre> répondent."
+   "texte": "Article Pulse daté (en ligne le jour J) : https://koh-nomad.app/guides/news-2026-12-30-abundance-collection-ten-new-books",
+   "note": "En ligne automatiquement (flux pulse-news)."
   },
   {
    "j": 0,

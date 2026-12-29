@@ -2,6 +2,166 @@
  "updated": "2026-12-29T05:45:11Z",
  "articles": [
   {
+   "slug": "news-2027-01-02-new-on-koh-nomad-talent-sessions-question",
+   "published": "2027-01-02",
+   "reviewed": "2 January 2027",
+   "title": "New on KOH NOMAD: remote jobs, a shared table online and a question a day",
+   "description": "KOH NOMAD Talent opens for remote jobs, the first online Work Extraordinary session is on 9 January, and the app now asks one question a day.",
+   "intro": "Three new things to start 2027: a place for remote jobs, a small online session to work alongside other people, and one question a day in the app.",
+   "image": "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/_outils/carrousel/photo-2027-01-02.jpg",
+   "sections": [
+    {
+     "heading": "KOH NOMAD Talent",
+     "paragraphs": [
+      "Remote and paid jobs only, each listing read by a person before it goes online. Candidates apply for free with their Passport. Nomadia suggests a reading order and explains why; a person decides. Companies can post a remote job for free while we launch."
+     ],
+     "links": [
+      {
+       "label": "KOH NOMAD Talent",
+       "href": "/talent"
+      }
+     ]
+    },
+    {
+     "heading": "Work alone, together: 9 January",
+     "paragraphs": [
+      "The first online Work Extraordinary session is on Saturday 9 January at 18:00 Bangkok time (11:00 UTC): 90 minutes, ten seats at most, one goal each. Your goal and result stay private. It is free."
+     ],
+     "links": [
+      {
+       "label": "Take a seat",
+       "href": "/work-extraordinary"
+      }
+     ]
+    },
+    {
+     "heading": "One question a day",
+     "paragraphs": [
+      "The app now asks one question a day. Answer in one tap, add a sentence if you like, and read other members' answers one at a time. You can also suggest a café or a work spot."
+     ],
+     "links": [
+      {
+       "label": "Open the app",
+       "href": "/world"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Prepare your Passport",
+    "Take a seat for 9 January",
+    "Answer today's question"
+   ],
+   "sources": [
+    {
+     "label": "KOH NOMAD Talent",
+     "href": "https://koh-nomad.app/talent"
+    },
+    {
+     "label": "Work Extraordinary sessions",
+     "href": "https://koh-nomad.app/work-extraordinary"
+    }
+   ]
+  },
+  {
+   "slug": "news-2026-12-30-abundance-collection-ten-new-books",
+   "published": "2026-12-30",
+   "reviewed": "30 December 2026",
+   "title": "The Abundance Collection: ten new books for a calm, rich life",
+   "description": "Money, belief, calm, gratitude and self-worth: ten new books in The 100, each with 100 practical entries, sources and a fillable workbook.",
+   "intro": "The 100 · Abundance Collection grows from one book to eleven. Ten new titles join 100 Abundance Rituals, each with 100 practical entries: a labelled source, a real-life example and three simple steps. None of them promises that a thought makes money appear.",
+   "image": "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/abundance-collection/collection.jpg",
+   "sections": [
+    {
+     "heading": "Ten new titles",
+     "paragraphs": [
+      "100 Gratitude Prompts: questions for a journal that stays honest; 100 Believable Affirmations: sentences that nothing in you refuses; 100 Money Mindset Shifts: the sentences you grew up with, and new ones; 100 Calm Mind Resets: pauses from ten seconds to one hour; 100 Manifestation Practices: from a wish to a first step; 100 Positive Thinking Habits: realistic optimism, one day at a time; 100 Belief Shifts: look again at what you hold as true; 100 Self-Worth Reminders: a reflection journal for your own side; 100 Brain-Friendly Habits: work with your head, not against it; 100 Letting Go Practices: open hands, at your own pace."
+     ],
+     "links": [
+      {
+       "label": "100 Gratitude Prompts",
+       "href": "/the-100/100-gratitude-prompts"
+      },
+      {
+       "label": "100 Believable Affirmations",
+       "href": "/the-100/100-believable-affirmations"
+      },
+      {
+       "label": "100 Money Mindset Shifts",
+       "href": "/the-100/100-money-mindset-shifts"
+      },
+      {
+       "label": "100 Calm Mind Resets",
+       "href": "/the-100/100-calm-mind-resets"
+      },
+      {
+       "label": "100 Manifestation Practices",
+       "href": "/the-100/100-manifestation-practices"
+      },
+      {
+       "label": "100 Positive Thinking Habits",
+       "href": "/the-100/100-positive-thinking-habits"
+      },
+      {
+       "label": "100 Belief Shifts",
+       "href": "/the-100/100-belief-shifts"
+      },
+      {
+       "label": "100 Self-Worth Reminders",
+       "href": "/the-100/100-self-worth-reminders"
+      },
+      {
+       "label": "100 Brain-Friendly Habits",
+       "href": "/the-100/100-brain-friendly-habits"
+      },
+      {
+       "label": "100 Letting Go Practices",
+       "href": "/the-100/100-letting-go-practices"
+      }
+     ]
+    },
+    {
+     "heading": "How each book works",
+     "paragraphs": [
+      "Ten chapters, 100 entries. Each entry says where it comes from (scientific research, a cultural tradition, an author's framework or a KOH NOMAD practice), gives one example and three small steps. A fillable workbook and a free preview come with every title."
+     ]
+    },
+    {
+     "heading": "Abundance month",
+     "paragraphs": [
+      "Every e-book of the collection is $11 until 31 January, then $29. Members with a free KOH NOMAD account always pay $11."
+     ],
+     "links": [
+      {
+       "label": "100 Abundance Rituals",
+       "href": "/the-100/100-abundance-rituals"
+      },
+      {
+       "label": "The library",
+       "href": "/library"
+      }
+     ]
+    },
+    {
+     "heading": "A word of care",
+     "paragraphs": [
+      "These books keep you company. They are not therapy, medical care or financial advice. If you are struggling, talk to a professional."
+     ]
+    }
+   ],
+   "checklist": [
+    "Open a free preview",
+    "Pick one entry for this week",
+    "Write it in the workbook"
+   ],
+   "sources": [
+    {
+     "label": "KOH NOMAD – The 100 library",
+     "href": "https://koh-nomad.app/library"
+    }
+   ]
+  },
+  {
    "slug": "news-2026-12-29-gemini-cryptography-guardrails",
    "published": "2026-12-29",
    "reviewed": "29 December 2026",

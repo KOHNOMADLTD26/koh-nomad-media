@@ -17,7 +17,7 @@ Chaque post : `n` (numéro), `type` (video / carrousel / image), `media` (liens 
 
 ## Posts datés (dès le #172)
 
-À partir du #172, chaque post a un champ `date` : le poster CE jour-là (08:30 Bangkok), même s'il en reste d'anciens non postés. Deux posts le même jour : les deux, à 08:30 et 12:00. Janvier est rempli jusqu'au 31/01 ; Claude ajoute la suite à chaque nouveau lot du calendrier.
+À partir du #172, chaque post a un champ `date` : le poster CE jour-là à l'heure du champ `heure` (Bangkok), même s'il en reste d'anciens non postés. Plusieurs posts le même jour = tous, chacun à son heure. Janvier est rempli jusqu'au 31/01 ; Claude ajoute la suite à chaque nouveau lot du calendrier.
 
 ## Règles
 

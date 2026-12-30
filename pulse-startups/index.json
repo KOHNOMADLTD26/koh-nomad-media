@@ -1,6 +1,70 @@
 {
- "updated": "2026-12-29T05:45:11Z",
+ "updated": "2026-12-30T05:44:59Z",
  "startups": [
+  {
+   "id": "2026-12-29-wee-woo",
+   "date": "2026-12-29",
+   "name": "Wee Woo",
+   "tagline": "An anti-theft alarm for your MacBook",
+   "why": "Useful if you work in cafés: when your locked Mac is touched, it takes a photo and emails it to you with the time and location. $4.99, no subscription.",
+   "url": "https://getweewooapp.com/",
+   "domain": "getweewooapp.com",
+   "tag": "Security",
+   "intent": "Live",
+   "rank": 6,
+   "source": {
+    "label": "Product Hunt · #6 on 29 Dec",
+    "href": "https://www.producthunt.com/products/wee-woo"
+   }
+  },
+  {
+   "id": "2026-12-29-dinghy-chat",
+   "date": "2026-12-29",
+   "name": "Dinghy Chat",
+   "tagline": "Simple, open-source live chat for your website",
+   "why": "Answer website visitors from your phone without a big support tool. $9 a month for up to 5 people, or host it yourself for free.",
+   "url": "https://dinghy.chat/",
+   "domain": "dinghy.chat",
+   "tag": "Support",
+   "intent": "Work",
+   "rank": 8,
+   "source": {
+    "label": "Product Hunt · #8 on 29 Dec",
+    "href": "https://www.producthunt.com/products/dinghy-2"
+   }
+  },
+  {
+   "id": "2026-12-29-roque",
+   "date": "2026-12-29",
+   "name": "Roque",
+   "tagline": "One shared memory for all your AI coding agents",
+   "why": "For builders who switch between AI coding tools: the next agent knows what was already decided. Free on Mac, Windows and Linux.",
+   "url": "https://github.com/roque-si/roque",
+   "domain": "github.com",
+   "tag": "AI agents",
+   "intent": "Work",
+   "rank": 13,
+   "source": {
+    "label": "Product Hunt · #13 on 29 Dec",
+    "href": "https://www.producthunt.com/products/roque"
+   }
+  },
+  {
+   "id": "2026-12-29-resaved",
+   "date": "2026-12-29",
+   "name": "Resaved",
+   "tagline": "All the posts you saved, in one library on your Mac",
+   "why": "Find that saved post again: it gathers saves from X, Instagram, Facebook and TikTok in one searchable place. Free to start, needs macOS 26.",
+   "url": "https://resaved.app",
+   "domain": "resaved.app",
+   "tag": "Productivity",
+   "intent": "Grow",
+   "rank": 14,
+   "source": {
+    "label": "Product Hunt · #14 on 29 Dec",
+    "href": "https://www.producthunt.com/products/resaved"
+   }
+  },
   {
    "id": "2026-12-28-ai-engineering-from-scratch",
    "date": "2026-12-28",

@@ -1,0 +1,445 @@
+{
+  "date": "2026-12-30",
+  "cell": "8764a485dffffff",
+  "city": "Bangkok",
+  "status": "started",
+  "source": "© OpenStreetMap contributors, ODbL. Geofabrik Thailand 2026-12-29T21:22:51Z. H3 résolution 7, centre des bornes des ways.",
+  "note": "35 objets filtrés. Aucun nouveau dossier complet. SC Park Hotel déjà dans le lot du 29. Recherche incomplète sur les commerces, aucune liste rouge.",
+  "places": [
+    {
+      "name": "Rom Mai Ai Aoon",
+      "latitude": 13.7718801,
+      "longitude": 100.6139221,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3010170608",
+      "type": "cafe",
+      "decision": "Yahoo sur annuaire seulement",
+      "sources": [
+        "https://www.thaithurkic.com/rom-mai-ai-aoon-mid-town-089-500-8119",
+        "https://bangkok.biz/business/rom-mai-ai-aoon-mid-town",
+        "https://bangkok.worldplaces.me/th/review/149245029-rom-mai-ai-aoon.html",
+        "https://www.wongnai.com/restaurants/434638bz-bangkok-work-coffee"
+      ]
+    },
+    {
+      "name": "",
+      "latitude": 13.761564,
+      "longitude": 100.6191924,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3070547301",
+      "type": "restaurant",
+      "decision": "Identification à poursuivre",
+      "sources": []
+    },
+    {
+      "name": "Starbucks",
+      "latitude": 13.7729615,
+      "longitude": 100.6100181,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3431296265",
+      "type": "cafe",
+      "decision": "Sources insuffisantes pour associer branche, courriel et usage WORK",
+      "sources": [
+        "https://www.thaithurkic.com/starbucks_790T-084-438-7459",
+        "https://www.thaithurkic.com/starbucks-pharmax_1C-084-438-7405",
+        "https://www.wongnai.com/restaurants/299402Bb-starbucks-at-united-ladprao",
+        "https://www.thaithurkic.com/starbucks-arl-ramkhamhaeng-061-403-3514",
+        "https://www.aireio.com/cities/thailand/bangkok/starbucks-pharmax"
+      ]
+    },
+    {
+      "name": "MK Restaurants",
+      "latitude": 13.7556351,
+      "longitude": 100.6130866,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3937670901",
+      "type": "restaurant",
+      "decision": "Groupe MK, service client commun. Aucun usage WORK propre à la branche confirmé.",
+      "sources": [
+        "https://www.thisismymk.com/en/contact",
+        "https://www.mkrestaurant.com/th/contact-us",
+        "https://www.mkrestaurant.com/en/contact-us",
+        "https://mkres.slam.wedv.io/th/contact-us",
+        "https://mkrestaurant.com/th/contact-us"
+      ]
+    },
+    {
+      "name": "Yayoi",
+      "latitude": 13.755818,
+      "longitude": 100.6128699,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3937670902",
+      "type": "restaurant",
+      "decision": "Groupe MK, service client commun. Aucun usage WORK propre à la branche confirmé.",
+      "sources": [
+        "https://member.yayoirestaurants.com/th/terms_conditions",
+        "https://member.yayoirestaurants.com/th/privacy_policy",
+        "https://member.yayoirestaurants.com/en/privacy_policy",
+        "https://member.yayoirestaurants.com/th/DataAccessRequest",
+        "https://www.wongnai.com/restaurants/5007fQ-yayoi-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%AD%E0%B8%A5%E0%B8%A5%E0%B9%8C-%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%84%E0%B8%B3%E0%B9%81%E0%B8%AB%E0%B8%87-%E0%B8%8A%E0%B8%B1%E0%B9%89%E0%B8%99g"
+      ]
+    },
+    {
+      "name": "bebebe บีเบบี้",
+      "latitude": 13.77571,
+      "longitude": 100.6061819,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4118887489",
+      "type": "restaurant",
+      "decision": "Homonyme commercial à écarter",
+      "sources": [
+        "https://www.wongnai.com/restaurants/3217068FC-babe-%E0%B9%80%E0%B8%9A%E0%B9%89%E0%B8%9A",
+        "https://www.restaurants10.com/TH/Bangkok/1286533437884847/Baebi-Haus",
+        "https://www.flickr.com/photos/tags/%E0%B8%82%E0%B8%99%E0%B8%A1/",
+        "https://blogger-thailand.com/post/babe-boba-by-ssw-ramkhamhaeng-korean-style-minimal-room",
+        "https://naboo.site/en-gb/explorer/houses/be-bebe"
+      ]
+    },
+    {
+      "name": "บ้านตากอากาศ",
+      "latitude": 13.7784502,
+      "longitude": 100.606976,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4118887490",
+      "type": "restaurant",
+      "decision": "Sources insuffisantes pour associer branche, courriel et usage WORK",
+      "sources": [
+        "https://www.yellowpages.co.th/profile/%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%99-%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%95%E0%B8%B2%E0%B8%81%E0%B8%AD%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A8-%E0%B8%AD%E0%B8%B2%E0%B8%AB%E0%B8%B2%E0%B8%A3-93vkc6cIR",
+        "https://www.restaurants10.com/TH/Bangkok/262990907092645/%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%95%E0%B8%B2%E0%B8%81%E0%B8%AD%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A8-Cool-Water",
+        "https://bangkok.worldplaces.me/th/review/31847966.html",
+        "https://www.restaurants10.com/TH/Bangkok/348138721710493/Serene-Space---Cafe-%26-Dessert",
+        "https://www.thaithurkic.com/wake-up-coffee-%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B9%81%E0%B8%9F-%E0%B8%AB%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B8%E0%B8%A1-%E0%B8%84%E0%B8%B2%E0%B9%80%E0%B8%9F%E0%B9%88"
+      ]
+    },
+    {
+      "name": "S & P",
+      "latitude": 13.7731403,
+      "longitude": 100.6102367,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4132492347",
+      "type": "restaurant",
+      "decision": "Sources insuffisantes pour associer branche, courriel et usage WORK",
+      "sources": [
+        "https://www.thaithurkic.com/s-p_339i-02-930-9080",
+        "https://www.wongnai.com/restaurants/7898Fg-s-p-restaurant-bakery-%E0%B8%84%E0%B8%A3%E0%B8%B4%E0%B8%AA%E0%B8%95%E0%B8%B1%E0%B8%A5-%E0%B8%9B%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%84",
+        "https://www.thaithurkic.com/s-p_499g",
+        "https://makanhalalguide.com/shop/detail/5839",
+        "https://map.longdo.com/poilist/189?locale=en&page=62"
+      ]
+    },
+    {
+      "name": "Yayoi",
+      "latitude": 13.7731649,
+      "longitude": 100.6103178,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4132492348",
+      "type": "restaurant",
+      "decision": "Groupe MK, service client commun. Aucun usage WORK propre à la branche confirmé.",
+      "sources": [
+        "https://member.yayoirestaurants.com/th/terms_conditions",
+        "https://member.yayoirestaurants.com/th/privacy_policy",
+        "https://member.yayoirestaurants.com/en/privacy_policy",
+        "https://member.yayoirestaurants.com/th/DataAccessRequest",
+        "https://www.wongnai.com/restaurants/5007fQ-yayoi-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%AD%E0%B8%A5%E0%B8%A5%E0%B9%8C-%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%84%E0%B8%B3%E0%B9%81%E0%B8%AB%E0%B8%87-%E0%B8%8A%E0%B8%B1%E0%B9%89%E0%B8%99g"
+      ]
+    },
+    {
+      "name": "MK Restaurants",
+      "latitude": 13.7733341,
+      "longitude": 100.6105372,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4132492352",
+      "type": "restaurant",
+      "decision": "Groupe MK, service client commun. Aucun usage WORK propre à la branche confirmé.",
+      "sources": [
+        "https://www.thisismymk.com/en/contact",
+        "https://www.mkrestaurant.com/th/contact-us",
+        "https://www.mkrestaurant.com/en/contact-us",
+        "https://mkres.slam.wedv.io/th/contact-us",
+        "https://mkrestaurant.com/th/contact-us"
+      ]
+    },
+    {
+      "name": "ไก่ทอดลำปาง",
+      "latitude": 13.761126,
+      "longitude": 100.6029196,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4132492354",
+      "type": "restaurant",
+      "decision": "Sources insuffisantes pour associer branche, courriel et usage WORK",
+      "sources": [
+        "https://www.thaithurkic.com/%E0%B9%84%E0%B8%81%E0%B9%88%E0%B8%97%E0%B8%AD%E0%B8%94%E0%B8%A5%E0%B8%B3%E0%B8%9B%E0%B8%B2%E0%B8%87_1I-089-663-5589",
+        "https://www.wongnai.com/restaurants/9211vq-%E0%B9%84%E0%B8%81%E0%B9%88%E0%B8%97%E0%B8%AD%E0%B8%94%E0%B8%A5%E0%B8%B3%E0%B8%9B%E0%B8%B2%E0%B8%87",
+        "https://www.wongnai.com/restaurants/371893OP-%E0%B9%84%E0%B8%81%E0%B9%88%E0%B8%97%E0%B8%AD%E0%B8%94%E0%B8%A5%E0%B8%B3%E0%B8%9B%E0%B8%B2%E0%B8%87",
+        "https://intchongroup.co.th/?page_id=26"
+      ]
+    },
+    {
+      "name": "จันทร์หอม",
+      "latitude": 13.761231,
+      "longitude": 100.602781,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4132492355",
+      "type": "restaurant",
+      "decision": "Sources insuffisantes pour associer branche, courriel et usage WORK",
+      "sources": [
+        "https://www.thaithurkic.com/%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%88%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%99%E0%B9%8C%E0%B8%AB%E0%B8%AD%E0%B8%A1-02-319-1129",
+        "https://map.longdo.com/poilist/240?page=836",
+        "https://map.longdo.com/poilist/240?%3Blocale=en&page=799",
+        "https://map.longdo.com/poilist/240?locale=th&page=653",
+        "https://www.restaurants10.com/TH/Bangkok/348138721710493/Serene-Space---Cafe-%26-Dessert"
+      ]
+    },
+    {
+      "name": "Coffee Foong",
+      "latitude": 13.7604547,
+      "longitude": 100.6040888,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4132492356",
+      "type": "cafe",
+      "decision": "Identité et contact à confirmer",
+      "sources": [
+        "https://eatoutmap.com/en/thailand/wang-thonglang/cafes",
+        "https://worldcafemap.com/en/thailand/wang-thonglang",
+        "https://www.aiyellow.com/chaodoicoffee/",
+        "https://www.thaithurkic.com/coffee-bar_57g-02-934-8590"
+      ]
+    },
+    {
+      "name": "Flowerpot Cafe",
+      "latitude": 13.7606221,
+      "longitude": 100.6035583,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4132492357",
+      "type": "cafe",
+      "decision": "Hotmail sur annuaire, pas de confirmation officielle",
+      "sources": [
+        "https://www.thaithurkic.com/flowerpot-cafe_2F-099-469-5916",
+        "https://www.findglocal.com/TH/Bangkok/774302002615970/Flowerpot-Cafe",
+        "https://www.foodyas.com/TH/Bangkok/774302002615970/Flowerpot-Cafe",
+        "https://www.restaurants10.com/TH/Bangkok/774302002615970/Flowerpot-Cafe",
+        "https://www.restaurants10.org/TH/Bangkok/774302002615970/Flowerpot-Cafe",
+        "https://www.wongnai.com/restaurants/189773qv-flowerpot-cafe"
+      ]
+    },
+    {
+      "name": "SC Park Hotel",
+      "latitude": 13.7676944,
+      "longitude": 100.6031389,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4221556892",
+      "type": "hotel",
+      "decision": "DOUBLON. 2026-12-29-emails-1, Radar 4dff03fe, titre public et courriel vérifiés. Salles de réunion confirmées.",
+      "sources": [
+        "https://www.scparkhotel.com/contact-us/",
+        "https://www.scparkhotel.com/where-we-are/",
+        "https://www.scparkhotel.com/meeting-rooms",
+        "https://www.scparkhotel.com/?sa=X&ved=2ahUKEwjJ4oGzp-uIAxU8Q8IFHVUAIx8QyK4DegUIAxCKBQ",
+        "https://www.micecapabilities.com/mice/uploads/attachments/TMVS_AMVS_Directory_2024.pdf#page=153"
+      ]
+    },
+    {
+      "name": "LPN Condotown Bodindecha-Ramkhamheang",
+      "latitude": 13.7623263,
+      "longitude": 100.6161442,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5263491262",
+      "type": "apartment",
+      "decision": "Résidence, pertinence WORK non établie",
+      "sources": []
+    },
+    {
+      "name": "Banbodin",
+      "latitude": 13.7720973,
+      "longitude": 100.6162074,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5263947976",
+      "type": "restaurant",
+      "decision": "Sources insuffisantes pour associer branche, courriel et usage WORK",
+      "sources": [
+        "https://www.wongnai.com/restaurants/434638bz-bangkok-work-coffee",
+        "https://doubledot.asia/",
+        "https://map.longdo.com/poilist/240?%3Blocale=en&page=799",
+        "https://www.findglocal.com/TH/Bangkok/100228212017605/%E0%B8%81%E0%B8%B2%E0%B9%81%E0%B8%9F",
+        "https://bangkok.biz/business/more-than-one-sand-haus"
+      ]
+    },
+    {
+      "name": "Night Food Market",
+      "latitude": 13.769243,
+      "longitude": 100.6230677,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5726082321",
+      "type": "restaurant",
+      "decision": "Identification à poursuivre",
+      "sources": []
+    },
+    {
+      "name": "The Pirate Toast รามคำแหง65",
+      "latitude": 13.7695961,
+      "longitude": 100.622851,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/7019228589",
+      "type": "cafe",
+      "decision": "Écarter les branches hors Bangkok",
+      "sources": [
+        "https://restaurantguru.com/The-Pirate-Toast-%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%84%E0%B8%B3%E0%B9%81%E0%B8%AB%E0%B8%8765-Thailand",
+        "https://www.bestdealbangkok.com/restaurant/bangkok-food-7019228589",
+        "https://www.thaithurkic.com/the-pirate-toast-cafe-bistro",
+        "https://eatoutmap.com/en/thailand/wang-thonglang/cafes",
+        "https://www.restaurants10.com/TH/Chiang-Mai/112224946868467/The-Pirate-Toast-%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%84%E0%B8%B3%E0%B9%81%E0%B8%AB%E0%B8%8765",
+        "https://www.tripniceday.com/place/the-pirate-toast"
+      ]
+    },
+    {
+      "name": "Granny Twin Towers",
+      "latitude": 13.7713,
+      "longitude": 100.6199073,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/7896256785",
+      "type": "apartment",
+      "decision": "Boîte grand public OSM, sans preuve officielle",
+      "sources": [
+        "https://mapcarta.com/N7896256785",
+        "https://www.wongnai.com/restaurants/3871011dY-%E0%B8%A3%E0%B8%B4%E0%B8%A1%E0%B9%81%E0%B8%9E%E0%B8%87-%E0%B8%AA%E0%B8%95%E0%B8%A3%E0%B8%B5%E0%B8%97-%E0%B8%84%E0%B8%AD%E0%B8%9F%E0%B8%9F%E0%B8%B5%E0%B9%88",
+        "https://www.restaurants10.com/TH/Bangkok/107832092099493/Bah---%E0%B8%9A%E0%B8%B2%E0%B8%AB%E0%B9%8C-Cafe-%26-Restaurant",
+        "https://map.longdo.com/poilist/240?page=179",
+        "https://www.thaithurkic.com/granny-cafe"
+      ]
+    },
+    {
+      "name": "Yotaka The Hostel",
+      "latitude": 13.7711531,
+      "longitude": 100.6217446,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13183298201",
+      "type": "hostel",
+      "decision": "Wi-Fi OSM. Gmail sur agrégateurs non retenu",
+      "sources": [
+        "https://www.hotels1000.com/TH/Bangkok/103264265071448/Yotaka-The-Hostel"
+      ]
+    },
+    {
+      "name": "Ban Bordin Condominium",
+      "latitude": 13.7687281,
+      "longitude": 100.61324325000001,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/228171861",
+      "type": "restaurant",
+      "decision": "Identification à poursuivre",
+      "sources": []
+    },
+    {
+      "name": "B1",
+      "latitude": 13.7633098,
+      "longitude": 100.616758,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/544565267",
+      "type": "apartment",
+      "decision": "Résidence, pertinence WORK non établie",
+      "sources": []
+    },
+    {
+      "name": "B2",
+      "latitude": 13.7641241,
+      "longitude": 100.61663675,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/544565269",
+      "type": "apartment",
+      "decision": "Résidence, pertinence WORK non établie",
+      "sources": []
+    },
+    {
+      "name": "B3",
+      "latitude": 13.7649358,
+      "longitude": 100.61649034999999,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/544565270",
+      "type": "apartment",
+      "decision": "Résidence, pertinence WORK non établie",
+      "sources": []
+    },
+    {
+      "name": "B4",
+      "latitude": 13.7657626,
+      "longitude": 100.6163688,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/544565273",
+      "type": "apartment",
+      "decision": "Résidence, pertinence WORK non établie",
+      "sources": []
+    },
+    {
+      "name": "C",
+      "latitude": 13.7666842,
+      "longitude": 100.6162344,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/544565274",
+      "type": "apartment",
+      "decision": "Résidence, pertinence WORK non établie",
+      "sources": []
+    },
+    {
+      "name": "D1",
+      "latitude": 13.7674317,
+      "longitude": 100.61610920000001,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/544565275",
+      "type": "apartment",
+      "decision": "Résidence, pertinence WORK non établie",
+      "sources": []
+    },
+    {
+      "name": "D2",
+      "latitude": 13.768252749999998,
+      "longitude": 100.61598144999999,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/544565276",
+      "type": "apartment",
+      "decision": "Résidence, pertinence WORK non établie",
+      "sources": []
+    },
+    {
+      "name": "D3",
+      "latitude": 13.7690552,
+      "longitude": 100.6158351,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/544565277",
+      "type": "apartment",
+      "decision": "Résidence, pertinence WORK non établie",
+      "sources": []
+    },
+    {
+      "name": "D4",
+      "latitude": 13.7698718,
+      "longitude": 100.61569564999999,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/544565278",
+      "type": "apartment",
+      "decision": "Résidence, pertinence WORK non établie",
+      "sources": []
+    },
+    {
+      "name": "Ma Maison Condo",
+      "latitude": 13.77227885,
+      "longitude": 100.6151723,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/544565280",
+      "type": "apartment",
+      "decision": "Résidence, pertinence WORK non établie",
+      "sources": []
+    },
+    {
+      "name": "สอ.นอ65",
+      "latitude": 13.77174635,
+      "longitude": 100.6224095,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/651644694",
+      "type": "restaurant",
+      "decision": "Sources insuffisantes pour associer branche, courriel et usage WORK",
+      "sources": [
+        "https://www.bestdealbangkok.com/restaurant/bangkok-food-651644694",
+        "https://www.bestdealbangkok.com/areas/district/wang-thonglang",
+        "https://doubledot.asia/",
+        "https://www.wongnai.com/restaurants/171492CY-mishary-coffee-%E0%B8%A1%E0%B8%B2%E0%B8%8A%E0%B8%B2%E0%B8%A3%E0%B8%B5%E0%B9%88-%E0%B8%84%E0%B8%AD%E0%B8%9F%E0%B8%9F%E0%B8%B5%E0%B9%88",
+        "https://www.restaurants10.com/TH/Bangkok/831460520053312/Bangyacoffee65"
+      ]
+    },
+    {
+      "name": "Restaurant Ob-Aloi",
+      "latitude": 13.77180105,
+      "longitude": 100.60912975,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/759365078",
+      "type": "restaurant",
+      "decision": "Pas d’accès Internet selon OSM. Page officielle pour d’autres branches",
+      "sources": [
+        "https://obaroi.com/wordpress/obaroi_contactus/",
+        "https://www.tripadvisor.com.my/Restaurant_Review-g293916-d8043259-Reviews-Obaroi-Bangkok.html",
+        "https://www.tripadvisor.com/Restaurant_Review-g293916-d8043259-Reviews-Obaroi-Bangkok.html",
+        "https://www.tripadvisor.com.au/Restaurant_Review-g293916-d8043259-Reviews-Obaroi-Bangkok.html",
+        "https://en.tripadvisor.com.hk/Restaurant_Review-g293916-d8043259-Reviews-Obaroi-Bangkok.html"
+      ]
+    },
+    {
+      "name": "บ่อตกกุ้งทาวน์อินทาวน์",
+      "latitude": 13.7720782,
+      "longitude": 100.6078304,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1412741550",
+      "type": "restaurant",
+      "decision": "Ne pas confondre avec le Town in Town Hotel",
+      "sources": [
+        "https://www.wongnai.com/restaurants/3326874Zp-%E0%B8%9A%E0%B9%88%E0%B8%AD%E0%B8%95%E0%B8%81%E0%B8%81%E0%B8%B8%E0%B9%89%E0%B8%87%E0%B8%97%E0%B8%B2%E0%B8%A7%E0%B8%99%E0%B9%8C%E0%B8%AD%E0%B8%B4%E0%B8%99%E0%B8%97%E0%B8%B2%E0%B8%A7%E0%B8%99%E0%B9%8C",
+        "https://www.xn--12cas7cnanc6jc1dg7de1a2d1qxa.com/foodmenu.php",
+        "https://townintownhotelbangkok.com/th/",
+        "https://www.triton.co.th/wp-content/uploads/2020/04/Triton-Invitation-letter-to-AGM-EN-2019.pdf#page=75"
+      ]
+    }
+  ]
+}

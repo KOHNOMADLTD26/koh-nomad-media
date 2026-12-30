@@ -1,0 +1,2121 @@
+{
+  "date": "2026-12-30",
+  "note": "État documentaire de chaque ligne du fichier du 22, indices à partir de zéro. Ni nombre de lieux uniques, ni file de contacts. Les contrôles d’identité et de sécurité restent ouverts. Aucun changement de HOLD dans Radar.",
+  "totals": {
+    "EMAIL_PUBLIC_GRAND_PUBLIC": 13,
+    "IDENTITÉ/ADRESSE À VÉRIFIER": 136,
+    "DÉJÀ_RENSEIGNÉ": 48,
+    "HOLD/REFUS/SUPPRESSION/REBOND": 93,
+    "PRO_VALIDÉ": 9,
+    "DOUBLON": 33
+  },
+  "rows": [
+    {
+      "row": 0,
+      "ref": "2026-11-22-work-places-2.json#/items/0",
+      "status": "EMAIL_PUBLIC_GRAND_PUBLIC",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 1,
+      "ref": "2026-11-22-work-places-2.json#/items/1",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 2,
+      "ref": "2026-11-22-work-places-2.json#/items/2",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 3,
+      "ref": "2026-11-22-work-places-2.json#/items/3",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 4,
+      "ref": "2026-11-22-work-places-2.json#/items/4",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 5,
+      "ref": "2026-11-22-work-places-2.json#/items/5",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 6,
+      "ref": "2026-11-22-work-places-2.json#/items/6",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 7,
+      "ref": "2026-11-22-work-places-2.json#/items/7",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 8,
+      "ref": "2026-11-22-work-places-2.json#/items/8",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 9,
+      "ref": "2026-11-22-work-places-2.json#/items/9",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 10,
+      "ref": "2026-11-22-work-places-2.json#/items/10",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-25.json",
+      "revision": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 11,
+      "ref": "2026-11-22-work-places-2.json#/items/11",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 12,
+      "ref": "2026-11-22-work-places-2.json#/items/12",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 13,
+      "ref": "2026-11-22-work-places.json#/items/0",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 14,
+      "ref": "2026-11-22-work-places.json#/items/1",
+      "status": "EMAIL_PUBLIC_GRAND_PUBLIC",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 15,
+      "ref": "2026-11-22-work-places.json#/items/2",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 16,
+      "ref": "2026-11-22-work-places.json#/items/3",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 17,
+      "ref": "2026-11-22-work-places.json#/items/4",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 18,
+      "ref": "2026-11-22-work-places.json#/items/5",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 19,
+      "ref": "2026-11-22-work-places.json#/items/6",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 20,
+      "ref": "2026-11-22-work-places.json#/items/7",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 21,
+      "ref": "2026-11-22-work-places.json#/items/8",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 22,
+      "ref": "2026-11-22-work-places.json#/items/9",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 23,
+      "ref": "2026-11-22-work-places.json#/items/10",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 24,
+      "ref": "2026-11-22-work-places.json#/items/11",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 25,
+      "ref": "2026-11-22-work-places.json#/items/12",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 26,
+      "ref": "2026-11-22-work-places.json#/items/13",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 27,
+      "ref": "2026-11-22-work-places.json#/items/14",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 28,
+      "ref": "2026-11-22-work-places.json#/items/15",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 29,
+      "ref": "2026-11-22-work-places.json#/items/16",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 30,
+      "ref": "2026-11-22-work-places.json#/items/17",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 31,
+      "ref": "2026-11-22-work-places.json#/items/18",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 32,
+      "ref": "2026-11-22-work-places.json#/items/19",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 33,
+      "ref": "2026-11-22-work-places.json#/items/20",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 34,
+      "ref": "2026-11-22-work-places.json#/items/21",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 35,
+      "ref": "2026-11-22-work-places.json#/items/22",
+      "status": "EMAIL_PUBLIC_GRAND_PUBLIC",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 36,
+      "ref": "2026-11-22-work-places.json#/items/23",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 37,
+      "ref": "2026-11-22-work-places.json#/items/24",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 38,
+      "ref": "2026-11-30-work-places.json#/items/0",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 39,
+      "ref": "2026-11-30-work-places.json#/items/1",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 40,
+      "ref": "2026-11-30-work-places.json#/items/2",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 41,
+      "ref": "2026-11-30-work-places.json#/items/3",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 42,
+      "ref": "2026-11-30-work-places.json#/items/4",
+      "status": "EMAIL_PUBLIC_GRAND_PUBLIC",
+      "review": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 43,
+      "ref": "2026-11-30-work-places.json#/items/5",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 44,
+      "ref": "2026-11-30-work-places.json#/items/6",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 45,
+      "ref": "2026-11-30-work-places.json#/items/7",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 46,
+      "ref": "2026-11-30-work-places.json#/items/8",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 47,
+      "ref": "2026-12-07-cambodia.json#/items/0",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 48,
+      "ref": "2026-12-07-cambodia.json#/items/1",
+      "status": "EMAIL_PUBLIC_GRAND_PUBLIC",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 49,
+      "ref": "2026-12-07-cambodia.json#/items/2",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 50,
+      "ref": "2026-12-07-cambodia.json#/items/3",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 51,
+      "ref": "2026-12-07-cambodia.json#/items/4",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-29.json",
+      "previousReview": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 52,
+      "ref": "2026-12-07-cambodia.json#/items/5",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-24.json",
+      "revision": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 53,
+      "ref": "2026-12-07-cambodia.json#/items/6",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-29.json",
+      "previousReview": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 54,
+      "ref": "2026-12-07-cambodia.json#/items/7",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-29.json",
+      "previousReview": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 55,
+      "ref": "2026-12-07-cambodia.json#/items/8",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-29.json",
+      "previousReview": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 56,
+      "ref": "2026-12-07-cambodia.json#/items/9",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-29.json",
+      "previousReview": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 57,
+      "ref": "2026-12-07-cambodia.json#/items/10",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-29.json",
+      "previousReview": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 58,
+      "ref": "2026-12-07-kuala-lumpur.json#/items/0",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-25.json",
+      "revision": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 59,
+      "ref": "2026-12-07-kuala-lumpur.json#/items/1",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 60,
+      "ref": "2026-12-07-kuala-lumpur.json#/items/2",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 61,
+      "ref": "2026-12-07-kuala-lumpur.json#/items/3",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-25.json",
+      "revision": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 62,
+      "ref": "2026-12-07-kuala-lumpur.json#/items/4",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 63,
+      "ref": "2026-12-07-kuala-lumpur.json#/items/5",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 64,
+      "ref": "2026-12-07-kuala-lumpur.json#/items/6",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 65,
+      "ref": "2026-12-07-kuala-lumpur.json#/items/7",
+      "status": "PRO_VALIDÉ",
+      "review": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 66,
+      "ref": "2026-12-07-kuala-lumpur.json#/items/8",
+      "status": "EMAIL_PUBLIC_GRAND_PUBLIC",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 67,
+      "ref": "2026-12-07-kuala-lumpur.json#/items/9",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 68,
+      "ref": "2026-12-08-batch-7.json#/items/0",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 69,
+      "ref": "2026-12-08-batch-7.json#/items/1",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 70,
+      "ref": "2026-12-08-batch-7.json#/items/2",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 71,
+      "ref": "2026-12-08-batch-7.json#/items/3",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 72,
+      "ref": "2026-12-08-batch-7.json#/items/4",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 73,
+      "ref": "2026-12-08-batch-7.json#/items/5",
+      "status": "DOUBLON",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 74,
+      "ref": "2026-12-08-batch-7.json#/items/6",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 75,
+      "ref": "2026-12-08-batch-7.json#/items/7",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 76,
+      "ref": "2026-12-08-batch-7.json#/items/8",
+      "status": "EMAIL_PUBLIC_GRAND_PUBLIC",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 77,
+      "ref": "2026-12-08-batch-7.json#/items/9",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 78,
+      "ref": "2026-12-08-five-cities.json#/items/0",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 79,
+      "ref": "2026-12-08-five-cities.json#/items/1",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 80,
+      "ref": "2026-12-08-five-cities.json#/items/2",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-29.json",
+      "previousReview": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 81,
+      "ref": "2026-12-08-five-cities.json#/items/3",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-29.json",
+      "previousReview": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 82,
+      "ref": "2026-12-08-five-cities.json#/items/4",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-29.json",
+      "previousReview": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 83,
+      "ref": "2026-12-08-five-cities.json#/items/5",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-29.json",
+      "previousReview": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 84,
+      "ref": "2026-12-08-five-cities.json#/items/6",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-29.json",
+      "previousReview": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 85,
+      "ref": "2026-12-08-five-cities.json#/items/7",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-29.json",
+      "previousReview": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 86,
+      "ref": "2026-12-08-five-cities.json#/items/8",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-29.json",
+      "previousReview": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 87,
+      "ref": "2026-12-08-five-cities.json#/items/9",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 88,
+      "ref": "2026-12-08-five-cities.json#/items/10",
+      "status": "DOUBLON",
+      "review": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 89,
+      "ref": "2026-12-08-five-cities.json#/items/11",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-29.json",
+      "previousReview": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 90,
+      "ref": "2026-12-08-five-cities.json#/items/12",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-29.json",
+      "previousReview": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 91,
+      "ref": "2026-12-08-five-cities.json#/items/13",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 92,
+      "ref": "2026-12-08-five-cities.json#/items/14",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 93,
+      "ref": "2026-12-08-five-cities.json#/items/15",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 94,
+      "ref": "2026-12-08-five-cities.json#/items/16",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 95,
+      "ref": "2026-12-08-five-cities.json#/items/17",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 96,
+      "ref": "2026-12-09-batch-8.json#/items/0",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 97,
+      "ref": "2026-12-09-batch-8.json#/items/1",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 98,
+      "ref": "2026-12-09-batch-8.json#/items/2",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 99,
+      "ref": "2026-12-09-batch-8.json#/items/3",
+      "status": "PRO_VALIDÉ",
+      "review": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 100,
+      "ref": "2026-12-09-batch-8.json#/items/4",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 101,
+      "ref": "2026-12-09-batch-8.json#/items/5",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 102,
+      "ref": "2026-12-09-batch-8.json#/items/6",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 103,
+      "ref": "2026-12-09-batch-8.json#/items/7",
+      "status": "PRO_VALIDÉ",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 104,
+      "ref": "2026-12-09-batch-8.json#/items/8",
+      "status": "PRO_VALIDÉ",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 105,
+      "ref": "2026-12-09-batch-8.json#/items/9",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 106,
+      "ref": "2026-12-09-batch-8.json#/items/10",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 107,
+      "ref": "2026-12-09-batch-8.json#/items/11",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 108,
+      "ref": "2026-12-09-batch-8.json#/items/12",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 109,
+      "ref": "2026-12-09-batch-8.json#/items/13",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 110,
+      "ref": "2026-12-09-batch-8.json#/items/14",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 111,
+      "ref": "2026-12-09-batch-8.json#/items/15",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 112,
+      "ref": "2026-12-10-cambodia-2.json#/items/0",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 113,
+      "ref": "2026-12-10-cambodia-2.json#/items/1",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-29.json",
+      "previousReview": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 114,
+      "ref": "2026-12-10-cambodia-2.json#/items/2",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 115,
+      "ref": "2026-12-10-cambodia-2.json#/items/3",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-29.json",
+      "previousReview": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 116,
+      "ref": "2026-12-10-cambodia-2.json#/items/4",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-29.json",
+      "previousReview": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 117,
+      "ref": "2026-12-10-cambodia-2.json#/items/5",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-29.json",
+      "previousReview": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 118,
+      "ref": "2026-12-10-cambodia-2.json#/items/6",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-29.json",
+      "previousReview": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 119,
+      "ref": "2026-12-10-cambodia-2.json#/items/7",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-29.json",
+      "previousReview": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 120,
+      "ref": "2026-12-10-cambodia-2.json#/items/8",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-23.json",
+      "revision": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 121,
+      "ref": "2026-12-10-cambodia-2.json#/items/9",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-29.json",
+      "previousReview": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 122,
+      "ref": "2026-12-10-cambodia-2.json#/items/10",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-29.json",
+      "previousReview": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 123,
+      "ref": "2026-12-10-cambodia-2.json#/items/11",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-29.json",
+      "previousReview": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 124,
+      "ref": "2026-12-10-cambodia-2.json#/items/12",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-29.json",
+      "previousReview": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 125,
+      "ref": "2026-12-10-cambodia-2.json#/items/13",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-29.json",
+      "previousReview": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 126,
+      "ref": "2026-12-11-cambodia-3.json#/items/0",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 127,
+      "ref": "2026-12-11-cambodia-3.json#/items/1",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 128,
+      "ref": "2026-12-11-cambodia-3.json#/items/2",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 129,
+      "ref": "2026-12-11-cambodia-3.json#/items/3",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-29.json",
+      "previousReview": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 130,
+      "ref": "2026-12-11-cambodia-3.json#/items/4",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 131,
+      "ref": "2026-12-11-cambodia-3.json#/items/5",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-29.json",
+      "previousReview": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 132,
+      "ref": "2026-12-11-cambodia-3.json#/items/6",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-29.json",
+      "previousReview": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 133,
+      "ref": "2026-12-11-cambodia-3.json#/items/7",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 134,
+      "ref": "2026-12-11-cambodia-3.json#/items/8",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-29.json",
+      "previousReview": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 135,
+      "ref": "2026-12-11-cambodia-3.json#/items/9",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-29.json",
+      "previousReview": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 136,
+      "ref": "2026-12-11-cambodia-3.json#/items/10",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 137,
+      "ref": "2026-12-11-cambodia-3.json#/items/11",
+      "status": "EMAIL_PUBLIC_GRAND_PUBLIC",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 138,
+      "ref": "2026-12-11-cambodia-3.json#/items/12",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-29.json",
+      "previousReview": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 139,
+      "ref": "2026-12-13-coworkings.json#/items/2",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 140,
+      "ref": "2026-12-13-coworkings.json#/items/3",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 141,
+      "ref": "2026-12-13-coworkings.json#/items/4",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 142,
+      "ref": "2026-12-13-coworkings.json#/items/5",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 143,
+      "ref": "2026-12-13-coworkings.json#/items/6",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 144,
+      "ref": "2026-12-13-coworkings.json#/items/7",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 145,
+      "ref": "2026-12-13-coworkings.json#/items/8",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-29.json",
+      "previousReview": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 146,
+      "ref": "2026-12-13-coworkings.json#/items/9",
+      "status": "DOUBLON",
+      "review": "reconciliation-2026-12-29.json",
+      "previousReview": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 147,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/0",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 148,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/1",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 149,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/2",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 150,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/3",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 151,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/4",
+      "status": "PRO_VALIDÉ",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 152,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/5",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 153,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/6",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 154,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/7",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 155,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/8",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 156,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/9",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 157,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/10",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 158,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/12",
+      "status": "PRO_VALIDÉ",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 159,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/13",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 160,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/14",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 161,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/15",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 162,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/16",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 163,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/17",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 164,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/18",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 165,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/19",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 166,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/20",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 167,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/21",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 168,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/22",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 169,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/23",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 170,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/24",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 171,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/25",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 172,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/26",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 173,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/27",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 174,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/28",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 175,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/29",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 176,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/30",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 177,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/31",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 178,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/32",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 179,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/33",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 180,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/34",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 181,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/35",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 182,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/36",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 183,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/37",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 184,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/38",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 185,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/39",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 186,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/40",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 187,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/41",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 188,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/42",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 189,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/43",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 190,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/44",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 191,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/45",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 192,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/46",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 193,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/47",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 194,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/48",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 195,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/49",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 196,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/50",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 197,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/51",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 198,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/52",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 199,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/53",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 200,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/54",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 201,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/55",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 202,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/56",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 203,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/57",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 204,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/58",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 205,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/59",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 206,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/60",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 207,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/61",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 208,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/62",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 209,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/63",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 210,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/64",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 211,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/65",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 212,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/66",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 213,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/67",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 214,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/68",
+      "status": "EMAIL_PUBLIC_GRAND_PUBLIC",
+      "review": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 215,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/69",
+      "status": "DOUBLON",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 216,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/70",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 217,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/72",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 218,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/73",
+      "status": "EMAIL_PUBLIC_GRAND_PUBLIC",
+      "review": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 219,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/74",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 220,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/75",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 221,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/76",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 222,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/77",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 223,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/78",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 224,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/79",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 225,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/80",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 226,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/81",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 227,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/82",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 228,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/83",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 229,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/84",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 230,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/85",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 231,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/86",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 232,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/87",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 233,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/88",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 234,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/89",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 235,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/90",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 236,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/91",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 237,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/92",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 238,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/93",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 239,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/94",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 240,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/95",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 241,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/96",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 242,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/97",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 243,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/98",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 244,
+      "ref": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt.json#/items/99",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 245,
+      "ref": "2026-12-14-coworkings-cafes.json#/items/0",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-29.json",
+      "previousReview": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 246,
+      "ref": "2026-12-14-coworkings-cafes.json#/items/1",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-29.json",
+      "previousReview": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 247,
+      "ref": "2026-12-14-coworkings-cafes.json#/items/2",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 248,
+      "ref": "2026-12-14-coworkings-cafes.json#/items/4",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-29.json",
+      "previousReview": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 249,
+      "ref": "2026-12-14-coworkings-cafes.json#/items/5",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-29.json",
+      "previousReview": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 250,
+      "ref": "2026-12-14-coworkings-cafes.json#/items/6",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 251,
+      "ref": "2026-12-14-coworkings-cafes.json#/items/7",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-29.json",
+      "previousReview": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 252,
+      "ref": "2026-12-14-coworkings-cafes.json#/items/8",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-29.json",
+      "previousReview": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 253,
+      "ref": "2026-12-14-coworkings-cafes.json#/items/10",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 254,
+      "ref": "2026-12-14-coworkings-cafes.json#/items/11",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 255,
+      "ref": "2026-12-14-coworkings-cafes.json#/items/13",
+      "status": "DOUBLON",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 256,
+      "ref": "2026-12-14-coworkings-cafes.json#/items/17",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 257,
+      "ref": "2026-12-14-coworkings-cafes.json#/items/18",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 258,
+      "ref": "2026-12-14-coworkings-cafes.json#/items/19",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-26.json",
+      "originalRef": "2026-12-14-coworkings-cafes.json#/items/20"
+    },
+    {
+      "row": 259,
+      "ref": "2026-12-14-coworkings-cafes.json#/items/20",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-26.json",
+      "originalRef": "2026-12-14-coworkings-cafes.json#/items/21"
+    },
+    {
+      "row": 260,
+      "ref": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json#/items/0",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 261,
+      "ref": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json#/items/1",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 262,
+      "ref": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json#/items/2",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 263,
+      "ref": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json#/items/3",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 264,
+      "ref": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json#/items/4",
+      "status": "EMAIL_PUBLIC_GRAND_PUBLIC",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 265,
+      "ref": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json#/items/5",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 266,
+      "ref": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json#/items/6",
+      "status": "EMAIL_PUBLIC_GRAND_PUBLIC",
+      "review": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 267,
+      "ref": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json#/items/7",
+      "status": "EMAIL_PUBLIC_GRAND_PUBLIC",
+      "review": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 268,
+      "ref": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json#/items/8",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 269,
+      "ref": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json#/items/9",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 270,
+      "ref": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json#/items/10",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 271,
+      "ref": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json#/items/11",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 272,
+      "ref": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json#/items/12",
+      "status": "PRO_VALIDÉ",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 273,
+      "ref": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt.json#/items/13",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 274,
+      "ref": "2026-12-15-da-nang.json#/items/4",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 275,
+      "ref": "2026-12-15-da-nang.json#/items/5",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 276,
+      "ref": "2026-12-15-da-nang.json#/items/6",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 277,
+      "ref": "2026-12-15-da-nang.json#/items/7",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 278,
+      "ref": "2026-12-15-da-nang.json#/items/8",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 279,
+      "ref": "2026-12-15-da-nang.json#/items/9",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 280,
+      "ref": "2026-12-15-da-nang.json#/items/10",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 281,
+      "ref": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json#/items/1",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 282,
+      "ref": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json#/items/2",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 283,
+      "ref": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json#/items/3",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 284,
+      "ref": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json#/items/4",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 285,
+      "ref": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json#/items/5",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 286,
+      "ref": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json#/items/6",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 287,
+      "ref": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json#/items/7",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 288,
+      "ref": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json#/items/8",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 289,
+      "ref": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json#/items/10",
+      "status": "PRO_VALIDÉ",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-25.json"
+    },
+    {
+      "row": 290,
+      "ref": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json#/items/11",
+      "status": "PRO_VALIDÉ",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 291,
+      "ref": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json#/items/12",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 292,
+      "ref": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json#/items/13",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 293,
+      "ref": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json#/items/14",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 294,
+      "ref": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json#/items/15",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 295,
+      "ref": "2026-12-16-bangkok-samui-kuala-lumpur-chatgpt.json#/items/16",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-30.json",
+      "previousReview": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 296,
+      "ref": "2026-12-16-cambodia-friends.json#/items/4",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-29.json",
+      "previousReview": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 297,
+      "ref": "2026-12-16-cambodia-friends.json#/items/5",
+      "status": "DOUBLON",
+      "review": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 298,
+      "ref": "2026-12-16-cambodia-friends.json#/items/6",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-29.json",
+      "previousReview": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 299,
+      "ref": "2026-12-16-cambodia-friends.json#/items/7",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-29.json",
+      "previousReview": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 300,
+      "ref": "2026-12-16-cambodia-friends.json#/items/8",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-29.json",
+      "previousReview": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 301,
+      "ref": "2026-12-16-cambodia-friends.json#/items/9",
+      "status": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "review": "reconciliation-2026-12-29.json",
+      "previousReview": "reconciliation-2026-12-24.json"
+    },
+    {
+      "row": 302,
+      "ref": "2026-12-16-cambodia-friends.json#/items/10",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 303,
+      "ref": "2026-12-16-cambodia-friends.json#/items/11",
+      "status": "HOLD/REFUS/SUPPRESSION/REBOND",
+      "review": "reconciliation-2026-12-28.json"
+    },
+    {
+      "row": 304,
+      "ref": "2026-12-16-cambodia-friends.json#/items/12",
+      "status": "DÉJÀ_RENSEIGNÉ",
+      "review": "reconciliation-2026-12-26.json"
+    },
+    {
+      "row": 305,
+      "ref": "2026-12-20-osm-pins.json#/items/0",
+      "status": "DOUBLON",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 306,
+      "ref": "2026-12-20-osm-pins.json#/items/1",
+      "status": "DOUBLON",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 307,
+      "ref": "2026-12-20-osm-pins.json#/items/2",
+      "status": "DOUBLON",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 308,
+      "ref": "2026-12-20-osm-pins.json#/items/3",
+      "status": "DOUBLON",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 309,
+      "ref": "2026-12-20-osm-pins.json#/items/4",
+      "status": "DOUBLON",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 310,
+      "ref": "2026-12-20-osm-pins.json#/items/5",
+      "status": "DOUBLON",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 311,
+      "ref": "2026-12-20-osm-pins.json#/items/6",
+      "status": "DOUBLON",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 312,
+      "ref": "2026-12-20-osm-pins.json#/items/7",
+      "status": "DOUBLON",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 313,
+      "ref": "2026-12-20-osm-pins.json#/items/8",
+      "status": "DOUBLON",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 314,
+      "ref": "2026-12-20-osm-pins.json#/items/9",
+      "status": "DOUBLON",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 315,
+      "ref": "2026-12-20-osm-pins.json#/items/10",
+      "status": "DOUBLON",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 316,
+      "ref": "2026-12-20-osm-pins.json#/items/11",
+      "status": "DOUBLON",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 317,
+      "ref": "2026-12-20-osm-pins.json#/items/12",
+      "status": "DOUBLON",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 318,
+      "ref": "2026-12-20-osm-pins.json#/items/13",
+      "status": "DOUBLON",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 319,
+      "ref": "2026-12-20-osm-pins.json#/items/14",
+      "status": "DOUBLON",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 320,
+      "ref": "2026-12-20-osm-pins.json#/items/15",
+      "status": "DOUBLON",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 321,
+      "ref": "2026-12-20-osm-pins.json#/items/16",
+      "status": "DOUBLON",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 322,
+      "ref": "2026-12-20-osm-pins.json#/items/17",
+      "status": "DOUBLON",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 323,
+      "ref": "2026-12-20-osm-pins.json#/items/18",
+      "status": "DOUBLON",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 324,
+      "ref": "2026-12-20-osm-pins.json#/items/19",
+      "status": "DOUBLON",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 325,
+      "ref": "2026-12-20-osm-pins.json#/items/20",
+      "status": "DOUBLON",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 326,
+      "ref": "2026-12-20-osm-pins.json#/items/22",
+      "status": "DOUBLON",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 327,
+      "ref": "2026-12-20-osm-pins.json#/items/23",
+      "status": "DOUBLON",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 328,
+      "ref": "2026-12-20-osm-pins.json#/items/24",
+      "status": "DOUBLON",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 329,
+      "ref": "2026-12-20-osm-pins.json#/items/25",
+      "status": "DOUBLON",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 330,
+      "ref": "2026-12-20-osm-pins.json#/items/26",
+      "status": "DOUBLON",
+      "review": "reconciliation-2026-12-23.json"
+    },
+    {
+      "row": 331,
+      "ref": "2026-12-20-osm-pins.json#/items/27",
+      "status": "DOUBLON",
+      "review": "reconciliation-2026-12-23.json"
+    }
+  ]
+}

@@ -127,7 +127,7 @@
       "osm": "https://www.openstreetmap.org/way/222045636",
       "geometry": "bbox center",
       "workChecked": "https://www.taprohmhotel.com/facilities.html",
-      "decision": "GPS + WORK, contrôles Radar en attente",
+      "decision": "DOUBLON confirmé le 30/12 dans le lot du 29. Ne pas réimporter.",
       "emailSeenOnOfficialPages": true,
       "osmCheck": {
         "label": "Ta Prohm Hotel",
@@ -241,5 +241,44 @@
     "osmTimestamp": "2026-12-23T21:21:27Z",
     "previousHead": "0bb50d28cf5c7668311a1d75537e86ecab908620",
     "method": "Lecture des pages officielles, comparaison adresse e-mail et recherche OSM par noms, variantes et type tourism à Siem Reap et Phnom Penh. Aucun changement d’index ni publication."
+  },
+  "reconciliation20261230": {
+    "main": "7df9611e0944e11bf4dec570359b58657074af19",
+    "ref": "places-feed/2026-12-29-emails-1.json#/items/18",
+    "idPrefix": "bcedbef8",
+    "stage": "TARGET",
+    "publicTitle": "Ta Prohm Hotel",
+    "emailMatched": true,
+    "previousHead": "06e5f1a68309d811df927fe488f51eed2783f605",
+    "archivedProposal": {
+      "source": {
+        "platform": "other",
+        "collection": "Siem Reap",
+        "url": "https://www.taprohmhotel.com/contact-us.html",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Ta Prohm Hotel",
+        "aliases": [],
+        "city": "Siem Reap",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Mondul I",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "Pokambor Avenue, Mondul I, Sangkat Svay Dangkum, Siem Reap, Cambodia",
+        "latitude": 13.35316305,
+        "longitude": 103.85423990000001,
+        "verificationUrl": "https://www.taprohmhotel.com/facilities.html",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/222045636",
+        "website": "https://www.taprohmhotel.com/",
+        "officialInstagram": null,
+        "email": "info@taprohmhotel.com",
+        "description": "This hotel sits on Pokambor Avenue in the Mondul I neighbourhood of Siem Reap. The conference room is on the fourth floor.",
+        "confidence": "HIGH"
+      }
+    }
   }
 }

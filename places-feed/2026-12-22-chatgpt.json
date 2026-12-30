@@ -69,36 +69,6 @@
     {
       "source": {
         "platform": "other",
-        "collection": "Siem Reap",
-        "url": "https://www.taprohmhotel.com/contact-us.html",
-        "creator": null,
-        "postKind": "OTHER"
-      },
-      "candidate": {
-        "name": "Ta Prohm Hotel",
-        "aliases": [],
-        "city": "Siem Reap",
-        "country": "Cambodia",
-        "timezone": "Asia/Phnom_Penh",
-        "area": "Mondul I",
-        "category": "hotel",
-        "mode": "WORK",
-        "track": "extraordinary",
-        "address": "Pokambor Avenue, Mondul I, Sangkat Svay Dangkum, Siem Reap, Cambodia",
-        "latitude": 13.35316305,
-        "longitude": 103.85423990000001,
-        "verificationUrl": "https://www.taprohmhotel.com/facilities.html",
-        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/222045636",
-        "website": "https://www.taprohmhotel.com/",
-        "officialInstagram": null,
-        "email": "info@taprohmhotel.com",
-        "description": "This hotel sits on Pokambor Avenue in the Mondul I neighbourhood of Siem Reap. The conference room is on the fourth floor.",
-        "confidence": "HIGH"
-      }
-    },
-    {
-      "source": {
-        "platform": "other",
         "collection": "Phnom Penh",
         "url": "https://www.newyorkhotel.com.kh/about-us/contact-location/",
         "creator": null,

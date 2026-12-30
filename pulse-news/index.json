@@ -1,6 +1,300 @@
 {
- "updated": "2026-12-29T05:45:11Z",
+ "updated": "2026-12-30T05:44:59Z",
  "articles": [
+  {
+   "slug": "news-2026-12-30-ai-dictation-rings-earbuds-gadgets",
+   "published": "2026-12-30",
+   "reviewed": "30 December 2026",
+   "title": "AI wants you to talk, not type: the new dictation gadgets",
+   "description": "Smart rings, earbuds and a pocket mic that turn your voice into text. Prices, subscriptions and what to check before you order.",
+   "intro": "The next AI gadget may not have a keyboard. It may be a ring you whisper to in a café.",
+   "image": "https://images.pexels.com/photos/1212829/pexels-photo-1212829.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "sections": [
+    {
+     "heading": "What is coming",
+     "paragraphs": [
+      "TechCrunch rounded up six devices built for voice dictation. Subtle Voicebuds are earbuds at $249, with one year of the app included, and they are shipping in the US. The Sandbar Stream ring starts at $249, with new US orders due to ship in January.",
+      "The Aina Ring adds a small screen and costs $399 during its early-bird offer, then $499. Relay Q is a handheld microphone at $99 with its dock, with shipping planned for January. The list also includes the Oasis ring at $289 and the Genspark Voicepad, a small desk keypad with an early-bird price of $119."
+     ]
+    },
+    {
+     "heading": "What it means for you",
+     "paragraphs": [
+      "Dictation can save time on emails, notes and first drafts, especially when you work from a phone. The real cost is often the subscription: Stream’s paid plan is $14.99 a month, and Subtle’s Pro plan is $17 a month after the first year.",
+      "We have not tested these devices, and battery life figures come from the makers. Before you spend, try the free dictation already on your phone for a week. If you use it daily, a gadget may make sense."
+     ],
+     "links": [
+      {
+       "label": "More from Pulse",
+       "href": "/guides"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Try your phone’s built-in dictation for one week",
+    "Add the yearly subscription to the price before you order",
+    "Check whether the device ships to your country"
+   ],
+   "sources": [
+    {
+     "label": "TechCrunch – Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+     "href": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/"
+    }
+   ]
+  },
+  {
+   "slug": "news-2026-12-30-openai-ships-your-roadmap-founder-lessons",
+   "published": "2026-12-30",
+   "reviewed": "30 December 2026",
+   "title": "What if OpenAI builds your idea? 5 lessons for founders",
+   "description": "An investor and two CEOs explain how small companies can survive when a big AI lab launches the same thing.",
+   "intro": "It is the fear of many founders: you wake up and a giant has launched your product. Here is how to think about it.",
+   "image": "https://images.pexels.com/photos/5990265/pexels-photo-5990265.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "sections": [
+    {
+     "heading": "What the experts said",
+     "paragraphs": [
+      "TechCrunch published five lessons for AI founders, drawn from an October Disrupt panel with Rob Toews of Radical Ventures, Webflow CEO Linda Tong and Airbyte CEO Michel Tricot.",
+      "Toews said he passed on some investments because he overestimated the threat from OpenAI. He pointed to Cursor and ElevenLabs as companies that did well in areas the big labs care about. Tricot said large labs tend to build for the most common need, which leaves space for niche products.",
+      "The panel was also honest about protection. Unique data and deep integrations help, but mostly they buy time. Speed and good execution matter more."
+     ]
+    },
+    {
+     "heading": "What it means for you",
+     "paragraphs": [
+      "Ask one simple question: does your business get better when AI models improve, or does it become useless? If it gets better, you are building on the wave and not in front of it.",
+      "For a solo founder, the niche is the advantage. Know one type of customer very well, solve a full problem for them and deliver clear value in the first year."
+     ],
+     "links": [
+      {
+       "label": "More from Pulse",
+       "href": "/guides"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Write down what still works in your offer if AI gets twice as good",
+    "Talk to three customers about the problem, not the tool",
+    "Follow the developer news of the AI tools you depend on"
+   ],
+   "sources": [
+    {
+     "label": "TechCrunch – When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+     "href": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+    }
+   ]
+  },
+  {
+   "slug": "news-2026-12-30-software-flaws-surge-panic-patching",
+   "published": "2026-12-30",
+   "reviewed": "30 December 2026",
+   "title": "Software flaws are surging. Why updates matter more in 2027",
+   "description": "Nearly 19,000 security flaws were identified in December, against about 5,400 a year earlier. What remote workers should do.",
+   "intro": "That update you keep postponing? This is the month to stop postponing it.",
+   "image": "https://images.pexels.com/photos/37755432/pexels-photo-37755432.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "sections": [
+    {
+     "heading": "What the numbers show",
+     "paragraphs": [
+      "Nearly 19,000 security flaws had been identified in December so far, up from about 5,400 a year earlier, according to Epoch AI figures reported by TechCrunch on 28 December.",
+      "The US National Vulnerability Database published more than 107,000 software flaws from January to November, more than double its total for all of 2025. TechCrunch describes the rush to fix them as “panic patching”.",
+      "There is a job angle too. The US Bureau of Labor Statistics expects employment of information security analysts to grow 21% over the next decade, against 3% for all occupations."
+     ]
+    },
+    {
+     "heading": "What it means for you",
+     "paragraphs": [
+      "More flaws found does not mean your laptop is under attack today. It does mean more updates, more often. The gap between a fix being released and you installing it is the risky part.",
+      "If you work from cafés and airports, make updates automatic and remove apps you no longer use. If you run a website, check its plugins as well."
+     ],
+     "links": [
+      {
+       "label": "More from Pulse",
+       "href": "/guides"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Turn on automatic updates for your system, browser and phone",
+    "Delete apps and browser extensions you no longer use",
+    "Update your website’s plugins and make a backup first"
+   ],
+   "sources": [
+    {
+     "label": "TechCrunch – AI’s gift to workers in 2027 could be more security holes to patch",
+     "href": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+    }
+   ]
+  },
+  {
+   "slug": "news-2026-12-30-travel-rule-changes-2027-mexico-china-korea",
+   "published": "2026-12-30",
+   "reviewed": "30 December 2026",
+   "title": "Travel rules in 2027: what changes in Mexico, China and Korea",
+   "description": "Mexico’s entry tax goes up on 1 January, while China and South Korea keep easier entry for many travellers. Your quick guide.",
+   "intro": "New year, new entry rules. A few of them start in two days.",
+   "image": "https://images.pexels.com/photos/4922356/pexels-photo-4922356.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "sections": [
+    {
+     "heading": "What changes",
+     "paragraphs": [
+      "Mexico raises its tourist entry tax from 983 to 1,158 pesos on 1 January 2027. Its consular visa fee also goes up, from 990.79 to 1,639.80 pesos, Gulf News reports.",
+      "China has extended 30-day visa-free entry for 49 countries until 31 December 2028. South Korea has extended its K-ETA exemption for 22 countries and regions until 31 December 2027.",
+      "Saudi Arabia now allows stays of up to 90 days on a single-entry tourist visa, up from 30, according to the same report."
+     ]
+    },
+    {
+     "heading": "What it means for you",
+     "paragraphs": [
+      "These rules depend on your passport, not on where you live. Two friends on the same flight can need different documents.",
+      "Visa-free entry is made for short visits. It does not automatically give you the right to work remotely, so check the official wording if you plan to stay and work. Always confirm on the embassy or immigration website before you book."
+     ],
+     "links": [
+      {
+       "label": "More from Pulse",
+       "href": "/guides"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Check the rule for your passport on the official embassy site",
+    "Add entry taxes to your travel budget",
+    "Check your passport’s expiry date before you book"
+   ],
+   "sources": [
+    {
+     "label": "Gulf News – New travel updates in 2027: 12 countries changing visa-free rules, fees and entry requirements",
+     "href": "https://gulfnews.com/travel/2027-travel-updates-visa-rules-fees-entry-requirements-1.500797690"
+    },
+    {
+     "label": "VisasNews – Mexico to raise visa fees and tourist entry tax on January 1, 2027",
+     "href": "https://visasnews.com/en/mexico-to-raise-visa-fees-and-tourist-entry-tax-on-january-1-2027/"
+    },
+    {
+     "label": "Skift – China Extends Visa-Free Entry to 2028",
+     "href": "https://skift.com/2026/12/03/china-extends-visa-free-entry-to-2028-as-long-haul-visitors-become-the-prize/"
+    }
+   ]
+  },
+  {
+   "slug": "news-2026-12-30-bangkok-kuala-lumpur-new-year-trains",
+   "published": "2026-12-30",
+   "reviewed": "30 December 2026",
+   "title": "New Year’s Eve trains: Bangkok and Kuala Lumpur run late",
+   "description": "Last trains, best stations and what not to carry on 31 December in Bangkok and Kuala Lumpur.",
+   "intro": "The fireworks are the easy part. Getting home is where a little planning helps.",
+   "image": "https://images.pexels.com/photos/33995587/pexels-photo-33995587.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "sections": [
+    {
+     "heading": "Who runs until when",
+     "paragraphs": [
+      "In Bangkok, the BTS Skytrain and Gold Line run until at least 2am on 1 January. The last trains leave Siam at 2:45am on the Sukhumvit and Silom lines, but both ends of the Sukhumvit Line, Khu Khot and Kheha, have their final departure at 2am. The Red Line also runs until 2am.",
+      "In Kuala Lumpur, selected Rapid KL rail services run until 2am, with more frequent trains from 7:30pm on 31 December. The Sunway BRT and 12 selected bus routes continue until 2:30am. To avoid the crowd at KLCC station, Rapid KL suggests Kampung Baru, Ampang Park or Persiaran KLCC."
+     ]
+    },
+    {
+     "heading": "What it means for you",
+     "paragraphs": [
+      "Late trains do not cover every station, so check yours before you go out. For Bangkok’s MRT, check the operator’s own notice for this year’s hours.",
+      "BTS bag checks are tighter that night. Balloons, fireworks and anything that can produce sparks are not allowed."
+     ],
+     "links": [
+      {
+       "label": "Bangkok New Year 2027 countdown guide",
+       "href": "/guides/news-2026-12-22-bangkok-new-year-2027-countdown-guide"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Save the last train time for your station",
+    "Top up your travel card before the evening",
+    "Agree on a meeting point away from the busiest station"
+   ],
+   "sources": [
+    {
+     "label": "The Nation – Bangkok BTS Skytrain and Gold Line extend New Year’s Eve hours to 2am",
+     "href": "https://www.nationthailand.com/news/40074922"
+    },
+    {
+     "label": "The Nation – Bangkok’s Red Line to run until 2am after New Year countdown",
+     "href": "https://www.nationthailand.com/news/general/40074978"
+    },
+    {
+     "label": "Lowyat.NET – Rapid KL train service, New Year 2027",
+     "href": "https://www.lowyat.net/2026/412253/rapid-kl-train-service-new-year-2027/"
+    }
+   ]
+  },
+  {
+   "slug": "news-2026-12-30-the-brief",
+   "published": "2026-12-30",
+   "reviewed": "30 December 2026",
+   "title": "The Brief, 30 December",
+   "description": "Today in five stories: voice gadgets, founder lessons, software flaws, 2027 travel rules and late trains for New Year’s Eve.",
+   "intro": "Five stories, two minutes. Open the ones that touch your work or your next trip.",
+   "sections": [
+    {
+     "heading": "Today on Pulse",
+     "paragraphs": [
+      "AI gadgets want you to talk instead of type, and founders get five lessons on living next to the big AI labs. Security flaws are being found much faster than a year ago.",
+      "Mexico’s entry tax rises on 1 January, and trains run late in Bangkok and Kuala Lumpur for New Year’s Eve."
+     ],
+     "links": [
+      {
+       "label": "AI wants you to talk, not type: the new dictation gadgets",
+       "href": "/guides/news-2026-12-30-ai-dictation-rings-earbuds-gadgets"
+      },
+      {
+       "label": "What if OpenAI builds your idea? 5 lessons for founders",
+       "href": "/guides/news-2026-12-30-openai-ships-your-roadmap-founder-lessons"
+      },
+      {
+       "label": "Software flaws are surging. Why updates matter more in 2027",
+       "href": "/guides/news-2026-12-30-software-flaws-surge-panic-patching"
+      },
+      {
+       "label": "Travel rules in 2027: what changes in Mexico, China and Korea",
+       "href": "/guides/news-2026-12-30-travel-rule-changes-2027-mexico-china-korea"
+      },
+      {
+       "label": "New Year’s Eve trains: Bangkok and Kuala Lumpur run late",
+       "href": "/guides/news-2026-12-30-bangkok-kuala-lumpur-new-year-trains"
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    "Going out tomorrow night? Save your last train time",
+    "Install the updates waiting on your phone and laptop"
+   ],
+   "sources": [
+    {
+     "label": "TechCrunch – Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+     "href": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/"
+    },
+    {
+     "label": "TechCrunch – When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+     "href": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+    },
+    {
+     "label": "TechCrunch – AI’s gift to workers in 2027 could be more security holes to patch",
+     "href": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+    },
+    {
+     "label": "Gulf News – New travel updates in 2027: 12 countries changing visa-free rules, fees and entry requirements",
+     "href": "https://gulfnews.com/travel/2027-travel-updates-visa-rules-fees-entry-requirements-1.500797690"
+    },
+    {
+     "label": "The Nation – Bangkok BTS Skytrain and Gold Line extend New Year’s Eve hours to 2am",
+     "href": "https://www.nationthailand.com/news/40074922"
+    }
+   ]
+  },
   {
    "slug": "news-2027-01-02-new-on-koh-nomad-talent-sessions-question",
    "published": "2027-01-02",

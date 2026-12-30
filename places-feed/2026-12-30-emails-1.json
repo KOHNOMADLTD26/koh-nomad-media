@@ -1,0 +1,626 @@
+{
+ "version": 1,
+ "command": "social_saved_sync",
+ "requestedBy": "Founder",
+ "generatedAt": "2026-12-30T01:05:00.000Z",
+ "items": [
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.royalcityhotel.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "The Royal City Hotel",
+    "aliases": [
+     "Royal City Hotel"
+    ],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Pinklao",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "800 Borommaratchachonnani Road, Bangkok 10700",
+    "latitude": 13.783988,
+    "longitude": 100.4728493,
+    "verificationUrl": "https://www.royalcityhotel.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/376863086",
+    "website": "https://www.royalcityhotel.com/",
+    "officialInstagram": null,
+    "email": "rsvn@royalcityhotel.com",
+    "description": "Large hotel on Borommaratchachonnani Road, west of the river.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.bangkokbedandbike.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Bangkok Bed and Bike",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Old Town",
+    "category": "hostel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "19/6-7 Charoen Krung Road, Wang Burapha Phirom, Phra Nakhon, Bangkok 10200",
+    "latitude": 13.7474083,
+    "longitude": 100.4974328,
+    "verificationUrl": "https://www.bangkokbedandbike.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/138947233",
+    "website": "https://www.bangkokbedandbike.com/",
+    "officialInstagram": null,
+    "email": "booking@bangkokbedandbike.com",
+    "description": "Hostel on Charoen Krung Road in Bangkok's old town.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.citichichotel.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Citichic Sukhumvit 13",
+    "aliases": [
+     "Citichic Sukhumvit 13 Bangkok"
+    ],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Nana",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "34 Soi Sukhumvit 13, Khlong Toei Nuea, Watthana, Bangkok 10110",
+    "latitude": 13.7449221,
+    "longitude": 100.5581581,
+    "verificationUrl": "https://www.citichichotel.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3744331157",
+    "website": "https://www.citichichotel.com/",
+    "officialInstagram": null,
+    "email": "enquiry@citichichotel.com",
+    "description": "Hotel on Sukhumvit Soi 13, between Nana and Asok.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.kencozy.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "KENCOZY Accommodation",
+    "aliases": [
+     "Kën"
+    ],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Saphan Khwai",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "40-42 Sutthisan Winitchai Road, Samsen Nai, Phaya Thai, Bangkok 10400",
+    "latitude": 13.7891644,
+    "longitude": 100.5489654,
+    "verificationUrl": "https://www.kencozy.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/9973696217",
+    "website": "https://www.kencozy.com/",
+    "officialInstagram": null,
+    "email": "admin@kencozy.com",
+    "description": "Small stay on Sutthisan Winitchai Road, Phaya Thai.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "http://www.khaosan-hotels.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Rambuttri Village Inn",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Khao San",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "95 Soi Rambuttri, Chana Songkhram, Phra Nakhon, Bangkok 10200",
+    "latitude": 13.7615088,
+    "longitude": 100.4964649,
+    "verificationUrl": "http://www.khaosan-hotels.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/169953613",
+    "website": "http://www.khaosan-hotels.com/",
+    "officialInstagram": null,
+    "email": "info@khaosan-hotels.com",
+    "description": "Hotel on Soi Rambuttri, a few minutes' walk from Khao San Road.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.lamphuhousebangkok.com",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Lamphu House Bangkok",
+    "aliases": [
+     "Lamphu House"
+    ],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Khao San",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "75-77 Soi Rambuttri, Chakrabongse Road, Chana Songkhram, Phra Nakhon, Bangkok 10200",
+    "latitude": 13.7618936,
+    "longitude": 100.4960493,
+    "verificationUrl": "https://www.lamphuhousebangkok.com",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/190739155",
+    "website": "https://www.lamphuhousebangkok.com",
+    "officialInstagram": null,
+    "email": "info@lamphuhouse.com",
+    "description": "Guesthouse off Soi Rambuttri in Bangkok's old town.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://residence-hotel.com",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "The Residence Rajtaevee Hotel",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Ratchathewi",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "588/1 Phetchaburi Road, Ratchathewi, Bangkok 10400",
+    "latitude": 13.7512805,
+    "longitude": 100.5354576,
+    "verificationUrl": "https://residence-hotel.com",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4130483202",
+    "website": "https://residence-hotel.com",
+    "officialInstagram": null,
+    "email": "info@residence-hotel.com",
+    "description": "Hotel on Phetchaburi Road in Ratchathewi.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.adelphihospitality.com/destinations/adelphi-suites",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Adelphi Suites",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Nana",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "6 Soi Sukhumvit 8, Khlong Toei, Bangkok 10110",
+    "latitude": 13.7389889,
+    "longitude": 100.5557817,
+    "verificationUrl": "https://www.adelphihospitality.com/destinations/adelphi-suites",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1336822617",
+    "website": "https://www.adelphihospitality.com/destinations/adelphi-suites",
+    "officialInstagram": null,
+    "email": "reservation@adelphisuites.com",
+    "description": "Serviced suites on Sukhumvit Soi 8.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://baiyokesky.baiyokehotel.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Baiyoke Sky Hotel",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Ratchaprarop",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "222 Soi Ratchaprarop 3, Ratchaprarop Road, Ratchathewi, Bangkok 10400",
+    "latitude": 13.7545522,
+    "longitude": 100.540399,
+    "verificationUrl": "https://baiyokesky.baiyokehotel.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/443491486",
+    "website": "https://baiyokesky.baiyokehotel.com/",
+    "officialInstagram": null,
+    "email": "baiyokesky@baiyoke.co.th",
+    "description": "High-rise hotel off Ratchaprarop Road in Ratchathewi.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.elizabethhotelthailand.com",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Elizabeth Hotel",
+    "aliases": [
+     "Elisabeth Hôtel"
+    ],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Saphan Khwai",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "169/51 Pradiphat Road, Samsen Nai, Phaya Thai, Bangkok 10400",
+    "latitude": 13.7920316,
+    "longitude": 100.5433913,
+    "verificationUrl": "https://www.elizabethhotelthailand.com",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/14452138903",
+    "website": "https://www.elizabethhotelthailand.com",
+    "officialInstagram": null,
+    "email": "admin@elizabethhotelthailand.com",
+    "description": "Hotel on Pradiphat Road in Saphan Khwai.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://quarterramkhamhaeng.com",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "The Quarter Ramkhamhaeng by UHG",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Ramkhamhaeng",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "73 Ramkhamhaeng Road, Hua Mak, Bang Kapi, Bangkok 10240",
+    "latitude": 13.7538693,
+    "longitude": 100.61007,
+    "verificationUrl": "https://quarterramkhamhaeng.com",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/390638808",
+    "website": "https://quarterramkhamhaeng.com",
+    "officialInstagram": null,
+    "email": "info@quarterramkhamhaeng.com",
+    "description": "Hotel on Ramkhamhaeng Road in Hua Mak.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.avanihotels.com/en/riverside-bangkok",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Avani+ Riverside Bangkok Hotel",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Thonburi",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "257 Charoen Nakhon Road, Thonburi, Bangkok 10600",
+    "latitude": 13.7050249,
+    "longitude": 100.491371,
+    "verificationUrl": "https://www.avanihotels.com/en/riverside-bangkok",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11770595569",
+    "website": "https://www.avanihotels.com/en/riverside-bangkok",
+    "officialInstagram": null,
+    "email": "avaniplus.bangkok@avanihotels.com",
+    "description": "Riverside hotel on Charoen Nakhon Road.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.kempinski.com/en/bangkok/siam-hotel/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Siam Kempinski Hotel Bangkok",
+    "aliases": [
+     "Siam Kempinski"
+    ],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Siam",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Lang Wat Pathum Wanaram Road, Siam, Pathum Wan, Bangkok 10330",
+    "latitude": 13.7485359,
+    "longitude": 100.5348187,
+    "verificationUrl": "https://www.kempinski.com/en/bangkok/siam-hotel/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/534768993",
+    "website": "https://www.kempinski.com/en/bangkok/siam-hotel/",
+    "officialInstagram": null,
+    "email": "info.siambangkok@kempinski.com",
+    "description": "Hotel in the Siam district of central Bangkok.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.verdanthillhotel.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Verdant Hill Hotel",
+    "aliases": [
+     "Verdant Hill"
+    ],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Bukit Bintang",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "6 Changkat Raja Chulan, 50200 Kuala Lumpur",
+    "latitude": 3.1492565,
+    "longitude": 101.7063706,
+    "verificationUrl": "https://www.verdanthillhotel.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4154574889",
+    "website": "https://www.verdanthillhotel.com/",
+    "officialInstagram": null,
+    "email": "info@verdanthillhotel.com",
+    "description": "Hotel on Changkat Raja Chulan, near Bukit Bintang.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.eqkualalumpur.equatorial.com/en/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "EQ Kuala Lumpur",
+    "aliases": [
+     "EQ"
+    ],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Bukit Bintang",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Equatorial Plaza, Jalan Sultan Ismail, 50250 Kuala Lumpur",
+    "latitude": 3.1529815,
+    "longitude": 101.7097204,
+    "verificationUrl": "https://www.eqkualalumpur.equatorial.com/en/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4676387227",
+    "website": "https://www.eqkualalumpur.equatorial.com/en/",
+    "officialInstagram": null,
+    "email": "info@kul.equatorial.com",
+    "description": "Hotel in Equatorial Plaza on Jalan Sultan Ismail.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.karma-resort.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Karma Resort",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Bophut",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "182/3 Moo 1, Bophut, Koh Samui, Surat Thani 84320",
+    "latitude": 9.5633119,
+    "longitude": 100.0215825,
+    "verificationUrl": "https://www.karma-resort.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6618284985",
+    "website": "https://www.karma-resort.com/",
+    "officialInstagram": null,
+    "email": "contact@karma-resort.com",
+    "description": "Resort in the Bophut area of Koh Samui.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.noraburiresort.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Nora Buri Resort & Spa",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Chaweng",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "111 Moo 5, Chaweng Beach, Bophut, Koh Samui, Surat Thani 84320",
+    "latitude": 9.5494865,
+    "longitude": 100.0748274,
+    "verificationUrl": "https://www.noraburiresort.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/8079986246",
+    "website": "https://www.noraburiresort.com/",
+    "officialInstagram": null,
+    "email": "reservation@noraburiresort.com",
+    "description": "Resort at the north end of Chaweng, Koh Samui.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "http://www.baanbophut.com",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Baan Bophut Beach Hotel",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Fisherman's Village",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Fisherman's Village Walking Street, Bophut, Koh Samui, Surat Thani 84320",
+    "latitude": 9.5596606,
+    "longitude": 100.0330542,
+    "verificationUrl": "http://www.baanbophut.com",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3209757310",
+    "website": "http://www.baanbophut.com",
+    "officialInstagram": null,
+    "email": "reception@baanbophut.com",
+    "description": "Beach hotel in Fisherman's Village, Bophut.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://secretgardensamui.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Secret Garden Beach Resort",
+    "aliases": [
+     "Secret Garden"
+    ],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Bang Rak",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "22/1 Moo 4, Ban Bangrak, Big Buddha Beach, Koh Samui 84320",
+    "latitude": 9.5576512,
+    "longitude": 100.0551346,
+    "verificationUrl": "https://secretgardensamui.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/416617344",
+    "website": "https://secretgardensamui.com/",
+    "officialInstagram": null,
+    "email": "reservations@secretgardensamui.com",
+    "description": "Beach resort on Big Buddha Beach, Koh Samui.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.maisonpolanka.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Maison Polanka",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Wat Polanka",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Upper East River Road, north of Wat Polanka, Siem Reap",
+    "latitude": 13.3661929,
+    "longitude": 103.8639839,
+    "verificationUrl": "https://www.maisonpolanka.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3757470950",
+    "website": "https://www.maisonpolanka.com/",
+    "officialInstagram": null,
+    "email": "contact@maisonpolanka.com",
+    "description": "Small hotel on the east river road, north of Wat Polanka.",
+    "confidence": "HIGH"
+   }
+  }
+ ]
+}

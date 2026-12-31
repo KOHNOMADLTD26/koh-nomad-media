@@ -1,0 +1,629 @@
+{
+ "version": 1,
+ "command": "social_saved_sync",
+ "requestedBy": "Founder",
+ "generatedAt": "2026-12-31T01:05:00.000Z",
+ "items": [
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.innaday.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "INN A DAY",
+    "aliases": [],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Old Town",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "61 Maharat Road, Phra Nakhon, Bangkok 10200",
+    "latitude": 13.7451147,
+    "longitude": 100.4911408,
+    "verificationUrl": "https://www.innaday.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6407176806",
+    "website": "https://www.innaday.com/",
+    "officialInstagram": null,
+    "email": "info@innaday.com",
+    "description": "Riverside-area hotel on Maharat Road in Bangkok's old town.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.hoteliconbangkok.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Hotel Icon Bangkok",
+    "aliases": [
+     "Hotel Icon"
+    ],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Nana",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Sukhumvit Soi 2, Khlong Toey, Bangkok 10110",
+    "latitude": 13.7395781,
+    "longitude": 100.5521652,
+    "verificationUrl": "https://www.hoteliconbangkok.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1290405011",
+    "website": "https://www.hoteliconbangkok.com/",
+    "officialInstagram": null,
+    "email": "info@hoteliconbangkok.com",
+    "description": "Hotel on Sukhumvit Soi 2.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.metropointbangkok.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "MetroPoint Bangkok",
+    "aliases": [
+     "Metropoint Bangkok Hotel"
+    ],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Bang Kapi",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "666 Soi Lat Phrao 130 (Ramkhamhaeng 81), Khlong Chan, Bang Kapi, Bangkok 10240",
+    "latitude": 13.7686885,
+    "longitude": 100.6324123,
+    "verificationUrl": "https://www.metropointbangkok.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12682557001",
+    "website": "https://www.metropointbangkok.com/",
+    "officialInstagram": null,
+    "email": "booking@metropointbangkok.com",
+    "description": "Hotel on Soi Lat Phrao 130 in the Bang Kapi district.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.happystationbangkok.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Happy Station Bangkok",
+    "aliases": [
+     "Happy Station Hostel"
+    ],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Hua Lamphong",
+    "category": "hostel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "477/9-10 Rama 4 Road, Rong Mueang, Bangkok 10330",
+    "latitude": 13.7381732,
+    "longitude": 100.5175833,
+    "verificationUrl": "https://www.happystationbangkok.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/7172114487",
+    "website": "https://www.happystationbangkok.com/",
+    "officialInstagram": null,
+    "email": "reservation@happystationbangkok.com",
+    "description": "Hostel on Rama 4 Road, near Hua Lamphong.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.rivasuryabangkok.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Riva Surya Bangkok",
+    "aliases": [
+     "Riva Surya"
+    ],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Old Town",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "23 Phra Athit Road, Chana Songkhram, Phra Nakhon, Bangkok 10200",
+    "latitude": 13.7621584,
+    "longitude": 100.4930831,
+    "verificationUrl": "https://www.rivasuryabangkok.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/214117737",
+    "website": "https://www.rivasuryabangkok.com/",
+    "officialInstagram": null,
+    "email": "stay@rivasuryabangkok.com",
+    "description": "Hotel on Phra Athit Road in Bangkok's old town.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.naphotelbangkok.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "NAP Hotel Bangkok",
+    "aliases": [
+     "N.A.P Hotel Bangkok"
+    ],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Ratchathewi",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "22 Soi Phetchaburi 13, Ratchathewi, Bangkok 10400",
+    "latitude": 13.7533917,
+    "longitude": 100.5362045,
+    "verificationUrl": "https://www.naphotelbangkok.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4336602589",
+    "website": "https://www.naphotelbangkok.com/",
+    "officialInstagram": null,
+    "email": "rsvn@naphotelbangkok.com",
+    "description": "Hotel on Soi Phetchaburi 13 in Ratchathewi.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.northgatebangkok.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Northgate Ratchayothin",
+    "aliases": [
+     "Northgate Ratchayothin Hotel"
+    ],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Ratchayothin",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "248 Ratchadaphisek Road, Lat Yao, Chatuchak, Bangkok 10900",
+    "latitude": 13.8299422,
+    "longitude": 100.5638276,
+    "verificationUrl": "https://www.northgatebangkok.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/1711215674",
+    "website": "https://www.northgatebangkok.com/",
+    "officialInstagram": null,
+    "email": "reservation@northgatebangkok.com",
+    "description": "Hotel on Ratchadaphisek Road in the Chatuchak district.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.h2bkk.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "H2 Bangkok",
+    "aliases": [
+     "H2 Hotel Bangkok",
+     "H2 Hostel"
+    ],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Sathorn",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "529-533 Soi Sathorn 11, Sathorn Road, Yannawa, Sathorn, Bangkok 10120",
+    "latitude": 13.7136777,
+    "longitude": 100.5268223,
+    "verificationUrl": "https://www.h2bkk.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/2995448632",
+    "website": "https://www.h2bkk.com/",
+    "officialInstagram": null,
+    "email": "info@h2bkk.com",
+    "description": "Hotel on Soi Sathorn 11.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://crystalbaysamui.com/beachresort/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Crystal Bay Beach Resort",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Thongtakian",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "205 Moo 4, Had Thongtakian, Lamai, Koh Samui 84310",
+    "latitude": 9.4783578,
+    "longitude": 100.0660537,
+    "verificationUrl": "https://crystalbaysamui.com/beachresort/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/1561597753",
+    "website": "https://crystalbaysamui.com/beachresort/",
+    "officialInstagram": null,
+    "email": "cb@crystalbaysamui.com",
+    "description": "Resort at Thongtakian beach, between Chaweng and Lamai.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.thelamaisamui.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "The Lamai Samui",
+    "aliases": [
+     "The Lamai Samui Resort"
+    ],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Lamai",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "146/24 Moo 4, Lamai Beach, Maret, Koh Samui 84310",
+    "latitude": 9.4721483,
+    "longitude": 100.0615377,
+    "verificationUrl": "https://www.thelamaisamui.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/1898482717",
+    "website": "https://www.thelamaisamui.com/",
+    "officialInstagram": null,
+    "email": "reservations@thelamaisamui.com",
+    "description": "Resort in the Lamai Beach area.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://samuiblueorchid.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Samui Blue Orchid",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Choeng Mon",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "74/120 Moo 5, Choeng Mon, Bo Phut, Koh Samui 84320",
+    "latitude": 9.5714678,
+    "longitude": 100.0763467,
+    "verificationUrl": "https://samuiblueorchid.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11586106270",
+    "website": "https://samuiblueorchid.com/",
+    "officialInstagram": null,
+    "email": "reception@samuiblueorchid.com",
+    "description": "Small stay in the Choeng Mon area of Koh Samui.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Koh Samui",
+    "url": "https://www.outrigger.com/thailand/outrigger-koh-samui-beach-resort",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "OUTRIGGER Koh Samui Beach Resort",
+    "aliases": [],
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Lamai",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "173/41 Moo 4, Rob Koh Road, Maret, Koh Samui 84310",
+    "latitude": 9.4726673,
+    "longitude": 100.0565895,
+    "verificationUrl": "https://www.outrigger.com/thailand/outrigger-koh-samui-beach-resort",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13361226829",
+    "website": "https://www.outrigger.com/thailand/outrigger-koh-samui-beach-resort",
+    "officialInstagram": null,
+    "email": "reservations.samui@outrigger.com",
+    "description": "Beach resort in Maret, near Lamai.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.crystalcrownpj.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Crystal Crown Hotel Petaling Jaya",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Petaling Jaya",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "12 Lorong Utara A, Off Jalan Utara, 46200 Petaling Jaya, Selangor",
+    "latitude": 3.1092442,
+    "longitude": 101.6432883,
+    "verificationUrl": "https://www.crystalcrownpj.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/1548385513",
+    "website": "https://www.crystalcrownpj.com/",
+    "officialInstagram": null,
+    "email": "cchpj@crystalcrown.com.my",
+    "description": "Hotel off Jalan Utara in Petaling Jaya, next to Kuala Lumpur.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://www.crystalcrownkl.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Crystal Crown Hotel Kuala Lumpur",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Kepong",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "3 Jalan Jambu Mawar, Off Jalan Kepong, 52000 Kuala Lumpur",
+    "latitude": 3.2041115,
+    "longitude": 101.6683226,
+    "verificationUrl": "https://www.crystalcrownkl.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4269242889",
+    "website": "https://www.crystalcrownkl.com/",
+    "officialInstagram": null,
+    "email": "cchkl@crystalcrown.com.my",
+    "description": "Hotel off Jalan Kepong in the north of Kuala Lumpur.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Kuala Lumpur",
+    "url": "https://wedgewoodresidences.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Wedgewood Residences",
+    "aliases": [],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "area": "Mont Kiara",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "La Grande Kiara, Jalan Duta Kiara, Bukit Kiara, 50480 Kuala Lumpur",
+    "latitude": 3.174906,
+    "longitude": 101.6575422,
+    "verificationUrl": "https://wedgewoodresidences.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/315848381",
+    "website": "https://wedgewoodresidences.com/",
+    "officialInstagram": null,
+    "email": "enquiries@wedgewoodresidences.com",
+    "description": "Residences on Jalan Duta Kiara, by Mont Kiara.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.angkorcentury.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Angkor Century Resort & Spa",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Siem Reap",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Preah Norodom Sihamoni Street, Siem Reap",
+    "latitude": 13.3655283,
+    "longitude": 103.8568773,
+    "verificationUrl": "https://www.angkorcentury.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/256914209",
+    "website": "https://www.angkorcentury.com/",
+    "officialInstagram": null,
+    "email": "info@angkorcentury.com",
+    "description": "Resort hotel on Preah Norodom Sihamoni Street.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.shiningangkorboutiquehotel.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Shining Angkor Boutique Hotel",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Kok Chok",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "560 Group 1, Kok Chok Commune, Siem Reap",
+    "latitude": 13.3809828,
+    "longitude": 103.8603284,
+    "verificationUrl": "https://www.shiningangkorboutiquehotel.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/972652879",
+    "website": "https://www.shiningangkorboutiquehotel.com/",
+    "officialInstagram": null,
+    "email": "booking@shiningangkorboutiquehotel.com",
+    "description": "Boutique hotel in the Kok Chok area of Siem Reap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://grandvenuslaresidence.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Grand Venus La Residence",
+    "aliases": [],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Kouk Chak",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Wat Thmei, Kouk Chak, Siem Reap 17000",
+    "latitude": 13.3857511,
+    "longitude": 103.8556524,
+    "verificationUrl": "https://grandvenuslaresidence.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11246171730",
+    "website": "https://grandvenuslaresidence.com/",
+    "officialInstagram": null,
+    "email": "booking@grandvenuslaresidence.com",
+    "description": "Hotel in the Wat Thmei area of Siem Reap.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Siem Reap",
+    "url": "https://www.sidewalkneverdie.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Side Walk Never Die",
+    "aliases": [
+     "Sidewalk Never Die Hotel"
+    ],
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Taphul",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "Taphul Street, Taphul Village, Svay Dangkum, Siem Reap",
+    "latitude": 13.3603819,
+    "longitude": 103.8537189,
+    "verificationUrl": "https://www.sidewalkneverdie.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/332357122",
+    "website": "https://www.sidewalkneverdie.com/",
+    "officialInstagram": null,
+    "email": "reservation@sidewalkneverdie.com",
+    "description": "Small hotel on Taphul Street.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Phnom Penh",
+    "url": "https://ohanahotelpp.com/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Ohana Phnom Penh Palace Hotel",
+    "aliases": [
+     "Ohana Palace"
+    ],
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "timezone": "Asia/Phnom_Penh",
+    "area": "Daun Penh",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "discovery",
+    "address": "4&6 Street 148, Phsar Kandal, Phnom Penh 12204",
+    "latitude": 11.5695962,
+    "longitude": 104.9297234,
+    "verificationUrl": "https://ohanahotelpp.com/",
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/8345641793",
+    "website": "https://ohanahotelpp.com/",
+    "officialInstagram": null,
+    "email": "reservation@ohanahotelpp.com",
+    "description": "Hotel on Street 148 in the Daun Penh district.",
+    "confidence": "HIGH"
+   }
+  }
+ ]
+}

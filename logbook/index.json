@@ -1,3 +1,12 @@
 {
-  "steps": []
+  "steps": [
+    { "id": "pulse-departures", "date": "2026-12-31", "topic": "pulse",
+      "title": "Pulse now reads like an airport",
+      "body": "Six short tabs, each with a real end. Inside: World Departures, Pulse Market, Around the World, What's happening now and My Boarding Gate, just in time to follow 2027 arriving time zone by time zone.",
+      "link": { "href": "/guides", "label": "Open Pulse" } },
+    { "id": "nomadia-writes-first", "date": "2026-12-31", "topic": "app",
+      "title": "Nomadia writes first",
+      "body": "Members no longer have to think of opening a chat. Nomadia can send one short message in the app, one a day at most, and members can switch it off. It also answers everyday questions about the Passport, books and jobs.",
+      "link": { "href": "/nomadia", "label": "Meet Nomadia" } }
+  ]
 }

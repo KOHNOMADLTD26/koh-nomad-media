@@ -1,0 +1,570 @@
+{
+  "version": 1,
+  "command": "social_saved_sync",
+  "requestedBy": "Founder",
+  "generatedAt": "2027-01-01T01:01:02.000Z",
+  "items": [
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.nouvocityhotel.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Nouvo City",
+        "aliases": [
+          "Nouvo City Hotel"
+        ],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Banglamphu",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "2 Samsen Soi 2, Samsen Road, Phra Nakhon, Bangkok 10200",
+        "latitude": 13.7626053,
+        "longitude": 100.4992022,
+        "verificationUrl": "https://www.nouvocityhotel.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/206225402",
+        "website": "https://www.nouvocityhotel.com/",
+        "officialInstagram": null,
+        "email": "info@nouvocityhotel.com",
+        "description": "Hotel on Samsen Soi 2, near Banglamphu.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.the-victory.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Victory Bangkok Hotel",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Ratchathewi",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "35, 37, 39 Soi Sri Ayutthaya 12, Rangnam Road, Ratchathewi, Bangkok 10400",
+        "latitude": 13.7600961,
+        "longitude": 100.5370916,
+        "verificationUrl": "https://www.the-victory.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4187656800",
+        "website": "https://www.the-victory.com/",
+        "officialInstagram": null,
+        "email": "rm@the-victory.com",
+        "description": "Hotel off Rangnam Road in Ratchathewi.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://56hotel.com",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "56 Hotel (Sukhumvit 103)",
+        "aliases": [
+          "56 Hotel"
+        ],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Udom Suk",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "5 Udom Suk Road Soi 56, Bang Na, Bangkok 10260",
+        "latitude": 13.6772829,
+        "longitude": 100.6360598,
+        "verificationUrl": "https://56hotel.com",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11217357897",
+        "website": "https://56hotel.com",
+        "officialInstagram": null,
+        "email": "contact@56hotel.com",
+        "description": "Hotel on Udom Suk Soi 56 in Bang Na.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.thesiamhotel.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Siam",
+        "aliases": [
+          "The Siam Hotel"
+        ],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Dusit",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "3/2 Thanon Khao, Vachirapayabal, Dusit, Bangkok 10300",
+        "latitude": 13.7814475,
+        "longitude": 100.5053826,
+        "verificationUrl": "https://www.thesiamhotel.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/348424065",
+        "website": "https://www.thesiamhotel.com/",
+        "officialInstagram": null,
+        "email": "info@thesiamhotel.com",
+        "description": "Riverside-area hotel in the Dusit district.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://jamhostelbangkok.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Jam Hostel Bangkok",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Banglamphu",
+        "category": "hostel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "9 Phra Sumen Road, Chana Songkhram, Phra Nakhon, Bangkok 10200",
+        "latitude": 13.7633609,
+        "longitude": 100.4969294,
+        "verificationUrl": "https://jamhostelbangkok.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/204273318",
+        "website": "https://jamhostelbangkok.com/",
+        "officialInstagram": null,
+        "email": "info@jamhostelbangkok.com",
+        "description": "Hostel on Phra Sumen Road in the old town.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.movenpickbdmsbangkok.com/th/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Movenpick BDMS Wellness Resort Bangkok",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Ploenchit",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "2 Wireless Road, Lumpini, Pathum Wan, Bangkok 10330",
+        "latitude": 13.7474994,
+        "longitude": 100.5473942,
+        "verificationUrl": "https://www.movenpickbdmsbangkok.com/th/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/856384724",
+        "website": "https://www.movenpickbdmsbangkok.com/th/",
+        "officialInstagram": null,
+        "email": "resort.bdms.info@movenpick.com",
+        "description": "Wellness resort hotel on Wireless Road.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.samsenstreethotel.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Samsen Street Hotel",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Banglamphu",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "66 Soi Woraphong, Ban Phan Thom, Phra Nakhon, Bangkok 10200",
+        "latitude": 13.7636418,
+        "longitude": 100.5010048,
+        "verificationUrl": "https://www.samsenstreethotel.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/9555549317",
+        "website": "https://www.samsenstreethotel.com/",
+        "officialInstagram": null,
+        "email": "info@samsenstreethotel.com",
+        "description": "Hotel on Samsen Soi 6, in the old town.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.loylalong.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Loy La Long",
+        "aliases": [
+          "Loy La Long Hotel"
+        ],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Song Wat",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "1620/2 Songwat Road, Samphanthawong, Bangkok 10100",
+        "latitude": 13.7356329,
+        "longitude": 100.5103865,
+        "verificationUrl": "https://www.loylalong.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4792508822",
+        "website": "https://www.loylalong.com/",
+        "officialInstagram": null,
+        "email": "info@loylalong.com",
+        "description": "Small hotel on Songwat Road, inside the Patumkongka Temple grounds.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.siam-champss.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Siam Champs-Élyséesi",
+        "aliases": [
+          "Siam Champs Elyseesi"
+        ],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Old Town",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Bowon Niwet, Phra Nakhon, Bangkok 10200",
+        "latitude": 13.7556432,
+        "longitude": 100.5031448,
+        "verificationUrl": "https://www.siam-champss.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1525191965",
+        "website": "https://www.siam-champss.com/",
+        "officialInstagram": null,
+        "email": "rsvn@siam-champss.com",
+        "description": "Hotel on Ratchadamnoen Klang Avenue in the old town.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.mandarin-bkk.com",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Mandarin Hotel Bangkok",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Sam Yan",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "662 Rama IV Road, Bang Rak, Bangkok 10500",
+        "latitude": 13.7327277,
+        "longitude": 100.5264085,
+        "verificationUrl": "https://www.mandarin-bkk.com",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/356189821",
+        "website": "https://www.mandarin-bkk.com",
+        "officialInstagram": null,
+        "email": "mandarin@mandarin-bkk.com",
+        "description": "Hotel on Rama IV Road, near Sam Yan.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.princepalace.co.th/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Prince Palace Hotel",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bobae",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "488/800 Bobae Tower, Damrongrak Road, Pom Prap Sattru Phai, Bangkok 10100",
+        "latitude": 13.7543441,
+        "longitude": 100.5148204,
+        "verificationUrl": "https://www.princepalace.co.th/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/348988934",
+        "website": "https://www.princepalace.co.th/",
+        "officialInstagram": null,
+        "email": "info@princepalace.co.th",
+        "description": "Hotel at Bobae Tower on Damrongrak Road.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.s31hotel.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "S31 Sukhumvit",
+        "aliases": [
+          "S31 Sukhumvit Hotel"
+        ],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Phrom Phong",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "545 Sukhumvit 31, Khlong Toei Nuea, Watthana, Bangkok 10110",
+        "latitude": 13.7336241,
+        "longitude": 100.5658489,
+        "verificationUrl": "https://www.s31hotel.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/176195931",
+        "website": "https://www.s31hotel.com/",
+        "officialInstagram": null,
+        "email": "info@s31hotel.com",
+        "description": "Hotel at Sukhumvit Soi 31.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://sohotownhotel.com",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Soho Town",
+        "aliases": [
+          "Soho Town Hotel"
+        ],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Chinatown",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "113 Jalan Sultan, 50000 Kuala Lumpur",
+        "latitude": 3.1450282,
+        "longitude": 101.69871,
+        "verificationUrl": "https://sohotownhotel.com",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4280013143",
+        "website": "https://sohotownhotel.com",
+        "officialInstagram": null,
+        "email": "info@sohotownhotel.com",
+        "description": "Hotel on Jalan Sultan in Kuala Lumpur's Chinatown.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.hotelchinatown2.com",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "China Town 2",
+        "aliases": [
+          "Hotel China Town 2"
+        ],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Chinatown",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "70-72 Jalan Petaling, 50000 Kuala Lumpur",
+        "latitude": 3.1434895,
+        "longitude": 101.69788,
+        "verificationUrl": "https://www.hotelchinatown2.com",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11670883641",
+        "website": "https://www.hotelchinatown2.com",
+        "officialInstagram": null,
+        "email": "contact@hotelchinatown2.com",
+        "description": "Hotel on Petaling Street in Chinatown.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.seripacifichotel.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Hotel Seri Pacific",
+        "aliases": [
+          "Seri Pacific Hotel Kuala Lumpur"
+        ],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Chow Kit",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Jalan Putra, 50730 Kuala Lumpur",
+        "latitude": 3.1671671,
+        "longitude": 101.6920029,
+        "verificationUrl": "https://www.seripacifichotel.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/8534399383",
+        "website": "https://www.seripacifichotel.com/",
+        "officialInstagram": null,
+        "email": "resv@seripacific.com",
+        "description": "Hotel on Jalan Putra in Kuala Lumpur.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Phnom Penh",
+        "url": "https://theplantation.asia/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Plantation Urban Resort & Spa",
+        "aliases": [
+          "The Plantation"
+        ],
+        "city": "Phnom Penh",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Daun Penh",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "28 Street 184, Phnom Penh 12206",
+        "latitude": 11.5634253,
+        "longitude": 104.9270008,
+        "verificationUrl": "https://theplantation.asia/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4738935617",
+        "website": "https://theplantation.asia/",
+        "officialInstagram": null,
+        "email": "info@theplantation.asia",
+        "description": "Urban resort on Street 184 in central Phnom Penh.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Siem Reap",
+        "url": "https://ctahotelsiemreap.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Cheathata CTS Hotel",
+        "aliases": [
+          "CTA Hotel Siem Reap"
+        ],
+        "city": "Siem Reap",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Sok San Road",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Sok San Road, Steung Thmei, Siem Reap 17252",
+        "latitude": 13.355015,
+        "longitude": 103.8518157,
+        "verificationUrl": "https://ctahotelsiemreap.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3533020507",
+        "website": "https://ctahotelsiemreap.com/",
+        "officialInstagram": null,
+        "email": "res@ctaangkorhotel.com",
+        "description": "Hotel in the Sok San Road area of Siem Reap.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Siem Reap",
+        "url": "https://angkorhowardhotel.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Angkor Howard Hotel",
+        "aliases": [],
+        "city": "Siem Reap",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Airport Road",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "National Road 6 (Airport Road), Kaksekam Village, Siem Reap",
+        "latitude": 13.3818863,
+        "longitude": 103.8241234,
+        "verificationUrl": "https://angkorhowardhotel.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/567338359",
+        "website": "https://angkorhowardhotel.com/",
+        "officialInstagram": null,
+        "email": "info@angkorhoward.com",
+        "description": "Hotel on National Road 6 in Siem Reap.",
+        "confidence": "HIGH"
+      }
+    }
+  ]
+}

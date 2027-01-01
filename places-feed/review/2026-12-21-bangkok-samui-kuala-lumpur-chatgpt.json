@@ -1,0 +1,341 @@
+{
+  "version": 1,
+  "command": "social_saved_sync",
+  "requestedBy": "ChatGPT",
+  "generatedAt": "2026-12-21T07:56:05.031Z",
+  "items": [
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.mintworklounge.com/thonglor-soi-13-serviced-office/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Mint Work Lounge Thonglor Soi 13",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Watthana",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "283/39 and 283/41, Level 8, Homeplace Office Building, Thong Lo Soi 13, Watthana, Bangkok 10110",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.mintworklounge.com/thonglor-soi-13-serviced-office/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.mintworklounge.com/thonglor-soi-13-serviced-office/",
+        "email": "info@mintbangkok.com",
+        "officialInstagram": null,
+        "description": "The operator lists hot desks at this branch.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://mashmellow.co/coworking-space/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Mashmellow Ekkamai",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Watthana",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Park Avenue Home Office, 126/3 Sukhumvit Soi 63, between Ekkamai Soi 12 and 14, Watthana, Bangkok 10110",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.office-hub.com/th/properties/1263-soi-sukhumvit-63-ekkamai-12-14north-khlongton-watthana-bangkok-bangkok-a0vQg00000iJN4PIAW",
+        "coordinatesSourceUrl": null,
+        "website": "https://mashmellow.co/coworking-space/",
+        "email": "info@mashmellow.co",
+        "officialInstagram": null,
+        "description": "The operator advertises a shared workspace; the property listing identifies the street number.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://unionspace.co.th/coworking-workspace/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "UnionSPACE Suan Luang x Redd",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Suan Luang",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "866 Rama IX Road, Suan Luang, Bangkok 10250",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://unionspace.co.th/coworking-workspace/",
+        "coordinatesSourceUrl": null,
+        "website": "https://unionspace.co.th/coworking-workspace/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "The operator names this branch in its coworking network.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thirddesk.co/thailand/bangkok/bay-aree",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "BAY Aree",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Phaya Thai",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "111 Phahonyothin Soi 7, Sam Sen Nai, Phaya Thai, Bangkok 10400",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.bkkmenu.com/eat/directory/bayaree.html",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "A visitor reported laptop work; Wi-Fi and sockets remain unconfirmed.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.accea.com.my/location/amoda_building_imbi.php",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "ACCEA CAFÉ Amoda Building Imbi",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Bukit Bintang",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Mezzanine, Bangunan Amoda, 22 Jalan Imbi, Kuala Lumpur 55100",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.accea.com.my/location/amoda_building_imbi.php",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.accea.com.my/location/amoda_building_imbi.php",
+        "email": null,
+        "officialInstagram": null,
+        "description": "This ACCEA branch offers coworking desks and telework booths.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.accea.com.my/location/ansa_hotel_bukit_bintang.php",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "ACCEA CAFÉ ANSA Hotel Bukit Bintang",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Bukit Bintang",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "ANSA Hotel, 101 Jalan Bukit Bintang, Kuala Lumpur 55100",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://cafe.accea.com.my/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.accea.com.my/location/ansa_hotel_bukit_bintang.php",
+        "email": null,
+        "officialInstagram": null,
+        "description": "The operator’s coworking floor guide includes the ANSA branch.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.accea.com.my/location/uoa_wisma_centre_klcc.php",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "ACCEA CAFÉ UOA Wisma Centre KLCC",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "KLCC",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Unit 19A-02-01, Level 2, Business Suite, UOA Centre, 19 Jalan Pinang, Kuala Lumpur 50450",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://cafe.accea.com.my/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.accea.com.my/location/uoa_wisma_centre_klcc.php",
+        "email": null,
+        "officialInstagram": null,
+        "description": "The operator’s coworking floor guide includes the UOA Centre branch.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://thirddesk.co/malaysia/kuala-lumpur/outreach-coffee-bukit-bintang",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Outreach Coffee Bukit Bintang",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Bukit Bintang",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "1 Jalan Bukit Bintang, Kuala Lumpur 55100",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://linktr.ee/outreachcoffee",
+        "coordinatesSourceUrl": null,
+        "website": "https://linktr.ee/outreachcoffee",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor reports mention laptop work, Wi-Fi and charging points.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://thirddesk.co/malaysia/kuala-lumpur/papibu",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Papibu Alfa Bangsar",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Bangsar",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Retail Lobby, Alfa Bangsar at Lot 21, Jalan Tandok off Jalan Maarof, Bangsar, Kuala Lumpur 59100",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://jomyumcha.com/cafes/papibu",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "A visitor describes working from this lobby café; Wi-Fi and sockets are not confirmed.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://thirddesk.co/malaysia/kuala-lumpur/kafe-seni",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Kafe Seni",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Bangsar South",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "G-3, Novum, Jalan Kerinchi Kiri 2, Bangsar South, Kuala Lumpur 59200",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://rollinggrace.com/2026/12/09/cafes-in-bangsar-south/",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor reports mention working here, Wi-Fi and a quiet room; sockets are not confirmed.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://thirddesk.co/thailand/koh-samui/aelndrin-khaef-aeond-okh-ewirkhkingseps",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Landrein Cafe & Co-Working",
+        "aliases": [
+          "Landrein Cafe Samui",
+          "แลนดรีน คาเฟ่ แอนด์ โค-เวิร์คกิ้งสเปซ"
+        ],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bo Phut",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "2/1 Moo 6, Bo Phut, Koh Samui, Surat Thani 84320",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.samuiall.com/landrein-cafe-and-co-working-space",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "The business lists itself as a café and coworking space; visitors report working here with Wi-Fi.",
+        "confidence": "MEDIUM"
+      }
+    }
+  ]
+}

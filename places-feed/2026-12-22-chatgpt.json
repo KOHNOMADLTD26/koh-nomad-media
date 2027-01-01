@@ -159,39 +159,6 @@
         "description": "Penh House offers meeting space on Street 240 and a rooftop restaurant beside the pool.",
         "confidence": "HIGH"
       }
-    },
-    {
-      "source": {
-        "platform": "other",
-        "collection": "Phnom Penh",
-        "url": "https://ohanahotelpp.com/contact-us/",
-        "creator": null,
-        "postKind": "OTHER"
-      },
-      "candidate": {
-        "name": "Ohana Phnom Penh Palace Hotel",
-        "aliases": [
-          "The Ohana Phnom Penh Palace Hotel",
-          "Ohana Hotel Phnom Penh"
-        ],
-        "city": "Phnom Penh",
-        "country": "Cambodia",
-        "timezone": "Asia/Phnom_Penh",
-        "area": "Phsar Kandal",
-        "category": "hotel",
-        "mode": "WORK",
-        "track": "extraordinary",
-        "address": "4 & 6 Street 148, Phsar Kandal, Phnom Penh, Cambodia",
-        "latitude": 11.5695962,
-        "longitude": 104.9297234,
-        "verificationUrl": "https://ohanahotelpp.com/meetings-and-events/",
-        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/8345641793",
-        "website": "https://ohanahotelpp.com/",
-        "officialInstagram": null,
-        "email": "reservation@ohanahotelpp.com",
-        "description": "Ohana Phnom Penh Palace Hotel occupies numbers 4 and 6 on Street 148 in Phsar Kandal. The hotel hosts meetings and events.",
-        "confidence": "HIGH"
-      }
     }
   ]
 }

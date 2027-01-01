@@ -1,0 +1,218 @@
+{
+  "version": 1,
+  "command": "social_saved_sync",
+  "requestedBy": "ChatGPT",
+  "generatedAt": "2026-12-18T07:24:42.756Z",
+  "items": [
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://vichspace.co/en/home/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "VichSpace Café and Co-Working",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Hua Mak",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "6/4 Hua Mak Road, Hua Mak, Bang Kapi, Bangkok 10240",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://vichspace.co/en/home/",
+        "coordinatesSourceUrl": null,
+        "website": "https://vichspace.co/en/home/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "The operator offers a café and dedicated coworking facilities.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.servcorp.co.th/en/coworking/locations/bangkok/dusit-central-park/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Servcorp Dusit Central Park",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Si Lom",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Level 35, Dusit Central Park, 92 Rama IV Road, Si Lom, Bang Rak, Bangkok 10500",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.servcorp.co.th/en/coworking/locations/bangkok/dusit-central-park/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.servcorp.co.th/en/coworking/locations/bangkok/dusit-central-park/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Servcorp lists shared workspaces and private phone booths; distinct from the mall cafés.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.servcorp.co.th/en/coworking/locations/bangkok/the-offices-at-centralworld/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Servcorp The Offices at CentralWorld",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Pathum Wan",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Level 29, The Offices at CentralWorld, 999/9 Rama I Road, Pathum Wan, Bangkok 10330",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.servcorp.co.th/en/coworking/locations/bangkok/the-offices-at-centralworld/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.servcorp.co.th/en/coworking/locations/bangkok/the-offices-at-centralworld/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Servcorp offers coworking on level 29, distinct from the ground-floor Common Ground listing.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.servcorp.co.th/en/coworking/locations/bangkok/park-ventures-ecoplex/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Servcorp Park Ventures Ecoplex",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Lumphini",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Level 18, Park Ventures Ecoplex, 57 Wireless Road, Lumphini, Pathum Wan, Bangkok 10330",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.servcorp.co.th/en/coworking/locations/bangkok/park-ventures-ecoplex/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.servcorp.co.th/en/coworking/locations/bangkok/park-ventures-ecoplex/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Shared desks and meeting rooms near Phloen Chit BTS.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.servcorp.co.th/en/coworking/locations/bangkok/mercury-tower/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Servcorp Mercury Tower",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Lumphini",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Level 11, Mercury Tower, 540 Ploenchit Road, Lumphini, Pathum Wan, Bangkok 10330",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.servcorp.co.th/en/coworking/locations/bangkok/mercury-tower/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.servcorp.co.th/en/coworking/locations/bangkok/mercury-tower/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Servcorp advertises flexible shared workspaces and meeting facilities.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.servcorp.com.my/en/coworking/locations/kuala-lumpur/ilham-tower/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Servcorp Ilham Tower",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "KLCC",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Level 33, Ilham Tower, 8 Jalan Binjai, Kuala Lumpur 50450",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.servcorp.com.my/en/coworking/locations/kuala-lumpur/ilham-tower/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.servcorp.com.my/en/coworking/locations/kuala-lumpur/ilham-tower/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Shared workspace with Wi-Fi and meeting rooms near Ampang Park.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.regus.com/ms/my/pudu-ulu/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Regus Crowne Plaza Kuala Lumpur",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "KLCC",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Crowne Plaza KL, No. 22 Menara 8, Jalan Yap Kwan Seng, Kuala Lumpur 50450",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/ms/my/pudu-ulu/coworking",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/ms/my/pudu-ulu/coworking",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Regus lists a coworking desk at this location; confirm short stays before publication.",
+        "confidence": "HIGH"
+      }
+    }
+  ]
+}

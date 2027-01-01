@@ -1,0 +1,66 @@
+{
+ "slug": "news-2027-01-02-aura-2027-intention-planner",
+ "published": "2027-01-02",
+ "reviewed": "2 January 2027",
+ "title": "AURA 2027: an intention planner, and a free 7-day notebook to start",
+ "description": "AURA by KOH NOMAD: a free 15-page notebook for the New Year, and a dated 2027 planner built on four steps: Arrive, Uncover, Rehearse, Act.",
+ "intro": "A new year invites big lists. AURA starts smaller: one intention, and one step you can take today. The collection has two parts, a free notebook to try the practice for a week and a full planner for the year. Both are for reflection. They are not therapy or financial advice, and they promise no result.",
+ "image": "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/aura-2027/planner/slide-01.jpg",
+ "sections": [
+  {
+   "heading": "Start free: 7 Days of Intention",
+   "paragraphs": [
+    "A 15-page PDF with one page a day and about ten quiet minutes each time. You choose one word for the year, then move through seven days: Arrive, Choose, Question, Notice, Dare, Rest and Share.",
+    "The pages have numbers, not dates, so you can start any day. You can type in the boxes in most PDF readers, write with a stylus or print it. There is no account, no card and no e-mail, and your answers stay in your own copy."
+   ],
+   "links": [
+    {
+     "label": "Download the free notebook",
+     "href": "/aura"
+    }
+   ]
+  },
+  {
+   "heading": "The AURA method",
+   "paragraphs": [
+    "Four steps, always in the same order. Arrive: notice where you are. Uncover: find what you really want. Rehearse: live it once in your mind, including what could get in the way. Act: take one step small enough to finish before tonight.",
+    "The same four steps come back every day, week, month, season and year, so the planner asks for five minutes on a normal day and one evening for the year."
+   ]
+  },
+  {
+   "heading": "Inside AURA 2027 \u00b7 The Intention Planner",
+   "paragraphs": [
+    "A theme for each month (January is Clarity), 52 dated weeks where each day fits on one line with your plans, one step and one thing you are grateful for, nine goals with 81 small steps, a 100-day challenge and a guided visualisation.",
+    "You receive three PDFs for one purchase: an interactive version of 188 pages, where you tap a month and then a date to open its week, and two printable versions of 192 pages in A4 and US Letter. It is a digital download: nothing is shipped, and it does not sync with a calendar."
+   ],
+   "links": [
+    {
+     "label": "See the planner",
+     "href": "/aura-2027"
+    }
+   ]
+  },
+  {
+   "heading": "Price",
+   "paragraphs": [
+    "The launch price is $11.11 until 31 January 2027. From 1 February 2027 the planner costs $22.22. Payment is by Stripe and the files open right after."
+   ]
+  }
+ ],
+ "checklist": [
+  "Download the free notebook",
+  "Choose one word for 2027",
+  "Take today's small step",
+  "Open the planner when you want the whole year"
+ ],
+ "sources": [
+  {
+   "label": "KOH NOMAD \u2013 AURA 7 Days of Intention",
+   "href": "https://koh-nomad.app/aura"
+  },
+  {
+   "label": "KOH NOMAD \u2013 AURA 2027 The Intention Planner",
+   "href": "https://koh-nomad.app/aura-2027"
+  }
+ ]
+}

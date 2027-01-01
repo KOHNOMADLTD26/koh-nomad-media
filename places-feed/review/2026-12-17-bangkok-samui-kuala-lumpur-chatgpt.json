@@ -1,0 +1,218 @@
+{
+  "version": 1,
+  "command": "social_saved_sync",
+  "requestedBy": "ChatGPT",
+  "generatedAt": "2026-12-17T07:21:24.497Z",
+  "items": [
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://explore.upflex.com/workspace/88589/regus-bangkok-bhiraj-tower/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Regus Bhiraj Tower at EmQuartier",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Phrom Phong",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Level 30, Bhiraj Tower at EmQuartier, 689 Sukhumvit Road, Watthana, Bangkok 10110",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://explore.upflex.com/workspace/88589/regus-bangkok-bhiraj-tower/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/th/bangkok/office-space",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Flexible workspace and meeting rooms at EmQuartier.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://property.jll.co.th/en-th/listings/regus-bhiraj-tower-at-bitec-level-23-bhiraj-tower-at-bitec-4345-sukhumvit-road-bangna-tai",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Regus Bhiraj Tower at BITEC",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bang Na",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Level 23, Bhiraj Tower at BITEC, 4345 Sukhumvit Road, Bang Na, Bangkok 10260",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://property.jll.co.th/en-th/listings/regus-bhiraj-tower-at-bitec-level-23-bhiraj-tower-at-bitec-4345-sukhumvit-road-bangna-tai",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/th/bangkok/office-space",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Flexible workspaces at BITEC, distinct from the EmQuartier branch.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://thirddesk.co/thailand/koh-samui/flo-coffee-roaster-chaweng",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Flo Coffee Roaster Chaweng",
+        "aliases": [],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bo Phut",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "33/1, Bo Phut, Koh Samui, Surat Thani 84320",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/koh-samui/flo-coffee-roaster-chaweng",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Nomad Coffee Club reports Wi-Fi and laptop use in Chaweng; confirm the café’s current policy. Distinct from Bangrak.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.wework.com/buildings/equatorial-plaza--kuala-lumpur",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "WeWork Equatorial Plaza",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Golden Triangle",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Equatorial Plaza, Jalan Sultan Ismail, Kuala Lumpur 50250",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.wework.com/buildings/equatorial-plaza--kuala-lumpur",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.wework.com/buildings/equatorial-plaza--kuala-lumpur",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Operator lists coworking and meeting space at Equatorial Plaza.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.wework.com/buildings/mercu-2--kuala-lumpur",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "WeWork Mercu 2",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "KL Eco City",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Level 40, Mercu 2, 3 Jalan Bangsar, KL Eco City, Kuala Lumpur 59200",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.wework.com/buildings/mercu-2--kuala-lumpur",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.wework.com/buildings/mercu-2--kuala-lumpur",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Coworking floors in Mercu 2, separate from nearby providers.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://infinity8.com.my/locations/mytown",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "INFINITY8 MyTOWN",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Cochrane",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "L3-023, MyTOWN Shopping Centre, 6 Jalan Cochrane, Kuala Lumpur 55100",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://infinity8.com.my/locations/mytown",
+        "coordinatesSourceUrl": null,
+        "website": "https://infinity8.com.my/locations/mytown",
+        "email": "infosales@infinity8.com.my",
+        "officialInstagram": null,
+        "description": "Shared workspace in MyTOWN Shopping Centre.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://infinity8.com.my/locations/reserve-mid-valley-southpoint",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "INFINITY8 Reserve Mid Valley Southpoint",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Mid Valley City",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Level 28, Menara Southpoint, Medan Syed Putra Selatan, Kuala Lumpur 59200",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://infinity8.com.my/locations/reserve-mid-valley-southpoint",
+        "coordinatesSourceUrl": null,
+        "website": "https://infinity8.com.my/locations/reserve-mid-valley-southpoint",
+        "email": "infosales.05@infinity8.com.my",
+        "officialInstagram": null,
+        "description": "Coworking at Southpoint, not the TRX branch.",
+        "confidence": "HIGH"
+      }
+    }
+  ]
+}

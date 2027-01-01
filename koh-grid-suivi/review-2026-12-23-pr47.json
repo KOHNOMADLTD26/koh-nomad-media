@@ -1,0 +1,303 @@
+{
+  "checkedAt": "2026-12-23T00:26:55Z",
+  "previousHead": "4b0196180fb2df23c88f6f641ac9bea0e70970e8",
+  "active": false,
+  "osm": "https://download.geofabrik.de/asia/cambodia/cambodia-latest.osm.pbf",
+  "timestamp": "2026-12-22T21:21:12Z",
+  "proof": [
+    {
+      "name": "Angkor Land Urban Boutique",
+      "contact": "https://angkorland.org/contact/",
+      "osm": "https://www.openstreetmap.org/node/4716745923",
+      "geometry": "node",
+      "workChecked": "https://angkorland.org/meetings-events/",
+      "decision": "Loan SiemReap en name:en, identité à confirmer",
+      "deferred": {
+        "source": {
+          "platform": "other",
+          "collection": "Siem Reap",
+          "url": "https://angkorland.org/contact/",
+          "creator": null,
+          "postKind": "OTHER"
+        },
+        "candidate": {
+          "name": "Angkor Land Urban Boutique",
+          "aliases": [
+            "Angkor Land"
+          ],
+          "city": "Siem Reap",
+          "country": "Cambodia",
+          "timezone": "Asia/Phnom_Penh",
+          "area": "Ta Phul",
+          "category": "hotel",
+          "mode": "WORK",
+          "track": "extraordinary",
+          "address": "Ta Phul Road, Ta Phul Village, Sangkat Svay Dangkum, Siem Reap, Cambodia",
+          "latitude": null,
+          "longitude": null,
+          "verificationUrl": "https://angkorland.org/contact/",
+          "coordinatesSourceUrl": null,
+          "website": "https://angkorland.org/",
+          "officialInstagram": null,
+          "email": "sales@angkorland.org",
+          "description": "This gallery hotel near Pub Street handles group stays and meeting requests through its sales team.",
+          "confidence": "HIGH"
+        }
+      },
+      "emailSeenOnOfficialPages": true,
+      "osmCheck": {
+        "label": "Loan SiemReap",
+        "latitude": 13.3624176,
+        "longitude": 103.854057,
+        "matchesDraft": false
+      }
+    },
+    {
+      "name": "The Grange Siem Reap",
+      "contact": "https://grangesiemreap.com/contact-us/",
+      "osm": null,
+      "geometry": null,
+      "workChecked": "https://www.grangesiemreap.com/",
+      "decision": "Pas de point OSM attribuable avec certitude",
+      "deferred": {
+        "source": {
+          "platform": "other",
+          "collection": "Siem Reap",
+          "url": "https://grangesiemreap.com/contact-us/",
+          "creator": null,
+          "postKind": "OTHER"
+        },
+        "candidate": {
+          "name": "The Grange Siem Reap",
+          "aliases": [
+            "Grange Siem Reap"
+          ],
+          "city": "Siem Reap",
+          "country": "Cambodia",
+          "timezone": "Asia/Phnom_Penh",
+          "area": "Bakheng Road",
+          "category": "hotel",
+          "mode": "WORK",
+          "track": "extraordinary",
+          "address": "Bakheng Road, Siem Reap, Cambodia",
+          "latitude": null,
+          "longitude": null,
+          "verificationUrl": "https://grangesiemreap.com/contact-us/",
+          "coordinatesSourceUrl": null,
+          "website": "https://grangesiemreap.com/",
+          "officialInstagram": null,
+          "email": "info@grange-siemreap.com",
+          "description": "The Grange offers air-conditioned rooms with high-speed Wi-Fi on Bakheng Road.",
+          "confidence": "HIGH"
+        }
+      },
+      "emailSeenOnOfficialPages": true
+    },
+    {
+      "name": "King Rock Boutique Hotel",
+      "contact": "https://www.kingrockboutique.com/contact.html",
+      "osm": "https://www.openstreetmap.org/way/504916458",
+      "geometry": "bbox center",
+      "workChecked": "https://www.kingrockresidence.com/facilities/meeting-event.html",
+      "decision": "Salle confirmée pour le complexe Boutique Hotel & Residence. Le bâtiment OSM désigne Hotel and SPA. Confirmer le bâtiment exact avant activation.",
+      "deferred": {
+        "source": {
+          "platform": "other",
+          "collection": "Siem Reap",
+          "url": "https://www.kingrockboutique.com/contact.html",
+          "creator": null,
+          "postKind": "OTHER"
+        },
+        "candidate": {
+          "name": "King Rock Boutique Hotel",
+          "aliases": [],
+          "city": "Siem Reap",
+          "country": "Cambodia",
+          "timezone": "Asia/Phnom_Penh",
+          "area": "Sala Kamreuk",
+          "category": "hotel",
+          "mode": "WORK",
+          "track": "extraordinary",
+          "address": "Wat Damnak Road, Sala Kamreuk Commune, Siem Reap, Cambodia",
+          "latitude": null,
+          "longitude": null,
+          "verificationUrl": "https://www.kingrockresidence.com/facilities/meeting-event.html",
+          "coordinatesSourceUrl": null,
+          "website": "https://www.kingrockboutique.com/",
+          "officialInstagram": null,
+          "email": "info@kingrockboutique.com",
+          "description": "The King Rock complex on Wat Damnak Road offers meeting facilities for groups of 35 to 40 people.",
+          "confidence": "HIGH"
+        }
+      },
+      "emailSeenOnOfficialPages": true,
+      "osmCheck": {
+        "label": "King Rock Hotel and SPA",
+        "latitude": 13.35079215,
+        "longitude": 103.85609695,
+        "matchesDraft": false
+      }
+    },
+    {
+      "name": "Savada Angkor Boutique Hotel",
+      "contact": "https://www.savadaangkor.com/contact-us.html",
+      "osm": null,
+      "geometry": null,
+      "workChecked": "https://www.savadaangkor.com/",
+      "decision": "Pas de point OSM attribuable avec certitude",
+      "deferred": {
+        "source": {
+          "platform": "other",
+          "collection": "Siem Reap",
+          "url": "https://www.savadaangkor.com/contact-us.html",
+          "creator": null,
+          "postKind": "OTHER"
+        },
+        "candidate": {
+          "name": "Savada Angkor Boutique Hotel",
+          "aliases": [
+            "Savada Angkor Hotel"
+          ],
+          "city": "Siem Reap",
+          "country": "Cambodia",
+          "timezone": "Asia/Phnom_Penh",
+          "area": "Sala Kamroek",
+          "category": "hotel",
+          "mode": "WORK",
+          "track": "extraordinary",
+          "address": "St. 10 Makara, Chun Lung, Sala Kamroek 17254, Siem Reap, Cambodia",
+          "latitude": null,
+          "longitude": null,
+          "verificationUrl": "https://www.savadaangkor.com/contact-us.html",
+          "coordinatesSourceUrl": null,
+          "website": "https://www.savadaangkor.com/",
+          "officialInstagram": null,
+          "email": "info@savadaangkor.com",
+          "description": "A boutique hotel with a swimming pool on 10 Makara Street in the Chun Lung area.",
+          "confidence": "HIGH"
+        }
+      },
+      "emailSeenOnOfficialPages": true
+    },
+    {
+      "name": "Palace Gate Hotel & Residence by EHM",
+      "contact": "https://palacegateapp.com/meeting-space/",
+      "osm": "https://www.openstreetmap.org/node/5453788624",
+      "geometry": "node",
+      "workChecked": "https://palacegateapp.com/meeting-space/",
+      "decision": "GPS + WORK, contrôles Radar en attente",
+      "emailSeenOnOfficialPages": true,
+      "osmCheck": {
+        "label": "Palace Gate Hotel & Residence",
+        "latitude": 11.5584437,
+        "longitude": 104.9315412,
+        "matchesDraft": true
+      }
+    },
+    {
+      "name": "Patio Hotel & Urban Resort",
+      "contact": "https://patio-hotel.com/map-contact-us.php",
+      "osm": "https://www.openstreetmap.org/way/373415419",
+      "geometry": "bbox center",
+      "workChecked": "https://patio-hotel.com/facilities.php",
+      "decision": "GPS + WORK, contrôles Radar en attente",
+      "emailSeenOnOfficialPages": true,
+      "osmCheck": {
+        "label": "Patio",
+        "latitude": 11.5544493,
+        "longitude": 104.92681695,
+        "matchesDraft": true
+      }
+    },
+    {
+      "name": "Aquarius Hotel & Urban Resort",
+      "contact": "https://www.aquariushotel.asia/en/home/location",
+      "osm": "https://www.openstreetmap.org/node/4320846092",
+      "geometry": "node",
+      "workChecked": "https://www.aquariushotel.asia/en/home/meetingroom",
+      "decision": "GPS + WORK, contrôles Radar en attente",
+      "emailSeenOnOfficialPages": true,
+      "osmCheck": {
+        "label": "Aquarius Hotel & Urban Resort",
+        "latitude": 11.5594717,
+        "longitude": 104.9264786,
+        "matchesDraft": true
+      }
+    },
+    {
+      "name": "Arison Hotel",
+      "contact": "https://www.arisonhotel.com/contact-us/",
+      "osm": null,
+      "geometry": null,
+      "workChecked": "https://www.arisonhotel.com/",
+      "decision": "Pas de point OSM attribuable avec certitude",
+      "deferred": {
+        "source": {
+          "platform": "other",
+          "collection": "Phnom Penh",
+          "url": "https://www.arisonhotel.com/contact-us/",
+          "creator": null,
+          "postKind": "OTHER"
+        },
+        "candidate": {
+          "name": "Arison Hotel",
+          "aliases": [],
+          "city": "Phnom Penh",
+          "country": "Cambodia",
+          "timezone": "Asia/Phnom_Penh",
+          "area": "Boeng Keng Kang Ti Muoy",
+          "category": "hotel",
+          "mode": "WORK",
+          "track": "extraordinary",
+          "address": "No. 8B, Street 278, Boeng Keng Kang Ti Muoy, Boeng Keng Kang, Phnom Penh, Cambodia",
+          "latitude": null,
+          "longitude": null,
+          "verificationUrl": "https://www.arisonhotel.com/contact-us/",
+          "coordinatesSourceUrl": null,
+          "website": "https://www.arisonhotel.com/",
+          "officialInstagram": null,
+          "email": "info@arisonhotel.com",
+          "description": "Arison Hotel welcomes business and leisure travellers on Street 278 in Boeng Keng Kang.",
+          "confidence": "HIGH"
+        }
+      },
+      "emailSeenOnOfficialPages": true
+    },
+    {
+      "name": "HM Grand Central Hotel",
+      "contact": "https://hmgrandcentralhotel.com/contact/",
+      "osm": "https://www.openstreetmap.org/node/6461420628",
+      "geometry": "node",
+      "workChecked": "https://hmgrandcentralhotel.com/about-us/",
+      "decision": "GPS + WORK, contrôles Radar en attente",
+      "emailSeenOnOfficialPages": true,
+      "osmCheck": {
+        "label": "HM Grand Central Hotel",
+        "latitude": 11.5611167,
+        "longitude": 104.9227754,
+        "matchesDraft": true
+      }
+    },
+    {
+      "name": "Central Mansions",
+      "contact": "https://www.centralmansions.com/",
+      "osm": "https://www.openstreetmap.org/node/3296461023",
+      "geometry": "node",
+      "workChecked": "https://www.centralmansions.com/",
+      "decision": "GPS + WORK, contrôles Radar en attente",
+      "emailSeenOnOfficialPages": true,
+      "osmCheck": {
+        "label": "Central Mansions",
+        "latitude": 11.5740646,
+        "longitude": 104.9192755,
+        "matchesDraft": true
+      }
+    }
+  ],
+  "recheck": {
+    "date": "2026-12-24",
+    "osmTimestamp": "2026-12-23T21:21:27Z",
+    "previousHead": "681d4eeabd3ca2f71140eede0053561dd32124cb",
+    "method": "Lecture des pages officielles, comparaison adresse e-mail et recherche OSM par noms, variantes et type tourism à Siem Reap et Phnom Penh. Aucun changement d’index ni publication."
+  }
+}

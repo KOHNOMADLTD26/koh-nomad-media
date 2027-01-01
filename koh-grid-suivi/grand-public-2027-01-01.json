@@ -1,0 +1,19 @@
+{
+  "date": "2027-01-01",
+  "active": false,
+  "auto": false,
+  "records": [
+    {
+      "name": "Baan Tanwa",
+      "city": "Bangkok",
+      "address": "81 Vibhavadi Rangsit 16/35 Alley, Ratchadaphisek, Din Daeng, Bangkok 10400",
+      "source": "https://baantanwa.com/",
+      "publicBusinessMailbox": "artisan.kim@gmail.com",
+      "latitude": 13.797956,
+      "longitude": 100.5716967,
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12522368802",
+      "status": "EMAIL_PUBLIC_GRAND_PUBLIC",
+      "reason": "Rubrique Email officielle de l’hôtel. Bureau en chambre et Wi-Fi. Jamais de prospection automatique ni de transmission."
+    }
+  ]
+}

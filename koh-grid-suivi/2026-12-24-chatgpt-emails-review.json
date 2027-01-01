@@ -1,0 +1,2130 @@
+{
+  "date": "2026-12-24",
+  "target": 30,
+  "officialEmailsFound": 16,
+  "initialDistinctBacklogIdentitiesSearched": 175,
+  "existingOsmPinsToRecheck": 3,
+  "missingOsmPins": 13,
+  "notImported": true,
+  "notes": [
+    "Read issue 496 and plan-du-jour before starting. Official sources read for 16 unique professional mailboxes, no personal webmail. No new e-mail has been sent. All 16 checked for exact duplicates across the indexed feed, but live Radar/HOLD/refusal/suppression and public pages were not verified in this turn; no index change, no auto merge.",
+    "Original candidate name, city, address and existing GPS copied from matching prior lot; no invented coordinates. LOKL mailbox published on an old official menu and corroborated by current search listings: recheck before dispatch. Parent-company contacts (Ksana, Pinki, Palette, Kurasu, JustCo, Kopenhagen, Enosta) are shared; never send to another branch if already contacted. Goal not fully achieved.",
+    "Excluded examples: Pokok shares hello@brickhouse.my with already contacted Ginger; Lachér already in feed; Java original Sihanouk address and Backyard original address no longer match operator's listing; Maison Kayser address differs; VCR page displays a different mailbox label from mailto; Sauce Coffee only on official Linktree; COSI Café 247 address differs; no source-confirmed OSM lookup available. Some search-result names may be misleading; never treat search-hit addresses as verified."
+  ],
+  "verifiedContacts": [
+    {
+      "name": "Breakfast Thieves",
+      "city": "Kuala Lumpur",
+      "address": "29-5 Jalan Riong, Bangsar, 59100 Kuala Lumpur",
+      "email": "kl@breakfastthieves.com",
+      "officialSource": "https://www.breakfastthieves.com/",
+      "sourceBatch": "2026-12-20-osm-pins",
+      "status": "OFFICIAL_EMAIL_EXISTING_OSM_PIN_RECHECK_REQUIRED",
+      "reason": "Existing OSM node and coordinates copied from prior batch; direct OSM blocked on 24 December; check live Radar, suppressions and page before release."
+    },
+    {
+      "name": "Ksana Central Park",
+      "city": "Bangkok",
+      "address": "4F Central Park, Rama IV Road, Silom, Bang Rak, Bangkok 10500",
+      "email": "info@ksanamatcha.com",
+      "officialSource": "https://www.ksanamatcha.com/",
+      "sourceBatch": "2026-11-22-work-places",
+      "status": "OFFICIAL_EMAIL_PIN_REQUIRED",
+      "reason": "Official business mailbox published; no OSM pin in indexed lots; obtain one and check live Radar before release."
+    },
+    {
+      "name": "LOKL Coffee Co",
+      "city": "Kuala Lumpur",
+      "address": "30 Jalan Tun H.S. Lee, 50000 Kuala Lumpur",
+      "email": "eat@loklcoffee.com",
+      "officialSource": "https://loklcoffee.com/wp-content/uploads/2018/08/LOKL-Menu_Lunch_3105.pdf",
+      "sourceBatch": "2026-12-20-osm-pins",
+      "status": "OFFICIAL_EMAIL_EXISTING_OSM_PIN_RECHECK_REQUIRED",
+      "reason": "Existing OSM node and coordinates copied from prior batch; direct OSM blocked on 24 December; check live Radar, suppressions and page before release."
+    },
+    {
+      "name": "The Bean Embassy",
+      "city": "Siem Reap",
+      "address": "52 Chocolate Road, off Sala Kamreuk Market, Wat Damnak Village, Siem Reap, Cambodia",
+      "email": "orders@thebeanembassy.com",
+      "officialSource": "https://thebeanembassy.com/contact/",
+      "sourceBatch": "2026-12-07-cambodia",
+      "status": "OFFICIAL_EMAIL_PIN_REQUIRED",
+      "reason": "Official business mailbox published; no OSM pin in indexed lots; obtain one and check live Radar before release."
+    },
+    {
+      "name": "Kopenhagen Coffee Mont Kiara",
+      "city": "Kuala Lumpur",
+      "address": "Shoplot 7, Vista Kiara, Jalan Kiara 3, Mont Kiara, 50480 Kuala Lumpur",
+      "email": "retail@kopenhagencoffee.com",
+      "officialSource": "https://www.kopenhagencoffee.com/pages/contact-us",
+      "sourceBatch": "2026-12-07-kuala-lumpur",
+      "status": "OFFICIAL_EMAIL_PIN_REQUIRED",
+      "reason": "Official business mailbox published; no OSM pin in indexed lots; obtain one and check live Radar before release."
+    },
+    {
+      "name": "Doña Bakehouse",
+      "city": "Kuala Lumpur",
+      "address": "L1-01, TSLAW Tower, 39 Jalan Kamuning, Imbi, 55100 Kuala Lumpur",
+      "email": "connect@donabakehouse.com",
+      "officialSource": "https://donabakehouse.com/",
+      "sourceBatch": "2026-12-20-osm-pins",
+      "status": "OFFICIAL_EMAIL_EXISTING_OSM_PIN_RECHECK_REQUIRED",
+      "reason": "Existing OSM node and coordinates copied from prior batch; direct OSM blocked on 24 December; check live Radar, suppressions and page before release."
+    },
+    {
+      "name": "Mukha",
+      "city": "Kuala Lumpur",
+      "address": "15, Lorong Rahim Kajai 13, Taman Tun Dr Ismail, 60000 Kuala Lumpur",
+      "email": "info@mukha.com.my",
+      "officialSource": "https://home.mukha.com.my/faqs/",
+      "sourceBatch": "2026-12-07-kuala-lumpur",
+      "status": "OFFICIAL_EMAIL_PIN_REQUIRED",
+      "reason": "Official business mailbox published; no OSM pin in indexed lots; obtain one and check live Radar before release."
+    },
+    {
+      "name": "Pinki's Deli",
+      "city": "Bangkok",
+      "address": "Room 108, 1st floor, 7/1 Soi Sukhumvit 63, Khlong Tan Nuea, Watthana, Bangkok 10110",
+      "email": "office@thesideproject.studio",
+      "officialSource": "https://www.thesideproject.studio/",
+      "sourceBatch": "2026-12-08-batch-7",
+      "status": "OFFICIAL_EMAIL_PIN_REQUIRED",
+      "reason": "Official business mailbox published; no OSM pin in indexed lots; obtain one and check live Radar before release."
+    },
+    {
+      "name": "Greenlight Cafe",
+      "city": "Koh Samui",
+      "address": "3/28 Moo 1, Fisherman's Village, Bo Phut, Ko Samui, Surat Thani 84320",
+      "email": "admin@greenlightsamui.com",
+      "officialSource": "https://greenlightsamui.com/contact/",
+      "sourceBatch": "2026-12-08-batch-7",
+      "status": "OFFICIAL_EMAIL_PIN_REQUIRED",
+      "reason": "Official business mailbox published; no OSM pin in indexed lots; obtain one and check live Radar before release."
+    },
+    {
+      "name": "The Jungle Club",
+      "city": "Koh Samui",
+      "address": "44/11 Soi Panyadee, Bo Phut, Ko Samui, Surat Thani 84320",
+      "email": "reception@jungleclubsamui.com",
+      "officialSource": "https://www.jungleclubsamui.com/contact/",
+      "sourceBatch": "2026-12-08-five-cities",
+      "status": "OFFICIAL_EMAIL_PIN_REQUIRED",
+      "reason": "Official business mailbox published; no OSM pin in indexed lots; obtain one and check live Radar before release."
+    },
+    {
+      "name": "Palette Cafe & Studio",
+      "city": "Koh Samui",
+      "address": "Anantara Lawana Koh Samui Resort, 92/1 Moo 2, Bo Phut, Ko Samui, Surat Thani 84320",
+      "email": "lawanasamui@anantara.com",
+      "officialSource": "https://www.anantara.com/uploads/minor/anantara/documents/anantara-lawana-koh-samui-resort/hotel-info/anantara_lawana_factsheet_august23.pdf#page=32",
+      "sourceBatch": "2026-12-08-five-cities",
+      "status": "OFFICIAL_EMAIL_PIN_REQUIRED",
+      "reason": "Official business mailbox published; no OSM pin in indexed lots; obtain one and check live Radar before release."
+    },
+    {
+      "name": "Kurasu Thonglor",
+      "city": "Bangkok",
+      "address": "1109/2 Sukhumvit 57 Road, Khlong Tan Nuea, Watthana, Bangkok 10110",
+      "email": "bkk@kurasu.kyoto",
+      "officialSource": "https://kurasubkk.com/",
+      "sourceBatch": "2026-12-09-batch-8",
+      "status": "OFFICIAL_EMAIL_PIN_REQUIRED",
+      "reason": "Official business mailbox published; no OSM pin in indexed lots; obtain one and check live Radar before release."
+    },
+    {
+      "name": "The Atom (Vattanac Capital)",
+      "city": "Phnom Penh",
+      "address": "Vattanac Capital, 66 Preah Monivong Blvd, Phnom Penh",
+      "email": "sales@theatomvattanac.com",
+      "officialSource": "https://www.vattanaccapital.com/offices/co-working-hub/the-atom/",
+      "sourceBatch": "2026-12-10-cambodia-2",
+      "status": "OFFICIAL_EMAIL_PIN_REQUIRED",
+      "reason": "Official business mailbox published; no OSM pin in indexed lots; obtain one and check live Radar before release."
+    },
+    {
+      "name": "JustCo Capital Tower (All Seasons Place)",
+      "city": "Bangkok",
+      "address": "9th–11th Floors, 87/1 Wireless Road, Pathumwan, Bangkok 10330",
+      "email": "bangkok@justcoglobal.com",
+      "officialSource": "https://www.justcoglobal.com/wp-content/uploads/2025/01/TH-2025-Q1-Enterprise-Office-Availability-website.pdf#page=19",
+      "sourceBatch": "2026-12-14-bangkok-samui-kuala-lumpur-chatgpt",
+      "status": "OFFICIAL_EMAIL_PIN_REQUIRED",
+      "reason": "Official business mailbox published; no OSM pin in indexed lots; obtain one and check live Radar before release."
+    },
+    {
+      "name": "Artis Coffee Bangkok",
+      "city": "Bangkok",
+      "address": "390, 20 Soi Sukhumvit 18, Khwaeng Khlong Toei, Khet Khlong Toei, Krung Thep Maha Nakhon 10110, Thailand",
+      "email": "shop@artis-coffee.com",
+      "officialSource": "https://www.artis-coffee.com/contact-us/",
+      "sourceBatch": "2026-12-15-bangkok-samui-kuala-lumpur-chatgpt",
+      "status": "OFFICIAL_EMAIL_PIN_REQUIRED",
+      "reason": "Official business mailbox published; no OSM pin in indexed lots; obtain one and check live Radar before release."
+    },
+    {
+      "name": "Enosta Space",
+      "city": "Da Nang",
+      "address": "16-18 An Nhon 3, Son Tra, Da Nang",
+      "email": "space@enosta.com",
+      "officialSource": "https://enostaspace.com/",
+      "sourceBatch": "2026-12-15-da-nang",
+      "status": "OFFICIAL_EMAIL_PIN_REQUIRED",
+      "reason": "Official business mailbox published; no OSM pin in indexed lots; obtain one and check live Radar before release."
+    }
+  ],
+  "remainingSearches": [
+    {
+      "name": "Floral Café at Napasorn",
+      "city": "Bangkok",
+      "address": "67 Chakkraphet Road, Wang Burapha Phirom, Phra Nakhon, Bangkok 10200",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.thailandtravel.or.jp/floral-cafe-at-napasorn/",
+        "https://api.tat.or.th/upload/multimedia/ebrochure/file/live/HELLOTASTE-ThePathofFlowers-1540796327.pdf#page=6",
+        "https://thailandinsider.com/wp-content/uploads/2026/02/512-pdf-en.pdf#page=120"
+      ]
+    },
+    {
+      "name": "Hands and Heart Coffee Roasters",
+      "city": "Bangkok",
+      "address": "155 Soi Pridi Banomyong 25, Khlong Tan Nuea, Watthana, Bangkok 10110",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.bkkbrew.com/shop/hands-and-heart-coffee-roasters",
+        "https://bkkbrew.com/shop/hands-and-heart-coffee-roasters",
+        "https://www.wongnai.com/restaurants/294014Jr-hands-and-heart-coffee-roasters"
+      ]
+    },
+    {
+      "name": "Gallery Drip Coffee",
+      "city": "Bangkok",
+      "address": "BACC, 939 Rama I Road, Wang Mai, Pathum Wan, Bangkok 10330",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.bacc.or.th/en/directories/62255",
+        "https://www.bkkbrew.com/brand/gallery-drip-coffee",
+        "https://www.bkkbrew.com/shop/gallery-drip-coffee-pathum-wan"
+      ]
+    },
+    {
+      "name": "Luka Café",
+      "city": "Bangkok",
+      "address": "64/3 Pan Road, Silom, Bang Rak, Bangkok 10500",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.cleverthai.com/top-breakfast-cafes-bangkok/",
+        "https://lukacafedelivery.com/products/luka-gift-voucher-1",
+        "https://tapmap.net/en/p/luka-sathorn-branch-oebrsxdi",
+        "https://lukacafedelivery.com/products/gangnam-style-chicken-waffle-v2-0"
+      ]
+    },
+    {
+      "name": "Merchant's Lane",
+      "city": "Kuala Lumpur",
+      "address": "150 Jalan Petaling, 50000 Kuala Lumpur",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://thecitylist.my/venue/merchants-lane",
+        "https://www.tripadvisor.com/Restaurant_Review-g298570-d8429370-Reviews-Merchant_s_Lane-Kuala_Lumpur_Wilayah_Persekutuan.html",
+        "https://cafeculture.my/cafes/kuala-lumpur/merchants-lane-%E7%BE%8E%E7%9C%9F%E6%9E%97/"
+      ]
+    },
+    {
+      "name": "Pokok KL",
+      "city": "Kuala Lumpur",
+      "address": "Block B, MAHSA Avenue, Jalan Ilmu, 59100 Kuala Lumpur",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://brickhouse.my/cafes_restaurants/pokok-main/",
+        "https://brickhouse.my/cafes_restaurants/pokok-mahsa/",
+        "https://www.tripadvisor.com.my/Restaurant_Review-g298570-d16658714-Reviews-Pokok_KL-Kuala_Lumpur_Wilayah_Persekutuan.html"
+      ]
+    },
+    {
+      "name": "The Lemon Tree",
+      "city": "Kuala Lumpur",
+      "address": "PARKROYAL COLLECTION Kuala Lumpur, Jalan Sultan Ismail, Bukit Bintang, 50250 Kuala Lumpur",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://lemontree.com.my/",
+        "https://www.panpacific.com/en/hotels-and-resorts/pr-collection-kuala-lumpur/dining/the-lemon-tree.html",
+        "https://www.lemontree.com.my/"
+      ]
+    },
+    {
+      "name": "Transparent Coffee",
+      "city": "Kuala Lumpur",
+      "address": "Sam Mansion Flat, Jalan Tuba, Kampung Attap, 50460 Kuala Lumpur",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.bizmalay.com/en/transparent-coffee-014-333-4521",
+        "https://www.bizmalay.com/transparent-coffee-014-333-4521",
+        "https://www.bizmalay.com/zh/transparent-coffee-014-333-4521"
+      ]
+    },
+    {
+      "name": "Bones Cafe",
+      "city": "Bangkok",
+      "address": "Soi Yothin Phatthana, Khlong Chan, Bang Kapi, Bangkok",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://localtime.ai/bangkok/new-restaurants/2026/bones-cafe-bangkok",
+        "https://www.timeout.com/bangkok/restaurants/bones-cafe",
+        "https://www.wongnai.com/restaurants/3243160Bh-bones-cafe"
+      ]
+    },
+    {
+      "name": "Onibus Coffee Bangkok",
+      "city": "Bangkok",
+      "address": "Central Park, Rama IV Road, Silom, Bang Rak, Bangkok 10500",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://linktr.ee/onibuscoffee.bkk",
+        "https://www.specialtycoffeemap.com/coffeeshop/onibus-coffee-bangkok_qHrZN1t",
+        "https://fridaybangkok.com/en/v/onibus-coffee"
+      ]
+    },
+    {
+      "name": "Norman's Collective",
+      "city": "Bangkok",
+      "address": "Kamphaeng Phet Road (MRT Kamphaeng Phet exit 1), Chatuchak, Bangkok 10900",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.timeout.com/bangkok/restaurants/normans-collective",
+        "https://www.lemon8-app.com/%40stylylaza/7577374018924233237?region=us"
+      ]
+    },
+    {
+      "name": "Roast8ry BKK",
+      "city": "Bangkok",
+      "address": "25/1 Anuwong Road, Samphanthawong, Bangkok 10100",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://bangkok.biz/business/roast8ry-bkk",
+        "https://www.youtube.com/watch?v=6eofNW8sr10",
+        "https://travelnews.qunar.com/qa_strategy/man-gu-roast8ry-awarded-coffee-shop-guide"
+      ]
+    },
+    {
+      "name": "Rocket Coffeebar Sathorn",
+      "city": "Bangkok",
+      "address": "149 Sathorn Soi 12, Silom, Bang Rak, Bangkok 10500",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.tripadvisor.com/Restaurant_Review-g293916-d4474316-Reviews-Rocket_Coffeebar-Bangkok.html",
+        "https://en.tripadvisor.com.hk/Restaurant_Review-g293916-d4474316-Reviews-Rocket_Coffeebar-Bangkok.html",
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g293916-d4474316-Reviews-or150-Rocket_Coffeebar-Bangkok.html"
+      ]
+    },
+    {
+      "name": "Casa Lapin X26",
+      "city": "Bangkok",
+      "address": "51 Sukhumvit 26 Alley, Khlong Tan, Khlong Toei, Bangkok 10110",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.aspirantsg.com/30-most-instagrammable-bangkok-cafes-to-make-your-friends-jealous-part-1/",
+        "https://www.aspirantsg.com/top-bangkok-cafes-best-cafes-in-phrom-phong-thailand/",
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g293916-d6665427-Reviews-or90-Casa_Lapin_Specialty_Coffee_x26-Bangkok.html",
+        "https://www.casalapin.com/blogs/for-business/wholesale"
+      ]
+    },
+    {
+      "name": "VCR",
+      "city": "Kuala Lumpur",
+      "address": "2 Jalan Galloway, Bukit Bintang, 50150 Kuala Lumpur",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://vcr.mitra.build/",
+        "https://vcr.my/contact/",
+        "https://www.tripadvisor.com.my/Restaurant_Review-g298570-d5431913-Reviews-VCR-Kuala_Lumpur_Wilayah_Persekutuan.html",
+        "https://vcr.my/space/"
+      ]
+    },
+    {
+      "name": "Superluna KL",
+      "city": "Kuala Lumpur",
+      "address": "Lot G-01, KLEC Mall, 3 Jalan Bangsar, 59200 Kuala Lumpur",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.restaurants10.com/MY/Bangsar/101608835999067/Superluna-KL",
+        "https://topinasia.com/10-work-friendly-cafes-in-kl-with-free-wi-fi-and-good-coffee/",
+        "https://www.findglocal.com/MY/Bangsar/101608835999067/Superluna-KL"
+      ]
+    },
+    {
+      "name": "V88 Starhill",
+      "city": "Kuala Lumpur",
+      "address": "Level 1, The Starhill, 181 Jalan Bukit Bintang, 55100 Kuala Lumpur",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.tripadvisor.com/Restaurant_Review-g298570-d25338553-Reviews-V88_Starhill-Kuala_Lumpur_Wilayah_Persekutuan.html",
+        "https://www.tripadvisor.com.sg/Restaurant_Review-g298570-d25338553-Reviews-V88_Starhill-Kuala_Lumpur_Wilayah_Persekutuan.html",
+        "https://www.tripadvisor.ca/Restaurant_Review-g298570-d25338553-Reviews-V88_Starhill-Kuala_Lumpur_Wilayah_Persekutuan.html"
+      ]
+    },
+    {
+      "name": "Feeka Coffee Roasters",
+      "city": "Kuala Lumpur",
+      "address": "19 Jalan Mesui, 50200 Kuala Lumpur",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.bizmalay.com/en/feeka-coffee-roasters-03-2110-4599",
+        "https://www.bizmalay.com/feeka-coffee-roasters-03-2110-4599",
+        "https://www.waze.com/live-map/directions/my/wilayah-persekutuan-kuala-lumpur/kuala-lumpur/feeka-coffee-roasters?to=place.ChIJoZHXWCo2zDERg8ElLFMydz4"
+      ]
+    },
+    {
+      "name": "Common Grind The Row",
+      "city": "Kuala Lumpur",
+      "address": "42 Jalan Doraisamy, 50300 Kuala Lumpur",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://parttimepost.com/job-p/barista-service-crew-kl-83034/",
+        "https://www.malaysianfoodie.com/2017/03/common-grind-the-row-great-relaxing-coffee-place.html",
+        "https://myculinarydiarycom.wordpress.com/category/malaysia/"
+      ]
+    },
+    {
+      "name": "Pucks Coffee",
+      "city": "Kuala Lumpur",
+      "address": "180 Jalan Tun H.S. Lee, 50000 Kuala Lumpur",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://puckscoffee.com/",
+        "https://petakopi.my/pucks-coffee",
+        "https://www.tatlerasia.com/dining/pucks-coffee"
+      ]
+    },
+    {
+      "name": "Collective",
+      "city": "Kuala Lumpur",
+      "address": "E-GF-01, Block E, The Five @ KPD, Jalan Dungun, 50490 Kuala Lumpur",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.tatlerasia.com/dining/collective",
+        "https://www.crossconnect.my/church/collective-central?lang=en",
+        "https://www.tatlerasia.com/dining/food/best-work-study-friendly-cafes-klang-valley"
+      ]
+    },
+    {
+      "name": "The Hub Coffee Roasters",
+      "city": "Kuala Lumpur",
+      "address": "61 Jalan Hujan Rahmat 3, Taman OUG, 58200 Kuala Lumpur",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.tatlerasia.com/dining/food/minimalist-caf%C3%A9s-klang-valley",
+        "https://tower-reit.com/storage/app/media/AGM%202022/Annual%20Report%202022%20-%20Tower%20REIT.pdf#page=9",
+        "https://heroesofadventure.com/listing/the-hub-coffee-roasters/",
+        "https://www.thehuboug.com/contact-us/"
+      ]
+    },
+    {
+      "name": "Roastery Village",
+      "city": "Koh Samui",
+      "address": "45 Moo 1, Mae Nam, Ko Samui, Surat Thani 84330",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.tripadvisor.com/Restaurant_Review-g293918-d23816073-Reviews-Roastery_Village-Ko_Samui_Surat_Thani_Province.html",
+        "https://www.tripadvisor.com.my/Restaurant_Review-g293918-d23816073-Reviews-Roastery_Village-Ko_Samui_Surat_Thani_Province.html",
+        "https://rvprocass.my.canva.site/rv-samui"
+      ]
+    },
+    {
+      "name": "Cats Cafe Samui Coffee & Co-Working",
+      "city": "Koh Samui",
+      "address": "Bophut, Ko Samui, Surat Thani 84320",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.andabout.com/place/cats-cafe-samui-coffee-co-working-3321",
+        "https://wanderlog.com/list/geoCategory/9784/breakfast-and-brunch",
+        "https://communikitty.com/catlas/cats-cafe-samui"
+      ]
+    },
+    {
+      "name": "HERE Coffee and Eatery",
+      "city": "Koh Samui",
+      "address": "Route 4169, Ko Samui, Surat Thani",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.findglocal.com/TH/Ko-Samui/106701301097718/HERE-Coffee-and-Eatery",
+        "https://fahthaimag.com/good-brews-start-here/",
+        "https://www.top-rated.online/cities/Baan%2BBo%2BPhut/place/p/17419370/HERE%2BCOFFEE%2BAND%2BEATERY"
+      ]
+    },
+    {
+      "name": "UN:HOUR",
+      "city": "Bangkok",
+      "address": "588/2 Srinagarindra 16 Alley, Phatthanakan, Suan Luang, Bangkok 10250",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.wongnai.com/restaurants/3339769jK-unhour",
+        "https://room.baanlaesuan.com/364335/commercial/cafe/unhour"
+      ]
+    },
+    {
+      "name": "Findfoundfounded",
+      "city": "Bangkok",
+      "address": "1174 Banthat Thong Road, Rong Mueang, Pathum Wan, Bangkok 10330",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://linktr.ee/findfoundfounded",
+        "https://fridaybangkok.com/v/find-found-founded",
+        "https://www.timeout.com/bangkok/restaurants/findfoundfounded"
+      ]
+    },
+    {
+      "name": "Batchworks Collective",
+      "city": "Bangkok",
+      "address": "91/10 Soi Sukhumvit 54 Intersection 6, Phra Khanong Tai, Phra Khanong, Bangkok 10260",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://page.company/biz/0105569104118",
+        "https://page.company/th/biz/0105569104118",
+        "https://www.wongnai.com/restaurants/2305188sd-batchworks-coffee-brewing-by-koble-sukhumvit-54"
+      ]
+    },
+    {
+      "name": "Liku-Likoo Bukit Bintang",
+      "city": "Kuala Lumpur",
+      "address": "56, Lorong 1/77a, off Jalan Changkat Thambi Dollah, 55100 Kuala Lumpur",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://minglemanor.com/property-item/liku-likoo-bukit-bintang/",
+        "https://restaurantguru.com/Liku-Likoo-Kuala-Lumpur",
+        "https://klcafe.my/listing/liku-likoo-bukit-bintang-072f56/"
+      ]
+    },
+    {
+      "name": "Afloat Coffee Roaster",
+      "city": "Kuala Lumpur",
+      "address": "2-15, Second Floor, Jalan Jalil Perkasa 13, Arked Esplanad, 57000 Kuala Lumpur",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.afloatcoffeeroaster.com/policies/contact-information",
+        "https://www.afloatcoffeeroaster.com/policies/privacy-policy",
+        "https://www.afloatcoffeeroaster.com/policies/refund-policy"
+      ]
+    },
+    {
+      "name": "RaRa Coffee Hartamas",
+      "city": "Kuala Lumpur",
+      "address": "22, Jalan 30/70a, Desa Sri Hartamas, 50480 Kuala Lumpur",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://magicpin.com/malaysia/Sri-Hartamas/Sri-Hartamas/Restaurant/Rara-Coffee-Hartamas/store/2c390bb",
+        "https://theperpetualsaturday.com/rara-coffee-hartamas/",
+        "https://klfoodie.com/20-best-cafes-in-kl-pj-2026-edition/"
+      ]
+    },
+    {
+      "name": "Monkey Coffee Cup",
+      "city": "Kuala Lumpur",
+      "address": "117, Jalan Aminuddin Baki, Taman Tun Dr Ismail, 60000 Kuala Lumpur",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://linktr.ee/monkeycoffeecup",
+        "https://jomyumcha.com/cafes/monkey-coffee-cup",
+        "https://klcafe.my/listing/monkey-coffee-cup-sri-petaling-house-15d89d/"
+      ]
+    },
+    {
+      "name": "Dialogue 26",
+      "city": "Siem Reap",
+      "address": "26 Wat Bo Road, corner Street 26, Wat Bo Village, Siem Reap, Cambodia",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g297390-d32851498-Reviews-or30-Dialogue_Sky_Bar_Creative_Bar-Siem_Reap_Siem_Reap_Province.html",
+        "https://www.tripadvisor.com.au/Restaurant_Review-g297390-d18961258-Reviews-or45-Dialogue-Siem_Reap_Siem_Reap_Province.html",
+        "https://www.foodyas.com/KH/Siem-Reap/106995695192375/Dialogue-26"
+      ]
+    },
+    {
+      "name": "Chocolate Garden",
+      "city": "Siem Reap",
+      "address": "56 Chocolate Road, off Sala Kamreuk Market Road, Wat Damnak Village, Siem Reap, Cambodia",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://fahthaimag.com/a-sweet-retreat/",
+        "https://www.tripadvisor.com/Restaurant_Review-g297390-d24177850-Reviews-Chocolate_Road_Garden-Siem_Reap_Siem_Reap_Province.html",
+        "https://www.tripadvisor.ca/Restaurant_Review-g297390-d24177850-Reviews-Chocolate_Road_Garden-Siem_Reap_Siem_Reap_Province.html"
+      ]
+    },
+    {
+      "name": "Java Creative Café",
+      "city": "Phnom Penh",
+      "address": "56 Sihanouk Boulevard, Phnom Penh, Cambodia",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://javacreativecafe.com/",
+        "https://www.eurocham-cambodia.org/uploads/a0dd8-supplement_eurocham-csr-2024.pdf#page=12",
+        "https://creativegeneration.art/wp-content/uploads/2023/02/under-the-canopy-2-call-for-applications-ENG.pdf#page=2",
+        "https://javacreativecafe.com/wp-content/uploads/2023/07/Film-Photography-Exhibition-2023-FINAL-FINAL.pdf#page=2"
+      ]
+    },
+    {
+      "name": "Connecting Hands Training Cafe",
+      "city": "Phnom Penh",
+      "address": "42 Street 178, Phnom Penh, Cambodia",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://grassrootsvolunteering.org/businesses/connecting-hands-training-cafe-cambodia/",
+        "https://www.trip.com/restaurant/cambodia/phnom-penh/detail/connecting-hands-training-cafe-15012729/",
+        "https://www.wingontravel.com/discovery/restaurant-15012729",
+        "https://connectinghands.com.au/contact-us/"
+      ]
+    },
+    {
+      "name": "Vibe Café",
+      "city": "Phnom Penh",
+      "address": "26A Street 446, Phnom Penh, Cambodia",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://tanncam.com/portfolio/vibe-cafe-hospitality-co-ltd",
+        "https://www.littlestepsasia.com/travel/cambodia/phnom-penh/ultimate-family-guide/",
+        "https://kh.linkedin.com/company/vibe-cafe-asia"
+      ]
+    },
+    {
+      "name": "Feel Good Cafe & Coffee Roasters 2",
+      "city": "Phnom Penh",
+      "address": "9B Street 29 (inside Botanico), Phnom Penh, Cambodia",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g293940-d9779307-Reviews-Feel_Good_II_Cafe_Coffee_Roasters-Phnom_Penh.html",
+        "https://www.tripadvisor.ca/Restaurant_Review-g293940-d9779307-Reviews-Feel_Good_II_Cafe_Coffee_Roasters-Phnom_Penh.html",
+        "https://www.tripadvisor.com.au/Restaurant_Review-g293940-d9779307-Reviews-Feel_Good_II_Cafe_Coffee_Roasters-Phnom_Penh.html"
+      ]
+    },
+    {
+      "name": "Urban Daybreak",
+      "city": "Kuala Lumpur",
+      "address": "11, Jalan Telawi 5, Bangsar, 59100 Kuala Lumpur",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.tripadvisor.com.my/Restaurant_Review-g298570-d16805577-Reviews-Urban_Daybreak-Kuala_Lumpur_Wilayah_Persekutuan.html",
+        "https://www.tripadvisor.com/Restaurant_Review-g298570-d16805577-Reviews-Urban_Daybreak-Kuala_Lumpur_Wilayah_Persekutuan.html",
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g298570-d16805577-Reviews-Urban_Daybreak-Kuala_Lumpur_Wilayah_Persekutuan.html"
+      ]
+    },
+    {
+      "name": "Since Then",
+      "city": "Kuala Lumpur",
+      "address": "6, Jalan Liku, Bangsar, 59100 Kuala Lumpur",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://jomyumcha.com/cafes/since-then",
+        "https://www.buro247.my/lifestyle/food-drink/new-restaurants-cafes-bars-kl-pj-february-2025.html",
+        "https://klcafe.my/listing/since-then-978d34/"
+      ]
+    },
+    {
+      "name": "Niko Neko 3.0",
+      "city": "Kuala Lumpur",
+      "address": "33-2 & 35-2, Jalan Medan Setia 1, Bukit Damansara, 50490 Kuala Lumpur",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://classpass.com/studios/niko-neko-30--damansara-heights-kuala-lumpur",
+        "https://classpass.com.kw/studios/niko-neko-30--damansara-heights-kuala-lumpur",
+        "https://classpass.fr/studios/niko-neko-30--damansara-heights-kuala-lumpur",
+        "https://www.nikonekomatcha.com/returns-refunds-and-exchanges-policy/"
+      ]
+    },
+    {
+      "name": "Tanuki by Crustz",
+      "city": "Kuala Lumpur",
+      "address": "26 Jalan Selera 1, 58200 Kuala Lumpur",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.edgeprop.my/content/1640824/tanuki-crustz-cutie-pies",
+        "https://burpple.com/tanuki-by-crustz",
+        "https://www.eatdrinkkl.com/venues/tanuki-by-crustz"
+      ]
+    },
+    {
+      "name": "Mingle Cafe",
+      "city": "Kuala Lumpur",
+      "address": "55 Jalan Sultan, City Centre, 50000 Kuala Lumpur",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.tripadvisor.com.my/Restaurant_Review-g298570-d15049818-Reviews-Mingle_Cafe-Kuala_Lumpur_Wilayah_Persekutuan.html",
+        "https://thecitylist.my/venue/mingle-cafe",
+        "https://www.tripadvisor.com/Restaurant_Review-g298570-d15049818-Reviews-Mingle_Cafe-Kuala_Lumpur_Wilayah_Persekutuan.html",
+        "https://minglemanor.com/contact-us/"
+      ]
+    },
+    {
+      "name": "ALLO by The Owls Cafe",
+      "city": "Kuala Lumpur",
+      "address": "Lot G3A, Ground Floor, Arte, Jalan Sultan Haji Ahmad Shah, Mont Kiara, 50480 Kuala Lumpur",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.burpple.com/allo",
+        "https://thokohmakan.com/allo-by-the-owls-cafe-mont-kiara/",
+        "https://www.thesegoldwings.com/laptop-cafes-kuala-lumpur/",
+        "https://www.tripadvisor.com/Restaurant_Review-g298570-d7675422-Reviews-The_Owls_Cafe-Kuala_Lumpur_Wilayah_Persekutuan.html"
+      ]
+    },
+    {
+      "name": "Lachér Patisserie",
+      "city": "Kuala Lumpur",
+      "address": "LG 01-02, Menara The MET, Jalan Dutamas 2, Mont Kiara, 50480 Kuala Lumpur",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://store.lacherpatisserie.com/pages/contact",
+        "https://www.lacherpatisserie.com/pages/contact-us",
+        "https://www.halal.gov.my/directory/slm_viewdetail.php?comp_code=COMP-20230328-122053&ty=CO&type=C"
+      ]
+    },
+    {
+      "name": "CUM Coffee",
+      "city": "Bangkok",
+      "address": "125/1 Soi Sukhumvit 63, Khlong Tan Nuea, Watthana, Bangkok 10110",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://wanderlog.com/place/details/8865597",
+        "https://tre.ma/cumcoffeeth",
+        "https://www.youtube.com/watch?v=x6bTM4H6MnQ"
+      ]
+    },
+    {
+      "name": "Boy's Organic Coffee",
+      "city": "Koh Samui",
+      "address": "30/5 Ban Thongkrut, Taling Ngam, Ko Samui, Surat Thani 84140",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.tripadvisor.com.my/Restaurant_Review-g1925994-d3431949-Reviews-Boy_s_Organic_Coffee-Taling_Ngam_Ko_Samui_Surat_Thani_Province.html",
+        "https://www.arrivalguides.com/en/Travelguide/KOHSAMUI/cafes/boy-s-organic-coffee-39143",
+        "https://www.tripadvisor.com/Restaurant_Review-g1925994-d3431949-Reviews-Boy_s_Organic_Coffee-Taling_Ngam_Ko_Samui_Surat_Thani_Province.html"
+      ]
+    },
+    {
+      "name": "Shio Artisans",
+      "city": "Kuala Lumpur",
+      "address": "Lorong Datuk Sulaiman 1, Taman Tun Dr Ismail, 60000 Kuala Lumpur",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://jomyumcha.com/cafes/shio-artisans",
+        "https://tabi.place/place/fYhEScbcr3oWEz6e0bY2",
+        "https://www.grazia.my/dining/best-restaurants-to-go-kl-pj-in-2025/"
+      ]
+    },
+    {
+      "name": "House of Wheat Chow Kit",
+      "city": "Kuala Lumpur",
+      "address": "15 & 17, Lorong Tiong Nam 2, Chow Kit, 50350 Kuala Lumpur",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.tripadvisor.com.au/Restaurant_Review-g298570-d33249190-Reviews-House_Of_Wheat-Kuala_Lumpur_Wilayah_Persekutuan.html",
+        "https://www.tripadvisor.com.sg/Restaurant_Review-g298570-d33249190-Reviews-House_Of_Wheat-Kuala_Lumpur_Wilayah_Persekutuan.html",
+        "https://linktr.biz/houseofwheatcafe"
+      ]
+    },
+    {
+      "name": "Grumpy Bagels",
+      "city": "Kuala Lumpur",
+      "address": "5, Jalan Kamuning, off Jalan Imbi, 55100 Kuala Lumpur",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://grumpybagels.com/",
+        "https://grumpybagels.com/pages/faqs",
+        "https://jomyumcha.com/cafes/grumpy-bagels",
+        "https://grumpybagels.com/pages/our-story"
+      ]
+    },
+    {
+      "name": "Nutty Bakery",
+      "city": "Phnom Penh",
+      "address": "23 Street 446, Phnom Penh, Cambodia",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://wanderlog.com/place/details/12565343/nutty-bakery",
+        "https://mapstr.com/place/BKGUXdjTss",
+        "https://economistphnompenh.hatenadiary.com/entry/2025/12/20/050000"
+      ]
+    },
+    {
+      "name": "Backyard Cafe",
+      "city": "Phnom Penh",
+      "address": "11B Street 246, Phnom Penh, Cambodia",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.backyardeats.com/about",
+        "https://www.backyardeats.com/",
+        "https://backyardeats.com/"
+      ]
+    },
+    {
+      "name": "Lot 369 TTP",
+      "city": "Phnom Penh",
+      "address": "44 Street 155, Phnom Penh, Cambodia",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.waze.com/live-map/directions/kh/phnom-penh/pp/lot-369-ttp?to=place.ChIJ0y6J895QCTERJXwymkBZu8k",
+        "https://app.nomnote.com/venues/lot-369-ttp",
+        "https://www.tripadvisor.com.sg/Restaurant_Review-g293940-d9585026-Reviews-Lot_369_Cafe-Phnom_Penh.html"
+      ]
+    },
+    {
+      "name": "BioLAB Coffee & Office",
+      "city": "Siem Reap",
+      "address": "418 Wat Bo Rd, Krong Siem Reap 17254, Cambodia",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://data.opendevelopmentcambodia.net/dataset/5020efe5-af3c-4d49-a8a3-eaa0d2451fe2/resource/f66c8f1a-ea51-4bf8-a386-2b719599bd15/download/yeac-directory-book-2023.pdf#page=191",
+        "https://data.opendevelopmentcambodia.net/km/dataset/5020efe5-af3c-4d49-a8a3-eaa0d2451fe2/resource/f66c8f1a-ea51-4bf8-a386-2b719599bd15/download/yeac-directory-book-2023.pdf#page=191",
+        "https://data.opendevelopmentmekong.net/dataset/5020efe5-af3c-4d49-a8a3-eaa0d2451fe2/resource/f66c8f1a-ea51-4bf8-a386-2b719599bd15/download/yeac-directory-book-2023.pdf?preview=1#page=191"
+      ]
+    },
+    {
+      "name": "Cool Cats Coffee",
+      "city": "Kuala Lumpur",
+      "address": "DG1, Plaza Pekeliling, Jalan Tun Razak, Sentul Selatan, 50400 Kuala Lumpur",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://klcafe.my/listing/cool-cats-coffee-82c385/",
+        "https://jomyumcha.com/cafes/cool-cats-coffee",
+        "https://glam.my/gaya-hidup/10-kafe-di-kl-dengan-vibe-chill-estetik/"
+      ]
+    },
+    {
+      "name": "Sweet Sisters Cafe",
+      "city": "Koh Samui",
+      "address": "Baan Bang Kao Road (corner of routes 4173 and 4170), Na Mueang, Ko Samui, Surat Thani 84140",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.arrivalguides.com/en/Travelguide/KOHSAMUI/cafes/sweet-sisters-cafe-128236",
+        "https://www.helloexplorerguide.com/food/i/80047021/sweet-sisters-cafe",
+        "https://www.tripadvisor.com.my/Restaurant_Review-g11878439-d3514481-Reviews-Sweet_Sisters_Cafe-Na_Mueang_Ko_Samui_Surat_Thani_Province.html"
+      ]
+    },
+    {
+      "name": "OMO Hub",
+      "city": "Phnom Penh",
+      "address": "76 Street 299, Boeung Kok 2, Tuol Kouk, Phnom Penh 12152",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://startupcambodia.gov.kh/ecosystem/discover/category/co-working-space/6",
+        "https://startupcambodia.gov.kh/ecosystem/discover/category/incubator-and-accelerator/6",
+        "https://www.thedigitalnomad.asia/coworking-spaces/cambodia/coworking-spaces-in-phnom-penh/",
+        "https://kh.linkedin.com/company/omohub"
+      ]
+    },
+    {
+      "name": "Brown Coffee and Bakery Siem Reap",
+      "city": "Siem Reap",
+      "address": "Siem Reap, Cambodia",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://kbcambodia.com/businesses/brown-coffee-and-bakery-siem-reap/",
+        "https://easy-cambodia.com/en/places/brown-coffee-cambodge/",
+        "https://cambodia.worldplaces.me/review/87326250-brown-coffee-and-bakery.html"
+      ]
+    },
+    {
+      "name": "Common Grounds Cafe",
+      "city": "Siem Reap",
+      "address": "#719 Mondul 1 Village, Street 14, Krong Siem Reap",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.commongroundscafe.org/contact",
+        "https://www.tripadvisor.com/Restaurant_Review-g297390-d1541678-Reviews-Common_Grounds_Cafe-Siem_Reap_Siem_Reap_Province.html",
+        "https://www.tripadvisor.com.my/Restaurant_Review-g297390-d1541678-Reviews-Common_Grounds_Cafe-Siem_Reap_Siem_Reap_Province.html"
+      ]
+    },
+    {
+      "name": "Jerry Petaling Street",
+      "city": "Kuala Lumpur",
+      "address": "Level 11, Bangunan Pak Peng, 69 Jalan Petaling, City Centre, 50000 Kuala Lumpur",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.imjerry.la/petaling-street-coworking-space/",
+        "https://www.imjerry.la/coworking-space-kl/",
+        "https://www.freemalaysiatoday.com/category/leisure/2026/06/30/co-working-space-jerry-brings-retro-charm-to-petaling-street"
+      ]
+    },
+    {
+      "name": "Spaces Canadia Tower",
+      "city": "Phnom Penh",
+      "address": "18/F Canadia Bank Tower, No. 315 Ang Doung St corner Monivong Blvd, Phnom Penh 12202",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.spacesworks.com/en/kh/mean-chey",
+        "https://www.spacesworks.com/en/kh/khum-chbar-ampou",
+        "https://www.spacesworks.com/is/kh/phnom-penh/khum-chbar-ampou/coworking"
+      ]
+    },
+    {
+      "name": "WeWork T-One Building",
+      "city": "Bangkok",
+      "address": "8 Soi Sukhumvit 40, T-One Building, Bangkok 10110",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.wework.com/buildings/t-one-building--bangkok",
+        "https://www.thecoworkingspaces.com/space/wework-t-one-building-bangkok",
+        "https://assets.lenskart.com/documents/2026/08/13/19.-Owndays-Tech-Media-Thailand-Co.-Ltd-Report-and-Financials-FY2026.pdf#page=3"
+      ]
+    },
+    {
+      "name": "WORQ Menara Shell @ KL Sentral",
+      "city": "Kuala Lumpur",
+      "address": "Level 10, Menara Shell, 211 Jalan Tun Sambanthan, Kuala Lumpur 50470",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://worq.space/location/menara-shell-kl-sentral/",
+        "https://worq.space/location/menara-shell-kl-sentral/office-space/",
+        "https://book.remotework.com.my/workspaces/worq-menara-shell-kl-sentral"
+      ]
+    },
+    {
+      "name": "Industrious Park Silom",
+      "city": "Bangkok",
+      "address": "Levels 29–30, Park Silom, 1 Convent Road, Silom, Bang Rak, Bangkok 10500",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.industriousoffice.com/locations/1-convent-road-silom-bangrak-bangkok?origin=tgr%2F%3Futm_source%3Dgoogle",
+        "https://www.industriousoffice.com/m/bangkok?origin=tgr",
+        "https://explore.upflex.com/workspace/96024/industrious-park-silom/"
+      ]
+    },
+    {
+      "name": "The Urban Office Quant Sukhumvit 25",
+      "city": "Bangkok",
+      "address": "Level 6, Quant Building, 2 Soi Sukhumvit 25, Khlong Toei Nuea, Watthana, Bangkok 10110",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.theurbanoffice.com/locations/",
+        "https://www.amchamthailand.com/wp-content/uploads/2025/02/02_T-AB_February_2025.pdf#page=22",
+        "https://www.strictlythailand.com/listing/the-urban-office"
+      ]
+    },
+    {
+      "name": "Daughters of Cambodia Cafe",
+      "city": "Phnom Penh",
+      "address": "321 Preah Sisowath Quay, Phnom Penh",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://friendshipwithcambodia.org/wp-content/uploads/2024/02/Responsible-Travel-Guide-Cambodia-6-17.pdf#page=33",
+        "https://www.tripadvisor.com/Restaurant_Review-g293940-d2405672-Reviews-or150-Daughters_of_Cambodia_Visitor_Centre_Cafe-Phnom_Penh.html",
+        "https://www.destinationmekong.com/wp-content/uploads/2022/08/MS_01_FINAL.pdf#page=223",
+        "https://www.daughtersofcambodia.org/visitor-center"
+      ]
+    },
+    {
+      "name": "Ink & Lion Cafe",
+      "city": "Bangkok",
+      "address": "1, 7 Ekkamai 2 Alley, Phra Khanong Nuea, Watthana, Bangkok 10110",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://coffeeopia.com/places/thailand/krung-thep-maha-nakhon/ink-and-lion-bangkok",
+        "https://bkkbrew.com/shop/ink-and-lion",
+        "https://www.thaithurkic.com/ink-lion-cafe-02-002-6874"
+      ]
+    },
+    {
+      "name": "Draftboard",
+      "city": "Bangkok",
+      "address": "26 Chitlom Alley, Chitlom, Bangkok 10330",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.jobthai.com/en/company/230314",
+        "https://www.britishcouncil.or.th/sites/default/files/creative_hubs_mapping_compressed.pdf#page=57",
+        "https://www.thecoworkingspaces.com/space/draft-board-bangkok"
+      ]
+    },
+    {
+      "name": "Better Moon cafe x Refill Station",
+      "city": "Bangkok",
+      "address": "Better Moon Cafe, 2031 Soi Sukhumvit 77/1, 10260, Bangkok",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.refillstationbkk.com/",
+        "https://rkcmpd-eria.org/private-sector-platform/thailand-s-first-zero-waste-bulk-store-refill-station",
+        "https://map.longdo.com/poilist/240?locale=en&page=810"
+      ]
+    },
+    {
+      "name": "GOODTHINGS Cafe & Hotel",
+      "city": "Koh Samui",
+      "address": "1/3 Moo 1, Bo Phut, Koh Samui, Surat Thani 84320, Thailand",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.restaurants10.org/TH/Surat-Thani/101195992857420/Goodthingscafe-and-hotel",
+        "https://www.helloexplorerguide.com/food/i/82961372/goodthings",
+        "https://restaurantguru.com/GOODTHINGS-Cafe-Fishermans-Village-Koh-Samui-Ko-Samui"
+      ]
+    },
+    {
+      "name": "Level Up: Social Hub",
+      "city": "Siem Reap",
+      "address": "Plus code 9V24+55X, Krong Siem Reap",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.tripadvisor.com/Restaurant_Review-g297390-d32853044-Reviews-Level_Up_Social_Hub-Siem_Reap_Siem_Reap_Province.html",
+        "https://levelupsiemreap.com/",
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g297390-d32853044-Reviews-Level_Up_Social_Hub-Siem_Reap_Siem_Reap_Province.html"
+      ]
+    },
+    {
+      "name": "The Source Cafe",
+      "city": "Siem Reap",
+      "address": "Taphul Road, Siem Reap 17252",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.tripadvisor.com/Restaurant_Review-g297390-d15210931-Reviews-The_Source_Cafe-Siem_Reap_Siem_Reap_Province.html",
+        "https://www.tripadvisor.com.au/Restaurant_Review-g297390-d15210931-Reviews-The_Source_Cafe-Siem_Reap_Siem_Reap_Province.html",
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g297390-d15210931-Reviews-or135-The_Source_Cafe-Siem_Reap_Siem_Reap_Province.html"
+      ]
+    },
+    {
+      "name": "ACE Coworking",
+      "city": "Da Nang",
+      "address": "12 Tran Van Du, Bac My An, Ngu Hanh Son, Da Nang",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://bestcoworkings.com/coworking/vietnam/da-nang/ace-coworking-space-in-da-nang-da-nang",
+        "https://www.ensemble.me/communities/public/ace-community",
+        "https://dailychukyso.vn/0402231134-cong-ty-tnhh-ace-coworking"
+      ]
+    },
+    {
+      "name": "cocon coworking space",
+      "city": "Bangkok",
+      "address": "3/F The Seasons Mall, 899 Phahonyothin Road, Phaya Thai, Bangkok 10400",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.thecoworkingspaces.com/space/cocon-bangkok",
+        "https://coconnect.co.th/",
+        "https://www.clubco-th.com/services"
+      ]
+    },
+    {
+      "name": "Hansa River House",
+      "city": "Bangkok",
+      "address": "1616 Song Wat Road, Samphanthawong, Bangkok 10100",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://linktr.ee/hansariverhouse",
+        "https://sawasdee.thaiairways.com/wp-content/uploads/2025/07/Sawasdee-MAY-JUNE-2025-ISSUE.pdf#page=42",
+        "https://th.openrice.com/en/bangkok/r-hansa-river-house-chakkrawat-thai-food-general-r1613612"
+      ]
+    },
+    {
+      "name": "Before Sunset",
+      "city": "Bangkok",
+      "address": "2F The Deck, 40/1 Pratu Nok Yung Alley, Phra Nakhon, Bangkok 10200",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.thailandtravel.or.jp/after-sunrise/",
+        "https://www.waze.com/live-map/directions/th/krung-thep-maha-nakhon/before-sunset?to=place.ChIJ28Sybv2Z4jARwGxmuwOJbso",
+        "https://mapstr.com/place/Jf7PPb4dEU"
+      ]
+    },
+    {
+      "name": "Bean Brothers KL",
+      "city": "Kuala Lumpur",
+      "address": "G-1, The LINC, 360 Jalan Tun Razak, 50400 Kuala Lumpur",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g298570-d15582416-Reviews-Bean_Brothers-Kuala_Lumpur_Wilayah_Persekutuan.html",
+        "https://beanbrothers.my/pages/bb-barista-full-time-barista",
+        "https://mapstr.com/place/4xmBeTboWAg"
+      ]
+    },
+    {
+      "name": "Pause Cafe",
+      "city": "Kuala Lumpur",
+      "address": "140 Jalan Choo Cheng Khay, 50460 Kuala Lumpur",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.tripadvisor.com.my/Restaurant_Review-g298570-d14175803-Reviews-Pause_Cafe-Kuala_Lumpur_Wilayah_Persekutuan.html",
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g298570-d14175803-Reviews-Pause_Cafe-Kuala_Lumpur_Wilayah_Persekutuan.html",
+        "https://www.bizmalay.com/en/pause-caf%C3%A9-011-1232-7631"
+      ]
+    },
+    {
+      "name": "Kofi by 77",
+      "city": "Kuala Lumpur",
+      "address": "Shoplot 7, Vista Kiara, 3 Jalan Kiara, 50480 Kuala Lumpur",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://kofiby77.com/details/",
+        "https://www.tripadvisor.com.my/Restaurant_Review-g298570-d18921766-Reviews-Kofi_by_77-Kuala_Lumpur_Wilayah_Persekutuan.html",
+        "https://www.tripadvisor.com/Restaurant_Review-g298570-d18921766-Reviews-Kofi_by_77-Kuala_Lumpur_Wilayah_Persekutuan.html"
+      ]
+    },
+    {
+      "name": "L.O.T. Samui",
+      "city": "Koh Samui",
+      "address": "Nathon, next to Siam Commercial Bank, Ang Thong, Ko Samui, Surat Thani 84140",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.lemon8-app.com/%40knknknn_/7661276945824416273?region=th",
+        "https://my.trip.com/moments/detail/koh-samui-566-133886566?locale=en-MY",
+        "https://th.trip.com/moments/detail/koh-samui-566-133885488/"
+      ]
+    },
+    {
+      "name": "Wonderwall Cafe",
+      "city": "Koh Samui",
+      "address": "239 Ang Thong Road, Ang Thong, Ko Samui, Surat Thani 84140",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://es.restaurantguru.com/WONDERWALL-CAFE-Ko-Samui",
+        "https://samui-map.info/listing/wonderwall-cafe/",
+        "https://hk.trip.com/moments/detail/koh-samui-566-144686831?locale=en-HK"
+      ]
+    },
+    {
+      "name": "Coffee Collective Samui",
+      "city": "Koh Samui",
+      "address": "70/38 Moo 1, Maenam, Ko Samui, Surat Thani 84330",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.tripadvisor.com/Restaurant_Review-g293918-d33008759-Reviews-Coffee_Collective_Samui-Ko_Samui_Surat_Thani_Province.html",
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g293918-d33008759-Reviews-Coffee_Collective_Samui-Ko_Samui_Surat_Thani_Province.html",
+        "https://www.tripadvisor.co.nz/Restaurant_Review-g293918-d33008759-Reviews-Coffee_Collective_Samui-Ko_Samui_Surat_Thani_Province.html"
+      ]
+    },
+    {
+      "name": "Khan Space",
+      "city": "Koh Samui",
+      "address": "83/87 Moo 2, Bo Phut, Ko Samui, Surat Thani 84320",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.coworker.com/thailand/koh-samui/khan-space",
+        "https://bizinside.co/en/companies/category/58202?page=2",
+        "https://www.officeriders.com/nl/building/1639164-coworkingruimtes-koh-samui-khan-space"
+      ]
+    },
+    {
+      "name": "Back of House Pattakarn",
+      "city": "Bangkok",
+      "address": "414/1 Phatthanakan 30, Suan Luang, Bangkok 10250",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.timeout.com/bangkok/restaurants/back-of-house-pattakarn",
+        "https://www.timeout.com/bangkok/restaurants/bangkok-best-new-cafes-of-2026",
+        "https://www.timeout.com/profile/thananop-eimsunthorn"
+      ]
+    },
+    {
+      "name": "Amuse Cafe",
+      "city": "Kuala Lumpur",
+      "address": "71-3, Jalan Radin Bagus, Bandar Baru Sri Petaling, 57000 Kuala Lumpur",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://harpersbazaar.my/lifestyle/culture/new-cafes-in-kl-guide-2026-edition/",
+        "https://harpersbazaar.my/lifestyle/new-cafes-in-kl-guide-2026-edition/",
+        "https://klcafe.my/listing/amuse-cafe-sri-petaling-947fbe/"
+      ]
+    },
+    {
+      "name": "Bo.bkk",
+      "city": "Bangkok",
+      "address": "50/3 Soi Atthakan Prasit, Thung Maha Mek, Sathon, Bangkok 10120",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.timeout.com/bangkok/restaurants/bo-bkk",
+        "https://fliphtml5.com/wmksr/fitl/What%27s_on_April_2026/",
+        "https://image.makewebeasy.net/makeweb/0/sfcloUyft/Document/What_s_on_April_2026.pdf?v=202405291424#page=54"
+      ]
+    },
+    {
+      "name": "Sydny Bagels Charoenkrung",
+      "city": "Bangkok",
+      "address": "11 Charoen Krung 24, Talat Noi, Samphanthawong, Bangkok 10100",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://image.makewebeasy.net/makeweb/0/sfcloUyft/Document/What_s_on_April_2026.pdf?v=202405291424#page=55",
+        "https://restaurantguru.com/SYDNY-BAGELS-Charoen-Krung-Bangkok",
+        "https://www.timeout.com/bangkok/restaurants/sydny-bagels-charoenkrung"
+      ]
+    },
+    {
+      "name": "Suzie Time Café",
+      "city": "Phnom Penh",
+      "address": "59A Street 350, Phnom Penh, Cambodia",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://chilleddigitalnomad.com/the-ultimate-digital-nomad-guide-to-phnom-penh-cambodia/",
+        "https://www.cambodiago.com/stories/best-cafes-phnom-penh/",
+        "https://www.cambodiago.com/kh/stories/best-cafes-phnom-penh/"
+      ]
+    },
+    {
+      "name": "Endless Café",
+      "city": "Phnom Penh",
+      "address": "65 Preah Ang Phanavong St (240), Phnom Penh, Cambodia",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.restaurants10.com/KH/Phnom-Penh/111893506840057/Endless-24hr-Cafe---Coffee-%26-Bakery",
+        "https://apac-cdn.speisekarte.menu/storage/media/companies_menu_pdf/93624436/endless-cafe-phnom-penh-speisekarte.pdf#page=1",
+        "https://apac-cdn.menuweb.menu/storage/media/companies_menu_pdf/93624436/endless-cafe-phnom-penh-speisekarte.pdf#page=1"
+      ]
+    },
+    {
+      "name": "Farmhouse Coffee Space",
+      "city": "Phnom Penh",
+      "address": "78 Street 454, Phnom Penh, Cambodia",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://mapstr.com/place/j7U7R8rNodg",
+        "https://wanderlog.com/list/geoCategory/160196/best-photo-spots-in-%ED%94%84%EB%86%88%ED%8E%9C",
+        "https://wanderlog.com/list/geoCategory/1861442/los-mejores-tostadores-de-caf%C3%A9-en-phnom-penh"
+      ]
+    },
+    {
+      "name": "Tang Mouy Coffee",
+      "city": "Siem Reap",
+      "address": "7 Makara Street, Wat Damnak Village, Siem Reap, Cambodia",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.tripadvisor.com/Restaurant_Review-g297390-d12208489-Reviews-Tang_Mouy_Coffee-Siem_Reap_Siem_Reap_Province.html",
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g297390-d12208489-Reviews-Tang_Mouy_Coffee-Siem_Reap_Siem_Reap_Province.html",
+        "https://tangmouycoffee.wordpress.com/"
+      ]
+    },
+    {
+      "name": "Kanmu",
+      "city": "Siem Reap",
+      "address": "Sombai Road corner Bamboo Street, Wat Damnak Village, Siem Reap, Cambodia",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.corner.inc/place/prjucJfDXvum",
+        "https://silverkris.singaporeair.com/experience/food-drink/7-of-the-best-new-cafes-in-siem-reap/",
+        "https://siemreaplife.com/listing/%E1%9E%80%E1%9E%B6%E1%9F%86%E1%9E%98%E1%9E%B9-%E1%9E%80%E1%9E%B6%E1%9E%A0%E1%9F%92%E1%9E%9C%E1%9F%81-kanmu-%E3%81%8B%E3%82%93%E3%82%80/"
+      ]
+    },
+    {
+      "name": "Bao Bao Cafe",
+      "city": "Koh Samui",
+      "address": "203/4 Tambon Mae Nam, Ko Samui, Surat Thani 84330",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.tripadvisor.com/Restaurant_Review-g1182465-d15632341-Reviews-Bao_Bao_Asian_Eatery-Mae_Nam_Ko_Samui_Surat_Thani_Province.html",
+        "https://www.thaithurkic.com/bao-bao-asian-eatery-098-831-7657",
+        "https://www.wongnai.com/restaurants/405609za-bao-bao-caf%C3%A9-eatery"
+      ]
+    },
+    {
+      "name": "Zone6 Coworking",
+      "city": "Koh Samui",
+      "address": "27/12-13 Moo 4, Bangrak Beach, Ko Samui, Surat Thani 84320",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.momondo.com/hotels/ko-samui/Zone6-Coworking-Beach-Apartment.mhd2230503.ksp",
+        "https://www.kayak.sg/Ko-Samui-Hotels-2W-Beach-Hostel-Koh-Samui.2230503.ksp",
+        "https://cv.ldk.dev/default.pdf#page=3"
+      ]
+    },
+    {
+      "name": "For Rest Bar",
+      "city": "Koh Samui",
+      "address": "59/42 Ban Bang Makham, Ang Thong, Ko Samui, Surat Thani 84140",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://samui-map.info/listing/for-rest-bar/",
+        "https://www.thaithurkic.com/for-rest-bar-063-624-6498",
+        "https://triptap.com/places/th/surat-thani/ko-samui/for-rest-bar-t01750fb"
+      ]
+    },
+    {
+      "name": "Smai Bakery",
+      "city": "Kuala Lumpur",
+      "address": "3 Jalan Sang Guna, off Jalan Tun H S Lee, City Centre, 50000 Kuala Lumpur",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://firstclasse.com.my/?p=140110",
+        "https://tabi.place/place/fCfWAqOIPULmECyZiLDH",
+        "https://foodkol.com/r/smai-cafe-jalan-tun-h-s-lee"
+      ]
+    },
+    {
+      "name": "Koan Bakery & Coffee",
+      "city": "Kuala Lumpur",
+      "address": "33 Jalan Hujan, Taman Overseas Union, 58200 Kuala Lumpur",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.restaurants10.com/MY/Kuala-Lumpur/104284051972685/Koan-Bakery-%26-Coffee",
+        "https://www.eatdrinkkl.com/posts/snapshot/koan-bakery-coffee-oug",
+        "https://thokohmakan.com/koan-bakery-coffee-oug/"
+      ]
+    },
+    {
+      "name": "It's Herbs Sense",
+      "city": "Kuala Lumpur",
+      "address": "Ground Floor, REXKL, 80 Jalan Sultan, City Centre, 50000 Kuala Lumpur",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.tatlerasia.com/dining/food/new-restaurants-cafes-bars-2026",
+        "https://thesmartlocal.my/rexkl/",
+        "https://thesmartlocal.my/its-herbs-sense-rexkl/"
+      ]
+    },
+    {
+      "name": "Mizuniwa Aquascape Cafe",
+      "city": "Kuala Lumpur",
+      "address": "5G Jalan Ara SD 7/3b, Bandar Sri Damansara, 52200 Kuala Lumpur",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.tripadvisor.com.my/Restaurant_Review-g298570-d33008517-Reviews-Mizuniwa_Aquascape_Cafe-Kuala_Lumpur_Wilayah_Persekutuan.html",
+        "https://www.tripadvisor.com/Restaurant_Review-g298570-d33008517-Reviews-Mizuniwa_Aquascape_Cafe-Kuala_Lumpur_Wilayah_Persekutuan.html",
+        "https://www.linkedin.com/company/mizuniwa-cafe"
+      ]
+    },
+    {
+      "name": "Lazy Couch Cafe",
+      "city": "Kuala Lumpur",
+      "address": "5 Jalan 4/62a, Bandar Menjalara, 52200 Kuala Lumpur",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://firstclasse.com.my/taste/food/the-eat-list-new-restaurants-cafes-april-2026/?related_post_from=140110",
+        "https://klcafe.my/listing/lazy-couch-cafe-411518/",
+        "https://jomyumcha.com/cafes/lazy-couch-cafe"
+      ]
+    },
+    {
+      "name": "Rough & Round",
+      "city": "Bangkok",
+      "address": "496/4 Song Wat Rd, Samphanthawong, Bangkok 10100",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://siamgood.com/bangkok/cafes/specialty-coffee/",
+        "https://thaitripmap.com/en/p/rough-round/",
+        "https://thaitripmap.com/th/p/rough-round/"
+      ]
+    },
+    {
+      "name": "Sauce Coffee at Friend Friend",
+      "city": "Bangkok",
+      "address": "3/F Emporium, 622 Sukhumvit Rd, Khlong Tan, Khlong Toei, Bangkok 10110",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://linktr.ee/sauce.coffee",
+        "https://www.timeout.com/bangkok/restaurants/sauce-coffee-at-friend-frien",
+        "https://www.chatrium.com/emporiumsuitesbangkok/stories/discover-friend-friend-a-stylish-spot-for-sustainable-living"
+      ]
+    },
+    {
+      "name": "Morgen Coffee",
+      "city": "Bangkok",
+      "address": "3/5 Soi Phromsri 1, Khlong Tan Nuea, Watthana, Bangkok 10110",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.bkkbrew.com/shop/morgen-coffee",
+        "https://www.timeout.com/bangkok/restaurants/morgen-coffee",
+        "https://www.wongnai.com/restaurants/3102932SO-morgen-coffee"
+      ]
+    },
+    {
+      "name": "Halfway Brunch & Roastery",
+      "city": "Bangkok",
+      "address": "8 Ngam Duphli Alley, Thung Maha Mek, Sathon, Bangkok 10120",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g293916-d28108520-Reviews-Halfway_Brunch_Roastery-Bangkok.html",
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g293916-d28105633-Reviews-Halfway_Brunch_Roastery-Bangkok.html",
+        "https://www.tripadvisor.ca/Restaurant_Review-g293916-d28108520-Reviews-Halfway_Brunch_Roastery-Bangkok.html"
+      ]
+    },
+    {
+      "name": "Little Giant",
+      "city": "Bangkok",
+      "address": "452/2 Ratchawithi Rd, Thanon Phaya Thai, Ratchathewi, Bangkok 10400",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.restaurants10.org/TH/Bangkok/328755886993395/Little-Giant",
+        "https://bangkok.biz/business/little-giant",
+        "https://yandex.com/maps/org/little_giant/234456073236/"
+      ]
+    },
+    {
+      "name": "Thirdbase",
+      "city": "Bangkok",
+      "address": "38 Charoen Chai Alley, Khlong Tan Nuea, Watthana, Bangkok 10110",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.jobthai.com/en/company/385401",
+        "https://thirdbase.in/pages/contact",
+        "https://eventedge.asia/en/venue/thirdbase"
+      ]
+    },
+    {
+      "name": "Edspaze Cafe",
+      "city": "Bangkok",
+      "address": "5 Ratchaphruek Rd, Bang Ramat, Taling Chan, Bangkok 10170",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.wongnai.com/restaurants/3207924Ce-%E0%B9%80%E0%B8%AD%E0%B8%94%E0%B8%AA%E0%B9%80%E0%B8%9B%E0%B8%8B-%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9E%E0%B8%A4%E0%B8%81%E0%B8%A9%E0%B9%8C",
+        "https://directindex.org/r/edspaze.com",
+        "https://www.wongnai.com/restaurants/3207924Ce-edspaze-%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9E%E0%B8%A4%E0%B8%81%E0%B8%A9%E0%B9%8C"
+      ]
+    },
+    {
+      "name": "About Cafe",
+      "city": "Koh Samui",
+      "address": "160/1 Moo 1, Mae Nam, Ko Samui, Surat Thani 84330",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.foodyas.com/TH/Ko-Samui/169205716432312/Aboutcafe%27-samui",
+        "https://www.arrivalguides.com/en/Travelguide/Kohsamui/cafes/about-cafe-128238",
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g1182465-d3373327-Reviews-About_Cafe_Koh_Samui-Mae_Nam_Ko_Samui_Surat_Thani_Province.html"
+      ]
+    },
+    {
+      "name": "Sahaka Coworking Space",
+      "city": "Phnom Penh",
+      "address": "No.17, Street 484, Chamkarmon, Phnom Penh",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://startupcambodia.gov.kh/ecosystem/discover/category/co-working-space/2",
+        "https://startupcambodia.gov.kh/ecosystem/discover/category/media/7",
+        "https://e27.co/startups/sahaka-coworking/"
+      ]
+    },
+    {
+      "name": "The Work Bar Coffee & Lounge",
+      "city": "Phnom Penh",
+      "address": "271 Yothapol Khemarak Phoumin Blvd, Phnom Penh",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.thedigitalnomad.asia/coworking-spaces/cambodia/coworking-spaces-in-phnom-penh/",
+        "https://ecoapp.asia/vendors/sellers?page=2",
+        "https://ecoapp.asia/vendors/sellers?store_type_id=2"
+      ]
+    },
+    {
+      "name": "Maloop",
+      "city": "Phnom Penh",
+      "address": "209 Ta Phon Street, 12BT, Boeng Tumpun, Phnom Penh",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.cambokidz.com/event-details/expressive-art-workshop-2",
+        "https://www.cambokidz.com/event-details/expressive-art-workshop",
+        "https://hellocambo.com/km/phnom-penh/restaurant/maloop"
+      ]
+    },
+    {
+      "name": "The Lighthouse",
+      "city": "Phnom Penh",
+      "address": "C05 Street 10CW, Borey Sopheak Mongkol, Chroy Changvar, Phnom Penh",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.foodbevg.com/KH/Phnom-Penh/104130162092932/The-Lighthouse",
+        "https://thailand-construction.com/lighthouse-club-cambodia-year-end-dinner-on-11-december-2026-in-phnom-penh/",
+        "https://wanderlog.com/place/details/14971000/the-lighthouse"
+      ]
+    },
+    {
+      "name": "Ellen Coffee",
+      "city": "Siem Reap",
+      "address": "Siem Reap, Cambodia",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.tripadvisor.com/Restaurant_Review-g297390-d14024721-Reviews-Ellen_Coffee-Siem_Reap_Siem_Reap_Province.html",
+        "https://restaurantguru.com/amp/Ellen-Cafe-Krong-Siem-Reap",
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g297390-d14024721-Reviews-Ellen_Coffee-Siem_Reap_Siem_Reap_Province.html"
+      ]
+    },
+    {
+      "name": "Romsai",
+      "city": "Siem Reap",
+      "address": "Siem Reap, Cambodia",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g297390-d20110534-Reviews-Romsai_Cafe_Bar-Siem_Reap_Siem_Reap_Province.html",
+        "https://www.tripadvisor.com.sg/Restaurant_Review-g297390-d20110534-Reviews-Romsai_Cafe_Bar-Siem_Reap_Siem_Reap_Province.html",
+        "https://www.foodyas.com/KH/Siem-Reap/102077094548142/Romsai-Cafe-%26-Bar"
+      ]
+    },
+    {
+      "name": "Snack & Relax",
+      "city": "Siem Reap",
+      "address": "86 Street 26, Wat Bo Village, Siem Reap",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g297390-d16869128-Reviews-Snack_Relax-Siem_Reap_Siem_Reap_Province.html",
+        "https://restaurantguru.com/amp/Snack-and-Relax-Krong-Siem-Reap",
+        "https://restaurantguru.com/Snack-and-Relax-Krong-Siem-Reap"
+      ]
+    },
+    {
+      "name": "The Muffin Man",
+      "city": "Siem Reap",
+      "address": "Street 27 corner Wat Bo Road, Wat Bo Village, Siem Reap",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.tripadvisor.com/Restaurant_Review-g297390-d21390545-Reviews-The_muffin_man_Siem_reap-Siem_Reap_Siem_Reap_Province.html",
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g297390-d21390545-Reviews-The_muffin_man_Siem_reap-Siem_Reap_Siem_Reap_Province.html",
+        "https://www.tripadvisor.com/Restaurant_Review-g297390-d21394132-Reviews-The_Muffin_Man_BKK1-Siem_Reap_Siem_Reap_Province.html"
+      ]
+    },
+    {
+      "name": "La Chronique",
+      "city": "Phnom Penh",
+      "address": "Street 135 corner Street 446, Toul Tom Poung, Phnom Penh",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://en.tripadvisor.com.hk/Restaurant_Review-g293940-d11953139-Reviews-La_Chronique_cafe_bistro-Phnom_Penh.html",
+        "https://www.tripadvisor.com.au/Restaurant_Review-g293940-d11953139-Reviews-La_Chronique_cafe_bistro-Phnom_Penh.html",
+        "https://us.trip.com/hotels/v2/phnom-penh-hotel-detail-83948838/la-chronique-hotel/"
+      ]
+    },
+    {
+      "name": "Farm to Table",
+      "city": "Phnom Penh",
+      "address": "#16 Street 360, Phnom Penh",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://easy-cambodia.com/en/places/farm-to-table/",
+        "https://www.tripadvisor.com/Restaurant_Review-g293940-d7805891-Reviews-Farm_to_Table-Phnom_Penh.html",
+        "https://www.cambodia2u.com/restaurants/farm-to-table---phnom-penh"
+      ]
+    },
+    {
+      "name": "Maison Kayser Phnom Penh",
+      "city": "Phnom Penh",
+      "address": "275 Preah Sisowath Quay, Phnom Penh",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://kayser-cambodia.odoo.com/home",
+        "https://kayser-cambodia.odoo.com/",
+        "https://kayser-cambodia.odoo.com/contactus"
+      ]
+    },
+    {
+      "name": "Sister Srey Cafe",
+      "city": "Siem Reap",
+      "address": "#9 Old Market Bridge area, Mondul 1, Siem Reap",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.tripadvisor.com/Restaurant_Review-g297390-d3607482-Reviews-Sister_Srey_Cafe-Siem_Reap_Siem_Reap_Province.html",
+        "https://www.tripadvisor.com/Restaurant_Review-g297390-d12204666-Reviews-Sistersrey_Cafe-Siem_Reap_Siem_Reap_Province.html",
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g297390-d12204666-Reviews-Sistersrey_Cafe-Siem_Reap_Siem_Reap_Province.html"
+      ]
+    },
+    {
+      "name": "Brother Bong Cafe",
+      "city": "Siem Reap",
+      "address": "Fluay Vong, Steung Thmey Village, Krong Siem Reap",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://mapstr.com/place/AQ2D74K3Lvg/brother-bong-cafe-krong-siem-reap-restaurant-cafe-brunch-coffee_tea-resto",
+        "https://www.foodyas.com/KH/Siem-Reap/1671782333125954/Brother-Bong-Cafe",
+        "https://restaurantguru.com/Brother-Bong-Krong-Siem-Reap"
+      ]
+    },
+    {
+      "name": "The Missing Socks Laundry Cafe",
+      "city": "Siem Reap",
+      "address": "#55 Steung Thmey Village, Siem Reap",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://themissingsockscaf.wixsite.com/themissingsocks/about-us",
+        "https://themissingsockscaf.wixsite.com/themissingsocks",
+        "https://themissingsockscaf.wixsite.com/themissingsocks/coin-laundry"
+      ]
+    },
+    {
+      "name": "34EIGHT",
+      "city": "Bangkok",
+      "address": "3/92 Phahonyothin 5 Road, Phaya Thai, Bangkok 10400",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://bangkokgotme.com/venues/34eight",
+        "https://christory.info/listing/gospel-city-bangkok/",
+        "https://www.corner.inc/place/pJQu6s18YDCW"
+      ]
+    },
+    {
+      "name": "Anytime - Brunch, Focaccia, Coffee",
+      "city": "Bangkok",
+      "address": "215 ซอย สุขุมวิท 21 แขวงคลองเตยเหนือ เขตวัฒนา กรุงเทพมหานคร 10110 ประเทศไทย",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.corner.inc/place/pzoQ8vzGGGgX",
+        "https://yandex.com/maps/org/anytime_brunch_focaccia_coffee/78672849102/",
+        "https://www.wongnai.com/restaurants/2872072py-anytime-brunch-focaccia-coffee-%E0%B8%AD%E0%B9%82%E0%B8%A8%E0%B8%81%E0%B8%97%E0%B8%B2%E0%B8%A7%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C"
+      ]
+    },
+    {
+      "name": "Aribica",
+      "city": "Bangkok",
+      "address": "4, 1 ซอย อารีย์ 1 แขวงพญาไท เขตพญาไท กรุงเทพมหานคร 10400 ประเทศไทย",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.tripadvisor.com/Restaurant_Review-g293916-d17396084-Reviews-Aribica_Cafe-Bangkok.html",
+        "https://www.tagthai.com/design-my-trip/attraction/522",
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g293916-d17396084-Reviews-Aribica_Cafe-Bangkok.html"
+      ]
+    },
+    {
+      "name": "Biggie & Tiny",
+      "city": "Bangkok",
+      "address": "873 Thanon Sukhumvit 101/1, 10260, Bangkok",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://device.report/m/b5e2cd7d57fe5dd0d5ed0eea7bf0f0787b70dbf8f47457d939173a17546cd111.pdf#page=14",
+        "https://www.lemon8-app.com/%40coolkidsdontcry00/7181021744273097217?region=th",
+        "https://www.corner.inc/place/pLDcwWyiapYf"
+      ]
+    },
+    {
+      "name": "Brewlab Cafe Ari",
+      "city": "Bangkok",
+      "address": "959/3 ถ. พหลโยธิน แขวงพญาไท เขตพญาไท กรุงเทพมหานคร 10400 ประเทศไทย",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://bangkokgotme.com/venues/brewlab-cafe-ari",
+        "https://rockpin.ai/en/Bangkok/cafes/brewlab-cafe-ari",
+        "https://yandex.com/maps/org/brewlab_cafe_ari/172214823594/"
+      ]
+    },
+    {
+      "name": "Calm Kraam",
+      "city": "Bangkok",
+      "address": "47 Sukhumvit 27 Rd, แขวงคลองตันเหนือ เขตวัฒนา กรุงเทพมหานคร 10110 ประเทศไทย",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://sukhumvitcafe.com/en/p2893/",
+        "https://sukhumvitcafe.com/p2893/",
+        "https://directindex.org/r/tintsofblue.com"
+      ]
+    },
+    {
+      "name": "Carwen Cafe",
+      "city": "Bangkok",
+      "address": "396, 398 ถ. พระรามที่ 1 แขวงปทุมวัน เขตปทุมวัน กรุงเทพมหานคร 10330 ประเทศไทย",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://thirddesk.co/thailand/bangkok/carwen-cafe",
+        "https://www.wongnai.com/restaurants/2412756iy-carwen-cafe",
+        "https://soisearch.com/business/carwen-cafe/"
+      ]
+    },
+    {
+      "name": "Collector Cafe, Silom",
+      "city": "Bangkok",
+      "address": "733 Si Lom Rd, 10500, Bangkok",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://bangkokgotme.com/venues/collector-cafe-silom",
+        "https://localthailand.net/en/thurakit/collector-cafe-silom-bang-rak",
+        "https://tapmap.net/en/p/collector-cafe-silom-sxaq4imi"
+      ]
+    },
+    {
+      "name": "Everyday and Friends Siam Square Soi 3",
+      "city": "Bangkok",
+      "address": "258/5-6 ยูนิต 16 สยามสแควร์ ซอย 3 แขวงปทุมวัน เขตปทุมวัน กรุงเทพมหานคร 10330 ประเทศไทย",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://restaurantguru.com/Everyday-kmkm-I-Love-My-Life-Flagship-Store-Thailand",
+        "https://docentpro.com/places/everyday-and-friends-siam-square-soi-3_Njc4NDAz",
+        "https://www.thaithurkic.com/everyday-and-friends-siam-soi-02-115-7978"
+      ]
+    },
+    {
+      "name": "Flâneur Tea",
+      "city": "Bangkok",
+      "address": "Thanon Pan, Silom, Bang Rak, Bangkok 10500",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.jobthai.com/en/company/276980",
+        "https://wanderlog.com/place/details/1916283",
+        "https://wanderlog.com/place/details/1916283/flneur-tea"
+      ]
+    },
+    {
+      "name": "gentia cafe",
+      "city": "Bangkok",
+      "address": "430, 430/1 ล็อก 10 หมอน 1-3 ซอย10 แขวงปทุมวัน เขตปทุมวัน กรุงเทพมหานคร 10330 ประเทศไทย",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://teapawt.net/gentiacafe",
+        "https://xitter.cf/tia51_official/status/2134181949816156658",
+        "https://xitter.cf/tia51_official/status/2132370008487428382"
+      ]
+    },
+    {
+      "name": "KASHIYA",
+      "city": "Bangkok",
+      "address": "Kashiya PHM9+8JG M Towers : เอ็ม ทาวเวอร์ Soi Sukhumvit 35, 10110, Bangkok",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://linktr.ee/kashiyabkk",
+        "https://asia-traveler.asia/2025/03/kashiya-best-japan-pastry-cafe-bangkok/",
+        "https://www.clubthailandcard.com/membershop"
+      ]
+    },
+    {
+      "name": "LOCAL Coffee Samui",
+      "city": "Koh Samui",
+      "address": "58/22, Koh Samui 84320",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://thirddesk.co/thailand/koh-samui/local-coffee-samui",
+        "https://www.trip.com/moments/detail/koh-samui-566-133393822/"
+      ]
+    },
+    {
+      "name": "London Café | Workspace & Social Hub",
+      "city": "Koh Samui",
+      "address": "2/1, Bo Phut, Koh Samui 84320",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.andabout.com/place/london-cafe-workspace-social-hub-1566",
+        "https://thirddesk.co/thailand/koh-samui/aelndrin-khaef-aeond-okh-ewirkhkingseps",
+        "https://yandex.com/maps/org/london_lounge_caf_workspace_social_hub/180269875165/"
+      ]
+    },
+    {
+      "name": "SOL Bake.Brew.Bites",
+      "city": "Koh Samui",
+      "address": "24/75, Choeng Mon, Bo Phut, Koh Samui 84320",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://fahthaimag.com/sol-bake-brew-bites-samui/",
+        "https://www.tripadvisor.com/Restaurant_Review-g1179396-d27430828-Reviews-Sol_Bake_brew_bites-Bophut_Ko_Samui_Surat_Thani_Province.html",
+        "https://nearo.guide/samui/places/1166-sol-bake-brew-bites"
+      ]
+    },
+    {
+      "name": "Bayang Coffee TTDI",
+      "city": "Kuala Lumpur",
+      "address": "52, Jalan Datuk Sulaiman, Taman Tun Dr Ismail, 60000 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://bayangcoffee.com/our-outlets/",
+        "https://listings.caricari.my/listing/bayang-coffee-sdn-bhd-b27717d0f3f1356d9f550a76b91b924b",
+        "https://klcafe.my/listing/bayang-coffee-ttdi-e68357/"
+      ]
+    },
+    {
+      "name": "Big Black Coffee",
+      "city": "Kuala Lumpur",
+      "address": "3A(First Floor, Lorong Datuk Sulaiman 7, Taman Tun Dr Ismail, 60000 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://klcafe.my/listing/big-black-coffee-8fef0b/",
+        "https://restaurantguru.com/Big-Black-Coffee-Kuala-Lumpur",
+        "https://jomyumcha.com/cafes/big-black-coffee"
+      ]
+    },
+    {
+      "name": "F CAFE",
+      "city": "Kuala Lumpur",
+      "address": "16, Jalan Liku, 1st Floor, Off, Jalan Riong, Bangsar, 59100 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://klcafe.my/listing/f-cafe-8fab35/",
+        "https://magicpin.com/malaysia/Kuala-Lumpur/Off-Jalan-Bangsar/Restaurant/F-Cafe/store/2ba908c",
+        "https://seekpet.my/pet-friendly-cafe/f-cafe-bangsar/"
+      ]
+    },
+    {
+      "name": "Fito Bakery Cafe",
+      "city": "Kuala Lumpur",
+      "address": "27-1, Jalan Ara SD 7/3b, 52200, Kuala Lumpur",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.findglocal.com/MY/Kuala-Lumpur/340830466055761/Fito",
+        "https://prettyfatcat.wordpress.com/2022/01/03/fito-bakery-cafe/",
+        "https://www.bizmalay.com/fito-bakery-cafe-011-1654-3128"
+      ]
+    },
+    {
+      "name": "Bang Bang Bakery",
+      "city": "Siem Reap",
+      "address": "Taphul Road, Siem Reap",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://wanderlog.com/list/geoCategory/1806910/croissant",
+        "https://wanderlog.com/hi/place/details/1079080/bang-bang-bakery-cafe",
+        "https://www.happycow.net/reviews/bang-bang-siem-reap-115953"
+      ]
+    },
+    {
+      "name": "Selapak Coffee and Eatery",
+      "city": "Phnom Penh",
+      "address": "Toul Tom Poung, Phnom Penh",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g293940-d25312150-Reviews-Selapak_Coffee_and_Eatery-Phnom_Penh.html",
+        "https://www.tripadvisor.com/Restaurant_Review-g293940-d25312150-Reviews-Selapak_Coffee_and_Eatery-Phnom_Penh.html",
+        "https://www.tripadvisor.com.sg/Restaurant_Review-g293940-d25312150-Reviews-Selapak_Coffee_and_Eatery-Phnom_Penh.html"
+      ]
+    },
+    {
+      "name": "Hummus House",
+      "city": "Phnom Penh",
+      "address": "Preah Sisowath Quay, Phnom Penh",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g293940-d7316886-Reviews-Hummus_House-Phnom_Penh.html",
+        "https://www.tripadvisor.com.au/Restaurant_Review-g293940-d7316886-Reviews-Hummus_House-Phnom_Penh.html",
+        "https://hummushousecambodia.com/wp-content/uploads/2025/04/FA_menu_2024.pdf#page=9"
+      ]
+    },
+    {
+      "name": "Organic Coworking Club Amy Village",
+      "city": "Koh Samui",
+      "address": "99/13 Moo 6, Hat Lamai Road, Maret, Ko Samui, Surat Thani 84310",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://bestcoworkings.com/coworking/thailand/koh-samui/organic-coworking-club-amy-village-koh-samui",
+        "https://www.coworker.com/thailand/koh-samui/organic-coworking-club-amy-village",
+        "https://freakingnomads.com/workspace/organic-coworking-club-amy-village"
+      ]
+    },
+    {
+      "name": "A KEEN HOUSE",
+      "city": "Bangkok",
+      "address": "4 Soi Sukjai Sukhumvit 40, Khwaeng Phra Khanong, Khet Khlong Toei, Krung Thep Maha Nakhon 10110, Thailand",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.bkkbrew.com/shop/a-keen-house-emsphere",
+        "https://linktr.ee/akeenhouse",
+        "https://www.jobthai.com/en/company/320982"
+      ]
+    },
+    {
+      "name": "Aperture",
+      "city": "Kuala Lumpur",
+      "address": "12A, Lorong Datuk Sulaiman 1, Taman Tun Dr Ismail, 60000 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.bizmalay.com/aperture_1B-03-7733-1556",
+        "https://mappingbitcoin.com/places/aperture",
+        "https://halalr.com/kuala-lumpur/aperture"
+      ]
+    },
+    {
+      "name": "Cafe:in House",
+      "city": "Kuala Lumpur",
+      "address": "Unit 1-01, Mercu, 8, Jalan Cendana, Kampung Baru, 50250 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.tripadvisor.com.my/Restaurant_Review-g298570-d11957051-Reviews-Cafe_in_House-Kuala_Lumpur_Wilayah_Persekutuan.html",
+        "https://www.bizmalay.com/en/cafe-in-house-012-750-6687",
+        "https://www.tripadvisor.com/Restaurant_Review-g298570-d11957051-Reviews-Cafe_in_House-Kuala_Lumpur_Wilayah_Persekutuan.html"
+      ]
+    },
+    {
+      "name": "Café 247",
+      "city": "Koh Samui",
+      "address": "209 209 / 1-2 หมู่ที่ 2 ตำบล บ่อผุด Tambon Bo Put, Amphoe Ko Samui, Chang Wat Surat Thani 84320, Thailand",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.centarahotelsresorts.com/cosihotels/th/czsc?ved=2ahUKEwjppeLMzeaUAxV9HgYAHTMSChAQyK4DegUIAxCtBA",
+        "https://cdn.centarahotelsresorts.com/pdf/bookshelf/centara-travel-industry-guide-en.pdf#page=35",
+        "https://www.andabout.com/place/cafe-247-4204"
+      ]
+    },
+    {
+      "name": "Coffee Farm",
+      "city": "Koh Samui",
+      "address": "9/38 บ่อผุด Tambon Bo Put, Amphoe Ko Samui, Chang Wat Surat Thani 84320, Thailand",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.tripadvisor.com/Restaurant_Review-g1179396-d7375015-Reviews-Coffee_Farm-Bophut_Ko_Samui_Surat_Thani_Province.html",
+        "https://www.thaithurkic.com/coffee-farm_9O-098-935-8228",
+        "https://www.thaithurkic.com/coffee-farm_24-093-538-5885"
+      ]
+    },
+    {
+      "name": "The Embassy Coworking Space",
+      "city": "Da Nang",
+      "address": "83 Tran Phu, Hai Chau, Da Nang",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://vn.linkedin.com/in/theembassydirector",
+        "https://www.linkedin.com/posts/theembassydirector_theembassycoworkingspacedanang-danang-activity-6618408520582782976-Hycg",
+        "https://vinaoffice.vn/embassy-coworking-space/"
+      ]
+    },
+    {
+      "name": "Chosan Coffee",
+      "city": "Koh Samui",
+      "address": "127/78 Moo 3, Maret, Koh Samui, Surat Thani 84310",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.wongnai.com/restaurants/3261323wN-chosan-coffee",
+        "https://samui-map.info/listing/chosan-coffee/",
+        "https://restaurantguru.com/Chosan-Coffee-Ko-Samui"
+      ]
+    },
+    {
+      "name": "Double T Samui",
+      "city": "Koh Samui",
+      "address": "215/19 Moo 3, Mae Nam, Koh Samui, Surat Thani 84320",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g1182465-d28026424-Reviews-Double_T_Samui-Mae_Nam_Ko_Samui_Surat_Thani_Province.html",
+        "https://www.wongnai.com/restaurants/2004511xs-double-t-samui",
+        "https://www.tripadvisor.com.au/Restaurant_Review-g1182465-d28026424-Reviews-Double_T_Samui-Mae_Nam_Ko_Samui_Surat_Thani_Province.html"
+      ]
+    },
+    {
+      "name": "The Village Bakery Cafe",
+      "city": "Siem Reap",
+      "address": "575 Hap Guan Street, Siem Reap",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.tripadvisor.com/Restaurant_Review-g297390-d12728207-Reviews-The_Village_Bakery_Cafe-Siem_Reap_Siem_Reap_Province.html",
+        "https://www.tripadvisor.com.au/Restaurant_Review-g297390-d12728207-Reviews-The_Village_Bakery_Cafe-Siem_Reap_Siem_Reap_Province.html",
+        "https://www.tripadvisor.ie/Restaurant_Review-g297390-d12728207-Reviews-The_Village_Bakery_Cafe-Siem_Reap_Siem_Reap_Province.html"
+      ]
+    },
+    {
+      "name": "Fame Cafe Wat Bo",
+      "city": "Siem Reap",
+      "address": "Wat Bo Street, Siem Reap",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://restaurantguru.com/amp/Fame-Cafe-Wat-Bo-Krong-Siem-Reap",
+        "https://www.foodpanda.com.kh/en/restaurant/t5by/fame-cafe-wat-bo",
+        "https://laptopfriendlycafe.com/cafes/siem-reap/fame-cafe-wat-bo"
+      ]
+    },
+    {
+      "name": "Cafista Siem Reap",
+      "city": "Siem Reap",
+      "address": "Wat Bo Road, Siem Reap",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.restaurants10.com/KH/Siem-Reap/102220438124949/Cafista-Siem-Reap",
+        "https://restaurantguru.com/amp/CAFISTA-Siem-Reap-Krong-Siem-Reap",
+        "https://www.foodpanda.com.kh/en/chain/cr7gf/cafista-coffee"
+      ]
+    },
+    {
+      "name": "1961 Coffee and Art Space",
+      "city": "Siem Reap",
+      "address": "9VC7+6FW, Siem Reap",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://mapcarta.com/N2921644025",
+        "https://cambodia-is-happiness.com/listing/1961-coffee-and-art-space/",
+        "https://siemreaplife.com/listing/1961-coffee-and-art-space/"
+      ]
+    },
+    {
+      "name": "Jumrok Cafe",
+      "city": "Siem Reap",
+      "address": "Street 27, Siem Reap",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://www.foodpanda.com.kh/en/restaurant/nl4t/jumrok-cafe-siem-reap",
+        "https://laptopfriendlycafe.com/cafes/siem-reap/jumrok-cafe-jmrk-kaahve",
+        "https://cambodianote.com/local_coffee_shop/"
+      ]
+    },
+    {
+      "name": "Nomads Coworking Da Nang",
+      "city": "Da Nang",
+      "address": "57A Le Loi, Thach Thang, Hai Chau, Da Nang",
+      "status": "NEEDS_FURTHER_REVIEW",
+      "notes": "Initial search checked on 2026-12-24; not an eligibility decision or proof no public email exists. Do not import or send based on unverified results.",
+      "searchResultUrls": [
+        "https://coffeecat.app/places/vietnam/da-nang/hai-chau-city-center/v-nomads-coworking-da-nang",
+        "https://www.thedigitalnomad.asia/coworking-spaces/vietnam/coworking-space-danang/",
+        "https://coool.cafe/cafe/nomads-coworking-da-nang-da-nang"
+      ]
+    }
+  ],
+  "recheck20261225": {
+    "source": "https://download.geofabrik.de/asia/malaysia-singapore-brunei-latest.osm.pbf",
+    "timestamp": "2026-12-24T21:21:14Z",
+    "previousHead": "02f61bab00e7b74e0b4158fbf8b3592e88b73b8b",
+    "active": false,
+    "notes": "Three existing OSM nodes matched by name and GPS to six decimal places. This does not authorise invitations. Review before any import. Do not import all 16 as a batch.",
+    "pins": [
+      {
+        "name": "Breakfast Thieves",
+        "url": "https://www.openstreetmap.org/node/5596043628",
+        "latitude": 3.124327,
+        "longitude": 101.674182,
+        "decision": "CONTACTED on 25 Dec snapshot. Do not reinvite."
+      },
+      {
+        "name": "LOKL Coffee Co",
+        "url": "https://www.openstreetmap.org/node/4332356289",
+        "latitude": 3.148788,
+        "longitude": 101.697994,
+        "decision": "CONTACTED in 23 Dec review. No new invitation."
+      },
+      {
+        "name": "Doña Bakehouse",
+        "url": "https://www.openstreetmap.org/node/12644499329",
+        "latitude": 3.144251,
+        "longitude": 101.719912,
+        "decision": "TARGET, public title verified, no email shown. Confirm passport, ID, exclusions and WORK before activation."
+      }
+    ],
+    "other": [
+      "Kopenhagen retail email belongs to the operator, not confirmed for Vista Kiara.",
+      "Mukha address and workshops verified at https://home.mukha.com.my/contact/. Email published in order terms. GPS missing.",
+      "The Bean Embassy also proposed in #65. Do not duplicate."
+    ]
+  }
+}

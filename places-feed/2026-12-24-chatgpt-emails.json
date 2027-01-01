@@ -1,0 +1,492 @@
+{
+  "version": 1,
+  "command": "social_saved_sync",
+  "requestedBy": "Founder",
+  "generatedAt": "2026-12-24T03:53:57.324Z",
+  "items": [
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.breakfastthieves.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Breakfast Thieves",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Bangsar",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "29-5 Jalan Riong, Bangsar, 59100 Kuala Lumpur",
+        "latitude": 3.124327,
+        "longitude": 101.674182,
+        "verificationUrl": "https://www.breakfastthieves.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5596043628",
+        "website": "https://www.breakfastthieves.com/",
+        "officialInstagram": "https://www.instagram.com/breakfastthieveskl/",
+        "description": "Glasshouse interior with suspended stairs.",
+        "confidence": "HIGH",
+        "email": "kl@breakfastthieves.com"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.ksanamatcha.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Ksana Central Park",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Silom",
+        "category": "cafe",
+        "mode": "WORK",
+        "address": "4F Central Park, Rama IV Road, Silom, Bang Rak, Bangkok 10500",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.ksanamatcha.com/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.ksanamatcha.com/",
+        "officialInstagram": "https://www.instagram.com/ksana.bkk/",
+        "description": "All-white, cave-like matcha café. Pure aesthetic spot.",
+        "confidence": "HIGH",
+        "track": "extraordinary",
+        "email": "info@ksanamatcha.com"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://loklcoffee.com/wp-content/uploads/2018/08/LOKL-Menu_Lunch_3105.pdf",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "LOKL Coffee Co",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "City Centre",
+        "category": "cafe",
+        "mode": "WORK",
+        "address": "30 Jalan Tun H.S. Lee, 50000 Kuala Lumpur",
+        "latitude": 3.148788,
+        "longitude": 101.697994,
+        "verificationUrl": "https://loklcoffee.com/wp-content/uploads/2018/08/LOKL-Menu_Lunch_3105.pdf",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4332356289",
+        "website": "https://loklcoffee.com/",
+        "officialInstagram": "https://www.instagram.com/loklcoffee/",
+        "description": "Restored shophouse café in the old town, fast wifi and plenty of sockets.",
+        "confidence": "HIGH",
+        "track": "extraordinary",
+        "email": "eat@loklcoffee.com"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Siem Reap",
+        "url": "https://thebeanembassy.com/contact/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Bean Embassy",
+        "aliases": [],
+        "city": "Siem Reap",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Wat Damnak",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "52 Chocolate Road, off Sala Kamreuk Market, Wat Damnak Village, Siem Reap, Cambodia",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thebeanembassy.com/contact/",
+        "coordinatesSourceUrl": null,
+        "website": "https://thebeanembassy.com/",
+        "officialInstagram": null,
+        "description": "Award-winning specialty coffee in Wat Damnak.",
+        "confidence": "HIGH",
+        "email": "orders@thebeanembassy.com"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.kopenhagencoffee.com/pages/contact-us",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Kopenhagen Coffee Mont Kiara",
+        "aliases": [
+          "Kopenhagen Coffee"
+        ],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Mont Kiara",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Shoplot 7, Vista Kiara, Jalan Kiara 3, Mont Kiara, 50480 Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.kopenhagencoffee.com/pages/contact-us",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.kopenhagencoffee.com/",
+        "officialInstagram": "https://www.instagram.com/kopenhagencoffee/",
+        "description": "Sunny minimalist café that works well for laptop sessions.",
+        "confidence": "HIGH",
+        "email": "retail@kopenhagencoffee.com"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://donabakehouse.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Doña Bakehouse",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Imbi",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "L1-01, TSLAW Tower, 39 Jalan Kamuning, Imbi, 55100 Kuala Lumpur",
+        "latitude": 3.144251,
+        "longitude": 101.719912,
+        "verificationUrl": "https://donabakehouse.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12644499329",
+        "website": "https://donabakehouse.com/",
+        "officialInstagram": "https://www.instagram.com/donabakehouse/",
+        "description": "Pastry café in Imbi, calm in the morning.",
+        "confidence": "HIGH",
+        "email": "connect@donabakehouse.com"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://home.mukha.com.my/faqs/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Mukha",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Taman Tun Dr Ismail",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "15, Lorong Rahim Kajai 13, Taman Tun Dr Ismail, 60000 Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://home.mukha.com.my/faqs/",
+        "coordinatesSourceUrl": null,
+        "website": "https://home.mukha.com.my/",
+        "officialInstagram": null,
+        "description": "Work-friendly café in TTDI.",
+        "confidence": "HIGH",
+        "email": "info@mukha.com.my"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.thesideproject.studio/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Pinki's Deli",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Ekkamai",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Room 108, 1st floor, 7/1 Soi Sukhumvit 63, Khlong Tan Nuea, Watthana, Bangkok 10110",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.thesideproject.studio/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.thesideproject.studio/",
+        "officialInstagram": "https://www.instagram.com/pinkisdeli.bkk/",
+        "description": "Deli café at Earth Ekamai.",
+        "confidence": "HIGH",
+        "email": "office@thesideproject.studio"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://greenlightsamui.com/contact/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Greenlight Cafe",
+        "aliases": [
+          "GREENLIGHT Café"
+        ],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Fisherman's Village",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "3/28 Moo 1, Fisherman's Village, Bo Phut, Ko Samui, Surat Thani 84320",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://greenlightsamui.com/contact/",
+        "coordinatesSourceUrl": null,
+        "website": "https://greenlightsamui.com/",
+        "officialInstagram": "https://www.instagram.com/greenlightcafebarsamui/",
+        "description": "All-day café-bar in Fisherman's Village.",
+        "confidence": "HIGH",
+        "email": "admin@greenlightsamui.com"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://www.jungleclubsamui.com/contact/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Jungle Club",
+        "aliases": [],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Chaweng Noi",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "44/11 Soi Panyadee, Bo Phut, Ko Samui, Surat Thani 84320",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.jungleclubsamui.com/contact/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.jungleclubsamui.com/",
+        "officialInstagram": null,
+        "description": "Hillside restaurant over Chaweng Bay with good wifi.",
+        "confidence": "HIGH",
+        "email": "reception@jungleclubsamui.com"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://www.anantara.com/uploads/minor/anantara/documents/anantara-lawana-koh-samui-resort/hotel-info/anantara_lawana_factsheet_august23.pdf#page=32",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Palette Cafe & Studio",
+        "aliases": [],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Chaweng",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "Anantara Lawana Koh Samui Resort, 92/1 Moo 2, Bo Phut, Ko Samui, Surat Thani 84320",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.anantara.com/uploads/minor/anantara/documents/anantara-lawana-koh-samui-resort/hotel-info/anantara_lawana_factsheet_august23.pdf#page=32",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.anantara.com/en/lawana-koh-samui/restaurants/palette-cafe-and-studio",
+        "officialInstagram": null,
+        "description": "Art-themed coffee bar in a beach resort.",
+        "confidence": "HIGH",
+        "email": "lawanasamui@anantara.com"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://kurasubkk.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Kurasu Thonglor",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Thonglor",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "1109/2 Sukhumvit 57 Road, Khlong Tan Nuea, Watthana, Bangkok 10110",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://kurasubkk.com/",
+        "coordinatesSourceUrl": null,
+        "website": "https://kurasubkk.com/",
+        "officialInstagram": null,
+        "description": "Bright Kyoto coffee brand outpost.",
+        "confidence": "HIGH",
+        "email": "bkk@kurasu.kyoto"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Phnom Penh",
+        "url": "https://www.vattanaccapital.com/offices/co-working-hub/the-atom/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Atom (Vattanac Capital)",
+        "aliases": [],
+        "city": "Phnom Penh",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Daun Penh",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Vattanac Capital, 66 Preah Monivong Blvd, Phnom Penh",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.vattanaccapital.com/offices/co-working-hub/the-atom/",
+        "coordinatesSourceUrl": null,
+        "website": "https://theatomvattanac.com/contact-us",
+        "officialInstagram": "https://www.instagram.com/theatom.vattanac/",
+        "description": "Business coworking inside Vattanac Capital tower, Mon-Fri 8am-8pm.",
+        "confidence": "HIGH",
+        "email": "sales@theatomvattanac.com"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.justcoglobal.com/wp-content/uploads/2025/01/TH-2025-Q1-Enterprise-Office-Availability-website.pdf#page=19",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "JustCo Capital Tower (All Seasons Place)",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "9th–11th Floors, 87/1 Wireless Road, Pathumwan, Bangkok 10330",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.justcoglobal.com/wp-content/uploads/2025/01/TH-2025-Q1-Enterprise-Office-Availability-website.pdf#page=19",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.justcoglobal.com/en-th/locations/",
+        "officialInstagram": null,
+        "email": "bangkok@justcoglobal.com",
+        "description": "Coworking listing. Check access with the operator before visiting.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.artis-coffee.com/contact-us/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Artis Coffee Bangkok",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "390, 20 Soi Sukhumvit 18, Khwaeng Khlong Toei, Khet Khlong Toei, Krung Thep Maha Nakhon 10110, Thailand",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.artis-coffee.com/contact-us/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.artis-coffee.com/",
+        "email": "shop@artis-coffee.com",
+        "officialInstagram": null,
+        "description": "Café with work amenities documented by a work guide. Confirm current house rules.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Da Nang",
+        "url": "https://enostaspace.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Enosta Space",
+        "aliases": [],
+        "city": "Da Nang",
+        "country": "Vietnam",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "area": "Son Tra",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "16-18 An Nhon 3, Son Tra, Da Nang",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://enostaspace.com/",
+        "coordinatesSourceUrl": null,
+        "website": "https://enostaspace.com/co-working/",
+        "officialInstagram": "https://www.instagram.com/enosta.space/",
+        "email": "space@enosta.com",
+        "description": "Coworking, offices, café and event space (formerly Enouvo Space), Mon-Sat.",
+        "confidence": "HIGH"
+      }
+    }
+  ]
+}

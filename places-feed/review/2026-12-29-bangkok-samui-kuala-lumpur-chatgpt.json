@@ -1,0 +1,1028 @@
+{
+  "version": 1,
+  "command": "social_saved_sync",
+  "requestedBy": "ChatGPT",
+  "generatedAt": "2026-12-29T07:19:51.643Z",
+  "items": [
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://covecbkk.com/contact-us/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Cove C",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "40/2-3 Sukhumvit 71 Road, Phra Khanong Nuea, Watthana, Bangkok 10110",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://covecbkk.com/contact-us/",
+        "coordinatesSourceUrl": null,
+        "website": "https://covecbkk.com/contact-us/",
+        "email": "hello@covecolab.com",
+        "officialInstagram": null,
+        "description": "Operator lists workspace tours and meeting facilities; confirm cafe laptop rules and public desk access.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.tripadvisor.com/Restaurant_Review-g293916-d20283848-Reviews-Beaker_and_Bitter-Bangkok.html",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Beaker and Bitter",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "4 Sai Lom 1 Alley, Samsen Nai, Phaya Thai, Bangkok 10400",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.tripadvisor.com/Restaurant_Review-g293916-d20283848-Reviews-Beaker_and_Bitter-Bangkok.html",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Owner-managed listing and visitor accounts identify designated work areas and Wi-Fi.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://restaurantguru.com/Citylight-Coffee-Bangkok",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Citylight Coffee",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "21/2 Sukhumvit Road Soi 4, Khlong Toei, Bangkok 10110",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://restaurantguru.com/Citylight-Coffee-Bangkok",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor reports describe laptop work, Wi-Fi and charging outlets.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://beanywhere.co/bangkok/restaurants/living-room-thonglor-riuqrnza5ktm-33902e47-55e2-4f38-b0e3-ab83110282cc",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Living Room Thonglor",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "81 Soi Thong Lo 13, Khlong Tan Nuea, Watthana, Bangkok 10110",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://beanywhere.co/bangkok/restaurants/living-room-thonglor-riuqrnza5ktm-33902e47-55e2-4f38-b0e3-ab83110282cc",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Reviews mention Wi-Fi and charging points; address corroborated by business listing.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://rockpin.ai/en/Bangkok/cafes/kerk",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "KERK",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "50 Thanon Naradhiwat Rajanagarindra, Si Lom, Bang Rak, Bangkok",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://rockpin.ai/en/Bangkok/cafes/kerk",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Source identifies two floors and laptop facilities; address corroborated by Aireio.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://awifiplace.com/cafes/red-drip-specialty-coffee-banthatthong-bangkok",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Red Drip Specialty Coffee Banthatthong",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Safebox Office & Art Space, 1706/26 Rama VI Road, Rong Muang, Pathum Wan, Bangkok 10330",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://awifiplace.com/cafes/red-drip-specialty-coffee-banthatthong-bangkok",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Work reviews identify the coffee shop as a shared-work setting; address cross-checked with BKK Brew.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://awifiplace.com/cafes/single-lane-specialty-coffee-bangkok",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Single Lane Specialty Coffee",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "26/9 Soi Sukhumvit 69, Phra Khanong Nuea, Watthana, Bangkok 10110",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://awifiplace.com/cafes/single-lane-specialty-coffee-bangkok",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Work use reported; confirm current rules and hours.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://hk.trip.com/moments/detail/bangkok-191-123874060?locale=en-HK",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Space Lab Cafe & Bistro",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "201 Trok Mana Witthaya, Soi Krung Thon Buri 1/1, Khlong San, Bangkok",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://hk.trip.com/moments/detail/bangkok-191-123874060?locale=en-HK",
+        "coordinatesSourceUrl": null,
+        "website": "https://linktr.ee/SpaceLab_Cafe",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor report identifies a work area; street address corroborated by business listing.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.corner.inc/place/pK8qNYFB8GU6",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Double U Coffee and Bakery Rang Nam",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "116/2 Thanon Rang Nam, Thanon Phaya Thai, Ratchathewi, Bangkok 10400",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.corner.inc/place/pK8qNYFB8GU6",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor guide identifies a laptop-friendly upstairs table.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://bangkok.biz/business/brave-sathon",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Brave Roasters Sathorn",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "201 Sathon Soi 12, Si Lom, Bang Rak, Bangkok 10500",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://bangkok.biz/business/brave-sathon",
+        "coordinatesSourceUrl": null,
+        "website": "https://braveroasters.com/pages/locations",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor reports Wi-Fi and power; distinct from Siam Discovery and The PARQ.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://remoto.cafe/venues/holey-mothership-bakery-and-cafe",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Holey Mothership Bakery and Cafe",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "29 Pridi Banomyong 14 Alley, Phra Khanong Nuea, Watthana, Bangkok 10110",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://remoto.cafe/venues/holey-mothership-bakery-and-cafe",
+        "coordinatesSourceUrl": null,
+        "website": "https://holeyartisanbakery.com/locations/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Independent review mentions laptop work; operator confirms branch address.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://bangkok.biz/business/fourth-cup-sukhumvit23",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Fourth Cup Sukhumvit 23",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "16/1 Sukhumvit 23, Prasarnmit, Khlong Toei Nuea, Watthana, Bangkok",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://bangkok.biz/business/fourth-cup-sukhumvit23",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitors consider it suitable for work; address cross-checked against business listing.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://thailandcoffee.blog/cafe/kuppa",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Kuppa",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "39 Soi Sukhumvit 16, Khlong Toei, Bangkok 10110",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thailandcoffee.blog/cafe/kuppa",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor guide identifies work use and Wi-Fi.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://awifiplace.com/cafes/tang-cafe-bangkok",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Tang Cafe",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "135/1 Surawong Road, Suriya Wong, Bang Rak, Bangkok 10500",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://awifiplace.com/cafes/tang-cafe-bangkok",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.tiangandtang.com/",
+        "email": "info@tiangandtang.com",
+        "officialInstagram": null,
+        "description": "Operator confirms café address and visitor accounts report laptop work; confirm public access to shared workspace.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://specialtycoffeemap.com/coffeeshop/zen-den-coffee-house_5gHc2sb",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Zen Den Coffee House",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Lohas Residences Sukhumvit Hotel, 75 Sukhumvit 2, Khlong Toei, Bangkok 10110",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://specialtycoffeemap.com/coffeeshop/zen-den-coffee-house_5gHc2sb",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Listing identifies laptop work and Wi-Fi; confirm non-guest access and hours.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://colabcove.blogspot.com/p/contact-us.html",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "CoLab Cove",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Kuala Lumpur",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Commercial Unit, Ground Floor, Gaya Bangsar, 1 Jalan Bangsar Utama 1, 59100 Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://colabcove.blogspot.com/p/contact-us.html",
+        "coordinatesSourceUrl": null,
+        "website": "https://colabcove.blogspot.com/p/home.html",
+        "email": "colabcove@gmail.com",
+        "officialInstagram": null,
+        "description": "Operator lists hot desks, coworking and professional enquiries.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.corner.inc/place/ph9QwmyDSA6C",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Moontree House",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Kuala Lumpur",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "No. 6, 1st Floor, Jalan Panggung, Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.corner.inc/place/ph9QwmyDSA6C",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.moontree.house/about",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Bookshop café; independent visitor accounts describe work and Wi-Fi. Confirm stair access and hours.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://laptopfriendly.co/kuala-lumpur/the-vocation",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Vocation",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Kuala Lumpur",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Unit 2-7, Level 2, Menara UOA Bangsar, 5 Jalan Bangsar Utama 1, 59000 Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://laptopfriendly.co/kuala-lumpur/the-vocation",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitors describe work use and stable Wi-Fi; busy at lunch.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.plus-space.com.my/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Plus Space Signature",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Kuala Lumpur",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Level 13A-01 to 13A-06, Mercu Aspire, KL Eco City, 59200 Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.plus-space.com.my/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.plus-space.com.my/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Operator describes 2025 hot desks; level corroborated by company's representative announcement.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.coworker.com/malaysia/kuala-lumpur/plus-space-sdn-bhd",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Plus Space Mercu 3",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Kuala Lumpur",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Level 21, Mercu 3, Jalan Bangsar, KL Eco City, 59200 Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.coworker.com/malaysia/kuala-lumpur/plus-space-sdn-bhd",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.plus-space.com.my/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Distinct from Signature at Mercu Aspire; confirm independent channel.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://universalservicedoffices.com.my/locations/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Universal Serviced Offices Gardens North Tower",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Kuala Lumpur",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Suites 3A.01 and 5.01, Levels 3A and 5, The Gardens North Tower, Lingkaran Syed Putra, Mid Valley City, 59200 Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://universalservicedoffices.com.my/locations/",
+        "coordinatesSourceUrl": null,
+        "website": "https://universalservicedoffices.com.my/",
+        "email": "midvalley@universalservicedoffices.com.my",
+        "officialInstagram": null,
+        "description": "Coworking centre; shared Mid Valley enquiry address.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://universalservicedoffices.com.my/locations/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Universal Serviced Offices Centrepoint South",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Kuala Lumpur",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Suite 10.01, Level 10, Centrepoint South, Lingkaran Syed Putra, Mid Valley City, 59200 Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://universalservicedoffices.com.my/locations/",
+        "coordinatesSourceUrl": null,
+        "website": "https://universalservicedoffices.com.my/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Operator identifies separate branch; same Mid Valley shared enquiry, avoid duplicate contact.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://universalservicedoffices.com.my/locations/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Universal Serviced Offices Bangsar South",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Kuala Lumpur",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Levels 3 and 7, Menara Pernas, The Horizon, Avenue 7 Tower 7, Bangsar South, 59200 Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://universalservicedoffices.com.my/locations/",
+        "coordinatesSourceUrl": null,
+        "website": "https://universalservicedoffices.com.my/",
+        "email": "bangsarsouth@universalservicedoffices.com.my",
+        "officialInstagram": null,
+        "description": "Operator identifies coworking and hot desks with branch-specific enquiries.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://laptopfriendlycafe.com/cafes/kuala-lumpur/first-step-coffee-malaysia",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "First Step Coffee Malaysia",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Kuala Lumpur",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "L-1-6 Solaris Mont Kiara, Jalan Solaris, 50480 Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://laptopfriendlycafe.com/cafes/kuala-lumpur/first-step-coffee-malaysia",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.firststepcoffee.com/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Work-café guide reports Wi-Fi and power outlets; operator site corroborates area.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://laptopfriendly.co/kuala-lumpur/san-francisco-coffee-kl-gateway",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "San Francisco Coffee KL Gateway",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Kuala Lumpur",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "LG1.21, Lower Ground 1, KL Gateway Mall, 2 Jalan Kerinchi, 59200 Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://laptopfriendly.co/kuala-lumpur/san-francisco-coffee-kl-gateway",
+        "coordinatesSourceUrl": null,
+        "website": "https://sfcoffee.com/our-stores/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Work guide identifies branch; official store list confirms location.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://laptopfriendly.co/kuala-lumpur/tedboy-bangsar-south",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Tedboy Wisma Averis Bangsar South",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Kuala Lumpur",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "G-02, Tower 2 Wisma Averis, Avenue 5, Bangsar South City, 8 Jalan Kerinchi, 59200 Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://laptopfriendly.co/kuala-lumpur/tedboy-bangsar-south",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.tedboy.com/tedboy-express",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor work report; operator outlet list identifies branch.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.klccconventioncentre.com/visitors/dining-in-klcc/parkview-cafe",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Parkview Café KL Convention Centre",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Kuala Lumpur",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Level 1, Kuala Lumpur Convention Centre, Kuala Lumpur 50088",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.klccconventioncentre.com/visitors/dining-in-klcc/parkview-cafe",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.klccconventioncentre.com/visitors/dining-in-klcc/parkview-cafe",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Convention centre cafe has reported Wi-Fi; verify public access around events and laptop rules.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://www.andabout.com/place/parroty-cafe-chaweng-1627",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Parroty Cafe Chaweng Noi",
+        "aliases": [],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Koh Samui",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "37/2 Bo Put, Koh Samui, Surat Thani 84320",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.andabout.com/place/parroty-cafe-chaweng-1627",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Local remote-work guide recommends working breakfast; venue listing confirms address and Wi-Fi.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://laptopfriendly.co/bangkok/tealily-cafe-ekkamai",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Tealily Café Ekkamai",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "15/25 Sukhumvit 63, Ekkamai 12, Khlong Tan Nuea, Watthana, Bangkok 10110",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://laptopfriendly.co/bangkok/tealily-cafe-ekkamai",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Work guide identifies Wi-Fi and work tables, with full branch address.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.corner.inc/place/pQ3enupLmnQX?listId=def2e8e5-2a20-4934-b0e0-09d2b6c15457",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Hario Cafe Bangkok Sukhumvit 33",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "29 Soi Sukhumvit 33, Khlong Tan Nuea, Watthana, Bangkok 10110",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.corner.inc/place/pQ3enupLmnQX?listId=def2e8e5-2a20-4934-b0e0-09d2b6c15457",
+        "coordinatesSourceUrl": null,
+        "website": "https://linktr.ee/hariocafebkk33",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor guide suggests work use; confirm upstairs seating rules.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://us.trip.com/restaurant/thailand/bangkok/detail/holey-artisan-bakery-31111042/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Holey Artisan Bakery Sukhumvit 31",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bangkok",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "245/12 Sukhumvit 31, Khlong Toei Nuea, Watthana, Bangkok 10110",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://us.trip.com/restaurant/thailand/bangkok/detail/holey-artisan-bakery-31111042/",
+        "coordinatesSourceUrl": null,
+        "website": "https://holeyartisanbakery.com/locations/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor explicitly reports working with Wi-Fi; official location confirms the Soi 31 branch.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://nomadshophouse.com/about",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Nomad Shophouse",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Kuala Lumpur",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "20 Jalan Pudu Lama, Bukit Bintang, 50200 Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://nomadshophouse.com/about",
+        "coordinatesSourceUrl": null,
+        "website": "https://nomadshophouse.com/work",
+        "email": "hello@nomadshophouse.com",
+        "officialInstagram": null,
+        "description": "Operator confirms dedicated coworking passes and public enquiry; heritage building without lift.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://theperpetualsaturday.com/lostxfound-cafe/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "LostxFound Cafe",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Kuala Lumpur",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "37B Medan Imbi, Pudu, 55100 Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://theperpetualsaturday.com/lostxfound-cafe/",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Author reports laptop work, address independently confirmed with owner-managed public listing.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://klcafe.my/listing/a-little-bud-florist-cafe-a4ba63/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "A Little Bud Florist Cafe",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Kuala Lumpur",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "24 Persiaran Zaaba, Taman Tun Dr Ismail, 60000 Kuala Lumpur",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://klcafe.my/listing/a-little-bud-florist-cafe-a4ba63/",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Source identifies quiet hours as useful for laptop work and small meetings; distinguish café from florist office.",
+        "confidence": "MEDIUM"
+      }
+    }
+  ]
+}

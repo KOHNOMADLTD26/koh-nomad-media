@@ -1,6 +1,295 @@
 {
-  "updated": "2026-12-31T05:45:10Z",
+  "updated": "2027-01-01T05:44:53Z",
   "articles": [
+    {
+      "slug": "news-2027-01-01-turn-off-gemini-google-docs",
+      "published": "2027-01-01",
+      "reviewed": "1 January 2027",
+      "title": "Tired of AI pop-ups in Google Docs? Turn them off in a minute",
+      "description": "Two settings quiet Gemini in Google Docs. One is in the document, the other is hidden in Gmail.",
+      "intro": "If you want a blank page in 2027, without an AI box waiting at the bottom, you can have one.",
+      "image": "https://images.pexels.com/photos/34803970/pexels-photo-34803970.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "Two places to change",
+          "paragraphs": [
+            "Start inside a document. Click Gemini in the top menu, choose the bottom bar preferences, then turn the bottom bar off. That removes the AI box at the bottom of the screen, TechCrunch explains.",
+            "For a wider change, open Gmail on a computer. Go to Settings, then “See all settings”, and scroll to “Google Workspace smart features”. Open the smart feature settings and you will find two switches. One covers Workspace smart features, including the Gemini prompts in Docs. The other covers other smart features."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Read each switch before you turn it off. Some smart features are handy for travellers: Gmail can add a flight to your calendar from the confirmation email, and that stops if you switch off the second one.",
+            "Google keeps testing new features, so the menus may move. We have not tested every account type, and a work account may be managed by your company."
+          ],
+          "links": [
+            {
+              "label": "More from Pulse",
+              "href": "/guides"
+            }
+          ]
+        }
+      ],
+      "checklist": [
+        "Turn off the Gemini bottom bar in one document",
+        "Check the two smart feature switches in Gmail",
+        "Keep flight emails going to your calendar if you use that"
+      ],
+      "sources": [
+        {
+          "label": "TechCrunch – How to get the AI pop-ups in your Google Docs to go away",
+          "href": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
+        }
+      ]
+    },
+    {
+      "slug": "news-2027-01-01-startup-battlefield-fintech-freelancer-tools",
+      "published": "2027-01-01",
+      "reviewed": "1 January 2027",
+      "title": "21 young startups to know, and 4 that fix boring money work",
+      "description": "TechCrunch picked out 21 fintech, property and smart city startups from its competition. Several go after invoices, books and fraud.",
+      "intro": "The most useful startups of the new year may also be the least glamorous ones.",
+      "image": "https://images.pexels.com/photos/7680736/pexels-photo-7680736.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "Who is on the list",
+          "paragraphs": [
+            "TechCrunch has published the fintech, property and smart city startups from its Startup Battlefield 200. The 200 are chosen from thousands of applicants. The top 20 compete on stage for $100,000, and the others pitch in their own categories.",
+            "Four stand out for small businesses. Tabby is a bookkeeping tool for freelancers and small companies. DoDocs reads invoices and receipts, even phone photos, and sends them to QuickBooks Online. Finaive works on fraud detection and payment protection. Zeeh Global helps US lenders look at the foreign credit history of immigrants, with their consent."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Look at the pattern: these founders chose a dull, repeated task and built around it. That is a good test for your own idea too.",
+            "Being selected is not proof that a product is right for you. We have not tested these tools. Before you connect your bank or your invoices, check the countries covered, the price and how to export your data."
+          ],
+          "links": [
+            {
+              "label": "More from Pulse",
+              "href": "/guides"
+            }
+          ]
+        }
+      ],
+      "checklist": [
+        "Write down the admin task you repeat most each month",
+        "Test one tool with sample data before real invoices",
+        "Check that you can export everything"
+      ],
+      "sources": [
+        {
+          "label": "TechCrunch – The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+          "href": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/"
+        }
+      ]
+    },
+    {
+      "slug": "news-2027-01-01-wall-street-ends-2026-sp500-bitcoin",
+      "published": "2027-01-01",
+      "reviewed": "1 January 2027",
+      "title": "Wall Street ends 2026 up 6%, while bitcoin lost over 40%",
+      "description": "US stocks finished the year higher despite four falls in a row. Bitcoin had a very different 2026.",
+      "intro": "Same year, two very different stories. Here are the final numbers, without the noise.",
+      "image": "https://images.pexels.com/photos/41449931/pexels-photo-41449931.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "The final numbers",
+          "paragraphs": [
+            "The S&P 500 fell 0.9% on Thursday to 7,265.61, its fourth loss in a row, and still gained 6.1% in 2026. The Nasdaq rose 5.4% over the year and the Dow 3%, closing at 49,520.78, according to AP.",
+            "Oil jumped on the last day after a report that the US was weighing new strikes on Iran. Brent crude ended the year near $90 a barrel, up about 48%. Bitcoin was around $49,000 on Thursday, down more than 40% for the year, Yahoo Finance reported. US markets are closed today."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "If you earn in one currency and spend in another, oil matters more than the index. Expensive oil can feed into flights, transport and food prices.",
+            "The gap between stocks and bitcoin is a reminder to keep the money you need soon away from big price swings. This is news and context, not financial advice."
+          ],
+          "links": [
+            {
+              "label": "More from Pulse",
+              "href": "/guides"
+            }
+          ]
+        }
+      ],
+      "checklist": [
+        "Set aside your next three months of costs in cash",
+        "Review your yearly subscriptions this week",
+        "Do not decide on one day of headlines"
+      ],
+      "sources": [
+        {
+          "label": "AP via Yahoo Finance – How major US stock indexes fared Thursday 12/31/2026",
+          "href": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"
+        },
+        {
+          "label": "Yahoo Finance – Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump",
+          "href": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html"
+        }
+      ]
+    },
+    {
+      "slug": "news-2027-01-01-egypt-visa-fee-aruba-entry-changes",
+      "published": "2027-01-01",
+      "reviewed": "1 January 2027",
+      "title": "Egypt and Aruba change their entry steps today",
+      "description": "Egypt’s single-entry visa goes up to $33 and Aruba moves to a new arrival platform. What to check before you fly.",
+      "intro": "A new year often means new forms and new fees. Two destinations change theirs on 1 January.",
+      "image": "https://images.pexels.com/photos/29390088/pexels-photo-29390088.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "What changes on 1 January",
+          "paragraphs": [
+            "Egypt’s single-entry visa rises from $30 to $33, after a Cabinet decision in August and a circular from the Egyptian Travel Agents Association. Service fees of about $6 may be added, and the digital visa on arrival at Cairo airport is expected to cost $39 in total.",
+            "One point is still unclear: the official e-Visa portal was still listing $30 when VisasNews and Newsweek checked.",
+            "In Aruba, a platform called TRIP Aruba replaces the online ED Card. Cards already issued stay valid through 7 January. Most non-resident air arrivals also pay a $20 sustainability fee, which already existed."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "The amounts are small, but a missing form can cost you time at the airport. Check the official site for your passport a few days before you leave, and again the day before.",
+            "Use official government websites only. Lookalike sites often charge more for the same form."
+          ],
+          "links": [
+            {
+              "label": "Mexico, China, Korea: the other 2027 travel changes",
+              "href": "/guides/news-2026-12-30-travel-rule-changes-2027-mexico-china-korea"
+            }
+          ]
+        }
+      ],
+      "checklist": [
+        "Check the price on Egypt’s official e-Visa portal",
+        "Flying to Aruba? See whether your ED Card is still valid",
+        "Keep a card and some cash in dollars for fees"
+      ],
+      "sources": [
+        {
+          "label": "Newsweek – Countries changing travel rules in January 2027",
+          "href": "https://newsweek.com/countries-changing-travel-rules-january-2027-what-americans-need-know-12894864"
+        },
+        {
+          "label": "VisasNews – Egypt visa fee to rise to $33 on January 1, 2027",
+          "href": "https://visasnews.com/en/egypt-visa-fee-to-rise-to-33-on-january-1-2027/"
+        }
+      ]
+    },
+    {
+      "slug": "news-2027-01-01-thailand-cool-spell-fog-trains",
+      "published": "2027-01-01",
+      "reviewed": "1 January 2027",
+      "title": "Thailand this weekend: cooler mornings, fog and busy trains",
+      "description": "A cool spell reaches upper Thailand from 2 to 5 January, just as holiday travellers head home.",
+      "intro": "Pack a light jacket and book your seat. The first weekend of 2027 will be cooler and busy.",
+      "image": "https://images.pexels.com/photos/10989215/pexels-photo-10989215.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "The forecast and the trains",
+          "paragraphs": [
+            "Thailand’s weather service expects temperatures to drop by 2 to 4°C in the Northeast and by 1 to 2°C in the rest of upper Thailand, Bangkok included, from 2 to 5 January. Mountain areas in the North were forecast at 6 to 14°C overnight. Morning fog can be thick, especially in the North and Northeast.",
+            "Haze is fairly high today, but stronger winds should help clear it during the cool spell.",
+            "Trains are full too. Thailand counted a record 115,542 intercity rail trips on 30 December, up 20% in a day. The southern line was the busiest. The New Year travel programme runs until 4 January."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "If you ride a scooter or drive early, wait for the fog to lift. In Bangkok the change is small, but the mornings should feel nicer for a walk or a café terrace.",
+            "Going south? Gulf coast temperatures stay around 20 to 34°C, with some thundershowers on the lower east coast. Book your return train before you leave."
+          ],
+          "links": [
+            {
+              "label": "More from Pulse",
+              "href": "/guides"
+            }
+          ]
+        }
+      ],
+      "checklist": [
+        "Book your return train or bus now",
+        "Pack a warm layer for the northern mountains",
+        "Check air quality before outdoor sport"
+      ],
+      "sources": [
+        {
+          "label": "The Nation – Fresh cold spell to hit upper Thailand as temperatures fall up to 4°C",
+          "href": "https://www.nationthailand.com/news/general/40075287"
+        },
+        {
+          "label": "The Nation – Thailand logs record 115,542 intercity rail trips in a day",
+          "href": "https://www.nationthailand.com/news/general/40075300"
+        }
+      ]
+    },
+    {
+      "slug": "news-2027-01-01-the-brief",
+      "published": "2027-01-01",
+      "reviewed": "1 January 2027",
+      "title": "The Brief, 1 January",
+      "description": "Today in five stories: quieter Google Docs, startups to know, Wall Street’s year, new entry fees and Thailand’s cool weekend.",
+      "intro": "Happy New Year. The first five stories of 2027, in two minutes.",
+      "sections": [
+        {
+          "heading": "Today on Pulse",
+          "paragraphs": [
+            "You can turn off the AI pop-ups in Google Docs. TechCrunch named 21 young startups, and some of them tackle invoices and bookkeeping. Wall Street ended 2026 up 6%, while bitcoin lost more than 40%.",
+            "Egypt and Aruba change their entry steps today. In Thailand, expect cooler mornings and busy trains this weekend."
+          ],
+          "links": [
+            {
+              "label": "Tired of AI pop-ups in Google Docs? Turn them off in a minute",
+              "href": "/guides/news-2027-01-01-turn-off-gemini-google-docs"
+            },
+            {
+              "label": "21 young startups to know, and 4 that fix boring money work",
+              "href": "/guides/news-2027-01-01-startup-battlefield-fintech-freelancer-tools"
+            },
+            {
+              "label": "Wall Street ends 2026 up 6%, while bitcoin lost over 40%",
+              "href": "/guides/news-2027-01-01-wall-street-ends-2026-sp500-bitcoin"
+            },
+            {
+              "label": "Egypt and Aruba change their entry steps today",
+              "href": "/guides/news-2027-01-01-egypt-visa-fee-aruba-entry-changes"
+            },
+            {
+              "label": "Thailand this weekend: cooler mornings, fog and busy trains",
+              "href": "/guides/news-2027-01-01-thailand-cool-spell-fog-trains"
+            }
+          ]
+        }
+      ],
+      "checklist": [
+        "Travelling home this weekend? Book your seat today",
+        "Pick one small admin task to fix in January"
+      ],
+      "sources": [
+        {
+          "label": "TechCrunch – How to get the AI pop-ups in your Google Docs to go away",
+          "href": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
+        },
+        {
+          "label": "TechCrunch – The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+          "href": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/"
+        },
+        {
+          "label": "AP via Yahoo Finance – How major US stock indexes fared Thursday 12/31/2026",
+          "href": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"
+        },
+        {
+          "label": "Newsweek – Countries changing travel rules in January 2027",
+          "href": "https://newsweek.com/countries-changing-travel-rules-january-2027-what-americans-need-know-12894864"
+        },
+        {
+          "label": "The Nation – Fresh cold spell to hit upper Thailand as temperatures fall up to 4°C",
+          "href": "https://www.nationthailand.com/news/general/40075287"
+        }
+      ]
+    },
     {
       "slug": "news-2026-12-31-ai-chatbot-laws-january-2027",
       "published": "2026-12-31",

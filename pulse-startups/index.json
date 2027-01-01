@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-31T05:45:10Z",
+  "updated": "2027-01-01T05:44:53Z",
   "startups": [
+    {
+      "id": "2026-12-31-0security",
+      "date": "2026-12-31",
+      "name": "0security",
+      "tagline": "Open source AI agents that look for security holes in your code",
+      "why": "Run a security check before you launch. The community version is free and runs on your own computer with your own AI key.",
+      "url": "https://0.security",
+      "domain": "0.security",
+      "tag": "Security",
+      "intent": "Work",
+      "rank": 2,
+      "source": {
+        "label": "Product Hunt · #2 on 31 Dec",
+        "href": "https://www.producthunt.com/products/0security"
+      }
+    },
+    {
+      "id": "2026-12-31-unsloth",
+      "date": "2026-12-31",
+      "name": "Unsloth Creative Studio",
+      "tagline": "Make images, video and audio with AI on your own computer",
+      "why": "Useful with weak Wi-Fi or private files: the free, open source app works locally. Expect to need a good computer.",
+      "url": "https://unsloth.ai",
+      "domain": "unsloth.ai",
+      "tag": "Local AI",
+      "intent": "Work",
+      "rank": 4,
+      "source": {
+        "label": "Product Hunt · #4 on 31 Dec",
+        "href": "https://www.producthunt.com/products/unsloth"
+      }
+    },
+    {
+      "id": "2026-12-31-murror",
+      "date": "2026-12-31",
+      "name": "Murror",
+      "tagline": "Small daily prompts to reach out to people you care about",
+      "why": "Far from family and friends? It helps you find the words and send a small gesture. Its site lists an iPhone app for now.",
+      "url": "https://www.murror.app",
+      "domain": "murror.app",
+      "tag": "Wellbeing",
+      "intent": "Live",
+      "rank": 6,
+      "source": {
+        "label": "Product Hunt · #6 on 31 Dec",
+        "href": "https://www.producthunt.com/products/murror"
+      }
+    },
     {
       "id": "2026-12-30-dingbat",
       "date": "2026-12-30",
@@ -907,54 +955,6 @@
       "source": {
         "label": "Product Hunt · #1 on 15 Dec",
         "href": "https://www.producthunt.com/products/karpo-land"
-      }
-    },
-    {
-      "id": "2026-12-15-tiun",
-      "date": "2026-12-15",
-      "name": "tiun.",
-      "tagline": "Login, billing and payments in one kit for AI builders",
-      "why": "Ask your AI how your revenue is doing, in plain English. Handy for solo founders selling a small AI product.",
-      "url": "https://tiun.io",
-      "domain": "tiun.io",
-      "tag": "Payments",
-      "intent": "Grow",
-      "rank": 3,
-      "source": {
-        "label": "Product Hunt · #3 on 15 Dec",
-        "href": "https://www.producthunt.com/products/tiun-2"
-      }
-    },
-    {
-      "id": "2026-12-15-supercedric",
-      "date": "2026-12-15",
-      "name": "Supercedric",
-      "tagline": "A live AI agent that qualifies leads and onboards new users",
-      "why": "Gives a one-person team a live demo host that never sleeps, useful when your clients sit in other time zones.",
-      "url": "https://supercedric.com",
-      "domain": "supercedric.com",
-      "tag": "Sales",
-      "intent": "Grow",
-      "rank": 6,
-      "source": {
-        "label": "Product Hunt · #6 on 15 Dec",
-        "href": "https://www.producthunt.com/products/supercedric"
-      }
-    },
-    {
-      "id": "2026-12-15-ctrlops",
-      "date": "2026-12-15",
-      "name": "CtrlOps",
-      "tagline": "Deploy, debug and manage Linux servers and Docker with AI",
-      "why": "Run your own server without memorising commands. Free, and a time saver for freelancers who host client sites.",
-      "url": "https://ctrlops.io",
-      "domain": "ctrlops.io",
-      "tag": "Dev tools",
-      "intent": "Work",
-      "rank": 7,
-      "source": {
-        "label": "Product Hunt · #7 on 15 Dec",
-        "href": "https://www.producthunt.com/products/ctrlops"
       }
     }
   ]

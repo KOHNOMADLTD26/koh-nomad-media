@@ -1,0 +1,822 @@
+{
+  "version": 1,
+  "command": "social_saved_sync",
+  "requestedBy": "ChatGPT",
+  "generatedAt": "2027-01-01T07:21:17.859Z",
+  "items": [
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.davincafe.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Davin Cafe",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bueng Kum",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "108 Soi Khlong Lam Chiak, Nawamin, Bueng Kum, Bangkok 10230",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.davincafe.com/work-friendly-cafe-ramintra-en/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.davincafe.com/",
+        "email": "davincafe@davineatery.com",
+        "officialInstagram": null,
+        "description": "Operator specifically advertises work seating, Wi-Fi and outlets.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://restaurantguru.com/Bankampu-Tropical-Gallery-Bangkok",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Bankampu Tropical Cafe",
+        "aliases": [
+          "Bankampu Tropical Gallery & Cafe"
+        ],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bueng Kum",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "5/61 Soi Nawamin 111, Nawamin, Bueng Kum, Bangkok 10230",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.bankampu.com/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.bankampu.com/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Operator describes quiet corners for work; garden café, ask about sockets.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://acuthai.com/hwantsu-creative-cafe-en/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Hwantsu Creative Cafe",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Phaya Thai",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "300 Sali Ratthawiphak Road, Samsen Nai, Phaya Thai, Bangkok 10400",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thaicafes.com/en/cafe/hwantsu-creative-cafe-bts-saphan-khwai",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Work guide reports laptop seating, Wi-Fi and sockets.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://bangkok.biz/business/bakers-bridge-cafe",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Bakers Bridge Cafe",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Phaya Thai",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "1509/2 Phahonyothin Road, Samsen Nai, Phaya Thai, Bangkok 10400",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.thaicafes.com/en/cafe/bakers-bridge-bts-saphan-khwai",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Work guide identifies available Wi-Fi, outlets and quiet upstairs seating.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.wongnai.com/restaurants/3434426fL-remory-cafe-matcha-bar-rama9",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Remory Cafe and Hangout Space",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Huai Khwang",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "188/1 IDEO Rama 9-Asoke, second floor above 7-Eleven, Huai Khwang, Bangkok 10310",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.lemon8-app.com/%40pakji.ie/7549497121100235265?region=us",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor describes laptop tables and sockets but reports no Wi-Fi; bring own data.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://food.trueid.net/detail/VJ5NywowwLl",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Bridge 1958 Bistro & Office Space",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Sai Mai",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "58/10-12 Sai Mai Road, Siri Avenue, Sai Mai, Bangkok",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.wongnai.com/restaurants/380599Cm-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%94%E0%B8%88%E0%B9%8C-1958-%E0%B8%AA%E0%B8%B4%E0%B8%A3%E0%B8%B4-%E0%B8%AD%E0%B9%80%E0%B8%A7%E0%B8%99%E0%B8%B4%E0%B8%A7-%E0%B8%AA%E0%B8%B2%E0%B8%A2%E0%B9%84%E0%B8%AB%E0%B8%A1",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Listings describe hot desks, meeting rooms and working area.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://bangkok.biz/business/feast-monday",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Feast Monday",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Suan Luang",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "44 Rama IX Soi 55, Suan Luang, Bangkok",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.wongnai.com/restaurants/2190107QS-feast-monday",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor reviews report large tables, outlets and use for work.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.wongnai.com/restaurants/1669559Xp-house-no-19-%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B9%80%E0%B8%81%E0%B9%89%E0%B8%B243",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "House No.19 Cafe",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Suan Luang",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "19 Rama IX Soi 43, Lane 17, Suan Luang, Bangkok",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.paknaidi.com/cafes-in-rama-9/",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Local guide reports air-conditioned area suitable for working; verify Wi-Fi and days open.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://eatoutmap.com/en/thailand/lat-krabang/nanfah",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Nanfah",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Lat Krabang",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "19 Saribut Road, Thap Yao, Lat Krabang, Bangkok 10520",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.paknaidi.com/cafes-in-lat-krabang/",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Cafe guide describes quiet space for work; listing reports Wi-Fi. Weekend-only hours.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.wongnai.com/restaurants/256008jZ-the-hub-cafe-and-eatery",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Hub Cafe and Eatery Rama 9",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Suan Luang",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "199/9 Seri 9 Road, off Rama IX Soi 41, Suan Luang, Bangkok 10250",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.paknaidi.com/cafes-in-rama-9/",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Sources describe seating for informal work and meetings; verify Wi-Fi.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://wanderlog.com/place/details/12189806/cafeno60",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Cafe@No.60",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Phra Nakhon",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "60 Soi Damnoen Klang Tai, Bowonniwet, Phra Nakhon, Bangkok 10200",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://remoto.cafe/venues/cafe-no-60",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Work guide describes quiet indoor and outdoor seating and visitors report outlets.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://bangkoktme.com/review/elefin-coffee/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Elefin Coffee Old Town",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Phra Nakhon",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "394/1-2 Maharaj Road, Phra Borom Maha Ratchawang, Phra Nakhon, Bangkok 10200",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://remoto.cafe/venues/elefin-coffee",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Laptop-work reviews report Wi-Fi; distinct from Hansar hotel branch.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://bangkok.biz/business/white-dragon-cafe-bistro",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "White Dragon Cafe & Bistro",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Samphanthawong",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "202-204 Yaowarat Road, Samphanthawong, Bangkok 10100",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://remoto.cafe/venues/white-dragon-cafe-bistro-all-day-breakfast",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Work guide reports Wi-Fi and laptop suitable seating; verify peak-time policy.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.regus.com/en/th/bangkok/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "HQ Century Movie Plaza",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Ratchathewi",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "6th floor, 15 Building, Century Movie Plaza, Phayathai Road, Bangkok 10400",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/th/10134",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/th/10134",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Operator directly advertises coworking desks and day passes.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.regus.com/en/th/bangkok/coworking",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Regus Phatthanakan 44",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Suan Luang",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "54/1 Soi Phatthanakan 44, Phatthanakan Road, Suan Luang, Bangkok 10250",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/th/12414",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/th/12414",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Operator lists flexible coworking at this site; confirm representation/brand before publishing.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://www.coworker.com/thailand/koh-samui/mawin-cafe-coworking-space",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Mawin Cafe & Coworking Space",
+        "aliases": [
+          "Mawin Studio and Coffee"
+        ],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Lamai",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "124/357 Moo 3, Had Lamai Road, Maret, Koh Samui 84310",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.tripadvisor.com/Restaurant_Review-g1188000-d15828918-Reviews-Mawin_Cafe-Lamai_Beach_Maret_Ko_Samui_Surat_Thani_Province.html",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Directory and venue description report coworking, strong Wi-Fi and outlets; verify current opening.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://deskbean.com/places/hometown-hainan-coffee-kiara-bay-kepong",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Hometown Hainan Coffee Kiara Bay Kepong",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Kepong",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Unit G-25 The Beat @ Kiara Bay, Karya Bayu Metropolitan, 51 Persiaran Putra Bayu, Kepong, Kuala Lumpur 52100",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://discover.hometowncoffee.com.my/locations/kiara-bay-kepong/",
+        "coordinatesSourceUrl": null,
+        "website": "https://discover.hometowncoffee.com.my/locations/kiara-bay-kepong/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Operator confirms Wi-Fi; guide identifies laptop seating and sockets.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://deskbean.com/places/the-cafe-at-royal-selangor-visitor-centre",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Cafe at Royal Selangor Visitor Centre",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Setapak Jaya",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "4 Jalan Usahawan 6, Setapak Jaya, Kuala Lumpur 53300",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://visitorcentre.royalselangor.com/home/",
+        "coordinatesSourceUrl": null,
+        "website": "https://visitorcentre.royalselangor.com/home/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor centre confirms Wi-Fi-enabled seating; guide describes laptop work.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.eatdrinkkl.com/posts/spotlight/stopover-bukit-jalil",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Stopover",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Bukit Jalil",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "J-13-1 Pusat Perdagangan Bandar, Persiaran Jalil 1, Bukit Jalil, Kuala Lumpur 57000",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://deskbean.com/places/stopover",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Work guide identifies quiet study/work atmosphere; verify Wi-Fi and current hours.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://thokohmakan.com/neighbour-club-kl/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Neighbour Club by JWC",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Chinatown",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "70 Jalan Sultan, City Centre, Kuala Lumpur 50000",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://deskbean.com/places/neighbour-club-by-jwc",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Guide indicates free Wi-Fi and plugs for short sessions; turns into a bar later.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://reserve.oddle.me/en_MY/bricks-and-butter-kl",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Bricks & Butter",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Taman U Thant",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "The Linc KL, 360 Jalan Tun Razak, Taman U Thant, Kuala Lumpur 50400",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://deskbean.com/places/bricks-butter",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Work guide reports free Wi-Fi and welcomes laptop sessions; verify policy during meal peaks.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.therakyatpost.com/trpbm/gaya-hidup/2026/07/31/eksklusif-reda-coffee-x-kpb-kolaborasi-2-jenama-demi-angkat-martabat-seni-tempatan/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Reda Coffee",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "MAHSA Avenue",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Level 1, Block B, Kedai KL, MAHSA Avenue, Jalan Ilmu, Kuala Lumpur 59100",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://deskbean.com/places/reda-coffee",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Guide reports Wi-Fi and a linger-friendly coffee area; distinct from Pokok KL.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://restaurantguru.com/C-Plus-Coffee-Kuala-Lumpur",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Kedai Makan Makan",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Sri Petaling",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "12 Jalan Radin Bagus 6, Bandar Baru Sri Petaling, Kuala Lumpur 57000",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://deskbean.com/places/kedai-makan-makan",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Guide reports Wi-Fi and study sessions; verify current setup and older C Plus Coffee name.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.pavilion-kl.com/store/hwccoffee/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "HWC Coffee Pavilion Kuala Lumpur",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Bukit Bintang",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "P06.06.00 Level 6, Pavilion KL, 168 Jalan Bukit Bintang, Kuala Lumpur 55100",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/malaysia/kuala-lumpur/hwc-coffee-pavilion-kuala-lumpur",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Mall confirms store; work guide reports laptops welcome and an amenity signal, but recent working sessions not confirmed.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.tripadvisor.com/Restaurant_Review-g298570-d13436634-Reviews-Bubble_Bee_Cafe-Kuala_Lumpur_Wilayah_Persekutuan.html",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Bubble Bee Cafe",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Chinatown",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "139 Jalan Petaling, City Centre, Kuala Lumpur 50000",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/malaysia/kuala-lumpur/bubble-bee-cafe",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Venue listing confirms Wi-Fi; work guide reports laptop-friendly calm seating; verify current policy.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.coffeebean.com.my/amlocator/mytown-shopping-centre/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Coffee Bean & Tea Leaf MyTOWN",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Maluri",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "G-03A Ground Floor, MyTOWN Shopping Centre, 6 Jalan Cochrane, Seksyen 90, Kuala Lumpur 55100",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://twork-app.com/malaysia/kuala-lumpur/the-coffee-bean-tea-leaf-jalan-cochrane-kuala-lumpur",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.coffeebean.com.my/amlocator/mytown-shopping-centre/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Operator confirms branch; work guide reports Wi-Fi and outlets. Separate store from Sunway Velocity.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.starbucks.com.my/15bearista/about-kuala-lumpur.html",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Starbucks MyTOWN",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Maluri",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "G-026 & G-E-026 Ground Floor, MyTOWN Shopping Centre, 6 Jalan Cochrane, Seksyen 90, Kuala Lumpur 55100",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://twork-app.com/malaysia/kuala-lumpur/starbucks-maluri-kuala-lumpur",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.starbucks.com.my/15bearista/about-kuala-lumpur.html",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Official branch address, review reports sockets but inconsistent Wi-Fi; distinct from AEON Maluri.",
+        "confidence": "MEDIUM"
+      }
+    }
+  ]
+}

@@ -1,0 +1,557 @@
+{
+  "version": 1,
+  "command": "social_saved_sync",
+  "requestedBy": "ChatGPT",
+  "generatedAt": "2026-12-20T07:21:29.147Z",
+  "items": [
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.hq.com/en/thailand/1630",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Regus Sathorn Square",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bang Rak",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "37th Floor, Sathorn Square Office Tower, 98 North Sathorn Road, Si Lom, Bang Rak, Bangkok 10500",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.hq.com/en/thailand/1630",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.hq.com/en/thailand/1630",
+        "email": null,
+        "officialInstagram": null,
+        "description": "The operator lists flexible workspace and coworking at this centre.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.hq.com/en/thailand/11828",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Open Office Sathorn Thani",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bang Rak",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Sathon Thani Building, 90 North Sathorn Road, Bangkok 10500",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.hq.com/en/thailand/11828",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.hq.com/en/thailand/11828",
+        "email": null,
+        "officialInstagram": null,
+        "description": "The operator lists flexible workspace and coworking at this centre.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.hq.com/en/thailand/632",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Regus CRC Tower All Seasons Place",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Pathum Wan",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "36th Floor, CRC Tower, All Seasons Place, 87/2 Wireless Road, Pathum Wan, Bangkok 10330",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.hq.com/en/thailand/632",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.hq.com/en/thailand/632",
+        "email": null,
+        "officialInstagram": null,
+        "description": "The operator lists flexible workspace and coworking at this centre.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.hq.com/en/thailand/11569",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "HQ Phanich Plaza",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Huai Khwang",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Phanich Plaza, 4904, 51, 51/2-4 Rama 9 Road, Huai Khwang, Bangkok 10310",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.hq.com/en/thailand/11569",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.hq.com/en/thailand/11569",
+        "email": null,
+        "officialInstagram": null,
+        "description": "The operator lists flexible workspace and coworking at this centre.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.hq.com/en/thailand/11531",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "HQ Preecha Complex",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Huai Khwang",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "No. 338 Preecha Complex, Ratchadaphisek 20 Alley, Samsen Nok, Bangkok 10310",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.hq.com/en/thailand/11531",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.hq.com/en/thailand/11531",
+        "email": null,
+        "officialInstagram": null,
+        "description": "The operator lists flexible workspace and coworking at this centre.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.hq.com/en/thailand/10830",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "HQ PNP Tower",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Yan Nawa",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "PNP Tower, Industrial Ring Road, Chong Nonsi, Bangkok 10120",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.hq.com/en/thailand/10830",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.hq.com/en/thailand/10830",
+        "email": null,
+        "officialInstagram": null,
+        "description": "The operator lists flexible workspace and coworking at this centre.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.hq.com/en/thailand/7430",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "HQ Enco Terminal",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Don Mueang",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "4th Floor, Enco Terminal Building B, 425/1 Kamphaeng Phet 6 Road, Don Mueang, Bangkok 10210",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.hq.com/en/thailand/7430",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.hq.com/en/thailand/7430",
+        "email": null,
+        "officialInstagram": null,
+        "description": "The operator lists flexible workspace and coworking at this centre.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.regus.com/en/th/2458",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Regus Siam Tower",
+        "aliases": [
+          "Regus Siam Piwat Tower"
+        ],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Pathum Wan",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Floor 12A, Units B1 and B2, Siam Piwat Tower, 989 Rama I Road, Pathum Wan, Bangkok 10330",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/th/2458",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/th/2458",
+        "email": null,
+        "officialInstagram": null,
+        "description": "The operator lists flexible workspace and coworking at this centre.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.regus.com/ms/my/5429",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Regus Menara EcoWorld",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Bukit Bintang",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Units 06-01 and 06M-01, Levels 6 and 6M, Menara EcoWorld, 2 Jalan Hang Tuah, Kuala Lumpur 55100",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/ms/my/5429",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/ms/my/5429",
+        "email": null,
+        "officialInstagram": null,
+        "description": "The operator lists flexible workspace and coworking at this centre.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.regus.com/en/my/11516",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "HQ World Trade Center Kuala Lumpur",
+        "aliases": [
+          "HQ World Trade Centre Kuala Lumpur"
+        ],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Chow Kit",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "World Trade Center, 45 Jalan Tun Ismail, Chow Kit, Kuala Lumpur 50480",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.regus.com/en/my/11516",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.regus.com/en/my/11516",
+        "email": null,
+        "officialInstagram": null,
+        "description": "The operator lists flexible workspace and coworking at this centre.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://emspaced.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Emspaced KL Sentral",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "KL Sentral",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Levels 23A and 24, NU Tower 1, 203 Jalan Tun Sambanthan, Kuala Lumpur 50470",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://emspaced.com/",
+        "coordinatesSourceUrl": null,
+        "website": "https://emspaced.com/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "The operator lists flexible workspace and coworking at this centre.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://emspaced.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Emspaced KL Eco City",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "KL Eco City",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Units 05-01 and 05-02, Level 5, Mercu 3, Jalan Bangsar, Kuala Lumpur 59200",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://emspaced.com/",
+        "coordinatesSourceUrl": null,
+        "website": "https://emspaced.com/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "The operator lists flexible workspace and coworking at this centre.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://emspaced.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Emspaced Bukit Jalil",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Bukit Jalil",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Unit 2-11-01(B), Level 11, Ho Hup Tower, 1 Persiaran Jalil 1, Bandar Bukit Jalil, Kuala Lumpur 57000",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://emspaced.com/",
+        "coordinatesSourceUrl": null,
+        "website": "https://emspaced.com/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "The operator lists flexible workspace and coworking at this centre.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.ceosuite.com/locations/kuala-lumpur-axiata-tower/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "CEO SUITE Axiata Tower",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "KL Sentral",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Level 27, Axiata Tower, Jalan Stesen Sentral 5, Kuala Lumpur 50470",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.ceosuite.com/locations/kuala-lumpur-axiata-tower/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.ceosuite.com/locations/kuala-lumpur-axiata-tower/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "The operator lists flexible workspace and coworking at this centre.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.hq.com/en/malaysia/1538",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Regus The Intermark",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Kampung Datuk Keramat",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Level 41, Vista Tower, The Intermark, 348 Jalan Tun Razak, Kuala Lumpur 50400",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.hq.com/en/malaysia/1538",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.hq.com/en/malaysia/1538",
+        "email": null,
+        "officialInstagram": null,
+        "description": "The operator lists flexible workspace and coworking at this centre.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.hq.com/en/malaysia/4757",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Regus The Vertical Corporate Towers",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Bangsar South",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Unit 32-01, Level 32, Tower B, The Vertical Corporate Towers, 8 Jalan Kerinchi, Kuala Lumpur 59200",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.hq.com/en/malaysia/4757",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.hq.com/en/malaysia/4757",
+        "email": null,
+        "officialInstagram": null,
+        "description": "The operator lists flexible workspace and coworking at this centre.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://coffeecornerthailand.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Coffee Corner Lamai",
+        "aliases": [
+          "Coffee Corner"
+        ],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Lamai",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "154/18, Maret, Koh Samui, Surat Thani 84310, Thailand",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://coffeecornerthailand.com/",
+        "coordinatesSourceUrl": null,
+        "website": "https://coffeecornerthailand.com/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "The café advertises indoor seating, Wi-Fi and power outlets.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://www.socialtel.com/Koh-Samui.html",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Socialtel Koh Samui Coworking Living Room",
+        "aliases": [
+          "Socialtel Koh Samui",
+          "Selina Koh Samui"
+        ],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Chaweng",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "168/62 Moo 2, Bo Pud, Koh Samui 84320, Thailand",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.socialtel.com/Koh-Samui.html",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.socialtel.com/Koh-Samui.html",
+        "email": null,
+        "officialInstagram": null,
+        "description": "The hotel advertises a coworking lounge and Wi-Fi for guests; non-guest access is not confirmed.",
+        "confidence": "MEDIUM"
+      }
+    }
+  ]
+}

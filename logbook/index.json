@@ -1,5 +1,14 @@
 {
   "steps": [
+    { "id": "aura-2027", "date": "2027-01-01", "topic": "books",
+      "title": "AURA opens the new year",
+      "body": "Our first creation of 2027 is a collection about intention. It starts with a free notebook, 7 Days of Intention, open to everyone without an account, and continues with the AURA 2027 planner.",
+      "image": "/aura/notebook-cover.webp",
+      "link": { "href": "/aura", "label": "Get the free notebook" } },
+    { "id": "pulse-destination-of-the-day", "date": "2027-01-01", "topic": "pulse",
+      "title": "A new destination every day",
+      "body": "Pulse now opens on a destination of the day. Pick your own next city and My Boarding Gate follows it, with its local time and its news.",
+      "link": { "href": "/guides", "label": "See today's destination" } },
     { "id": "pulse-departures", "date": "2026-12-31", "topic": "pulse",
       "title": "Pulse now reads like an airport",
       "body": "Six short tabs, each with a real end. Inside: World Departures, Pulse Market, Around the World, What's happening now and My Boarding Gate, just in time to follow 2027 arriving time zone by time zone.",

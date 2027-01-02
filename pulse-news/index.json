@@ -1,6 +1,302 @@
 {
-  "updated": "2027-01-01T05:44:53Z",
+  "updated": "2027-01-02T07:25:26Z",
   "articles": [
+    {
+      "slug": "news-2027-01-02-control-social-media-algorithm",
+      "published": "2027-01-02",
+      "reviewed": "2 January 2027",
+      "title": "Your feed has settings now: how to steer the algorithm",
+      "description": "Instagram, Threads, TikTok and Bluesky all let you choose more of what you see. Here is where to start.",
+      "intro": "You do not have to quit social media to get a calmer feed. TechCrunch has gathered the controls the big apps now offer, and most take a few minutes.",
+      "image": "https://images.pexels.com/photos/32900867/pexels-photo-32900867.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "What each app lets you change",
+          "paragraphs": [
+            "Instagram has a tool called Your Algorithm. It shows the topics the app thinks you like and lets you adjust them. It began with Reels in December 2025 and reached the feed and Explore in June 2026.",
+            "Threads has Your Algo, where you privately ask for more or less of a topic for one, three or seven days. TikTok has Manage Topics, with a slider for subjects such as travel or food. Its AI keyword filters also catch similar words, so blocking “remodeling” blocks “renovation” too.",
+            "Bluesky goes further: you can pick a different feed altogether, made by independent developers."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "If social media is part of your job, a tuned feed saves time. Turn up your clients’ field and the city you are heading to, and turn down what drains you.",
+            "It works in the other direction too. When people choose topics, a post with one clear subject should be easier to match. That last point is our reading, not a promise from the apps. Menus can differ by country and app version."
+          ],
+          "links": [
+            {
+              "label": "More from Pulse",
+              "href": "/guides"
+            }
+          ]
+        }
+      ],
+      "checklist": [
+        "Open the settings of the app you use most and find the topic controls",
+        "Turn down two topics and turn up two",
+        "Check your feed again in a week"
+      ],
+      "sources": [
+        {
+          "label": "TechCrunch – How to regain control of your feed if you’re sticking with social media",
+          "href": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/"
+        }
+      ]
+    },
+    {
+      "slug": "news-2027-01-02-183-new-unicorns-2026-ai",
+      "published": "2027-01-02",
+      "reviewed": "2 January 2027",
+      "title": "183 startups passed $1 billion in 2026, and most of them touch AI",
+      "description": "TechCrunch’s year-end list runs from AI labs to rockets. What a small founder can take from it.",
+      "intro": "A unicorn is a private startup valued at more than $1 billion. TechCrunch counted 183 US venture-backed companies that reached that mark in 2026.",
+      "image": "https://images.pexels.com/photos/7654408/pexels-photo-7654408.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "Who is on the list",
+          "paragraphs": [
+            "The count uses data from Crunchbase and PitchBook. Most of the companies are tied to AI, in areas such as chips, data centers, drug discovery, insurance and law.",
+            "Not all of it is software. The list also has rockets, satellites, nuclear power and quantum computing. December alone includes Blue Origin, at more than $140 billion, and Atom Computing, at $5.9 billion."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "A valuation is a price agreed with investors. It is not profit, and it does not say a company will last. On the same day, TechCrunch also published a running list of AI projects and startups that did not make it.",
+            "If you work for yourself, the useful signal is where the budgets are going. Young companies with fresh money often need writers, designers, developers and translators. Look for the ones in a field you already know."
+          ],
+          "links": [
+            {
+              "label": "See today’s new startups",
+              "href": "/pulse"
+            }
+          ]
+        }
+      ],
+      "checklist": [
+        "Pick one sector from the list that you know well",
+        "Write down three young companies in it that could need your skill",
+        "Send one short, specific message this week"
+      ],
+      "sources": [
+        {
+          "label": "TechCrunch – Nearly 190 new unicorns were minted in 2026",
+          "href": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/"
+        },
+        {
+          "label": "TechCrunch – The AI graveyard",
+          "href": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+        }
+      ]
+    },
+    {
+      "slug": "news-2027-01-02-foxit-admin-console-breach",
+      "published": "2027-01-02",
+      "reviewed": "2 January 2027",
+      "title": "Foxit breach: what teams using its PDF tools should check",
+      "description": "Attackers reached customer credentials through Foxit’s Admin Console. A fix is out, but old keys must still be revoked.",
+      "intro": "Foxit makes PDF software used by many companies. It has confirmed that attackers used a flaw in its Admin Console, the page where a company manages its users.",
+      "image": "https://images.pexels.com/photos/4968561/pexels-photo-4968561.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "What happened",
+          "paragraphs": [
+            "The flaw let attackers reach some customers’ integration settings and credentials, The Hacker News reports. Foxit noticed unusual activity on 29 December and began telling customers on 31 December. The first sign of it dates from 24 November.",
+            "Security firm Huntress saw one address sign in to 100 organisations’ Foxit apps in 16 minutes, using stolen keys. Foxit has not said how many customers are affected, and it is still investigating."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "The known risk is for organisations that linked Foxit to Microsoft Entra ID, Microsoft’s sign-in system. The emergency fix does not cancel stolen keys, so an administrator has to revoke them by hand. Foxit also advises pausing directory sync for now.",
+            "If you only read PDFs on your own laptop, the report does not describe a specific step for you. The wider lesson still applies: each app you connect to your work account holds a key. Remove the ones you no longer use."
+          ],
+          "links": [
+            {
+              "label": "More from Pulse",
+              "href": "/guides"
+            }
+          ]
+        }
+      ],
+      "checklist": [
+        "Team admin: revoke the Foxit secret in Entra ID and keep the sign-in logs",
+        "Freelancer: ask your client’s IT team if you use their Foxit account",
+        "Everyone: review the apps connected to your work account"
+      ],
+      "sources": [
+        {
+          "label": "The Hacker News – Foxit confirms Admin Console breach",
+          "href": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
+        }
+      ]
+    },
+    {
+      "slug": "news-2027-01-02-middle-east-airspace-flights-dubai",
+      "published": "2027-01-02",
+      "reviewed": "2 January 2027",
+      "title": "Flying through the Gulf this week? Check before you leave for the airport",
+      "description": "Strikes on Iran have closed parts of Middle East airspace. Flights via Dubai and other hubs are being cancelled or rerouted.",
+      "intro": "Many trips between Europe and Southeast Asia pass through the Gulf. On 2 January, that route is unsettled, and the situation is changing by the hour.",
+      "image": "https://images.pexels.com/photos/12717357/pexels-photo-12717357.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "What we know on 2 January",
+          "paragraphs": [
+            "After new US and Israeli strikes on Iran, the UAE partly closed its airspace for a time, Gulf News reports. Israel, Iran and Iraq also closed theirs, according to The National.",
+            "Emirates stopped check-in for flights leaving Dubai, then started again later in the morning. It has cancelled some flights. Etihad and flydubai are also affected, and Air India and IndiGo warn of changes.",
+            "The UK Foreign Office advised against all but essential travel, and the US raised its alert for the UAE, Qatar and several neighbours to the highest level, The National says."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "A connection in the Gulf counts, even if you never leave the airport. Flights that avoid closed airspace can also take longer, so a short connection becomes risky.",
+            "Ask your airline about rebooking or a refund before you buy a new ticket. Then read your insurance: many policies exclude armed conflict and airspace closures, and a government warning can change your cover."
+          ],
+          "links": [
+            {
+              "label": "More travel news",
+              "href": "/guides"
+            }
+          ]
+        }
+      ],
+      "checklist": [
+        "Check your flight status with the airline before you go to the airport",
+        "Make sure the airline has your current phone and email",
+        "Read the conflict exclusions in your travel insurance"
+      ],
+      "sources": [
+        {
+          "label": "Gulf News – Full list of UAE flight cancellations and travel warnings",
+          "href": "https://gulfnews.com/business/aviation/us-israel-iran-war-escalates-full-list-of-uae-flight-cancellations-airport-disruptions-and-travel-warnings-1.500803093"
+        },
+        {
+          "label": "The National – New year travel disrupted as airspace closures hit Middle East flights",
+          "href": "https://www.thenationalnews.com/news/uae/2027/01/02/uae-wakes-up-to-further-turmoil-as-strikes-on-iran-resume/"
+        }
+      ]
+    },
+    {
+      "slug": "news-2027-01-02-malaysia-visa-indian-travellers",
+      "published": "2027-01-02",
+      "reviewed": "2 January 2027",
+      "title": "Malaysia: Indian travellers now need a visa before Kuala Lumpur",
+      "description": "Visa-free entry for Indian passport holders ended on 31 December. How the eVISA works, what it costs and how long it takes.",
+      "intro": "If you hold an Indian passport and Kuala Lumpur is on your 2027 plan, there is one more step before you book.",
+      "image": "https://images.pexels.com/photos/12937477/pexels-photo-12937477.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "What changed on 1 January",
+          "paragraphs": [
+            "Until the end of 2026, Indian citizens could visit Malaysia for up to 30 days without a visa. Since 1 January 2027, they need a visa before they arrive. Malaysia’s Immigration Department announced it in a notice on 17 November, Khaosod English reports.",
+            "Applications go through the official MyVISA portal. AirAsia’s guide lists a RM50 visa fee and a RM105 processing fee, so about RM155 before card charges. The fees are not refunded. It gives a standard time of 2 to 7 working days."
+          ]
+        },
+        {
+          "heading": "What it means for you",
+          "paragraphs": [
+            "Apply before you pay for anything you cannot cancel. The guide says you will be asked for a return flight and a paid hotel booking, so choose ones with flexible terms.",
+            "The Malaysia Digital Arrival Card is separate. It is free, and you fill it in within three days before you land. If you only connect in Malaysia, ask your airline what applies, because the sources we read do not settle transit. Thailand still let Indian tourists in visa-free for up to 30 days when Khaosod English wrote in November, so check that again too."
+          ],
+          "links": [
+            {
+              "label": "Places to work in Kuala Lumpur",
+              "href": "/world"
+            }
+          ]
+        }
+      ],
+      "checklist": [
+        "Apply on the official MyVISA portal, not a lookalike site",
+        "Leave more than seven working days before your flight",
+        "Fill in the free digital arrival card in the last three days"
+      ],
+      "sources": [
+        {
+          "label": "Khaosod English – Malaysia to end visa-free entry for Indians from January 2027",
+          "href": "https://www.khaosodenglish.com/tourism/2026/11/20/malaysia-to-end-visa-free-entry-for-indians-from-january-2027/"
+        },
+        {
+          "label": "AirAsia – Malaysia visa for Indians 2027",
+          "href": "https://www.airasia.com/blog/malaysia/malaysia-visa-for-indians/"
+        }
+      ]
+    },
+    {
+      "slug": "news-2027-01-02-the-brief",
+      "published": "2027-01-02",
+      "reviewed": "2 January 2027",
+      "title": "The Brief, 2 January",
+      "description": "Five things to know today, in two minutes.",
+      "intro": "Flights through the Gulf, a new visa rule for Malaysia, and a calmer feed.",
+      "sections": [
+        {
+          "heading": "Travel first",
+          "paragraphs": [
+            "Parts of Middle East airspace are closed and flights through Dubai are disrupted. Check with your airline before you leave. In Southeast Asia, Indian travellers now need a visa for Malaysia."
+          ],
+          "links": [
+            {
+              "label": "Gulf flights",
+              "href": "/guides/news-2027-01-02-middle-east-airspace-flights-dubai"
+            },
+            {
+              "label": "Malaysia visa",
+              "href": "/guides/news-2027-01-02-malaysia-visa-indian-travellers"
+            }
+          ]
+        },
+        {
+          "heading": "Work and tools",
+          "paragraphs": [
+            "TechCrunch counted 183 new US unicorns in 2026, most of them tied to AI. Foxit confirmed a breach that company admins should act on. And your social apps now let you steer your own feed."
+          ],
+          "links": [
+            {
+              "label": "New unicorns",
+              "href": "/guides/news-2027-01-02-183-new-unicorns-2026-ai"
+            },
+            {
+              "label": "Foxit breach",
+              "href": "/guides/news-2027-01-02-foxit-admin-console-breach"
+            },
+            {
+              "label": "Steer your feed",
+              "href": "/guides/news-2027-01-02-control-social-media-algorithm"
+            }
+          ]
+        }
+      ],
+      "checklist": [
+        "Flying via the Gulf? Check your flight status now",
+        "Remove one app you no longer use from your work account"
+      ],
+      "sources": [
+        {
+          "label": "TechCrunch – How to regain control of your feed if you’re sticking with social media",
+          "href": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/"
+        },
+        {
+          "label": "TechCrunch – Nearly 190 new unicorns were minted in 2026",
+          "href": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/"
+        },
+        {
+          "label": "The Hacker News – Foxit confirms Admin Console breach",
+          "href": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
+        },
+        {
+          "label": "Gulf News – Full list of UAE flight cancellations and travel warnings",
+          "href": "https://gulfnews.com/business/aviation/us-israel-iran-war-escalates-full-list-of-uae-flight-cancellations-airport-disruptions-and-travel-warnings-1.500803093"
+        },
+        {
+          "label": "Khaosod English – Malaysia to end visa-free entry for Indians from January 2027",
+          "href": "https://www.khaosodenglish.com/tourism/2026/11/20/malaysia-to-end-visa-free-entry-for-indians-from-january-2027/"
+        }
+      ]
+    },
     {
       "slug": "news-2027-01-03-da-nang-next-destination",
       "published": "2027-01-02",

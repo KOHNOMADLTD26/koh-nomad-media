@@ -1,6 +1,70 @@
 {
-  "updated": "2027-01-01T05:44:53Z",
+  "updated": "2027-01-02T07:25:26Z",
   "startups": [
+    {
+      "id": "2027-01-01-skope",
+      "date": "2027-01-01",
+      "name": "Skope",
+      "tagline": "A design inspiration library your AI agent can search",
+      "why": "Building a site with AI? Give your agent real websites and interfaces to learn from before it starts, so the result looks less generic.",
+      "url": "https://skope.fyi",
+      "domain": "skope.fyi",
+      "tag": "Design",
+      "intent": "Work",
+      "rank": 1,
+      "source": {
+        "label": "Product Hunt · #1 on 1 Jan",
+        "href": "https://www.producthunt.com/products/skope-4"
+      }
+    },
+    {
+      "id": "2027-01-01-ziptwig",
+      "date": "2027-01-01",
+      "name": "ZipTwig",
+      "tagline": "Short links that live on your own domain and server",
+      "why": "Change where a link goes after you have shared it, and choose whether visits are recorded. You need to be comfortable hosting it yourself.",
+      "url": "https://ziptwig.github.io/",
+      "domain": "ziptwig.github.io",
+      "tag": "Links",
+      "intent": "Work",
+      "rank": 7,
+      "source": {
+        "label": "Product Hunt · #7 on 1 Jan",
+        "href": "https://www.producthunt.com/products/ziptwig"
+      }
+    },
+    {
+      "id": "2027-01-01-spotyum",
+      "date": "2027-01-01",
+      "name": "Spotyum",
+      "tagline": "Find the name of a dish you saw in a video",
+      "why": "Share a food video or screenshot and get the dish name, then search for it in a delivery app or learn to cook it. Handy in a new city.",
+      "url": "https://spotyum.vercel.app/",
+      "domain": "spotyum.vercel.app",
+      "tag": "Food",
+      "intent": "Live",
+      "rank": 8,
+      "source": {
+        "label": "Product Hunt · #8 on 1 Jan",
+        "href": "https://www.producthunt.com/products/spotyum"
+      }
+    },
+    {
+      "id": "2027-01-01-devrevenue",
+      "date": "2027-01-01",
+      "name": "DevRevenue",
+      "tagline": "Take payments in your Chrome extension without a backend",
+      "why": "Sales go to your own Stripe account. Its site lists no platform fee on the first $200 of sales each month, then 3% above that.",
+      "url": "https://devrevenue.net/",
+      "domain": "devrevenue.net",
+      "tag": "Payments",
+      "intent": "Grow",
+      "rank": 9,
+      "source": {
+        "label": "Product Hunt · #9 on 1 Jan",
+        "href": "https://www.producthunt.com/products/devrevenue"
+      }
+    },
     {
       "id": "2026-12-31-0security",
       "date": "2026-12-31",
@@ -891,70 +955,6 @@
       "source": {
         "label": "Product Hunt · #4 on 16 Dec",
         "href": "https://www.producthunt.com/products/sparrowcrm"
-      }
-    },
-    {
-      "id": "2026-12-16-sunflower",
-      "date": "2026-12-16",
-      "name": "Sunflower",
-      "tagline": "A calm, private email app for iPhone with a built-in assistant",
-      "why": "Shows only the few emails that need you and keeps mail on your phone. Ask it things like how far your hotel is from the airport.",
-      "url": "https://sunflower.me",
-      "domain": "sunflower.me",
-      "tag": "Email",
-      "intent": "Live",
-      "rank": 6,
-      "source": {
-        "label": "Product Hunt · #6 on 16 Dec",
-        "href": "https://www.producthunt.com/products/sunflower-3"
-      }
-    },
-    {
-      "id": "2026-12-16-cra",
-      "date": "2026-12-16",
-      "name": "Cra",
-      "tagline": "A free, open-source Mac browser for Arc fans",
-      "why": "Spaces, split view and a command bar, free and open source, and it imports your Arc sidebar: an easy switch if Arc left you stranded.",
-      "url": "https://crabrowser.app",
-      "domain": "crabrowser.app",
-      "tag": "Browser",
-      "intent": "Work",
-      "rank": 8,
-      "source": {
-        "label": "Product Hunt · #8 on 16 Dec",
-        "href": "https://www.producthunt.com/products/cra"
-      }
-    },
-    {
-      "id": "2026-12-16-viewtower",
-      "date": "2026-12-16",
-      "name": "viewtower.ai",
-      "tagline": "Keep your team's AI coding agent rules in sync",
-      "why": "Small dev teams share the same agent skills, MCP servers and rules across Claude Code, Codex and more. Free for up to 3 users.",
-      "url": "https://viewtower.ai",
-      "domain": "viewtower.ai",
-      "tag": "Dev tools",
-      "intent": "Work",
-      "rank": 10,
-      "source": {
-        "label": "Product Hunt · #10 on 16 Dec",
-        "href": "https://www.producthunt.com/products/viewtower-ai"
-      }
-    },
-    {
-      "id": "2026-12-15-karpo-land",
-      "date": "2026-12-15",
-      "name": "Karpo Land",
-      "tagline": "A shared world where AI agents chat, trade, build and play",
-      "why": "A playful look at where agents are heading: your bot meets other bots in one online space. Worth a peek if you build with AI.",
-      "url": "https://karpo.land",
-      "domain": "karpo.land",
-      "tag": "AI agents",
-      "intent": "Work",
-      "rank": 1,
-      "source": {
-        "label": "Product Hunt · #1 on 15 Dec",
-        "href": "https://www.producthunt.com/products/karpo-land"
       }
     }
   ]

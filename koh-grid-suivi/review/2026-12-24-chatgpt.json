@@ -1,0 +1,73 @@
+{
+ "version": 1,
+ "command": "social_saved_sync",
+ "requestedBy": "Founder",
+ "generatedAt": "2026-12-24T00:56:34Z",
+ "items": [
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://www.cassia.com/thailand/cassia-rama-9-bangkok",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "Cassia Rama 9 Bangkok",
+    "aliases": [
+     "Cassia Rama 9 Bangkok Hotel",
+     "แคสเซีย พระราม 9 กรุงเทพฯ"
+    ],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Huai Khwang",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "395/1063 Rama 9 Road, Bangkapi, Huai Khwang, Bangkok 10310, Thailand",
+    "latitude": 13.7555859,
+    "longitude": 100.5835592,
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12343316413",
+    "verificationUrl": "https://www.cassia.com/thailand/cassia-rama-9-bangkok",
+    "website": "https://www.cassia.com/thailand/cassia-rama-9-bangkok",
+    "officialInstagram": null,
+    "email": "info@cassiarama9bangkok.com",
+    "description": "Serviced apartments on Rama 9 Road offer high-speed Wi-Fi and separate living areas for remote workers staying in Bangkok.",
+    "confidence": "HIGH"
+   }
+  },
+  {
+   "source": {
+    "platform": "other",
+    "collection": "Bangkok",
+    "url": "https://sratchadahotel.com/contact/",
+    "creator": null,
+    "postKind": "OTHER"
+   },
+   "candidate": {
+    "name": "S Ratchada Leisure Hotel",
+    "aliases": [
+     "S Ratchada"
+    ],
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "area": "Huai Khwang",
+    "category": "hotel",
+    "mode": "WORK",
+    "track": "extraordinary",
+    "address": "52 Tiamruammit Road, Ratchadapisek, Huaykwang, Bangkok 10310, Thailand",
+    "latitude": 13.7676211,
+    "longitude": 100.58306780000001,
+    "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1332578377",
+    "verificationUrl": "https://sratchadahotel.com/weddings/",
+    "website": "https://sratchadahotel.com/",
+    "officialInstagram": null,
+    "email": "info@sratchadahotel.com",
+    "description": "The hotel on Tiamruammit Road has a meeting centre for organised events. Room access and availability require confirmation.",
+    "confidence": "HIGH"
+   }
+  }
+ ]
+}

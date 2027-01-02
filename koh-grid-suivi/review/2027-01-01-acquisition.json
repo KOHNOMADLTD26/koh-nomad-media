@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "command": "social_saved_sync",
+  "requestedBy": "Founder",
+  "generatedAt": "2027-01-01T00:27:50.000Z",
+  "items": [
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://bazaarbangkok.com/contact/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Bazaar Hotel",
+        "aliases": [
+          "The Bazaar Hotel Bangkok"
+        ],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Chatuchak",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "5 Ratchadaphisek Road, Chompon, Chatuchak, Bangkok 10900, Thailand",
+        "latitude": 13.80433535,
+        "longitude": 100.57449425,
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/390232214",
+        "verificationUrl": "https://bazaarbangkok.com/wp-content/uploads/2023/10/Fact-Sheet.pdf#page=2",
+        "website": "https://bazaarbangkok.com/",
+        "officialInstagram": null,
+        "email": "info@thebazaarhotel.com",
+        "description": "The Bazaar Hotel in Chatuchak has meeting rooms for seminars and business events. The hotel lists free Wi-Fi. Confirm room availability and rates with the hotel before planning a session.",
+        "confidence": "HIGH"
+      }
+    }
+  ]
+}

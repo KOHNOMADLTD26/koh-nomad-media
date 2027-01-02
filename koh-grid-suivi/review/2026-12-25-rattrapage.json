@@ -1,0 +1,31 @@
+{
+ "date": "2026-12-25",
+ "active": false,
+ "reason": "Sans import. Les deux propositions de #75 restent sur leur branche d’origine. Contact opérateur uniquement pour It's Herbs. Vérifier GPS, usage WORK, page, passeport et protections.",
+ "rows": [
+  {
+   "ref": "2026-12-07-kuala-lumpur.json#/items/3",
+   "name": "Doña Bakehouse",
+   "source": "https://donabakehouse.com/",
+   "email": "connect@donabakehouse.com",
+   "existingProposal": 75,
+   "auto": false
+  },
+  {
+   "ref": "2026-12-07-kuala-lumpur.json#/items/7",
+   "name": "Mukha",
+   "source": "https://home.mukha.com.my/faqs/",
+   "email": "info@mukha.com.my",
+   "existingProposal": 75,
+   "auto": false
+  },
+  {
+   "ref": "2026-12-09-batch-8.json#/items/3",
+   "name": "It's Herbs Sense",
+   "source": "https://www.itsherbs.com/pages/contact-us",
+   "email": "hello@itsherbs.com",
+   "existingProposal": null,
+   "auto": false
+  }
+ ]
+}

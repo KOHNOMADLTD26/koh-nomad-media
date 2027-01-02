@@ -1,0 +1,1106 @@
+{
+ "date": "2026-12-25",
+ "city": "Bangkok",
+ "cell": "8764a4ba0ffffff",
+ "status": "started",
+ "source": "https://download.geofabrik.de/asia/thailand-latest.osm.pbf",
+ "osmUTC": "2026-12-23T21:21:27Z",
+ "scope": "OSM contributors ODbL. H3 résolution 7 sur nœuds et centres de rectangles des chemins. 121 objets bruts, y compris tourisme hors périmètre. Relations non couvertes. Contrôle incomplet des cafés et restaurants.",
+ "acquisition": "review/2026-12-25-chatgpt.json",
+ "imported": 0,
+ "objects": [
+  {
+   "name": "",
+   "latitude": 13.7917699,
+   "longitude": 100.549412,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/1797244566",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "",
+   "latitude": 13.7980669,
+   "longitude": 100.5486727,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/2107224379",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Bamee Jaokao",
+   "latitude": 13.7980887,
+   "longitude": 100.5491737,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/2107251215",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Wunwai",
+   "latitude": 13.7980275,
+   "longitude": 100.550142,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/2107308784",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Anyadharu tea house",
+   "latitude": 13.7980458,
+   "longitude": 100.549973,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/2107308837",
+   "category": "cafe",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Chatuchak chow-koiw Boran",
+   "latitude": 13.7980587,
+   "longitude": 100.5502587,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/2108892024",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Din Paw",
+   "latitude": 13.7982138,
+   "longitude": 100.5508327,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/2108922513",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Fruit smoothie",
+   "latitude": 13.7981421,
+   "longitude": 100.550484,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/2108922528",
+   "category": "cafe",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Café de France",
+   "latitude": 13.798189,
+   "longitude": 100.5507818,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/2108922533",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Green tea",
+   "latitude": 13.7980562,
+   "longitude": 100.5505939,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/2108923575",
+   "category": "cafe",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Chamlong's Asoke",
+   "latitude": 13.799178,
+   "longitude": 100.5470681,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/2339262162",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Krua Krung Kaow",
+   "latitude": 13.7993551,
+   "longitude": 100.5491281,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/2339262163",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "G9 Bangkok",
+   "latitude": 13.8035447,
+   "longitude": 100.556355,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3660139258",
+   "category": "hotel",
+   "decision": "Identité, WORK ou contact officiel à compléter",
+   "sources": [
+    "https://www.hotelscombined.com/Hotel/G9bangkok.htm",
+    "https://www.google.co.th/travel/hotels/entity/ChkIreTllf3a65hLGg0vZy8xMWZyNzNfYmJ6EAE?gl=th&hl=en&ts=CAEaIAoCGgASGhIUCgcI6g8QCBgFEgcI6g8QCBgGGAEyAhAAKgkKBToDVEhCGgA"
+   ]
+  },
+  {
+   "name": "Pier 39",
+   "latitude": 13.7950579,
+   "longitude": 100.565816,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3712855023",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "อาเล็ก ราชวงศ์",
+   "latitude": 13.7967591,
+   "longitude": 100.5672112,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3778950968",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Liberty Hotel",
+   "latitude": 13.7909949,
+   "longitude": 100.5460628,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3925242295",
+   "category": "hotel",
+   "decision": "Identité, WORK ou contact officiel à compléter",
+   "sources": [
+    "https://lebua.com/contact/",
+    "https://www.kingstonhotelsgroup.com/contact-us",
+    "https://www.landmarkbangkok.com/th/contact-hotel/",
+    "https://bangkok.lebua.com/hotels/meetings-and-events/"
+   ]
+  },
+  {
+   "name": "",
+   "latitude": 13.8027773,
+   "longitude": 100.5516552,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3930714275",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Udee Bangkok",
+   "latitude": 13.7928814,
+   "longitude": 100.5455479,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3965355804",
+   "category": "hostel",
+   "decision": "Identité, WORK ou contact officiel à compléter",
+   "sources": [
+    "https://www.thaitradelondon.com/wp-content/uploads/2021/10/Lifestyle-Fashion-Products-showcase-directory.pdf#page=35",
+    "https://www.google.com/travel/hotels/entity/ChgImI_b2-y6tuShARoLL2cvMXZucm4xbW4QAQ?gsas=1"
+   ]
+  },
+  {
+   "name": "S&P ",
+   "latitude": 13.786497,
+   "longitude": 100.5467938,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4143815488",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Uan Bamee Giew",
+   "latitude": 13.7892971,
+   "longitude": 100.5465442,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4148051590",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "ศุภราช อพาทต์เมนต์",
+   "latitude": 13.7858982,
+   "longitude": 100.5514436,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4170730489",
+   "category": "guest_house",
+   "decision": "Identité, WORK ou contact officiel à compléter",
+   "sources": [
+    "https://bangkok.sukhothai.com/en/events/meeting-venues-in-bangkok/",
+    "https://www.bangchalong.go.th/public/list/data/detail/id/1517/menu/1579/page/1",
+    "https://www.pullmanbangkokhotelg.com/meeting-event-request-private/",
+    "https://www.thaithurkic.com/%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%A9%E0%B8%B1%E0%B8%97-%E0%B8%A8%E0%B8%B8%E0%B8%A0%E0%B8%A3%E0%B8%B2%E0%B8%8A-%E0%B8%AD%E0%B8%9E%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%97%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%95%E0%B9%8C-%E0%B8%88%E0%B8%B3%E0%B8%81%E0%B8%B1%E0%B8%94_1J-02-273-0748"
+   ]
+  },
+  {
+   "name": "Ibrahim Restaurant",
+   "latitude": 13.790501,
+   "longitude": 100.5441326,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4279287301",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Channel 7 Boxing Stadium",
+   "latitude": 13.8033784,
+   "longitude": 100.5569663,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4294122090",
+   "category": "attraction",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "",
+   "latitude": 13.79516,
+   "longitude": 100.5494936,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4440125290",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "jj market map",
+   "latitude": 13.802217,
+   "longitude": 100.5517825,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4485215493",
+   "category": "information",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Doggies",
+   "latitude": 13.8008958,
+   "longitude": 100.550015,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4536966589",
+   "category": "attraction",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Street food cafe",
+   "latitude": 13.8041938,
+   "longitude": 100.552491,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4631013489",
+   "category": "cafe",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Information Center",
+   "latitude": 13.7994171,
+   "longitude": 100.5487613,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4634245448",
+   "category": "information",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Help Center",
+   "latitude": 13.8009201,
+   "longitude": 100.5523179,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4634245460",
+   "category": "information",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Jekky's Homestay",
+   "latitude": 13.7854714,
+   "longitude": 100.5516512,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4775117734",
+   "category": "guest_house",
+   "decision": "Identité, WORK ou contact officiel à compléter",
+   "sources": [
+    "https://kenhhomestay.com/homestay-bangkok/",
+    "https://th.trip.com/hotels/bangkok-hotel-detail-8147925/jekky-s-homestay/",
+    "https://www.directhotels.com/Bangkok/Jekkys_Homestay?showmap=1"
+   ]
+  },
+  {
+   "name": "Wall of Frame / Aboutpopart",
+   "latitude": 13.8023816,
+   "longitude": 100.5516675,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4789738146",
+   "category": "artwork",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "",
+   "latitude": 13.7923586,
+   "longitude": 100.5489416,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4801754121",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "flower martket",
+   "latitude": 13.7978091,
+   "longitude": 100.5486752,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4959541921",
+   "category": "attraction",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Drum Stick Duck",
+   "latitude": 13.799155,
+   "longitude": 100.551367,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5036922521",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Viva 8",
+   "latitude": 13.8018288,
+   "longitude": 100.5518273,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5036922522",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "pork food stall",
+   "latitude": 13.8006465,
+   "longitude": 100.5520778,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5036922621",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Rattanakosin Boat Noodles",
+   "latitude": 13.8029547,
+   "longitude": 100.5498757,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5191763917",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Pinto Siam",
+   "latitude": 13.7888945,
+   "longitude": 100.5515004,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5215611021",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Caffe Undici",
+   "latitude": 13.7871961,
+   "longitude": 100.546477,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5217886233",
+   "category": "cafe",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "",
+   "latitude": 13.7875196,
+   "longitude": 100.5476339,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5302435922",
+   "category": "cafe",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Ristorante",
+   "latitude": 13.8001926,
+   "longitude": 100.5472365,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5469512660",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Sanan seafood",
+   "latitude": 13.796693,
+   "longitude": 100.5498638,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5569235280",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Liebe Cafe",
+   "latitude": 13.7992368,
+   "longitude": 100.5513923,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5585692022",
+   "category": "cafe",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Saman Islam | Halal Food",
+   "latitude": 13.7997937,
+   "longitude": 100.5509062,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5636863621",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "The Editor",
+   "latitude": 13.7941032,
+   "longitude": 100.5495699,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5906446585",
+   "category": "apartment",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Behind The Bar",
+   "latitude": 13.8065436,
+   "longitude": 100.5563299,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6041979696",
+   "category": "cafe",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Simple local thai food",
+   "latitude": 13.7998044,
+   "longitude": 100.5471945,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6139724486",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Craft Coffee",
+   "latitude": 13.8010508,
+   "longitude": 100.5508265,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6283731985",
+   "category": "cafe",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "The Platform",
+   "latitude": 13.7897322,
+   "longitude": 100.5483658,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6298671686",
+   "category": "hotel",
+   "decision": "Identité, WORK ou contact officiel à compléter",
+   "sources": [
+    "https://platform.co.th/blog/",
+    "https://platform.co.th/?trk=organization_guest_main-feed-card-text",
+    "https://www.cea.or.th/storage/app/media/Project-pdf/%28Final%20EN%29%20Creative%20Business%20Space%20E-Catalog%20V1.pdf#page=37",
+    "https://www.cea.or.th/storage/app/media/Project-pdf/%28Final%20TH%29%20Creative%20Business%20Space%20E-Catalog%20V1.pdf#page=37"
+   ]
+  },
+  {
+   "name": "",
+   "latitude": 13.7901688,
+   "longitude": 100.5458491,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6391901405",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Number One",
+   "latitude": 13.8040278,
+   "longitude": 100.5502392,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6447122987",
+   "category": "cafe",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Passion Brew",
+   "latitude": 13.8006301,
+   "longitude": 100.5506888,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6486006485",
+   "category": "cafe",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "simon sushi bar",
+   "latitude": 13.8022877,
+   "longitude": 100.5624355,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6745128986",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Liebe Cafe",
+   "latitude": 13.8019359,
+   "longitude": 100.5513594,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6854725919",
+   "category": "cafe",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Rice & Noodles",
+   "latitude": 13.8025668,
+   "longitude": 100.5521201,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/7056655986",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Insect vendor",
+   "latitude": 13.7981817,
+   "longitude": 100.5500376,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/7076748585",
+   "category": "artwork",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Koko Drip",
+   "latitude": 13.8023533,
+   "longitude": 100.5516217,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/7090037583",
+   "category": "cafe",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Chanti Asoke Jatuchak",
+   "latitude": 13.7991517,
+   "longitude": 100.5467766,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/7125644485",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Ambulance point",
+   "latitude": 13.7895479,
+   "longitude": 100.561745,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/7836459885",
+   "category": "information",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Squirrel tree",
+   "latitude": 13.8057867,
+   "longitude": 100.5537999,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/8175742024",
+   "category": "attraction",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Jong Dimsum",
+   "latitude": 13.7891554,
+   "longitude": 100.5482283,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/9671450690",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Somjai Braised Pork Leg",
+   "latitude": 13.791997,
+   "longitude": 100.5509899,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/9759642617",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Kën",
+   "latitude": 13.7891644,
+   "longitude": 100.5489654,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/9973696217",
+   "category": "hotel",
+   "decision": "Contact pro, WORK à confirmer",
+   "sources": [
+    "https://www.kencozy.com/",
+    "https://miceoss.tceb.or.th/city/bangkok/",
+    "https://www.zaynhotelbangkok.com/meetings/corporateevent/?lang=th"
+   ]
+  },
+  {
+   "name": "perfect dose",
+   "latitude": 13.789214,
+   "longitude": 100.5489952,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/9973947317",
+   "category": "cafe",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Café Amazon",
+   "latitude": 13.7913351,
+   "longitude": 100.5490289,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/10213622817",
+   "category": "cafe",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "coco.nut",
+   "latitude": 13.7980308,
+   "longitude": 100.5496061,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/10314288909",
+   "category": "cafe",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "UCC K2",
+   "latitude": 13.7964679,
+   "longitude": 100.5642469,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/10654123596",
+   "category": "cafe",
+   "decision": "Identité, WORK ou contact officiel à compléter",
+   "sources": [
+    "https://www.ucck2.co.th/",
+    "https://uccthailand.com/en/contact/",
+    "https://uccthailand.com/contact-us/",
+    "https://uccthailand.com/en/services/"
+   ]
+  },
+  {
+   "name": "อี้จาสุกี้หม่าล่า",
+   "latitude": 13.789947,
+   "longitude": 100.5469522,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/10685147081",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Pillow & Bread",
+   "latitude": 13.7894999,
+   "longitude": 100.5529677,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/10696114205",
+   "category": "hostel",
+   "decision": "Identité, WORK ou contact officiel à compléter",
+   "sources": [
+    "https://pillowandbreadhostel.com/?lang=th",
+    "https://www.pillowandbreadhostel.com/index.php",
+    "https://www.wongnai.com/hotels/402964Kp-pillow-and-bread",
+    "https://pillowandbreadhostel.com/index.php?lang=en"
+   ]
+  },
+  {
+   "name": "In the Middle",
+   "latitude": 13.7884952,
+   "longitude": 100.5482192,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11247457837",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "AV Izakaya @ Saphan Khwai",
+   "latitude": 13.7927607,
+   "longitude": 100.549168,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11283847169",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "ChaaChaa Malatang - สะพานควาย",
+   "latitude": 13.7892951,
+   "longitude": 100.5483021,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11405107638",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "SHALAO สาขา สะพานควาย",
+   "latitude": 13.7896476,
+   "longitude": 100.548694,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11530143946",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Siamplaengna Residence",
+   "latitude": 13.7981423,
+   "longitude": 100.5651746,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11558272317",
+   "category": "hotel",
+   "decision": "Identité, WORK ou contact officiel à compléter",
+   "sources": [
+    "https://www.traveloka.com/en-en/hotel/thailand/siamplaengna-residence-9000000765869",
+    "https://in.trip.com/hotels/bangkok-hotel-detail-57095031/siamplaengna-residence/"
+   ]
+  },
+  {
+   "name": "The Iconic Hotel Ari - Jatujak",
+   "latitude": 13.7916884,
+   "longitude": 100.5527336,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11664370493",
+   "category": "hotel",
+   "decision": "Identité, WORK ou contact officiel à compléter",
+   "sources": [
+    "https://www.bestwestern.co.th/booking-path/hotel-details/surestay-by-best-western-iconic-ari-jatujak-bangkok-99938",
+    "https://www.wongnai.com/hotels/2276136yK-the-iconic-hotel-ari-jatujak",
+    "https://www.youtube.com/watch?v=pM8RkZ06n_M",
+    "https://my.trip.com/hotels/bangkok-hotel-detail-91254868/the-iconic-ari-chatuchak?locale=en-MY"
+   ]
+  },
+  {
+   "name": "Pizza Hut",
+   "latitude": 13.7897436,
+   "longitude": 100.5494834,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11664370495",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Best Western Chatuchak",
+   "latitude": 13.7978784,
+   "longitude": 100.5466263,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11680171970",
+   "category": "hotel",
+   "decision": "Proposition hors import. Attendre contrôle Radar et protections.",
+   "sources": [
+    "https://www.bestwesternchatuchak.com/contact-us",
+    "https://www.bestwesternchatuchak.com/meetings-events",
+    "https://www.bestwesternchatuchak.com/location",
+    "https://www.bestwesternchatuchak.com/"
+   ]
+  },
+  {
+   "name": "Mom’s Restaurant and Guesthouse",
+   "latitude": 13.790213,
+   "longitude": 100.5446893,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11906099753",
+   "category": "guest_house",
+   "decision": "Identité, WORK ou contact officiel à compléter",
+   "sources": [
+    "https://www.tripadvisor.com/Restaurant_Review-g293916-d14159628-Reviews-Mom_s_Restaurant_Guest_House-Bangkok.html",
+    "https://www.tripadvisor.co.uk/Restaurant_Review-g293916-d14159628-Reviews-Mom_s_Restaurant_Guest_House-Bangkok.html"
+   ]
+  },
+  {
+   "name": "ร้านอาหารป้านาง",
+   "latitude": 13.7880769,
+   "longitude": 100.5469011,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11986971201",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "",
+   "latitude": 13.7880437,
+   "longitude": 100.5471277,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11986971202",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Mondee",
+   "latitude": 13.7897207,
+   "longitude": 100.5478483,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12011620735",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Kaarom Speciality Coffee",
+   "latitude": 13.8002421,
+   "longitude": 100.5499975,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12325563998",
+   "category": "cafe",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Sushi Taru",
+   "latitude": 13.8003491,
+   "longitude": 100.5498932,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12325563999",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Cafe Amazon",
+   "latitude": 13.7995456,
+   "longitude": 100.5480301,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12428813635",
+   "category": "cafe",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Cafe Amazon",
+   "latitude": 13.8017606,
+   "longitude": 100.5486356,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12428813636",
+   "category": "cafe",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Cafe Amazon",
+   "latitude": 13.8038242,
+   "longitude": 100.5479474,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12428813640",
+   "category": "cafe",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "",
+   "latitude": 13.8069058,
+   "longitude": 100.5491877,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12428813818",
+   "category": "information",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Nature information pathway",
+   "latitude": 13.8072177,
+   "longitude": 100.5494823,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12428813819",
+   "category": "attraction",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Cafe Amazon",
+   "latitude": 13.7966379,
+   "longitude": 100.5654743,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12435321401",
+   "category": "cafe",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Vidro cake & coffee",
+   "latitude": 13.7966079,
+   "longitude": 100.5659267,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12435321601",
+   "category": "cafe",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "See you latte",
+   "latitude": 13.7966713,
+   "longitude": 100.5671494,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12435321801",
+   "category": "cafe",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Konchong  Kongprung",
+   "latitude": 13.7889726,
+   "longitude": 100.5529433,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12592657102",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Nice Palace Hotel",
+   "latitude": 13.7898498,
+   "longitude": 100.5518895,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12635393278",
+   "category": "hotel",
+   "decision": "EMAIL_PUBLIC_GRAND_PUBLIC",
+   "sources": [
+    "https://www.nicepalace.com/",
+    "https://www.nicepalace.com/contact-us",
+    "https://www.nicepalace.com/location",
+    "https://www.nicepalace.com/accommodations"
+   ]
+  },
+  {
+   "name": "Chef Perth Station",
+   "latitude": 13.8000282,
+   "longitude": 100.5510263,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12712266601",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "The Ville - Sutthisan",
+   "latitude": 13.7929699,
+   "longitude": 100.5591938,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12772547502",
+   "category": "hotel",
+   "decision": "Identité, WORK ou contact officiel à compléter",
+   "sources": [
+    "https://mapdee.com/en/real-estate-listings/the-ville-sutthisan-inthamara-phaya-thai-bangkok-monthly-studios-near-bts-saphan-khwai",
+    "https://www.renthub.in.th/en/the-ville-sutthisan",
+    "https://mapdee.com/vi/real-estate-listings/the-ville-sutthisan-inthamara-phaya-thai-bangkok-monthly-studios-near-bts-saphan-khwai"
+   ]
+  },
+  {
+   "name": "",
+   "latitude": 13.7890043,
+   "longitude": 100.5472052,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12926908625",
+   "category": "artwork",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "",
+   "latitude": 13.7878725,
+   "longitude": 100.5484344,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12926969421",
+   "category": "artwork",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "SimpleStay Chatuchak, SureStay Collection by Best Western",
+   "latitude": 13.7989074,
+   "longitude": 100.5468732,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13472484181",
+   "category": "hotel",
+   "decision": "Identité, WORK ou contact officiel à compléter",
+   "sources": [
+    "https://3c001fa5-01b9-48b1-a64f-aa8a915f4093.filesusr.com/ugd/23ee44_848889b93cf0480f9900820989aa0247.pdf#page=6",
+    "https://www.bestwestern.co.th/booking-path/hotel-details/simplestay-chatuchak-surestay-collection-by-best-western-bangkok-99937",
+    "https://www.bestwestern.com/en-us/book/hotel/bangkok/simplestay-chatuchak-surestay-collection-by-best-western/99937/meeting-events"
+   ]
+  },
+  {
+   "name": "Thai food",
+   "latitude": 13.800165,
+   "longitude": 100.5487397,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13990149001",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Thai food",
+   "latitude": 13.8001452,
+   "longitude": 100.5488917,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13990149002",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Thai food",
+   "latitude": 13.8001533,
+   "longitude": 100.5488772,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13990152953",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "",
+   "latitude": 13.8009993,
+   "longitude": 100.5491199,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/14050551201",
+   "category": "gallery",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Elisabeth Hôtel",
+   "latitude": 13.7920316,
+   "longitude": 100.5433913,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/14452138903",
+   "category": "hotel",
+   "decision": "Proposition hors import. Attendre contrôle Radar et protections.",
+   "sources": [
+    "https://www.elizabethhotelthailand.com/en/venues",
+    "https://www.elizabethhotelthailand.com/en",
+    "https://www.elizabethhotelthailand.com/en/privacy"
+   ]
+  },
+  {
+   "name": "Chatuchak Market",
+   "latitude": 13.8003894,
+   "longitude": 100.55037705000001,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/way/37911198",
+   "category": "attraction",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Children's Discovery Museum",
+   "latitude": 13.803416649999999,
+   "longitude": 100.5507142,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/way/83519055",
+   "category": "museum",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Freeway Guest House",
+   "latitude": 13.78790085,
+   "longitude": 100.5521875,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/way/121197812",
+   "category": "guest_house",
+   "decision": "Identité, WORK ou contact officiel à compléter",
+   "sources": [
+    "https://www.airbnb.com/rooms/10706913",
+    "https://www.airbnb.com/rooms/12326209",
+    "https://www.airbnb.com/rooms/12328542",
+    "https://www.google.co.th/travel/hotels/entity/ChgIx8yUw5_d-bPkARoLL2cvMXRkNTB3dDQQAQ?rp=OAHCAhwiGg0AAEBCEhMI0eWjyvHQlgMVGxw1Bx2GmS6H&ts=CAESCgoCCAMKAggDEAAaIAoCGgASGhIUCgcI6g8QCxgGEgcI6g8QCxgNGAcyAhAAKgkKBToDVVNEGgA"
+   ]
+  },
+  {
+   "name": "JatuJak Plaza",
+   "latitude": 13.8008007,
+   "longitude": 100.5494052,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/way/121239921",
+   "category": "attraction",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Embassy Hotel",
+   "latitude": 13.788985149999998,
+   "longitude": 100.54707635,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/way/272538058",
+   "category": "hotel",
+   "decision": "Identité, WORK ou contact officiel à compléter",
+   "sources": [
+    "https://theembassysathorn.com/contacts/",
+    "https://www.ambassadorbkk.com/en/contact/",
+    "https://theembassysathorn.com/",
+    "https://theembassysathorn.com/about/"
+   ]
+  },
+  {
+   "name": "The Suda Palace",
+   "latitude": 13.78938885,
+   "longitude": 100.55091855,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/way/272538061",
+   "category": "hotel",
+   "decision": "Proposition hors import. Attendre contrôle Radar et protections.",
+   "sources": [
+    "https://www.sudapalace.net/",
+    "https://sudapalace.net/location.html",
+    "https://www.tourismthailand.org/Accommodation/suda-palace-hotel",
+    "https://www.glotels.com/TH/Bangkok/155413445090832/Suda-Palace-Hotel-%E0%B9%82%E0%B8%A3%E0%B8%87%E0%B9%81%E0%B8%A3%E0%B8%A1-%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B8%B2-%E0%B8%9E%E0%B8%B2%E0%B9%80%E0%B8%A5%E0%B8%8B"
+   ]
+  },
+  {
+   "name": "Pradipat Hotel",
+   "latitude": 13.791184600000001,
+   "longitude": 100.54426405000001,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/way/369464860",
+   "category": "hotel",
+   "decision": "Identité, WORK ou contact officiel à compléter",
+   "sources": [
+    "https://dinogo.com/hotels/26095-pradipat-hotel",
+    "https://admiral.travel/en/countries/thailanda/bangkok/pradipat-hotel",
+    "https://www.icao.int/APAC/Meetings/2016CAPSCA/List%20of%20Hotels.pdf#page=6",
+    "https://www.traveloka.com/en-en/hotel/thailand/pradipat-hotel-2000000358037"
+   ]
+  },
+  {
+   "name": "",
+   "latitude": 13.792019499999999,
+   "longitude": 100.54338949999999,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/way/369464877",
+   "category": null,
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Philatelic Museum",
+   "latitude": 13.7938838,
+   "longitude": 100.54876375,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/way/389358682",
+   "category": "museum",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Royal project coffe shop",
+   "latitude": 13.79721715,
+   "longitude": 100.54828235,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/way/568535090",
+   "category": "cafe",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "",
+   "latitude": 13.78908675,
+   "longitude": 100.54895035,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1116860056",
+   "category": null,
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Brewery Brasserie",
+   "latitude": 13.79660205,
+   "longitude": 100.5531807,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1251549811",
+   "category": "cafe",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Boutique Poo-Yai Lee",
+   "latitude": 13.7960301,
+   "longitude": 100.55393745,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1251549832",
+   "category": "hotel",
+   "decision": "Identité, WORK ou contact officiel à compléter",
+   "sources": [
+    "https://www.thaithurkic.com/boutique-poo-yai-lee-bp-place-02-617-7080",
+    "https://qa.trip.com/hotels/bangkok-hotel-detail-701030/boutique-poo-yai-lee-bp-place/"
+   ]
+  },
+  {
+   "name": "Mezzo Coffee",
+   "latitude": 13.80299175,
+   "longitude": 100.5609022,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1273631790",
+   "category": "cafe",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "",
+   "latitude": 13.79789825,
+   "longitude": 100.54740525,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1293425921",
+   "category": "cafe",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "Birdwatching tower",
+   "latitude": 13.8057899,
+   "longitude": 100.55151205,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1343480426",
+   "category": "attraction",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "ครัวประดิพัทธ์",
+   "latitude": 13.79034475,
+   "longitude": 100.54461054999999,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1391562432",
+   "category": "restaurant",
+   "decision": "Non qualifié"
+  },
+  {
+   "name": "",
+   "latitude": 13.78794835,
+   "longitude": 100.5479299,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1396729656",
+   "category": "artwork",
+   "decision": "Non qualifié"
+  }
+ ],
+ "consumerOnly": [
+  {
+   "name": "Nice Palace Hotel",
+   "email": "nicepalacehotel@gmail.com",
+   "source": "https://www.nicepalace.com/",
+   "auto": false
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "command": "social_saved_sync",
+  "requestedBy": "Founder",
+  "generatedAt": "2026-12-28T00:22:37Z",
+  "items": [
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://linktr.ee/sauce.coffee",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Sauce Coffee at Friend Friend",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Phrom Phong",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "3/F Emporium, 622 Sukhumvit Rd, Khlong Tan, Khlong Toei, Bangkok 10110",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://deskbean.com/places/sauce-coffee-friend-friend",
+        "coordinatesSourceUrl": null,
+        "website": "https://linktr.ee/sauce.coffee",
+        "officialInstagram": null,
+        "description": "Sauce Coffee operates on the third floor of Emporium inside Friend Friend. Confirm seating and current laptop rules before visiting.",
+        "confidence": "HIGH",
+        "email": "info@saucecoffee.co"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://linktr.ee/bottomlesss33",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Bottomless S33",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "7/8 Soi Sukhumvit 33, 10110, Bangkok",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/bottomless-s33",
+        "coordinatesSourceUrl": null,
+        "website": "https://linktr.ee/bottomlesss33",
+        "officialInstagram": null,
+        "email": "support@bottomlessstore.com",
+        "description": "The Sukhumvit 33 branch of Bottomless serves coffee at 7/8 Soi Sukhumvit 33. Check laptop rules before settling in.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://karmakamet.co.th/en/project/everydaykmkm-at-siam-square-soi-3-flagship-stores/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Everyday and Friends Siam Square Soi 3",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": null,
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "258/5-6 ยูนิต 16 สยามสแควร์ ซอย 3 แขวงปทุมวัน เขตปทุมวัน กรุงเทพมหานคร 10330 ประเทศไทย",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thirddesk.co/thailand/bangkok/everyday-and-friends-siam-square-soi-3",
+        "coordinatesSourceUrl": null,
+        "website": "https://karmakamet.co.th/en/project/everydaykmkm-at-siam-square-soi-3-flagship-stores/",
+        "officialInstagram": null,
+        "email": "contact@helmetcelt.com",
+        "description": "Everyday and Friends occupies Unit 16 on Siam Square Soi 3 near Siam BTS. Confirm current seating and work policies.",
+        "confidence": "HIGH"
+      }
+    }
+  ]
+}

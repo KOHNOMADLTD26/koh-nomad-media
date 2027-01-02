@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "command": "social_saved_sync",
+  "requestedBy": "Founder",
+  "generatedAt": "2026-12-26T00:24:33Z",
+  "items": [
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://kurasubkk.com/pages/kurasu-coffee-partner-program",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Kurasu Thonglor",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Thonglor",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "1109/2 Sukhumvit 57 Road, Khlong Tan Nuea, Watthana, Bangkok 10110",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://kurasubkk.com/th/pages/visit-our-cafe",
+        "coordinatesSourceUrl": null,
+        "website": "https://kurasubkk.com/",
+        "officialInstagram": null,
+        "description": "The Sukhumvit 57 branch hosts coffee workshops and has seating for visitors. Laptop use is unconfirmed.",
+        "confidence": "HIGH",
+        "email": "bkk@kurasu.kyoto"
+      }
+    }
+  ],
+  "reviewOnly": true,
+  "blockedBy": [
+    "PR75",
+    "GPS",
+    "WORK",
+    "PAGE",
+    "RADAR_GUARDS"
+  ],
+  "targetRef": "2026-12-09-batch-8.json#/items/7"
+}

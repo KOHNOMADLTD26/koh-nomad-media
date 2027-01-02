@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-29",
+  "automatic": false,
+  "rows": [
+    {
+      "name": "Refill Now",
+      "city": "Bangkok",
+      "status": "EMAIL_PUBLIC_GRAND_PUBLIC",
+      "source": "https://refillnow.in.th/",
+      "email": "refillnow@gmail.com",
+      "proof": "Extrait indexé du site officiel, ligne E-mail. Ouverture directe indisponible. Domaine OSM différent, vérifier avant attribution définitive.",
+      "coordinatesSourceUrl": "https://www.openstreetmap.org/way/153174628",
+      "exclude": true
+    }
+  ]
+}

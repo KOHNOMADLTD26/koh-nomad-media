@@ -1,0 +1,355 @@
+{
+ "date": "2026-12-23",
+ "city": "Bangkok",
+ "cell": "8764a4b12ffffff",
+ "status": "started",
+ "osmTimestamp": "2026-07-24T11:04:51Z",
+ "method": "Overpass Kumi, 132 dans le rectangle, 37 dans H3 résolution 7. Extrait ancien et non exhaustif. Correspondances de nom ou proximité à vérifier.",
+ "imported": 0,
+ "objects": [
+  {
+   "name": "Bangkok City Suite",
+   "latitude": 13.7571598,
+   "longitude": 100.5218859,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/317957633",
+   "category": "hotel",
+   "possibleMatches": [],
+   "query": "\"Bangkok City Suite\" official email address business facilities meeting wifi",
+   "decision": "Adresse masquée en lecture directe, Wi-Fi seul insuffisant",
+   "address": "1 Petchburi Road Soi 1, Ratchathewi, Bangkok 10400",
+   "source": "https://www.bangkoksuite.com/location.html",
+   "indexedOnly": "reservation@bangkoksuite.com"
+  },
+  {
+   "name": "Mission Health Food Center",
+   "latitude": 13.7581293,
+   "longitude": 100.5191735,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/2972684241",
+   "category": "restaurant",
+   "possibleMatches": [],
+   "decision": "À examiner"
+  },
+  {
+   "name": "มะยอดผัก",
+   "latitude": 13.779234,
+   "longitude": 100.5230525,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3016393596",
+   "category": "restaurant",
+   "possibleMatches": [],
+   "decision": "À examiner"
+  },
+  {
+   "name": "Cacha Hotel",
+   "latitude": 13.7549177,
+   "longitude": 100.5267272,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3912745796",
+   "category": "hotel",
+   "possibleMatches": [],
+   "query": "\"Cacha Hotel\" Bangkok hotel official contact email wifi meeting spaces",
+   "decision": "E-mail masqué, Wi-Fi seul insuffisant",
+   "address": "156/5–9 Phetchaburi Road, Ratchathewi, Bangkok",
+   "source": "https://cachahotel.org/contact-reservation/?room=deluxe-king"
+  },
+  {
+   "name": "Surat Restaurant & Cafe",
+   "latitude": 13.7577339,
+   "longitude": 100.5228604,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4155951368",
+   "category": "restaurant",
+   "possibleMatches": [],
+   "decision": "À examiner"
+  },
+  {
+   "name": "Ka - Tak Kafe",
+   "latitude": 13.7590864,
+   "longitude": 100.5311732,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4412535889",
+   "category": "cafe",
+   "possibleMatches": [],
+   "query": "\"Ka Tak Kafe\" Bangkok wifi contact email",
+   "decision": "WORK et contact à confirmer"
+  },
+  {
+   "name": "Doy kway teow reua. Boat noodle",
+   "latitude": 13.767835,
+   "longitude": 100.5361348,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4999065921",
+   "category": "restaurant",
+   "possibleMatches": [],
+   "decision": "À examiner"
+  },
+  {
+   "name": "Khao Soy Chiang Mai",
+   "latitude": 13.7743985,
+   "longitude": 100.5247498,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5413710021",
+   "category": "restaurant",
+   "possibleMatches": [],
+   "decision": "À examiner"
+  },
+  {
+   "name": "S&P",
+   "latitude": 13.7668399,
+   "longitude": 100.5259237,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/8837156045",
+   "category": "cafe",
+   "possibleMatches": [],
+   "decision": "À examiner"
+  },
+  {
+   "name": "Black Canyon Coffee & Eatery",
+   "latitude": 13.768015,
+   "longitude": 100.5279883,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/9805947366",
+   "category": "restaurant",
+   "possibleMatches": [],
+   "decision": "À examiner"
+  },
+  {
+   "name": "Café Amazon",
+   "latitude": 13.767427,
+   "longitude": 100.5277724,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/9805989450",
+   "category": "cafe",
+   "possibleMatches": [],
+   "decision": "À examiner"
+  },
+  {
+   "name": "ครัวกำไรทอง ก๋วยเตี๋ยวลูกชิ้นน้ำใส",
+   "latitude": 13.7646667,
+   "longitude": 100.5373682,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11189992528",
+   "category": "restaurant",
+   "possibleMatches": [],
+   "decision": "À examiner"
+  },
+  {
+   "name": "ห้าดาว",
+   "latitude": 13.7643917,
+   "longitude": 100.5374465,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11189992530",
+   "category": "restaurant",
+   "possibleMatches": [],
+   "decision": "À examiner"
+  },
+  {
+   "name": "Hana  Bubble Tea",
+   "latitude": 13.7648197,
+   "longitude": 100.5373613,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11189992533",
+   "category": "cafe",
+   "possibleMatches": [],
+   "decision": "À examiner"
+  },
+  {
+   "name": "ข้าวมันไก่ เบอร์ ๑",
+   "latitude": 13.7648446,
+   "longitude": 100.5373607,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11189997437",
+   "category": "restaurant",
+   "possibleMatches": [],
+   "decision": "À examiner"
+  },
+  {
+   "name": "กาแฟพันธุ์ไทย",
+   "latitude": 13.7646584,
+   "longitude": 100.537418,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11189997438",
+   "category": "cafe",
+   "possibleMatches": [],
+   "decision": "À examiner"
+  },
+  {
+   "name": "บะหมี่เกี๊ยว ข้าวหมูแดง เบอร์ ๑",
+   "latitude": 13.7647542,
+   "longitude": 100.5373558,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11189997440",
+   "category": "restaurant",
+   "possibleMatches": [],
+   "decision": "À examiner"
+  },
+  {
+   "name": "มะม่วง น้ำปลาหวาน มือทอง",
+   "latitude": 13.7643287,
+   "longitude": 100.5374081,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11189997442",
+   "category": "restaurant",
+   "possibleMatches": [],
+   "decision": "À examiner"
+  },
+  {
+   "name": "Inthanin",
+   "latitude": 13.7649182,
+   "longitude": 100.5373939,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11189997444",
+   "category": "cafe",
+   "possibleMatches": [],
+   "decision": "À examiner"
+  },
+  {
+   "name": "ร้านขนมจีน & ลูกชิ้นปิ้ง เบอร์ ๑",
+   "latitude": 13.7647315,
+   "longitude": 100.5373558,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11189997447",
+   "category": "restaurant",
+   "possibleMatches": [],
+   "decision": "À examiner"
+  },
+  {
+   "name": "ไก่โตเกียว",
+   "latitude": 13.7643006,
+   "longitude": 100.5374142,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11189997449",
+   "category": "restaurant",
+   "possibleMatches": [],
+   "decision": "À examiner"
+  },
+  {
+   "name": "ไอ้ต้าว",
+   "latitude": 13.7643465,
+   "longitude": 100.5374648,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11189997451",
+   "category": "cafe",
+   "possibleMatches": [],
+   "decision": "À examiner"
+  },
+  {
+   "name": "Gaga",
+   "latitude": 13.7646335,
+   "longitude": 100.5374224,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11189997452",
+   "category": "cafe",
+   "possibleMatches": [],
+   "decision": "À examiner"
+  },
+  {
+   "name": "ก๋วยเตี๋ยวไก่ตุ๋น เบอร์ ๑",
+   "latitude": 13.7648221,
+   "longitude": 100.5373889,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11189997454",
+   "category": "restaurant",
+   "possibleMatches": [],
+   "decision": "À examiner"
+  },
+  {
+   "name": "CUT Raw & Grilled",
+   "latitude": 13.7759333,
+   "longitude": 100.52123,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11230511237",
+   "category": "restaurant",
+   "possibleMatches": [],
+   "query": "\"CUT Raw & Grilled\" Dusit Bangkok contact email work wifi",
+   "decision": "WORK et contact à confirmer"
+  },
+  {
+   "name": "Toy Kuay Teow Ruea . . Boat noodle",
+   "latitude": 13.7680383,
+   "longitude": 100.5357945,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11300217969",
+   "category": "restaurant",
+   "possibleMatches": [],
+   "decision": "À examiner"
+  },
+  {
+   "name": "Kobe Steakhouse",
+   "latitude": 13.754569,
+   "longitude": 100.5272806,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12189422325",
+   "category": "restaurant",
+   "possibleMatches": [],
+   "query": "\"Kobe Steakhouse\" Bangkok contact email wifi since 1978",
+   "decision": "WORK et contact à confirmer"
+  },
+  {
+   "name": "Valen Chicken Rice",
+   "latitude": 13.7562684,
+   "longitude": 100.5289604,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12686193401",
+   "category": "restaurant",
+   "possibleMatches": [],
+   "decision": "À examiner"
+  },
+  {
+   "name": "Muek Mun Kai Chicken Rice",
+   "latitude": 13.7557749,
+   "longitude": 100.5286856,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12686196701",
+   "category": "restaurant",
+   "possibleMatches": [],
+   "decision": "À examiner"
+  },
+  {
+   "name": "Local Issan spot",
+   "latitude": 13.7761703,
+   "longitude": 100.5327162,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13078022101",
+   "category": "restaurant",
+   "possibleMatches": [],
+   "decision": "À examiner"
+  },
+  {
+   "name": null,
+   "latitude": 13.7793103,
+   "longitude": 100.5229011,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13249955724",
+   "category": "restaurant",
+   "possibleMatches": [],
+   "decision": "À examiner"
+  },
+  {
+   "name": "Big Su Beef Noodle",
+   "latitude": 13.7803173,
+   "longitude": 100.5206759,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13279414101",
+   "category": "cafe",
+   "possibleMatches": [],
+   "decision": "À examiner"
+  },
+  {
+   "name": "Hainan noodles Jae Wa - Jae Yong",
+   "latitude": 13.7593738,
+   "longitude": 100.5144419,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13848669781",
+   "category": "restaurant",
+   "possibleMatches": [],
+   "decision": "À examiner"
+  },
+  {
+   "name": "Café de Norasingh",
+   "latitude": 13.7684147,
+   "longitude": 100.532769,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/way/230903169",
+   "category": "cafe",
+   "possibleMatches": [],
+   "query": "\"Café de Norasingh\" contact palace email คาเฟ่นรสิงห์ โทร อีเมล",
+   "decision": "WORK et contact à confirmer"
+  },
+  {
+   "name": "Science Cafe",
+   "latitude": 13.7652331,
+   "longitude": 100.5259317,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/way/862975823",
+   "category": "cafe",
+   "possibleMatches": [],
+   "decision": "À examiner"
+  },
+  {
+   "name": "STAFF coffee",
+   "latitude": 13.7650743,
+   "longitude": 100.5258663,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/way/862975826",
+   "category": "cafe",
+   "possibleMatches": [],
+   "decision": "À examiner"
+  },
+  {
+   "name": "Mini Milk Cafe",
+   "latitude": 13.7651858,
+   "longitude": 100.525418,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/way/862975828",
+   "category": "cafe",
+   "possibleMatches": [],
+   "decision": "À examiner"
+  }
+ ]
+}

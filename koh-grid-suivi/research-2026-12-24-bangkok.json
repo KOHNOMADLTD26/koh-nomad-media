@@ -1,0 +1,222 @@
+{
+ "date": "2026-12-24",
+ "cell": "8764a484affffff",
+ "city": "Bangkok",
+ "status": "started",
+ "source": "https://download.geofabrik.de/asia/thailand-latest.osm.pbf",
+ "timestamp": "2026-12-23T21:21:27Z",
+ "method": "OpenStreetMap contributors, ODbL. H3 r7 sur les nœuds et centres des rectangles des chemins. Deux passes concordantes. Relations non couvertes. Contrôle des opérateurs et des protections à poursuivre.",
+ "proposed": "review/2026-12-24-chatgpt.json",
+ "imported": 0,
+ "observations": [
+  {
+   "name": "Mama Bingsu , Bangkok 10310, Thaïlande",
+   "latitude": 13.7675606,
+   "longitude": 100.5987824,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/2368064673",
+   "category": "cafe",
+   "decision": "Boîte officielle et pertinence WORK à établir",
+   "sources": [
+    "https://mapcarta.com/N2368064673",
+    "https://www.restaurants10.org/TH/Bangkok/1490273420999097/Mama-Bingsu"
+   ]
+  },
+  {
+   "name": "Starbucks",
+   "latitude": 13.7653329,
+   "longitude": 100.5982674,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3431296261",
+   "category": "cafe",
+   "decision": "Chaîne, contact de branche et opérateur à vérifier.",
+   "sources": [
+    "https://www.yellowpages.co.th/en/profile/Star-Bucks-Coffee-Thailand-Co-Ltd-1zxrn448UI",
+    "https://www.thaithurkic.com/starbucks-central-rama-th-floor-063-223-7738"
+   ]
+  },
+  {
+   "name": "ก๋วยเตี๋ยวเรือ นายหงอก บ้านสวน",
+   "latitude": 13.7622666,
+   "longitude": 100.6014968,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4132492358",
+   "category": "restaurant",
+   "decision": "Boîte officielle et pertinence WORK à établir",
+   "sources": [
+    "https://www.thaithurkic.com/%E0%B8%81%E0%B9%8B%E0%B8%A7%E0%B8%A2%E0%B9%80%E0%B8%95%E0%B8%B5%E0%B9%8B%E0%B8%A2%E0%B8%A7%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B8%82%E0%B8%B6%E0%B9%89%E0%B8%99%E0%B8%9A%E0%B8%81%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%AB%E0%B8%87%E0%B8%AD%E0%B8%81-%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B2%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%99-02-953-9399",
+    "https://unionspace.co.th/huaikhwang.php"
+   ]
+  },
+  {
+   "name": "Laem Charoen",
+   "latitude": 13.7701826,
+   "longitude": 100.5860868,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4143897089",
+   "category": "restaurant",
+   "decision": "Franchise, contact propre au site non confirmé.",
+   "sources": [
+    "https://www.openrice.com/en/bangkok/r-laem-charoen-seafood-huai-khwang-thai-food-general-seafood-r1398686",
+    "https://www.laemcharoenseafood.com/cn/contact"
+   ]
+  },
+  {
+   "name": "",
+   "latitude": 13.7694705,
+   "longitude": 100.5892654,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4606349892",
+   "category": "restaurant",
+   "decision": "Sans nom",
+   "sources": []
+  },
+  {
+   "name": "Maldives Pub and Restaurant",
+   "latitude": 13.7723717,
+   "longitude": 100.5866421,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4783959924",
+   "category": "restaurant",
+   "decision": "Boîte officielle et pertinence WORK à établir",
+   "sources": [
+    "https://sg.openrice.com/en/bangkok/r-maldives-pub-restaurant-sam-sen-nok-r1866328",
+    "https://mapstr.com/place/uOhhQMGvYPg"
+   ]
+  },
+  {
+   "name": "Lumpini",
+   "latitude": 13.7724992,
+   "longitude": 100.583541,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5236076121",
+   "category": "apartment",
+   "decision": "Résidence sans offre WORK confirmée",
+   "sources": []
+  },
+  {
+   "name": "Lumpini",
+   "latitude": 13.7724017,
+   "longitude": 100.583896,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5236076122",
+   "category": "apartment",
+   "decision": "Résidence, vérifier lien avec le second point Lumpini",
+   "sources": []
+  },
+  {
+   "name": "Coconut Bar",
+   "latitude": 13.7717122,
+   "longitude": 100.5822115,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/7176662585",
+   "category": "cafe",
+   "decision": "Boîte officielle et pertinence WORK à établir",
+   "sources": [
+    "https://s3virtualexpo.eventpass.co/pdfs/1770315006529-E-Catalogue_BMFruit2026.pdf#page=29",
+    "https://www.wongnai.com/restaurants/2527954Zs-coconut-bar-%E0%B9%82%E0%B8%84%E0%B9%82%E0%B8%84%E0%B9%88%E0%B8%99%E0%B8%B1%E0%B8%97-%E0%B8%9A%E0%B8%B2%E0%B8%A3%E0%B9%8C-%E0%B8%9B%E0%B8%B2%E0%B8%81%E0%B8%8B%E0%B8%AD%E0%B8%A2%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B2%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%B4%E0%B8%A815"
+   ]
+  },
+  {
+   "name": "Mok Mek 72",
+   "latitude": 13.7696172,
+   "longitude": 100.5827712,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11601827459",
+   "category": "hotel",
+   "decision": "Boîte grand public en annuaire uniquement, pas de preuve officielle.",
+   "sources": [
+    "https://www.thaithurkic.com/mok-mek-02-274-2992",
+    "https://www.traveloka.com/en-en/hotel/thailand/mok-mek-72-3000020011121"
+   ]
+  },
+  {
+   "name": "Cassia Rama 9 Bangkok Hotel",
+   "latitude": 13.7555859,
+   "longitude": 100.5835592,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12343316413",
+   "category": "hotel",
+   "decision": "Proposition hors index. Utiliser la boîte info publiée par Cassia, ne pas utiliser l’adresse de réservation OSM discordante.",
+   "sources": [
+    "https://www.cassiarama9bangkok.com/contact-us/",
+    "https://cassiarama9bangkok.com/contact-us/",
+    "https://www.cassia.com/thailand/cassia-rama-9-bangkok",
+    "https://www.cassia.com/thailand/cassia-rama-9-bangkok/facilities"
+   ]
+  },
+  {
+   "name": "Meng Jai Pork Knuckle",
+   "latitude": 13.7692256,
+   "longitude": 100.5891498,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12593274101",
+   "category": "restaurant",
+   "decision": "Boîte officielle et pertinence WORK à établir",
+   "sources": [
+    "https://www.thaithurkic.com/yellow-bar-cafe-meng-jai-088-952-6169",
+    "https://www.waze.com/live-map/directions/th/krung-thep-maha-nakhon/meng-jai-pork-knuckle?to=place.ChIJebAvqHGe4jAR3sjVA-_BJhk"
+   ]
+  },
+  {
+   "name": "Nathong Terrace Bar and Restaurant",
+   "latitude": 13.7710372,
+   "longitude": 100.5849455,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12593285601",
+   "category": "restaurant",
+   "decision": "La salle de réunion Nathong annonce une boîte commerciale, rattachement au restaurant non prouvé.",
+   "sources": [
+    "https://www.nathong.com/%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%AD%E0%B8%B2%E0%B8%AB%E0%B8%B2%E0%B8%A3/",
+    "https://www.nathong.com/Karaoke_Und_Room/6449dd5309cc570012451964",
+    "https://www.thebanquethallnt.com/en/contact/"
+   ]
+  },
+  {
+   "name": "Huck Ice Cream (Taiwanese Food)",
+   "latitude": 13.7695179,
+   "longitude": 100.5869843,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13228798551",
+   "category": "restaurant",
+   "decision": "Boîte officielle et pertinence WORK à établir",
+   "sources": [
+    "https://restaurantguru.com/Huck-Ice-Cream-Bangkok",
+    "https://www.thaithurkic.com/%E0%B8%93-%E0%B8%88%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B9%8C%E0%B8%AB%E0%B8%B8%E0%B9%88%E0%B8%99%E0%B8%AF-%E0%B9%84%E0%B8%AD%E0%B8%A8%E0%B8%81%E0%B8%A3%E0%B8%B5%E0%B8%A1-by-huck-097-146-7783"
+   ]
+  },
+  {
+   "name": "Hawon",
+   "latitude": 13.7708064,
+   "longitude": 100.58289529999999,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1248162681",
+   "category": "restaurant",
+   "decision": "Boîte officielle et pertinence WORK à établir",
+   "sources": [
+    "https://webportal.bangkok.go.th/huaikhwang/page/footer/67/%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B9%88%E0%B8%AD%E0%B9%80%E0%B8%A3%E0%B8%B2",
+    "https://renov8.co.th/Downloads/Renov8%20Portfilio.pdf#page=33"
+   ]
+  },
+  {
+   "name": "S Ratchada",
+   "latitude": 13.7676211,
+   "longitude": 100.58306780000001,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1332578377",
+   "category": "hotel",
+   "decision": "Proposition hors index. Centre de réunion indiqué par l’hôtel, pas de libre accès présumé.",
+   "sources": [
+    "https://sratchadahotel.com/contact/",
+    "https://www.hotels1000.com/TH/Bangkok/567372220036275/S-Ratchada-Leisure-Hotel",
+    "https://sratchadahotel.com/weddings/",
+    "https://sratchadahotel.com/rooms/supreme-room/"
+   ]
+  },
+  {
+   "name": "",
+   "latitude": 13.755893050000001,
+   "longitude": 100.58378715,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1334174487",
+   "category": "hotel",
+   "decision": "Bâtiment sans nom à environ 42 m du point Cassia. Ne pas créer de doublon.",
+   "sources": []
+  },
+  {
+   "name": "HO Kitchen Restaurant",
+   "latitude": 13.7682565,
+   "longitude": 100.59850105000001,
+   "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1441750847",
+   "category": "restaurant",
+   "decision": "Boîte officielle et pertinence WORK à établir",
+   "sources": [
+    "https://www.yellowpages.co.th/index.php/en/profile/Ho-Kitchen-Seafood-92j3G3YEp",
+    "https://www.wongnai.com/restaurants/3341057lt-home-kitchen-1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-30",
+  "automatic": false,
+  "entries": [
+    {
+      "row": 66,
+      "ref": "2026-12-07-kuala-lumpur.json#/items/8",
+      "name": "ALLO by The Owls Cafe",
+      "city": "Kuala Lumpur",
+      "address": "Lot G3A, Ground Floor, Arte, Jalan Sultan Haji Ahmad Shah, Mont Kiara, 50480 Kuala Lumpur",
+      "website": null,
+      "batch": "2026-12-07-kuala-lumpur.json",
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "canonicalId": "f8a5e3fa-dff3-40ce-b98d-7d33eac5ef84",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "titleMatched": null,
+      "final": "EMAIL_PUBLIC_GRAND_PUBLIC",
+      "reason": "AMI Suites publie un Gmail pour ALLO, mais indique G-07 & 08 au lieu de G3A. Vérifier avant correction.",
+      "sources": [
+        "https://www.amisuites.com/restaurant",
+        "https://www.waze.com/live-map/directions/my/wilayah-persekutuan-kuala-lumpur/kuala-lumpur/allo-cafe?to=place.ChIJ08pmaDtJzDER8TTJkkDC_p8",
+        "https://www.burpple.com/allo",
+        "https://thokohmakan.com/allo-by-the-owls-cafe-mont-kiara/"
+      ],
+      "email": "allo.theowlscafe@gmail.com",
+      "source": "https://www.amisuites.com/restaurant",
+      "exclude": true
+    },
+    {
+      "row": 76,
+      "ref": "2026-12-08-batch-7.json#/items/8",
+      "name": "House of Wheat Chow Kit",
+      "city": "Kuala Lumpur",
+      "address": "15 & 17, Lorong Tiong Nam 2, Chow Kit, 50350 Kuala Lumpur",
+      "website": null,
+      "batch": "2026-12-08-batch-7.json",
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "canonicalId": "af36001b-6e54-46e3-8d11-070c0aff0bc9",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "titleMatched": null,
+      "final": "EMAIL_PUBLIC_GRAND_PUBLIC",
+      "reason": "Gmail professionnel publié par House of Wheat sur son profil officiel. Attribution au groupe uniquement.",
+      "sources": [
+        "https://www.tripadvisor.com/Restaurant_Review-g298570-d33249190-Reviews-House_Of_Wheat-Kuala_Lumpur_Wilayah_Persekutuan.html",
+        "https://linktr.ee/houseofwheatcafe",
+        "https://www.tripadvisor.com.sg/Restaurant_Review-g298570-d33249190-Reviews-House_Of_Wheat-Kuala_Lumpur_Wilayah_Persekutuan.html",
+        "https://www.tripadvisor.co.nz/Restaurant_Review-g298570-d33249190-Reviews-House_Of_Wheat-Kuala_Lumpur_Wilayah_Persekutuan.html",
+        "https://magicpin.in/malaysia/Kuala-Lumpur/Kampung-Baru/Restaurant/House-Of-Wheat%2C-Chow-Kit/store/23997c1",
+        "https://linktr.biz/houseofwheatcafe",
+        "https://linktr.ee/hello.houseofwheat",
+        "https://cafeculture.my/cafes/kuala-lumpur/cheras/house-of-wheat-cafe/",
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g298570-d33249190-Reviews-House_Of_Wheat-Kuala_Lumpur_Wilayah_Persekutuan.html"
+      ],
+      "email": "houseofwheatcafe@gmail.com",
+      "source": "https://linktr.ee/hello.houseofwheat",
+      "exclude": true
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "command": "social_saved_sync",
+  "requestedBy": "Founder",
+  "generatedAt": "2026-12-29T00:53:19Z",
+  "items": [
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.almerozhotel.com/contact",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Al Meroz Hotel Bangkok",
+        "aliases": [
+          "Al Meroz Hotel"
+        ],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Suan Luang",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "4 Soi Ramkhamhaeng 5, Ramkhamhaeng Road, Suan Luang, Bangkok 10250, Thailand",
+        "latitude": 13.7463217,
+        "longitude": 100.6037168,
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/795573464",
+        "verificationUrl": "https://www.almerozhotel.com/meeting-wedding",
+        "website": "https://www.almerozhotel.com/",
+        "officialInstagram": null,
+        "email": "info@almerozhotel.com",
+        "description": "The hotel offers conference and meeting facilities on Ramkhamhaeng Road.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://quarterramkhamhaeng.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Quarter Ramkhamhaeng by UHG",
+        "aliases": [
+          "The Quarter Ramkhamhaeng"
+        ],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bang Kapi",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "73 Ramkhamhaeng Road, Hua Mak, Bang Kapi, Bangkok 10240, Thailand",
+        "latitude": 13.7538693,
+        "longitude": 100.61007,
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/390638808",
+        "verificationUrl": "https://quarterramkhamhaeng.com/bangkok-facilities.php",
+        "website": "https://quarterramkhamhaeng.com/",
+        "officialInstagram": null,
+        "email": "info@quarterramkhamhaeng.com",
+        "description": "The hotel has a meeting room in a mixed-use complex with offices and conference facilities.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.nasabangkokhotel.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Nasa Bangkok Hotel",
+        "aliases": [
+          "Nasa Bangkok",
+          "Nasa Vegas Hotel"
+        ],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Suan Luang",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "44 Sukhumvit 71 - Ramkhamhaeng Road, Suan Luang, Bangkok 10250, Thailand",
+        "latitude": 13.7429155,
+        "longitude": 100.6020079,
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/253320959",
+        "verificationUrl": "https://www.nasabangkokhotel.com/rooms",
+        "website": "https://www.nasabangkokhotel.com/",
+        "officialInstagram": null,
+        "email": "reservation@nasabangkok.com",
+        "description": "Guest rooms with desks offer a private place to work near Ramkhamhaeng Airport Rail Link station.",
+        "confidence": "HIGH"
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "command": "social_saved_sync",
+  "requestedBy": "Founder",
+  "generatedAt": "2026-12-28T00:22:37Z",
+  "items": [
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.chatrium.com/chatriumbangkoksathon/contact",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Chatrium Bangkok Sathon",
+        "aliases": [
+          "Chatrium Residence",
+          "Chatrium Residence Sathon Bangkok",
+          "Chatrium Sathon Bangkok"
+        ],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Sathon",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "extraordinary",
+        "address": "291 Soi Naradhiwas Rajanagarindra 24, New Sathon Road, Bangkok 10120, Thailand",
+        "latitude": 13.702198,
+        "longitude": 100.5374393,
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4293188789",
+        "verificationUrl": "https://www.chatrium.com/chatriumbangkoksathon/events/meeting",
+        "website": "https://www.chatrium.com/chatriumbangkoksathon",
+        "officialInstagram": null,
+        "email": "info.crst@chatrium.com",
+        "description": "The hotel offers meeting rooms with natural light and a ballroom for larger events on New Sathon Road.",
+        "confidence": "HIGH"
+      }
+    }
+  ]
+}

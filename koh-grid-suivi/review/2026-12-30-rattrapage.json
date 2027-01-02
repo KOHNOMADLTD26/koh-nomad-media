@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "command": "social_saved_sync",
+  "requestedBy": "Founder",
+  "generatedAt": "2026-12-30T00:59:49Z",
+  "items": [
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.ceosuite.com/ko-kr/wp-json/wp/v2/location/15115",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "CEO SUITE – Menara Maxis 26th Floor",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": null,
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "26th Floor, Menara Maxis, Kuala Lumpur City Centre, Kuala Lumpur 50088, Malaysia",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.ceosuite.com/ko-kr/location/menara-maxis-26th/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.ceosuite.com/locations/kuala-lumpur-maxis-26th/",
+        "email": "sales@my.ceosuite.com",
+        "officialInstagram": null,
+        "description": "Coworking documented by the operator or a work guide. Confirm current access terms.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.accea.com.my/company/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "ACCEA CAFÉ Plaza Sentral",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "KL Sentral",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Unit 4-1-1, Block 4 Level 1, Plaza Sentral, Jalan Stesen Sentral 5, Kuala Lumpur 50470",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.accea.com.my/location/plaza_sentral.php",
+        "coordinatesSourceUrl": null,
+        "website": "https://cafe.accea.com.my/",
+        "email": "info@accea.com.my",
+        "officialInstagram": null,
+        "description": "Dedicated desks and work pods at Plaza Sentral.",
+        "confidence": "HIGH"
+      }
+    }
+  ]
+}

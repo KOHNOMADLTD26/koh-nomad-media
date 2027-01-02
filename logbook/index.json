@@ -1,5 +1,9 @@
 {
   "steps": [
+    { "id": "one-thousand-members", "date": "2027-01-02", "topic": "community",
+      "title": "More than 1,000 members",
+      "body": "In mid-December, we were two. On 2 January 2027, the community passed 1,000 members. Thank you to everyone who came on board while everything is still being built.",
+      "link": { "href": "/app", "label": "Join them" } },
     { "id": "aura-2027", "date": "2027-01-01", "topic": "books",
       "title": "AURA opens the new year",
       "body": "Our first creation of 2027 is a collection about intention. It starts with a free notebook, 7 Days of Intention, open to everyone without an account, and continues with the AURA 2027 planner.",

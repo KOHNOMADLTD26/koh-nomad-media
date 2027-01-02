@@ -1,0 +1,486 @@
+{
+  "version": 1,
+  "command": "social_saved_sync",
+  "requestedBy": "Founder",
+  "generatedAt": "2027-01-02T01:06:00.000Z",
+  "items": [
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.jckevin.com/contact-us/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "JC Kevin Sathorn Bangkok Hotel",
+        "aliases": [
+          "JC Kevin Sathorn"
+        ],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Sathorn",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "36 Naradhiwas-Rajanagarindra Road, Yannawa, Sathorn, Bangkok 10120",
+        "latitude": 13.716309,
+        "longitude": 100.5315203,
+        "verificationUrl": "https://www.jckevin.com/contact-us/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/10281602107",
+        "website": "https://jckevin.com/",
+        "officialInstagram": null,
+        "email": "rsvn@jckevin.com",
+        "description": "Hotel on Naradhiwas Rajanagarindra Road in Sathorn.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.mybedsathorn.com",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "My Bed Sathorn Hotel",
+        "aliases": [
+          "mybed Sathorn"
+        ],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Sathorn",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "642/6-9 Soi Suanplu 7, Suanplu Road, Sathorn, Bangkok 10120",
+        "latitude": 13.7173365,
+        "longitude": 100.539585,
+        "verificationUrl": "https://www.mybedsathorn.com",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1217847160",
+        "website": "https://www.mybedsathorn.com",
+        "officialInstagram": null,
+        "email": "mybedsathorn@my.co.th",
+        "description": "Hotel on Suanplu Road in Sathorn.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.grandchina.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Grand China Bangkok",
+        "aliases": [
+          "Grand China Hotel"
+        ],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Chinatown",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "215 Yaowarat Road, Samphanthawong, Bangkok 10100",
+        "latitude": 13.7429092,
+        "longitude": 100.5070417,
+        "verificationUrl": "https://www.grandchina.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/305102108",
+        "website": "https://www.grandchina.com/",
+        "officialInstagram": null,
+        "email": "reservation@grandchina.com",
+        "description": "Hotel on Yaowarat Road in Chinatown.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.elevenbangkok.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Eleven Hotel Bangkok Sukhumvit 11",
+        "aliases": [
+          "Eleven Hotel"
+        ],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Sukhumvit",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "11 Sukhumvit 11, Bangkok 10110",
+        "latitude": 13.7427082,
+        "longitude": 100.556167,
+        "verificationUrl": "https://www.elevenbangkok.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/171350595",
+        "website": "https://www.elevenbangkok.com/",
+        "officialInstagram": null,
+        "email": "reservations@elevenbangkok.com",
+        "description": "Hotel on Sukhumvit Soi 11.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.chatrium.com/contact",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Chatrium Hotel Riverside Bangkok",
+        "aliases": [
+          "Chatrium Bangkok Riverside"
+        ],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bang Kho Laem",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "28 Charoenkrung Soi 70, Bangkholame, Bangkok 10120",
+        "latitude": 13.7108014,
+        "longitude": 100.5101988,
+        "verificationUrl": "https://www.chatrium.com/contact",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/342563913",
+        "website": "https://www.chatrium.com/",
+        "officialInstagram": null,
+        "email": "info.chrb@chatrium.com",
+        "description": "Riverside hotel on Charoenkrung Soi 70.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.chatrium.com/contact",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Emporium Suites by Chatrium",
+        "aliases": [
+          "Emporium Suites"
+        ],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Phrom Phong",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "622 Sukhumvit Soi 24, Klongton, Klongtoey, Bangkok 10110",
+        "latitude": 13.730087,
+        "longitude": 100.5684789,
+        "verificationUrl": "https://www.chatrium.com/contact",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/9565709975",
+        "website": "https://www.chatrium.com/",
+        "officialInstagram": null,
+        "email": "info.es@chatrium.com",
+        "description": "Serviced suites on Sukhumvit Soi 24.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.chatrium.com/contact",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Chatrium Bangkok Sathon",
+        "aliases": [
+          "Chatrium Residence Sathon"
+        ],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Sathorn",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "291 Soi Naradhiwas Rajanagarindra 24, New Sathon Road, Bangkok 10120",
+        "latitude": 13.7022858,
+        "longitude": 100.5373147,
+        "verificationUrl": "https://www.chatrium.com/contact",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/321305924",
+        "website": "https://www.chatrium.com/",
+        "officialInstagram": null,
+        "email": "info.crst@chatrium.com",
+        "description": "Serviced residence on Naradhiwas Rajanagarindra Soi 24.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.bossotelinn.com/bossbk/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Bossotel Bangkok",
+        "aliases": [
+          "Bossotel Inn"
+        ],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bang Rak",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "55/8-14 Soi Charoenkrung 42/1, Bangrak, Bangkok 10500",
+        "latitude": 13.7212127,
+        "longitude": 100.5154612,
+        "verificationUrl": "https://www.bossotelinn.com/bossbk/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/1142880102",
+        "website": "https://www.bossotelinn.com/bossbk/",
+        "officialInstagram": null,
+        "email": "bossbk@bossotelinn.com",
+        "description": "Hotel off Charoenkrung Road in Bang Rak.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://annexhotels.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "ANNEX Lumpini Bangkok",
+        "aliases": [
+          "Annex Lumpini"
+        ],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Sathorn",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "112/9 Soi Suwansawat, Rama 4 Road, Thung Maha Mek, Sathorn, Bangkok 10120",
+        "latitude": 13.7227708,
+        "longitude": 100.5497726,
+        "verificationUrl": "https://annexhotels.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/766858038",
+        "website": "https://annexhotels.com/",
+        "officialInstagram": null,
+        "email": "reservation@annexhotels.com",
+        "description": "Hotel off Rama 4 Road near Lumpini.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.eastinhotelsresidences.com/eastingrandhotelphayathai/contact",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Eastin Grand Hotel Phayathai",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Ratchathewi",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "18 Phaya Thai Road, Thung Phaya Thai, Ratchathewi, Bangkok 10400",
+        "latitude": 13.7567869,
+        "longitude": 100.5323786,
+        "verificationUrl": "https://www.eastinhotelsresidences.com/eastingrandhotelphayathai/contact",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1264097040",
+        "website": "https://www.eastinhotelsresidences.com/eastingrandhotelphayathai",
+        "officialInstagram": null,
+        "email": "rsvn@eastingrandphayathai.com",
+        "description": "Hotel next to Phaya Thai BTS station.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.sorahotels.com/sorasilom/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Sora Hotel Silom Bangkok",
+        "aliases": [
+          "Dora Hotel Silom",
+          "Sora Silom"
+        ],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Silom",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "188/1 Soi Pipat Silom 2, Naradhiwas Rajanagarindra Road, Bangkok 10500",
+        "latitude": 13.724206,
+        "longitude": 100.5295186,
+        "verificationUrl": "https://www.sorahotels.com/sorasilom/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12310653890",
+        "website": "https://www.sorahotels.com/sorasilom/",
+        "officialInstagram": null,
+        "email": "reservation_silom@sorahotels.com",
+        "description": "Hotel off Naradhiwas Rajanagarindra Road in Silom.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://damas-suites.com/contact-us/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Damas Suites & Residences",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Sri Hartamas",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Plaza Damas 3, 63 Jalan Sri Hartamas 1, Sri Hartamas, 50480 Kuala Lumpur",
+        "latitude": 3.162224,
+        "longitude": 101.6564517,
+        "verificationUrl": "https://damas-suites.com/contact-us/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/2953929983",
+        "website": "https://www.damas-suites.com/",
+        "officialInstagram": null,
+        "email": "reservations@damas-suites.com",
+        "description": "Serviced suites in Sri Hartamas.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://tuibluethepassage.com/en/contact-us",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "TUI BLUE The Passage",
+        "aliases": [
+          "The Passage Samui Villas & Resort",
+          "The Passage Samui"
+        ],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Ang Thong",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "57/6-7 Moo 5, Angthong, Koh Samui, Surat Thani 84140",
+        "latitude": 9.5667276,
+        "longitude": 99.9203519,
+        "verificationUrl": "https://tuibluethepassage.com/en/contact-us",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/527543281",
+        "website": "https://tuibluethepassage.com/en",
+        "officialInstagram": null,
+        "email": "info-user.thepassage@tui-blue.com",
+        "description": "Beach resort in the north-west of Koh Samui.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://www.royalliving.de/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Royal Living Residence",
+        "aliases": [
+          "Royal Living Koh Samui"
+        ],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bang Por",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "7/9 Moo 6, Bang Por, Maenam, Koh Samui 84330",
+        "latitude": 9.579131,
+        "longitude": 99.953691,
+        "verificationUrl": "https://www.royalliving.de/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4362302789",
+        "website": "https://www.royalliving.de/",
+        "officialInstagram": null,
+        "email": "info@royalliving.de",
+        "description": "Residence in Bang Por, on the north coast.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Siem Reap",
+        "url": "https://www.nethsocheatahotel.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Neth Socheata Hotel",
+        "aliases": [
+          "Neth Socheata"
+        ],
+        "city": "Siem Reap",
+        "country": "Cambodia",
+        "timezone": "Asia/Phnom_Penh",
+        "area": "Old Market",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "#10, Street 2 Thnou, Mondol I Village, Svay Dangkum, Siem Reap",
+        "latitude": 13.3543538,
+        "longitude": 103.8560917,
+        "verificationUrl": "https://www.nethsocheatahotel.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/583731298",
+        "website": "https://www.nethsocheatahotel.com/",
+        "officialInstagram": null,
+        "email": "booking@nethsocheatahotel.com",
+        "description": "Hotel in Svay Dangkum, near the centre of Siem Reap.",
+        "confidence": "HIGH"
+      }
+    }
+  ]
+}

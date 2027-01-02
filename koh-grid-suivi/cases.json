@@ -1,6 +1,6 @@
 {
   "grid": "KOH GRID (H3, src/lib/koh-grid), résolution 7 = une case de travail (~5 km²)",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "rule": "Une case passe à done quand on y a cherché tous les cafés, coworkings, hôtels et restos travail-friendly sur OpenStreetMap, avec GPS + e-mail public. Ajouter une ligne, jamais d'autre grille.",
   "cities": {
     "Bangkok": {
@@ -145,7 +145,7 @@
         },
         {
           "cell": "8764a4ba3ffffff",
-          "status": "todo",
+          "status": "started",
           "places_with_gps": 0
         },
         {

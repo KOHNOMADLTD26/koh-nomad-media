@@ -1,0 +1,1862 @@
+{
+  "date": "2027-01-02",
+  "timezone": "Asia/Kuala_Lumpur",
+  "media": "58b2a05b0f118278ed6c56edf2a4cc65536f8443",
+  "previousHead": "0690ee3ea9368ce6213fa81cdac901319b613492",
+  "scope": "Delta hors flux de stock-2027-01-01.json, 332 lignes, totaux inchangés. CRM & Data parcouru sur 941 UUID. 47 UUID distincts retrouvés par nom et ID dans les dossiers ouverts. Deux recherches par lieu, résultats indicatifs non nécessairement officiels. Motif précédent maintenu sauf précisions du jour. Pas de validation exhaustive ni de reclassement rouge. Aucun envoi autorisé par ce fichier.",
+  "totals": {
+    "EMAIL_PUBLIC_GRAND_PUBLIC": 13,
+    "HOLD/REFUS/SUPPRESSION/REBOND": 113,
+    "IDENTITÉ/ADRESSE À VÉRIFIER": 114,
+    "DÉJÀ_RENSEIGNÉ": 48,
+    "PRO_VALIDÉ": 10,
+    "DOUBLON": 34
+  },
+  "rows": [
+    {
+      "row": 9,
+      "ref": "2026-11-22-work-places-2.json#/items/9",
+      "canonicalId": "b194b954-358d-4cd7-b863-c831862b07e6",
+      "name": "The Lemon Tree",
+      "city": "Kuala Lumpur",
+      "address": "PARKROYAL COLLECTION Kuala Lumpur, Jalan Sultan Ismail, Bukit Bintang, 50250 Kuala Lumpur",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "titleMatched": null,
+      "previous": "reconciliation-2026-12-30.json",
+      "reason": "PARKROYAL confirme le restaurant, pas de preuve de boîte distincte. Lemon Treehouse Bangsar South est CONTACTED, autre adresse.",
+      "queries": [
+        "\"The Lemon Tree\" Kuala Lumpur official contact email reservations hubungi kami site instagram facebook",
+        "\"The Lemon Tree\" PARKROYAL COLLECTION Kuala Lumpur, Jalan Sultan Ismail, Bukit Bintang, 50250 Kuala Lumpur  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://www.panpacific.com/en/hotels-and-resorts/pr-collection-kuala-lumpur/dining/the-lemon-tree.html",
+        "https://kltheguide.com.my/explorekl.php",
+        "https://resellermy.com/lemon-tree-cafe-publika-kl/",
+        "https://www.lemontree.com.my/",
+        "https://topleader.world/en/news/top-leader-april-gathering-successfully-held",
+        "https://www.lemontree.com.my/privacy.html"
+      ]
+    },
+    {
+      "row": 11,
+      "ref": "2026-11-22-work-places-2.json#/items/11",
+      "canonicalId": "5b3db663-ae90-4feb-8937-5c5fd5d01bed",
+      "name": "Transparent Coffee",
+      "city": "Kuala Lumpur",
+      "address": "Sam Mansion Flat, Jalan Tuba, Kampung Attap, 50460 Kuala Lumpur",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": "transparent-coffee",
+      "titleMatched": true,
+      "previous": "reconciliation-2026-12-30.json",
+      "reason": "Courriel trouvé dans un annuaire, sans confirmation officielle.",
+      "queries": [
+        "\"Transparent Coffee\" Kuala Lumpur official contact email reservations hubungi kami site instagram facebook",
+        "\"Transparent Coffee\" Sam Mansion Flat, Jalan Tuba, Kampung Attap, 50460 Kuala Lumpur  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://ebooklibrary.kltheguide.com.my/assets/pdf/ebook/kltg/KLTG_51_EBOOK_2025.pdf#page=92",
+        "https://www.waze.com/live-map/directions/my/wilayah-persekutuan-kuala-lumpur/kuala-lumpur/transparent-coffee?to=place.ChIJe8r5UYNJzDERDmvwePXQpzc",
+        "https://www.bizmalay.com/transparent-coffee-014-333-4521",
+        "https://www.bizmalay.com/en/transparent-coffee-014-333-4521",
+        "https://myweekendplan.asia/top-best-nature-themed-cafes-in-kl-selangor/",
+        "https://beanpresso.com/cafe/the-wood-land"
+      ]
+    },
+    {
+      "row": 17,
+      "ref": "2026-11-22-work-places.json#/items/4",
+      "canonicalId": "478f0fea-2c9d-40e2-af82-dafd9af06317",
+      "name": "Roast8ry BKK",
+      "city": "Bangkok",
+      "address": "25/1 Anuwong Road, Samphanthawong, Bangkok 10100",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "titleMatched": null,
+      "previous": "reconciliation-2027-01-01.json",
+      "reason": "https://roast8rycoffee.com/ ne suffit pas à attribuer un destinataire à la branche BKK.",
+      "queries": [
+        "\"Roast8ry BKK\" Bangkok official contact email reservations ติดต่อ อีเมล site instagram facebook",
+        "\"Roast8ry BKK\" 25/1 Anuwong Road, Samphanthawong, Bangkok 10100  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://www.youtube.com/watch?v=6eofNW8sr10",
+        "https://roast8rycoffee.com/",
+        "https://bangkok.biz/business/roast8ry-bkk",
+        "https://www.scrumball.ai/kol/youtube/UCIJUT7bH70KXaiJpllD0KfQ",
+        "https://www.scrumball.ai/kol/instagram/ristr8to"
+      ]
+    },
+    {
+      "row": 22,
+      "ref": "2026-11-22-work-places.json#/items/9",
+      "canonicalId": "ccfeae45-e482-4f65-93dc-5ba0a94eb789",
+      "name": "Superluna KL",
+      "city": "Kuala Lumpur",
+      "address": "Lot G-01, KLEC Mall, 3 Jalan Bangsar, 59200 Kuala Lumpur",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": "superluna-kl",
+      "titleMatched": true,
+      "previous": "reconciliation-2026-12-30.json",
+      "reason": "Annuaire commercial de KLEC. Le centre commercial ne constitue pas un destinataire du café.",
+      "queries": [
+        "\"Superluna KL\" Kuala Lumpur official contact email reservations hubungi kami site instagram facebook",
+        "\"Superluna KL\" Lot G-01, KLEC Mall, 3 Jalan Bangsar, 59200 Kuala Lumpur  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://www.restaurants10.com/MY/Bangsar/101608835999067/Superluna-KL",
+        "https://www.buro247.my/lifestyle/new-cafes-restaurants-klang-valley-september-2022.html",
+        "https://www.findglocal.com/MY/Bangsar/101608835999067/Superluna-KL",
+        "https://www.corner.inc/list/0b9e2526-d5ac-4379-8742-b9fed9011e68",
+        "https://aireio.com/cities/malaysia/kuala-lumpur/superluna-kl",
+        "https://triune.com.my/conference-venue"
+      ]
+    },
+    {
+      "row": 26,
+      "ref": "2026-11-22-work-places.json#/items/13",
+      "canonicalId": "3177035a-84c2-4a56-ae7a-0d2c85caad71",
+      "name": "Common Grind The Row",
+      "city": "Kuala Lumpur",
+      "address": "42 Jalan Doraisamy, 50300 Kuala Lumpur",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "titleMatched": null,
+      "previous": "reconciliation-2026-12-30.json",
+      "reason": "La boîte du gestionnaire The Row ne prouve pas le contact du café.",
+      "queries": [
+        "\"Common Grind The Row\" Kuala Lumpur official contact email reservations hubungi kami site instagram facebook",
+        "\"Common Grind The Row\" 42 Jalan Doraisamy, 50300 Kuala Lumpur  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://www.malaysianfoodie.com/2017/03/common-grind-the-row-great-relaxing-coffee-place.html",
+        "https://parttimepost.com/job-p/barista-service-crew-kl-83034/",
+        "https://myculinarydiarycom.wordpress.com/category/malaysia/",
+        "https://fliphtml5.com/bmzaj/trln/",
+        "https://wanderlog.com/ro/list/geoCategory/1549501/mic-dejun-malaezian",
+        "https://www.osha.gov/laws-regs/federalregister/2016-03-25-1"
+      ]
+    },
+    {
+      "row": 27,
+      "ref": "2026-11-22-work-places.json#/items/14",
+      "canonicalId": "96209f5e-a4cd-4990-9300-2d379d5f9892",
+      "name": "Pucks Coffee",
+      "city": "Kuala Lumpur",
+      "address": "180 Jalan Tun H.S. Lee, 50000 Kuala Lumpur",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": "pucks-coffee",
+      "titleMatched": true,
+      "previous": "reconciliation-2026-12-30.json",
+      "reason": "Site et résultats sociaux sans boîte vérifiable à cette adresse.",
+      "queries": [
+        "\"Pucks Coffee\" Kuala Lumpur official contact email reservations hubungi kami site instagram facebook",
+        "\"Pucks Coffee\" 180 Jalan Tun H.S. Lee, 50000 Kuala Lumpur  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://linktr.ee/puckscoffee",
+        "https://puckscoffee.com/",
+        "https://ebooklibrary.kltheguide.com.my/assets/pdf/ebook/kltg/KLTG_51_EBOOK_2025.pdf#page=91",
+        "https://www.scrumball.ai/kol/tiktok/cng.birria",
+        "https://wanderlog.com/id/list/geoCategory/1861558"
+      ]
+    },
+    {
+      "row": 32,
+      "ref": "2026-11-22-work-places.json#/items/19",
+      "canonicalId": "a46b8292-6bd3-410c-9236-1daf68bc8ee7",
+      "name": "L.O.T. Samui",
+      "city": "Koh Samui",
+      "address": "Nathon, next to Siam Commercial Bank, Ang Thong, Ko Samui, Surat Thani 84140",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "titleMatched": null,
+      "previous": "reconciliation-2026-12-31.json",
+      "reason": "Aucun e-mail officiel attribuable avec certitude à L.O.T. Samui à cette adresse. Recherche ouverte.",
+      "queries": [
+        "\"L.O.T. Samui\" Koh Samui official contact email reservations ติดต่อ อีเมล site instagram facebook",
+        "\"L.O.T. Samui\" Nathon, next to Siam Commercial Bank, Ang Thong, Ko Samui, Surat Thani 84140  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://mechanicthai.com/raanlaangrth/amephekaaasmuy/",
+        "https://www.lemon8-app.com/%40knknknn_/7661276945824416273?region=th",
+        "https://my.trip.com/moments/detail/koh-samui-566-133886566?locale=en-MY",
+        "https://us.trip.com/moments/poi-coco-tam-s-15011890/",
+        "https://ae.trip.com/moments/poi-nathon-beach-146252067/",
+        "https://ae.trip.com/moments/poi-coco-tam-s-15011890/"
+      ]
+    },
+    {
+      "row": 41,
+      "ref": "2026-11-30-work-places.json#/items/3",
+      "canonicalId": "34610b05-206a-4218-8c1d-1ee4800db818",
+      "name": "Liku-Likoo Bukit Bintang",
+      "city": "Kuala Lumpur",
+      "address": "56, Lorong 1/77a, off Jalan Changkat Thambi Dollah, 55100 Kuala Lumpur",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "titleMatched": null,
+      "previous": "reconciliation-2026-12-30.json",
+      "reason": "Ne pas utiliser le contact Mingle à la place de Liku-Likoo.",
+      "queries": [
+        "\"Liku-Likoo Bukit Bintang\" Kuala Lumpur official contact email reservations hubungi kami site instagram facebook",
+        "\"Liku-Likoo Bukit Bintang\" 56, Lorong 1/77a, off Jalan Changkat Thambi Dollah, 55100 Kuala Lumpur  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://minglemanor.com/property-item/liku-likoo-bukit-bintang/",
+        "https://www.kopitalk.my/liku-likoo-enjoy-kombucha-on-tap-rm10-nasi-ulam-in-a-formerly-abandoned-30-year-old-building/",
+        "https://thesmartlocal.my/liku-likoo/amp/",
+        "https://www.businesstoday.com.my/page/1159/?author=0"
+      ]
+    },
+    {
+      "row": 43,
+      "ref": "2026-11-30-work-places.json#/items/5",
+      "canonicalId": "b6948736-6c47-43cc-8f9d-71e7a47ce183",
+      "name": "RaRa Coffee Hartamas",
+      "city": "Kuala Lumpur",
+      "address": "22, Jalan 30/70a, Desa Sri Hartamas, 50480 Kuala Lumpur",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "titleMatched": null,
+      "previous": "reconciliation-2026-12-30.json",
+      "reason": "Résultats de guides locaux. Vérifier l’opérateur de Desa Sri Hartamas.",
+      "queries": [
+        "\"RaRa Coffee Hartamas\" Kuala Lumpur official contact email reservations hubungi kami site instagram facebook",
+        "\"RaRa Coffee Hartamas\" 22, Jalan 30/70a, Desa Sri Hartamas, 50480 Kuala Lumpur  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://magicpin.com/malaysia/Sri-Hartamas/Sri-Hartamas/Restaurant/Rara-Coffee-Hartamas/store/2c390bb",
+        "https://worldcafemap.com/en/malaysia/mont-kiara/rara-coffee-hartamas",
+        "https://topinasia.com/20-best-cafes-in-kl-pj-2026-edition/",
+        "https://workcafe.my/kuala-lumpur/",
+        "https://wanderlog.com/list/geoCategory/16996/les-meilleurs-caf%C3%A9s-et-meilleures-caf%C3%A9t%C3%A9rias-%C3%A0-petaling-jaya",
+        "https://wanderlog.com/ms/list/geoCategory/1861558"
+      ]
+    },
+    {
+      "row": 44,
+      "ref": "2026-11-30-work-places.json#/items/6",
+      "canonicalId": "daaf58db-e884-4c36-8ac0-7f270deba896",
+      "name": "Monkey Coffee Cup",
+      "city": "Kuala Lumpur",
+      "address": "117, Jalan Aminuddin Baki, Taman Tun Dr Ismail, 60000 Kuala Lumpur",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": "monkey-coffee-cup",
+      "titleMatched": true,
+      "previous": "reconciliation-2026-12-30.json",
+      "reason": "Profil Linktree, identifiants sociaux sans adresse électronique confirmée.",
+      "queries": [
+        "\"Monkey Coffee Cup\" Kuala Lumpur official contact email reservations hubungi kami site instagram facebook",
+        "\"Monkey Coffee Cup\" 117, Jalan Aminuddin Baki, Taman Tun Dr Ismail, 60000 Kuala Lumpur  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://linktr.ee/monkeycoffeecup",
+        "https://jomyumcha.com/cafes/monkey-coffee-cup",
+        "https://www.glassdoor.co.uk/job-listing/jv?jl=1010228473410",
+        "https://www.corner.inc/place/pKk5FSZ6kFLq",
+        "https://malaysia-streets.openalfa.com/streets/jalan-burhanuddin-helmi-taman-tun-dr-ismail-taman-tun-dr-ismail-ttdi-kuala-lumpur",
+        "https://my.jobstreet.com/alcohol-sales-jobs/in-Bandar-Baru-Selayang-Selangor"
+      ]
+    },
+    {
+      "row": 45,
+      "ref": "2026-11-30-work-places.json#/items/7",
+      "canonicalId": "04718866-5787-4672-8938-0f7466a11879",
+      "name": "Khan Space",
+      "city": "Koh Samui",
+      "address": "83/87 Moo 2, Bo Phut, Ko Samui, Surat Thani 84320",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "titleMatched": null,
+      "previous": "reconciliation-2026-12-31.json",
+      "reason": "Aucun e-mail officiel attribuable avec certitude à Khan Space à cette adresse. Recherche ouverte.",
+      "queries": [
+        "\"Khan Space\" Koh Samui official contact email reservations ติดต่อ อีเมล site instagram facebook",
+        "\"Khan Space\" 83/87 Moo 2, Bo Phut, Ko Samui, Surat Thani 84320  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://www.coworker.com/thailand/koh-samui/khan-space",
+        "https://mythaicity.com/en/regions/koh-samui/services/3/",
+        "https://www.officeriders.com/nl/building/1639164-coworkingruimtes-koh-samui-khan-space",
+        "https://samui-map.info/listing/trinity-clinic-samui/",
+        "https://sf2.sh/",
+        "https://expathoteljobs.com/food-beverage-management?ctry=th&pageno=2"
+      ]
+    },
+    {
+      "row": 51,
+      "ref": "2026-12-07-cambodia.json#/items/4",
+      "canonicalId": "c0c6d587-3541-4f98-960b-0fa3fd2cfcfa",
+      "name": "Dialogue 26",
+      "city": "Siem Reap",
+      "address": "26 Wat Bo Road, corner Street 26, Wat Bo Village, Siem Reap, Cambodia",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "titleMatched": null,
+      "previous": "reconciliation-2026-12-29.json",
+      "reason": "Le résultat RH de Bean Embassy ne prouve pas un contact du café.",
+      "queries": [
+        "\"Dialogue 26\" Siem Reap official contact email reservations ទំនាក់ទំនង site instagram facebook",
+        "\"Dialogue 26\" 26 Wat Bo Road, corner Street 26, Wat Bo Village, Siem Reap, Cambodia  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://www.foodyas.com/KH/Siem-Reap/106995695192375/Dialogue-26",
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g297390-d32851498-Reviews-or30-Dialogue_Sky_Bar_Creative_Bar-Siem_Reap_Siem_Reap_Province.html",
+        "https://www.tripadvisor.com.au/Restaurant_Review-g297390-d18961258-Reviews-or45-Dialogue-Siem_Reap_Siem_Reap_Province.html",
+        "https://cambodiathings.com/guides/siem-reap-cafes"
+      ]
+    },
+    {
+      "row": 53,
+      "ref": "2026-12-07-cambodia.json#/items/6",
+      "canonicalId": "80d0dbb6-3d69-4b8a-af62-4cc2e3a91deb",
+      "name": "Chocolate Garden",
+      "city": "Siem Reap",
+      "address": "56 Chocolate Road, off Sala Kamreuk Market Road, Wat Damnak Village, Siem Reap, Cambodia",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "titleMatched": null,
+      "previous": "reconciliation-2026-12-29.json",
+      "reason": "Annuaires touristiques, pas de lien officiel confirmé pour le 56 Chocolate Road.",
+      "queries": [
+        "\"Chocolate Garden\" Siem Reap official contact email reservations ទំនាក់ទំនង site instagram facebook",
+        "\"Chocolate Garden\" 56 Chocolate Road, off Sala Kamreuk Market Road, Wat Damnak Village, Siem Reap, Cambodia  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://fahthaimag.com/a-sweet-retreat/",
+        "https://www.yumpu.com/en/document/view/71281208/fah-thai-magazine-jan-feb-2026",
+        "https://ilovesiemreap.com/places/restaurants/siem-reap-province/chocolate-garden/",
+        "https://www.tripadvisor.com/Restaurant_Review-g297390-d24177850-Reviews-Chocolate_Road_Garden-Siem_Reap_Siem_Reap_Province.html",
+        "https://www.areacambodia.com/see-do/siem-reaps-chocolate-garden-is-a-popular-and-fashionable-coffee-shop/10443/"
+      ]
+    },
+    {
+      "row": 54,
+      "ref": "2026-12-07-cambodia.json#/items/7",
+      "canonicalId": "e26997d2-ac29-407b-9a30-8590284f8ba9",
+      "name": "Java Creative Café",
+      "city": "Phnom Penh",
+      "address": "56 Sihanouk Boulevard, Phnom Penh, Cambodia",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "titleMatched": null,
+      "previous": "reconciliation-2026-12-29.json",
+      "reason": "https://javacreativecafe.com/ indique 20A Street 337. Ne pas transposer au 56 Sihanouk.",
+      "queries": [
+        "\"Java Creative Café\" Phnom Penh official contact email reservations ទំនាក់ទំនង site instagram facebook",
+        "\"Java Creative Café\" 56 Sihanouk Boulevard, Phnom Penh, Cambodia  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://javacreativecafe.com/",
+        "https://www.eurocham-cambodia.org/uploads/a0dd8-supplement_eurocham-csr-2024.pdf#page=12",
+        "https://restaurantguru.com/Java-cafe-Phnom-Penh",
+        "https://www.linkedin.com/company/java-creative-cafe-cambodia",
+        "https://www.signalhire.com/profiles/dana-langlois%27s-email/171911091",
+        "https://camtech.cam/travel/place/java-creative-cafe-6d6f"
+      ]
+    },
+    {
+      "row": 55,
+      "ref": "2026-12-07-cambodia.json#/items/8",
+      "canonicalId": "cc871587-b81f-44a6-b39f-3686af7da4d8",
+      "name": "Connecting Hands Training Cafe",
+      "city": "Phnom Penh",
+      "address": "42 Street 178, Phnom Penh, Cambodia",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "titleMatched": null,
+      "previous": "reconciliation-2026-12-29.json",
+      "reason": "L’homonyme australien NDIS ne correspond pas au café de formation.",
+      "queries": [
+        "\"Connecting Hands Training Cafe\" Phnom Penh official contact email reservations ទំនាក់ទំនង site instagram facebook",
+        "\"Connecting Hands Training Cafe\" 42 Street 178, Phnom Penh, Cambodia  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://cambodia.worldplaces.me/tea-rooms-in-phnom-penh/53705213-connecting-hands-training-cafe.html",
+        "https://grassrootsvolunteering.org/businesses/connecting-hands-training-cafe-cambodia/",
+        "https://wanderlog.com/list/geoCategory/9740/best-breakfast-and-brunch-in-phnom-penh",
+        "https://wanderlog.com/list/geoCategory/9740",
+        "https://au.linkedin.com/in/jim-k-60197b93",
+        "https://wanderlog.com/list/geoCategory/0009740"
+      ]
+    },
+    {
+      "row": 56,
+      "ref": "2026-12-07-cambodia.json#/items/9",
+      "canonicalId": "ec6a3cad-af05-48a4-8884-e0f4f96e519f",
+      "name": "Vibe Café",
+      "city": "Phnom Penh",
+      "address": "26A Street 446, Phnom Penh, Cambodia",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "titleMatched": null,
+      "previous": "reconciliation-2026-12-29.json",
+      "reason": "https://www.backyardeats.com/contact affiche le domaine Vibe. Opérateur partagé à vérifier avant toute éligibilité.",
+      "queries": [
+        "\"Vibe Café\" Phnom Penh official contact email reservations ទំនាក់ទំនង site instagram facebook",
+        "\"Vibe Café\" 26A Street 446, Phnom Penh, Cambodia  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://www.backyardeats.com/",
+        "https://tanncam.com/portfolio/vibe-cafe-hospitality-co-ltd",
+        "https://www.walletcambodia.com/vibe-cafe/",
+        "https://kh.linkedin.com/company/vibe-cafe-asia",
+        "https://www.littlestepsasia.com/travel/cambodia/phnom-penh/ultimate-family-guide/"
+      ]
+    },
+    {
+      "row": 57,
+      "ref": "2026-12-07-cambodia.json#/items/10",
+      "canonicalId": "550dcfea-29f7-4979-b873-bd844e7e3555",
+      "name": "Feel Good Cafe & Coffee Roasters 2",
+      "city": "Phnom Penh",
+      "address": "9B Street 29 (inside Botanico), Phnom Penh, Cambodia",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "titleMatched": null,
+      "previous": "reconciliation-2026-12-29.json",
+      "reason": "Contact nominatif du groupe, rattachement au comptoir Botanico incertain.",
+      "queries": [
+        "\"Feel Good Cafe & Coffee Roasters 2\" Phnom Penh official contact email reservations ទំនាក់ទំនង site instagram facebook",
+        "\"Feel Good Cafe & Coffee Roasters 2\" 9B Street 29 (inside Botanico), Phnom Penh, Cambodia  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://www.worldwidephonebooks.com/KH/feel-good-cafe-coffee-roasters",
+        "https://www.tripadvisor.ca/Restaurant_Review-g293940-d9779307-Reviews-Feel_Good_II_Cafe_Coffee_Roasters-Phnom_Penh.html",
+        "https://www.tripadvisor.com.au/Restaurant_Review-g293940-d9779307-Reviews-Feel_Good_II_Cafe_Coffee_Roasters-Phnom_Penh.html",
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g293940-d9779307-Reviews-Feel_Good_II_Cafe_Coffee_Roasters-Phnom_Penh.html"
+      ]
+    },
+    {
+      "row": 60,
+      "ref": "2026-12-07-kuala-lumpur.json#/items/2",
+      "canonicalId": "d7ccf60d-630f-426a-bf6b-ef6b3d516b04",
+      "name": "Since Then",
+      "city": "Kuala Lumpur",
+      "address": "6, Jalan Liku, Bangsar, 59100 Kuala Lumpur",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": "since-then",
+      "titleMatched": true,
+      "previous": "reconciliation-2026-12-30.json",
+      "reason": "Branche Bangsar, alias since-then-bangsar. Rattachement de la boîte à confirmer.",
+      "queries": [
+        "\"Since Then\" Kuala Lumpur official contact email reservations hubungi kami site instagram facebook",
+        "\"Since Then\" 6, Jalan Liku, Bangsar, 59100 Kuala Lumpur  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://jomyumcha.com/cafes/since-then",
+        "https://www.buro247.my/lifestyle/food-drink/new-restaurants-cafes-bars-kl-pj-february-2025.html",
+        "https://klcafe.my/listing/since-then-978d34/",
+        "https://fliphtml5.com/mloos/mzxn/",
+        "https://eatoutmap.com/en/malaysia/bangsar/since-then",
+        "https://www.corner.inc/place/pXHvq9m3ZVRU"
+      ]
+    },
+    {
+      "row": 63,
+      "ref": "2026-12-07-kuala-lumpur.json#/items/5",
+      "canonicalId": "0b3de11f-e2cd-4907-9224-20603ca6546b",
+      "name": "Tanuki by Crustz",
+      "city": "Kuala Lumpur",
+      "address": "26 Jalan Selera 1, 58200 Kuala Lumpur",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "titleMatched": null,
+      "previous": "reconciliation-2026-12-30.json",
+      "reason": "Ancienne adresse Jalan Selera à confirmer auprès du site de marque.",
+      "queries": [
+        "\"Tanuki by Crustz\" Kuala Lumpur official contact email reservations hubungi kami site instagram facebook",
+        "\"Tanuki by Crustz\" 26 Jalan Selera 1, 58200 Kuala Lumpur  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://www.edgeprop.my/content/1640824/tanuki-crustz-cutie-pies",
+        "https://burpple.com/tanuki-by-crustz",
+        "https://www.burpple.com/tanuki-by-crustz?bp_ref=%2Flist%2F520120%2Fsri-petaling",
+        "https://www.youtube.com/watch?v=o26E9kwekXY",
+        "https://wanderlog.com/list/geoCategory/25795/best-desserts-and-snacks-in-kuala-lumpur",
+        "https://wanderlog.com/list/geoCategory/25795/desserts"
+      ]
+    },
+    {
+      "row": 64,
+      "ref": "2026-12-07-kuala-lumpur.json#/items/6",
+      "canonicalId": "18d620d3-ab39-49a8-a3ee-76dc1f671e0f",
+      "name": "Mingle Cafe",
+      "city": "Kuala Lumpur",
+      "address": "55 Jalan Sultan, City Centre, 50000 Kuala Lumpur",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": "mingle-cafe",
+      "titleMatched": true,
+      "previous": "reconciliation-2026-12-30.json",
+      "reason": "Contact nominatif du groupe Mingle, usage professionnel pour la branche non établi.",
+      "queries": [
+        "\"Mingle Cafe\" Kuala Lumpur official contact email reservations hubungi kami site instagram facebook",
+        "\"Mingle Cafe\" 55 Jalan Sultan, City Centre, 50000 Kuala Lumpur  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://linktr.ee/minglecafe",
+        "https://linktr.ee/minglecafe?lt_utm_source=lt_share_link",
+        "https://ninjafound.com/listing/mingle-cafe/",
+        "https://minglemanor.com/contact-us/",
+        "https://thecitylist.my/venue/mingle-cafe",
+        "https://www.tripadvisor.com.my/Restaurant_Review-g298570-d15049818-Reviews-Mingle_Cafe-Kuala_Lumpur_Wilayah_Persekutuan.html"
+      ]
+    },
+    {
+      "row": 68,
+      "ref": "2026-12-08-batch-7.json#/items/0",
+      "canonicalId": "34406163-bf2c-4a9c-aa66-4b1b0bf946f2",
+      "name": "Pinki's Deli",
+      "city": "Bangkok",
+      "address": "Room 108, 1st floor, 7/1 Soi Sukhumvit 63, Khlong Tan Nuea, Watthana, Bangkok 10110",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "titleMatched": null,
+      "previous": "reconciliation-2027-01-01.json",
+      "reason": "The Side Project cite Earth Ekkamai mais donne une adresse de bureau Chidlom. Pas de point OSM identifié.",
+      "queries": [
+        "\"Pinki's Deli\" Bangkok official contact email reservations ติดต่อ อีเมล site instagram facebook",
+        "\"Pinki's Deli\" Room 108, 1st floor, 7/1 Soi Sukhumvit 63, Khlong Tan Nuea, Watthana, Bangkok 10110  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://brunchgowhere.com/brunch/bangkok/thonglor-ekkamai/all-day-deli-brunch-pinkis-deli",
+        "https://www.timeout.com/bangkok/restaurants/pinkis-deli",
+        "https://www.timeout.com/bangkok/th/restaurants/pinkis-deli",
+        "https://www.scrumball.ai/kol/instagram/augusthefifth"
+      ]
+    },
+    {
+      "row": 69,
+      "ref": "2026-12-08-batch-7.json#/items/1",
+      "canonicalId": "cec3aa37-9fc8-4544-9308-c1f293113554",
+      "name": "Back of House Pattakarn",
+      "city": "Bangkok",
+      "address": "414/1 Phatthanakan 30, Suan Luang, Bangkok 10250",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "titleMatched": null,
+      "previous": "reconciliation-2027-01-01.json",
+      "reason": "Backhouse 68 est une société événementielle sans lien démontré avec le café.",
+      "queries": [
+        "\"Back of House Pattakarn\" Bangkok official contact email reservations ติดต่อ อีเมล site instagram facebook",
+        "\"Back of House Pattakarn\" 414/1 Phatthanakan 30, Suan Luang, Bangkok 10250  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://www.timeout.com/bangkok/restaurants/back-of-house-pattakarn",
+        "https://www.timeout.com/bangkok/th/restaurants/new-cafe-in-bangkok",
+        "https://www.timeout.com/bangkok/restaurants/bangkok-best-new-cafes-of-2026"
+      ]
+    },
+    {
+      "row": 70,
+      "ref": "2026-12-08-batch-7.json#/items/2",
+      "canonicalId": "ced4138f-f23d-4e33-a0dd-dab6d2c4e9b6",
+      "name": "CUM Coffee",
+      "city": "Bangkok",
+      "address": "125/1 Soi Sukhumvit 63, Khlong Tan Nuea, Watthana, Bangkok 10110",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "titleMatched": null,
+      "previous": "reconciliation-2027-01-01.json",
+      "reason": "Cụm Coffee & Tea au Vietnam sans rapport avec le 125/1 Sukhumvit 63.",
+      "queries": [
+        "\"CUM Coffee\" Bangkok official contact email reservations ติดต่อ อีเมล site instagram facebook",
+        "\"CUM Coffee\" 125/1 Soi Sukhumvit 63, Khlong Tan Nuea, Watthana, Bangkok 10110  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://www.youtube.com/watch?v=x6bTM4H6MnQ",
+        "https://www.madein.city/bangkok/en/places/cum-coffee-the-office-thonglor-yj3iacf4vgr2bcpx9qf3qldq/",
+        "https://wanderlog.com/place/details/8865597",
+        "https://soisearch.com/business/cum-coffee-the-office-thonglor/",
+        "https://www.lemon8-app.com/experience/macha-thonglor-%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%B9?region=th",
+        "https://embed-rech-01.dialog.cm/bkmagazine/docs/issuu_fn-bk_837_29feb24.tr"
+      ]
+    },
+    {
+      "row": 72,
+      "ref": "2026-12-08-batch-7.json#/items/4",
+      "canonicalId": "dc8a6d00-b6eb-4830-ad64-45ba278474ee",
+      "name": "Boy's Organic Coffee",
+      "city": "Koh Samui",
+      "address": "30/5 Ban Thongkrut, Taling Ngam, Ko Samui, Surat Thani 84140",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "titleMatched": null,
+      "previous": "reconciliation-2026-12-31.json",
+      "reason": "Aucun e-mail officiel attribuable avec certitude à Boy's Organic Coffee à cette adresse. Recherche ouverte.",
+      "queries": [
+        "\"Boy's Organic Coffee\" Koh Samui official contact email reservations ติดต่อ อีเมล site instagram facebook",
+        "\"Boy's Organic Coffee\" 30/5 Ban Thongkrut, Taling Ngam, Ko Samui, Surat Thani 84140  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://www.arrivalguides.com/en/Travelguide/KOHSAMUI/cafes/boy-s-organic-coffee-39143",
+        "https://www.tripadvisor.com.my/Restaurant_Review-g1925994-d3431949-Reviews-Boy_s_Organic_Coffee-Taling_Ngam_Ko_Samui_Surat_Thani_Province.html",
+        "https://www.tripadvisor.com/Restaurant_Review-g1925994-d3431949-Reviews-Boy_s_Organic_Coffee-Taling_Ngam_Ko_Samui_Surat_Thani_Province.html",
+        "https://www.tripadvisor.com.au/Restaurant_Review-g1925994-d3431949-Reviews-Boy_s_Organic_Coffee-Taling_Ngam_Ko_Samui_Surat_Thani_Province.html"
+      ]
+    },
+    {
+      "row": 77,
+      "ref": "2026-12-08-batch-7.json#/items/9",
+      "canonicalId": "d3cf2473-99ad-4d98-b411-90f4b989cd5c",
+      "name": "Grumpy Bagels",
+      "city": "Kuala Lumpur",
+      "address": "5, Jalan Kamuning, off Jalan Imbi, 55100 Kuala Lumpur",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": "grumpy-bagels",
+      "titleMatched": true,
+      "previous": "reconciliation-2026-12-30.json",
+      "reason": "Lien Contact Us de https://grumpybagels.com/ vers https://grumpy-bagels.myshopify.com/pages/contact inaccessible. Recherche ouverte.",
+      "queries": [
+        "\"Grumpy Bagels\" Kuala Lumpur official contact email reservations hubungi kami site instagram facebook",
+        "\"Grumpy Bagels\" 5, Jalan Kamuning, off Jalan Imbi, 55100 Kuala Lumpur  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://grumpybagels.com/pages/faqs",
+        "https://grumpybagels.com/",
+        "https://ebooklibrary.kltheguide.com.my/assets/pdf/ebook/kltg/KLTG_52_EBOOK_2025.pdf#page=94",
+        "https://www.minimeinsights.com/2025/07/02/wake-up-to-feel-good-mornings-with-limited-edition-selamat-pagi-nutella-jars/",
+        "https://www.24local.com.my/cafes-in-kl/"
+      ]
+    },
+    {
+      "row": 81,
+      "ref": "2026-12-08-five-cities.json#/items/3",
+      "canonicalId": "af47bc2b-e704-4ddb-a54b-ce82ac12eeec",
+      "name": "Suzie Time Café",
+      "city": "Phnom Penh",
+      "address": "59A Street 350, Phnom Penh, Cambodia",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "titleMatched": null,
+      "previous": "reconciliation-2026-12-29.json",
+      "reason": "Résultats génériques, pas de correspondance certaine à Street 350.",
+      "queries": [
+        "\"Suzie Time Café\" Phnom Penh official contact email reservations ទំនាក់ទំនង site instagram facebook",
+        "\"Suzie Time Café\" 59A Street 350, Phnom Penh, Cambodia  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://chilleddigitalnomad.com/the-ultimate-digital-nomad-guide-to-phnom-penh-cambodia/",
+        "https://www.cambodiago.com/kh/stories/best-cafes-phnom-penh/",
+        "https://www.brightonheights.org/wp-content/uploads/2013/05/2009-Sept-Oct.pdf#page=6",
+        "https://stacks.cdc.gov/cbrowse?facetRange=56&maxResults=100&parentId=cdc%3A102&pid=cdc%3A102&s=disaster+planning&start=28900&type=1",
+        "https://www.ticketcenter.com/venues/sams-place-new-york-tickets"
+      ]
+    },
+    {
+      "row": 82,
+      "ref": "2026-12-08-five-cities.json#/items/4",
+      "canonicalId": "2ee6c6fb-ad84-4643-8039-66bf4332787d",
+      "name": "Endless Café",
+      "city": "Phnom Penh",
+      "address": "65 Preah Ang Phanavong St (240), Phnom Penh, Cambodia",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": "endless-cafe",
+      "titleMatched": true,
+      "previous": "reconciliation-2026-12-29.json",
+      "reason": "Reprises de publications sans preuve de boîte du 65 Street 240.",
+      "queries": [
+        "\"Endless Café\" Phnom Penh official contact email reservations ទំនាក់ទំនង site instagram facebook",
+        "\"Endless Café\" 65 Preah Ang Phanavong St (240), Phnom Penh, Cambodia  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://www.restaurants10.com/KH/Phnom-Penh/111893506840057/Endless-24hr-Cafe---Coffee-%26-Bakery",
+        "https://www.foodpanda.com.kh/en/chain/cw9qp/endless-cafe",
+        "https://www.trip.com/restaurant/cambodia/phnom-penh/detail/endless-cafe-147898987/",
+        "https://www.aireio.com/cities/cambodia/phnom-penh/best-cafes-reddit",
+        "https://wanderlog.com/list/geoCategory/1550639/los-mejores-caf%C3%A9s-de-internet-en-phnom-penh",
+        "https://www.chope.co/bali-restaurants/restaurant/endless-cafe-denpasar?lang=id_ID"
+      ]
+    },
+    {
+      "row": 83,
+      "ref": "2026-12-08-five-cities.json#/items/5",
+      "canonicalId": "693b8998-47e9-4901-9463-7bfa74acd6f9",
+      "name": "Nutty Bakery",
+      "city": "Phnom Penh",
+      "address": "23 Street 446, Phnom Penh, Cambodia",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "titleMatched": null,
+      "previous": "reconciliation-2026-12-29.json",
+      "reason": "Le site de noix de cajou Nutty Cambodia ne prouve pas un lien avec la boulangerie de Street 446.",
+      "queries": [
+        "\"Nutty Bakery\" Phnom Penh official contact email reservations ទំនាក់ទំនង site instagram facebook",
+        "\"Nutty Bakery\" 23 Street 446, Phnom Penh, Cambodia  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://wanderlog.com/place/details/12565343/nutty-bakery",
+        "https://mapstr.com/place/BKGUXdjTss",
+        "https://economistphnompenh.hatenadiary.com/entry/2025/12/20/050000",
+        "https://www.aireio.com/cities/cambodia/phnom-penh/nutty-bakery",
+        "https://hoppinjohns.net/?p=5599",
+        "https://www.nofavt.org/sites/default/files/files/resources/impact-report-2017-final_0.pdf#page=19"
+      ]
+    },
+    {
+      "row": 84,
+      "ref": "2026-12-08-five-cities.json#/items/6",
+      "canonicalId": "bf767152-d245-4895-a8b3-73ce1cad2e93",
+      "name": "Backyard Cafe",
+      "city": "Phnom Penh",
+      "address": "11B Street 246, Phnom Penh, Cambodia",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "titleMatched": null,
+      "previous": "reconciliation-2026-12-29.json",
+      "reason": "https://www.backyardeats.com/ et https://www.backyardeats.com/contact : Street 240 et deux domaines Vibe/Backyard. Ancienne adresse Street 246. Exclure tout cumul.",
+      "queries": [
+        "\"Backyard Cafe\" Phnom Penh official contact email reservations ទំនាក់ទំនង site instagram facebook",
+        "\"Backyard Cafe\" 11B Street 246, Phnom Penh, Cambodia  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://www.backyardeats.com/",
+        "https://www.backyardeats.com/about",
+        "https://backyardeats.com/",
+        "https://easy-cambodia.com/en/places/backyard-cafe/",
+        "https://www.travelfish.org/eatandmeet/cambodia/phnom_penh_and_surrounds/phnom_penh/phnom_penh/eat"
+      ]
+    },
+    {
+      "row": 85,
+      "ref": "2026-12-08-five-cities.json#/items/7",
+      "canonicalId": "088e92c1-ed28-48b3-8a06-40bd0d946158",
+      "name": "Lot 369 TTP",
+      "city": "Phnom Penh",
+      "address": "44 Street 155, Phnom Penh, Cambodia",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "titleMatched": null,
+      "previous": "reconciliation-2026-12-29.json",
+      "reason": "Écarter les recruteurs et confirmer la branche TTP.",
+      "queries": [
+        "\"Lot 369 TTP\" Phnom Penh official contact email reservations ទំនាក់ទំនង site instagram facebook",
+        "\"Lot 369 TTP\" 44 Street 155, Phnom Penh, Cambodia  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://restaurantguru.com/Lot-369-Phnom-Penh",
+        "https://www.waze.com/live-map/directions/kh/phnom-penh/pp/lot-369-ttp?to=place.ChIJ0y6J895QCTERJXwymkBZu8k",
+        "https://app.nomnote.com/venues/lot-369-ttp",
+        "https://app.nomnote.com/reserve",
+        "https://app.nomnote.com/restaurants-with-reservations?area=ttp",
+        "https://rentechdigital.com/smartscraper/business-report-details/cambodia/list-of-cafes-in-phnom-penh"
+      ]
+    },
+    {
+      "row": 86,
+      "ref": "2026-12-08-five-cities.json#/items/8",
+      "canonicalId": "cdb88102-2bfa-46cc-b130-91d369aec654",
+      "name": "Farmhouse Coffee Space",
+      "city": "Phnom Penh",
+      "address": "78 Street 454, Phnom Penh, Cambodia",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "titleMatched": null,
+      "previous": "reconciliation-2026-12-29.json",
+      "reason": "Cartes tierces sans contact officiel rattaché à Street 454.",
+      "queries": [
+        "\"Farmhouse Coffee Space\" Phnom Penh official contact email reservations ទំនាក់ទំនង site instagram facebook",
+        "\"Farmhouse Coffee Space\" 78 Street 454, Phnom Penh, Cambodia  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://mapstr.com/place/j7U7R8rNodg",
+        "https://wanderlog.com/list/geoCategory/160196/best-photo-spots-in-%ED%94%84%EB%86%88%ED%8E%9C",
+        "https://wanderlog.com/list/geoCategory/1806938/best-spots-for-croissants-in-phnom-penh",
+        "https://oregonnews.uoregon.edu/lccn/2024240314/2008-07-31/ed-1/seq-37.pdf#page=1",
+        "https://www.yajmin.com/coffee-bar",
+        "https://webapps.bethlehempubliclibrary.org/spotlight/years/2000/2000-03-29.pdf#page=27"
+      ]
+    },
+    {
+      "row": 89,
+      "ref": "2026-12-08-five-cities.json#/items/11",
+      "canonicalId": "a3b11b33-1662-4412-a006-b5010bea7482",
+      "name": "Tang Mouy Coffee",
+      "city": "Siem Reap",
+      "address": "7 Makara Street, Wat Damnak Village, Siem Reap, Cambodia",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "titleMatched": null,
+      "previous": "reconciliation-2026-12-29.json",
+      "reason": "Reprises sociales sans preuve officielle du destinataire à Wat Damnak.",
+      "queries": [
+        "\"Tang Mouy Coffee\" Siem Reap official contact email reservations ទំនាក់ទំនង site instagram facebook",
+        "\"Tang Mouy Coffee\" 7 Makara Street, Wat Damnak Village, Siem Reap, Cambodia  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://wanderlog.com/place/details/3253220",
+        "https://www.tripadvisor.com/Restaurant_Review-g297390-d12208489-Reviews-Tang_Mouy_Coffee-Siem_Reap_Siem_Reap_Province.html",
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g297390-d12208489-Reviews-Tang_Mouy_Coffee-Siem_Reap_Siem_Reap_Province.html",
+        "https://wanderlog.com/explore/11/siem-reap?highlightedMapsPlaceId=ChIJ1ROtKWUXEDERdDUsMLxhXX8",
+        "https://cambodiathings.com/guides/siem-reap-cafes"
+      ]
+    },
+    {
+      "row": 90,
+      "ref": "2026-12-08-five-cities.json#/items/12",
+      "canonicalId": "58edc353-05d6-4916-8b37-eb342a02e049",
+      "name": "Kanmu",
+      "city": "Siem Reap",
+      "address": "Sombai Road corner Bamboo Street, Wat Damnak Village, Siem Reap, Cambodia",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "titleMatched": null,
+      "previous": "reconciliation-2026-12-29.json",
+      "reason": "Homonymes, adresse Sombai/Bamboo à recouper.",
+      "queries": [
+        "\"Kanmu\" Siem Reap official contact email reservations ទំនាក់ទំនង site instagram facebook",
+        "\"Kanmu\" Sombai Road corner Bamboo Street, Wat Damnak Village, Siem Reap, Cambodia  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://www.corner.inc/place/prjucJfDXvum",
+        "https://siemreaplife.com/listing/%E1%9E%80%E1%9E%B6%E1%9F%86%E1%9E%98%E1%9E%B9-%E1%9E%80%E1%9E%B6%E1%9E%A0%E1%9F%92%E1%9E%9C%E1%9F%81-kanmu-%E3%81%8B%E3%82%93%E3%82%80/",
+        "https://backcooking.com/restaurants/japonais/siem-reap/",
+        "https://www.klook.com/en-US/activity/156685-siem-reap-coffee-ig-tour-explore-3-aesthetic-caf-s/",
+        "https://krorma.com/site/wp-content/uploads/2026/06/KrormaMagazineREP14.pdf#page=19"
+      ]
+    },
+    {
+      "row": 91,
+      "ref": "2026-12-08-five-cities.json#/items/13",
+      "canonicalId": "5628ec0f-9f6f-4320-9ca6-d007e14f1787",
+      "name": "Bao Bao Cafe",
+      "city": "Koh Samui",
+      "address": "203/4 Tambon Mae Nam, Ko Samui, Surat Thani 84330",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "titleMatched": null,
+      "previous": "reconciliation-2026-12-31.json",
+      "reason": "https://baobao.cafe/ indique 203 et renvoie vers WhatsApp. Ne pas utiliser la boîte des annuaires ni ce canal. Vérifier 203/4.",
+      "queries": [
+        "\"Bao Bao Cafe\" Koh Samui official contact email reservations ติดต่อ อีเมล site instagram facebook",
+        "\"Bao Bao Cafe\" 203/4 Tambon Mae Nam, Ko Samui, Surat Thani 84330  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://www.thaithurkic.com/bao-bao-asian-eatery-098-831-7657",
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g1182465-d15632341-Reviews-Bao_Bao_Asian_Eatery-Mae_Nam_Ko_Samui_Surat_Thani_Province.html",
+        "https://www.wongnai.com/restaurants/405609za-bao-bao-caf%C3%A9-eatery",
+        "https://www.tripadvisor.com.my/Restaurant_Review-g1182465-d15632341-Reviews-Bao_Bao_Asian_Eatery-Mae_Nam_Ko_Samui_Surat_Thani_Province.html",
+        "https://thailand-streets.openalfa.com/maenam-subdistrict/eating-drinking",
+        "https://profile.pics/comedy-cheat-codes"
+      ]
+    },
+    {
+      "row": 92,
+      "ref": "2026-12-08-five-cities.json#/items/14",
+      "canonicalId": "9c506e1d-b66f-41fb-bf61-dbd590695d0d",
+      "name": "Zone6 Coworking",
+      "city": "Koh Samui",
+      "address": "27/12-13 Moo 4, Bangrak Beach, Ko Samui, Surat Thani 84320",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "titleMatched": null,
+      "previous": "reconciliation-2026-12-31.json",
+      "reason": "Le contact Chill Inn est au 438/118 et déjà indexé. Ne pas l’attribuer au 27/12-13.",
+      "queries": [
+        "\"Zone6 Coworking\" Koh Samui official contact email reservations ติดต่อ อีเมล site instagram facebook",
+        "\"Zone6 Coworking\" 27/12-13 Moo 4, Bangrak Beach, Ko Samui, Surat Thani 84320  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://www.momondo.com/hotels/ko-samui/Zone6-Coworking-Beach-Apartment.mhd2230503.ksp",
+        "https://www.kayak.sg/Ko-Samui-Hotels-2W-Beach-Hostel-Koh-Samui.2230503.ksp",
+        "https://cv.ldk.dev/default.pdf#page=3",
+        "https://www.hotels.com/ho490830/zone6-coworking-beach-apartment-koh-samui-thailand/",
+        "https://sg.hotels.com/ho490830/zone6-coworking-beach-apartment-koh-samui-thailand/",
+        "https://www.hotels.com/ho490830/zone6-coworking-beach-apartment-koh-samui-thailand/?equalTargetTab=tab-0"
+      ]
+    },
+    {
+      "row": 94,
+      "ref": "2026-12-08-five-cities.json#/items/16",
+      "canonicalId": "4adb6171-eb32-4b8e-9bc8-a8f4174c5de6",
+      "name": "For Rest Bar",
+      "city": "Koh Samui",
+      "address": "59/42 Ban Bang Makham, Ang Thong, Ko Samui, Surat Thani 84140",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "titleMatched": null,
+      "previous": "reconciliation-2026-12-31.json",
+      "reason": "Coordonnées discordantes selon les sources. Ne pas utiliser.",
+      "queries": [
+        "\"For Rest Bar\" Koh Samui official contact email reservations ติดต่อ อีเมล site instagram facebook",
+        "\"For Rest Bar\" 59/42 Ban Bang Makham, Ang Thong, Ko Samui, Surat Thani 84140  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://samui-map.info/listing/for-rest-bar/",
+        "https://www.thaithurkic.com/for-rest-bar-063-624-6498",
+        "https://triptap.com/places/th/surat-thani/ko-samui/for-rest-bar-t01750fb",
+        "https://coool.cafe/cafe/for-rest-bar-ko-samui",
+        "https://www.tripadvisor.in/Restaurant_Review-g1905502-d16803788-Reviews-For_Rest_Bar-Ang_Thong_Ko_Samui_Surat_Thani_Province.html"
+      ]
+    },
+    {
+      "row": 97,
+      "ref": "2026-12-09-batch-8.json#/items/1",
+      "canonicalId": "d57b666d-d8a0-4617-ad65-3d192b4bd29c",
+      "name": "Smai Bakery",
+      "city": "Kuala Lumpur",
+      "address": "3 Jalan Sang Guna, off Jalan Tun H S Lee, City Centre, 50000 Kuala Lumpur",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "titleMatched": null,
+      "previous": "reconciliation-2026-12-30.json",
+      "reason": "Something Bakery n’est pas une preuve pour Smai Bakery.",
+      "queries": [
+        "\"Smai Bakery\" Kuala Lumpur official contact email reservations hubungi kami site instagram facebook",
+        "\"Smai Bakery\" 3 Jalan Sang Guna, off Jalan Tun H S Lee, City Centre, 50000 Kuala Lumpur  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://firstclasse.com.my/?p=140110",
+        "https://tabi.place/place/fCfWAqOIPULmECyZiLDH",
+        "https://goat.novovibe.com/en/malaysia/kuala-lumpur/breakfast-and-brunch/smai",
+        "https://www.heylokal.co/",
+        "https://repo.uinsatu.ac.id/view/year/2018.type.html",
+        "https://repository.mercubuana.ac.id/view/subjects/S620.html"
+      ]
+    },
+    {
+      "row": 98,
+      "ref": "2026-12-09-batch-8.json#/items/2",
+      "canonicalId": "685411b5-8cb1-4da8-b163-380db4d6fe18",
+      "name": "Koan Bakery & Coffee",
+      "city": "Kuala Lumpur",
+      "address": "33 Jalan Hujan, Taman Overseas Union, 58200 Kuala Lumpur",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": "koan-bakery-and-coffee",
+      "titleMatched": true,
+      "previous": "reconciliation-2026-12-30.json",
+      "reason": "Publications reprises par des tiers, vérifier le compte de la boulangerie.",
+      "queries": [
+        "\"Koan Bakery & Coffee\" Kuala Lumpur official contact email reservations hubungi kami site instagram facebook",
+        "\"Koan Bakery & Coffee\" 33 Jalan Hujan, Taman Overseas Union, 58200 Kuala Lumpur  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://www.restaurants10.com/MY/Kuala-Lumpur/104284051972685/Koan-Bakery-%26-Coffee",
+        "https://jomyumcha.com/cafes/koan-bakery-and-coffee",
+        "https://magicpin.com/malaysia/Taman-Oug/Taman-Oug/Restaurant/Koan-Bakery-and-Coffee/store/2c3211c",
+        "https://worldcafemap.com/en/malaysia/taman-oug/area/taman-oug"
+      ]
+    },
+    {
+      "row": 100,
+      "ref": "2026-12-09-batch-8.json#/items/4",
+      "canonicalId": "41be3e0c-24c7-436b-ba83-677bb7ad19f8",
+      "name": "Mizuniwa Aquascape Cafe",
+      "city": "Kuala Lumpur",
+      "address": "5G Jalan Ara SD 7/3b, Bandar Sri Damansara, 52200 Kuala Lumpur",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "titleMatched": null,
+      "previous": "reconciliation-2026-12-30.json",
+      "reason": "Gmail vu sur Tripadvisor, confirmation directe manquante.",
+      "queries": [
+        "\"Mizuniwa Aquascape Cafe\" Kuala Lumpur official contact email reservations hubungi kami site instagram facebook",
+        "\"Mizuniwa Aquascape Cafe\" 5G Jalan Ara SD 7/3b, Bandar Sri Damansara, 52200 Kuala Lumpur  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://www.linkedin.com/company/mizuniwa-cafe",
+        "https://www.tripadvisor.com.my/Restaurant_Review-g298570-d33008517-Reviews-Mizuniwa_Aquascape_Cafe-Kuala_Lumpur_Wilayah_Persekutuan.html",
+        "https://www.tripadvisor.com/Restaurant_Review-g298570-d33008517-Reviews-Mizuniwa_Aquascape_Cafe-Kuala_Lumpur_Wilayah_Persekutuan.html",
+        "https://gempak.com/rojakdaily/lifestyle/7-mustvisit-uniquely-themed-cafes-ultimate-cafe-hopping-experience-96465"
+      ]
+    },
+    {
+      "row": 101,
+      "ref": "2026-12-09-batch-8.json#/items/5",
+      "canonicalId": "9500c0e8-afd2-414f-871c-f534d3497fdc",
+      "name": "Lazy Couch Cafe",
+      "city": "Kuala Lumpur",
+      "address": "5 Jalan 4/62a, Bandar Menjalara, 52200 Kuala Lumpur",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": "lazy-couch-cafe",
+      "titleMatched": true,
+      "previous": "reconciliation-2026-12-30.json",
+      "reason": "Article de presse, pas de confirmation de la boîte de la branche.",
+      "queries": [
+        "\"Lazy Couch Cafe\" Kuala Lumpur official contact email reservations hubungi kami site instagram facebook",
+        "\"Lazy Couch Cafe\" 5 Jalan 4/62a, Bandar Menjalara, 52200 Kuala Lumpur  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://firstclasse.com.my/taste/food/the-eat-list-new-restaurants-cafes-april-2026/?related_post_from=140110",
+        "https://klcafe.my/listing/lazy-couch-cafe-411518/",
+        "https://seekpet.my/pet-friendly-cafe/lazy-couch-cafe-kuala-lumpur/",
+        "https://worldcafemap.com/en/malaysia/desa-parkcity/cafes"
+      ]
+    },
+    {
+      "row": 102,
+      "ref": "2026-12-09-batch-8.json#/items/6",
+      "canonicalId": "2d422c93-8887-4d7c-8537-8f26b2007d81",
+      "name": "Rough & Round",
+      "city": "Bangkok",
+      "address": "496/4 Song Wat Rd, Samphanthawong, Bangkok 10100",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "titleMatched": null,
+      "previous": "reconciliation-2027-01-01.json",
+      "reason": "Le compte Instagram ne constitue pas une adresse e-mail.",
+      "queries": [
+        "\"Rough & Round\" Bangkok official contact email reservations ติดต่อ อีเมล site instagram facebook",
+        "\"Rough & Round\" 496/4 Song Wat Rd, Samphanthawong, Bangkok 10100  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://thaitripmap.com/th/p/rough-round/",
+        "https://thaitripmap.com/en/p/rough-round/",
+        "https://siamgood.com/bangkok/cafes/instagrammable-cafes/",
+        "https://oregonnews.uoregon.edu/lccn/sn85042444/1913-05-19/ed-1/seq-12.pdf#page=1",
+        "https://knycxjourneying.com/bangkok-new-attractions-guide/",
+        "https://othery.org.uk/wp-content/uploads/2022/02/MOMSSCompleteFeb2022-colour-4311398.pdf#page=8"
+      ]
+    },
+    {
+      "row": 105,
+      "ref": "2026-12-09-batch-8.json#/items/9",
+      "canonicalId": "76d0ba1c-b907-410c-8d80-8db548f07059",
+      "name": "Morgen Coffee",
+      "city": "Bangkok",
+      "address": "3/5 Soi Phromsri 1, Khlong Tan Nuea, Watthana, Bangkok 10110",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "titleMatched": null,
+      "previous": "reconciliation-2027-01-01.json",
+      "reason": "Résultats homonymes sans lien prouvé avec Soi Phromsri 1.",
+      "queries": [
+        "\"Morgen Coffee\" Bangkok official contact email reservations ติดต่อ อีเมล site instagram facebook",
+        "\"Morgen Coffee\" 3/5 Soi Phromsri 1, Khlong Tan Nuea, Watthana, Bangkok 10110  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://www.bkkbrew.com/shop/morgen-coffee",
+        "https://www.wongnai.com/restaurants/3102932SO-morgen-coffee",
+        "https://www.timeout.com/bangkok/restaurants/morgen-coffee",
+        "https://morgenkaffee.com/about",
+        "https://worldcafemap.com/en/thailand/watthana/area/khlong-tan-nuea"
+      ]
+    },
+    {
+      "row": 106,
+      "ref": "2026-12-09-batch-8.json#/items/10",
+      "canonicalId": "bfe59402-39f2-4ed7-8c4c-18cbb63e177f",
+      "name": "Halfway Brunch & Roastery",
+      "city": "Bangkok",
+      "address": "8 Ngam Duphli Alley, Thung Maha Mek, Sathon, Bangkok 10120",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "titleMatched": null,
+      "previous": "reconciliation-2027-01-01.json",
+      "reason": "Gmail cité dans une offre et des avis, sans confirmation directe du lieu.",
+      "queries": [
+        "\"Halfway Brunch & Roastery\" Bangkok official contact email reservations ติดต่อ อีเมล site instagram facebook",
+        "\"Halfway Brunch & Roastery\" 8 Ngam Duphli Alley, Thung Maha Mek, Sathon, Bangkok 10120  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g293916-d28105633-Reviews-Halfway_Brunch_Roastery-Bangkok.html",
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g293916-d28108520-Reviews-Halfway_Brunch_Roastery-Bangkok.html",
+        "https://www.tripadvisor.ca/Restaurant_Review-g293916-d28108520-Reviews-Halfway_Brunch_Roastery-Bangkok.html",
+        "https://www.tripadvisor.com.sg/Restaurant_Review-g293916-d28108520-Reviews-Halfway_Brunch_Roastery-Bangkok.html",
+        "https://teapaw.org/Web3village",
+        "https://thailand-streets.openalfa.com/thung-maha-mek-subdistrict/eating-drinking"
+      ]
+    },
+    {
+      "row": 107,
+      "ref": "2026-12-09-batch-8.json#/items/11",
+      "canonicalId": "bfe788b4-b47c-42e3-b4f7-c00d24a9eaf6",
+      "name": "Little Giant",
+      "city": "Bangkok",
+      "address": "452/2 Ratchawithi Rd, Thanon Phaya Thai, Ratchathewi, Bangkok 10400",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "titleMatched": null,
+      "previous": "reconciliation-2027-01-01.json",
+      "reason": "Homonymes hors Thaïlande écartés. Vérifier le 452/2 Ratchawithi.",
+      "queries": [
+        "\"Little Giant\" Bangkok official contact email reservations ติดต่อ อีเมล site instagram facebook",
+        "\"Little Giant\" 452/2 Ratchawithi Rd, Thanon Phaya Thai, Ratchathewi, Bangkok 10400  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://www.restaurants10.org/TH/Bangkok/328755886993395/Little-Giant",
+        "https://linktr.ee/littlegiantevent",
+        "https://www.megabizdir.com/TH/Bangkok/1453121-27/genre/187827497907070/%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B9%80%E0%B8%9A%E0%B9%80%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B8%B5%E0%B9%88/33",
+        "https://www.tdchl.com/en/",
+        "https://soisearch.com/business/little-giant/",
+        "https://www.usteu.com/en/about/"
+      ]
+    },
+    {
+      "row": 108,
+      "ref": "2026-12-09-batch-8.json#/items/12",
+      "canonicalId": "cb4570fa-3876-4496-bbe4-6d15f73835ef",
+      "name": "Thirdbase",
+      "city": "Bangkok",
+      "address": "38 Charoen Chai Alley, Khlong Tan Nuea, Watthana, Bangkok 10110",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "titleMatched": null,
+      "previous": "reconciliation-2027-01-01.json",
+      "reason": "thirdbase.in hors pays, aucune attribution.",
+      "queries": [
+        "\"Thirdbase\" Bangkok official contact email reservations ติดต่อ อีเมล site instagram facebook",
+        "\"Thirdbase\" 38 Charoen Chai Alley, Khlong Tan Nuea, Watthana, Bangkok 10110  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://www.jobthai.com/th/company/385401",
+        "https://thirdbase.in/pages/contact",
+        "https://eventedge.asia/en/venue/thirdbase",
+        "https://soisearch.com/business/wuunwine-thirdbase-ekkamai/",
+        "https://www.corner.inc/list/baa4b378-7c21-4fe0-8973-c16df9b6c244",
+        "https://shopthirdbase.com/pages/our-story"
+      ]
+    },
+    {
+      "row": 109,
+      "ref": "2026-12-09-batch-8.json#/items/13",
+      "canonicalId": "9c29c29d-c335-4185-8060-ce250e417257",
+      "name": "Edspaze Cafe",
+      "city": "Bangkok",
+      "address": "5 Ratchaphruek Rd, Bang Ramat, Taling Chan, Bangkok 10170",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "titleMatched": null,
+      "previous": "reconciliation-2027-01-01.json",
+      "reason": "Boîte indiquée par Wongnai, attribution officielle non vérifiée.",
+      "queries": [
+        "\"Edspaze Cafe\" Bangkok official contact email reservations ติดต่อ อีเมล site instagram facebook",
+        "\"Edspaze Cafe\" 5 Ratchaphruek Rd, Bang Ramat, Taling Chan, Bangkok 10170  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://www.wongnai.com/restaurants/3207924Ce-%E0%B9%80%E0%B8%AD%E0%B8%94%E0%B8%AA%E0%B9%80%E0%B8%9B%E0%B8%8B-%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9E%E0%B8%A4%E0%B8%81%E0%B8%A9%E0%B9%8C",
+        "https://www.wongnai.com/restaurants/3207924Ce-edspaze-%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9E%E0%B8%A4%E0%B8%81%E0%B8%A9%E0%B9%8C",
+        "https://directindex.org/r/edspaze.com",
+        "https://www.scrumball.com/kol/tiktok/journaljourney.me"
+      ]
+    },
+    {
+      "row": 110,
+      "ref": "2026-12-09-batch-8.json#/items/14",
+      "canonicalId": "986c5047-a60d-4f7a-a8ab-63cb02aff041",
+      "name": "Sweet Sisters Cafe",
+      "city": "Koh Samui",
+      "address": "Baan Bang Kao Road (corner of routes 4173 and 4170), Na Mueang, Ko Samui, Surat Thani 84140",
+      "website": null,
+      "initial": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "final": "IDENTITÉ/ADRESSE À VÉRIFIER",
+      "radar": "TARGET",
+      "emailPresent": false,
+      "publicSlug": null,
+      "titleMatched": null,
+      "previous": "reconciliation-2026-12-31.json",
+      "reason": "Alias possible Sweet sisters, 2fc69677-4b85-4d32-aa18-ec4103cf8f92. Page /places/sweet-sisters chargée. Même route 4170, codes postaux différents. Ne pas fusionner ni contacter.",
+      "queries": [
+        "\"Sweet Sisters Cafe\" Koh Samui official contact email reservations ติดต่อ อีเมล site instagram facebook",
+        "\"Sweet Sisters Cafe\" Baan Bang Kao Road (corner of routes 4173 and 4170), Na Mueang, Ko Samui, Surat Thani 84140  \"email\" OR \"contact us\" OR \"partnerships\" OR \"about us\" OR \"reservations\""
+      ],
+      "searchResults": [
+        "https://www.thaithurkic.com/sweet-sisters-cafe-065-953-8832",
+        "https://www.arrivalguides.com/en/Travelguide/KOHSAMUI/cafes/sweet-sisters-cafe-128236",
+        "https://www.tripadvisor.com.my/Restaurant_Review-g11878439-d3514481-Reviews-Sweet_Sisters_Cafe-Na_Mueang_Ko_Samui_Surat_Thani_Province.html",
+        "https://www.arrivalguides.com/en/Travelguide/Kohsamui/cafes/sweet-sisters-cafe-128236",
+        "https://thailandnavigator.com/directory/sweet-sisters-cafe-na-mueang"
+      ]
+    }
+  ],
+  "radar": {
+    "run": "2027-01-02T00:00:00Z DONE",
+    "sent": 2,
+    "failed": 0,
+    "last": "INVITATION TAMU Hotel & Suites c43d63da-5dc8-42ad-9763-f4268c8c8a86 00:00:13 UTC. Type du second inconnu.",
+    "stuck": 5,
+    "sending": 0,
+    "cap": 20,
+    "remaining": null,
+    "eligible": null,
+    "candidatesBeforeChecks": {
+      "invitations": 50,
+      "followUps": 41
+    },
+    "held": 1,
+    "optOut": 4,
+    "contacted": 158,
+    "repliedStages": 5,
+    "errors": "FOLLOW_UP ACCEPTANCE_UNCONFIRMED du 18 décembre. Ne pas réessayer. Cap effectif et réconciliation non prouvés.",
+    "pages": "10 titres concordants + alias Sweet sisters. Lazy Couch Cafe /manage ouvert. Aucun 404 constaté sur ces pages.",
+    "wake": "https://github.com/KOHNOMADLTD26/koh-nomad-media/actions/runs/53211288433 2027-01-01T22:44:55Z sent 0 failed 0 bound None. Exécution par ce réveil non confirmée. #64 ouverte, #664 fermée sans fusion.",
+    "code": "koh-nomad#751 journal inaccessible distingué du journal vide, 5 tests locaux, non déployé. Retour par revert 24418216b10656dc025bb724ae6d32d0eb1bed34 puis 98323335617ad786f076e30fd17539ea881d111b."
+  },
+  "osm": "© OpenStreetMap contributors ODbL https://www.openstreetmap.org/copyright • Geofabrik 2027-01-01T21:22:00Z. Thailand PBF partiel (280393985/332485168 octets, reprise expirée, Overpass HTTP 406). Cambodia PBF complet, nodes et ways hôtels.",
+  "hotels": [
+    {
+      "pr": 47,
+      "name": "Angkor Land Urban Boutique",
+      "workSource": "https://angkorland.org/meetings-events/",
+      "workIndicator": "Meetings",
+      "gps": {
+        "latitude": 13.3624176,
+        "longitude": 103.854057,
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4716745923"
+      },
+      "decision": "Identité à vérifier. Angkorland Hotel mais name:en Loan SiemReap.",
+      "gpsChecked": false,
+      "recheck": "GPS historique uniquement, pas de nouvelle validation.",
+      "searchResults": []
+    },
+    {
+      "pr": 47,
+      "name": "The Grange Siem Reap",
+      "workSource": "https://www.grangesiemreap.com/",
+      "workIndicator": null,
+      "gps": null,
+      "decision": "Pas de point OSM attribuable avec certitude",
+      "gpsChecked": false,
+      "recheck": "Pas de correspondance sûre par nom. Villa Grange Phnom Penh hors cible pour The Grange Siem Reap.",
+      "searchResults": [
+        "https://grangesiemreap.com/contact-us/",
+        "https://www.grangesiemreap.com/",
+        "https://grangesiemreap.com/"
+      ]
+    },
+    {
+      "pr": 47,
+      "name": "King Rock Boutique Hotel",
+      "workSource": "https://www.kingrockresidence.com/facilities/meeting-event.html",
+      "workIndicator": "Meeting",
+      "gps": {
+        "latitude": 13.35079215,
+        "longitude": 103.85609695,
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/504916458",
+        "method": "bbox centre"
+      },
+      "decision": "Salle confirmée pour le complexe Boutique Hotel & Residence. Le bâtiment OSM désigne Hotel and SPA. Confirmer le bâtiment exact avant activation.",
+      "gpsChecked": false,
+      "recheck": "GPS historique uniquement, pas de nouvelle validation.",
+      "searchResults": []
+    },
+    {
+      "pr": 47,
+      "name": "Savada Angkor Boutique Hotel",
+      "workSource": "https://www.savadaangkor.com/",
+      "workIndicator": null,
+      "gps": null,
+      "decision": "Pas de point OSM attribuable avec certitude",
+      "gpsChecked": false,
+      "recheck": "Pas de correspondance sûre par nom. Villa Grange Phnom Penh hors cible pour The Grange Siem Reap.",
+      "searchResults": [
+        "https://www.savadaangkor.com/contact-us.html",
+        "https://www.savadaangkor.com/",
+        "https://www.booking.com/hotel/kh/savada-angkor-boutique.html"
+      ]
+    },
+    {
+      "pr": 47,
+      "name": "Palace Gate Hotel & Residence by EHM",
+      "workSource": "https://palacegateapp.com/meeting-space/",
+      "workIndicator": "Meeting",
+      "gps": {
+        "latitude": 11.5584437,
+        "longitude": 104.9315412,
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5453788624",
+        "method": "node"
+      },
+      "decision": "GPS + WORK, contrôles Radar en attente",
+      "gpsChecked": false,
+      "recheck": "GPS historique uniquement, pas de nouvelle validation.",
+      "searchResults": []
+    },
+    {
+      "pr": 47,
+      "name": "Patio Hotel & Urban Resort",
+      "workSource": "https://patio-hotel.com/facilities.php",
+      "workIndicator": "Business Center",
+      "gps": {
+        "latitude": 11.5544493,
+        "longitude": 104.92681695,
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/373415419",
+        "method": "bbox centre"
+      },
+      "decision": "GPS + WORK, contrôles Radar en attente",
+      "gpsChecked": false,
+      "recheck": "GPS historique uniquement, pas de nouvelle validation.",
+      "searchResults": []
+    },
+    {
+      "pr": 47,
+      "name": "Aquarius Hotel & Urban Resort",
+      "workSource": "https://www.aquariushotel.asia/en/home/meetingroom",
+      "workIndicator": "MEETING",
+      "gps": {
+        "latitude": 11.5594717,
+        "longitude": 104.9264786,
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4320846092",
+        "method": "node"
+      },
+      "decision": "GPS + WORK, contrôles Radar en attente",
+      "gpsChecked": false,
+      "recheck": "GPS historique uniquement, pas de nouvelle validation.",
+      "searchResults": []
+    },
+    {
+      "pr": 47,
+      "name": "Arison Hotel",
+      "workSource": "https://www.arisonhotel.com/",
+      "workIndicator": "Conference",
+      "gps": null,
+      "decision": "Pas de point OSM attribuable avec certitude",
+      "gpsChecked": false,
+      "recheck": "Pas de correspondance sûre par nom. Villa Grange Phnom Penh hors cible pour The Grange Siem Reap.",
+      "searchResults": [
+        "https://www.arisonhotel.com/contact-us/",
+        "https://www.arisonhotel.com/",
+        "https://www.arisonhotel.com/facilities/"
+      ]
+    },
+    {
+      "pr": 47,
+      "name": "HM Grand Central Hotel",
+      "workSource": "https://hmgrandcentralhotel.com/about-us/",
+      "workIndicator": "a desk",
+      "gps": {
+        "latitude": 11.5611167,
+        "longitude": 104.9227754,
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6461420628",
+        "method": "node"
+      },
+      "decision": "GPS + WORK, contrôles Radar en attente",
+      "gpsChecked": false,
+      "recheck": "GPS historique uniquement, pas de nouvelle validation.",
+      "searchResults": []
+    },
+    {
+      "pr": 47,
+      "name": "Central Mansions",
+      "workSource": "https://www.centralmansions.com/",
+      "workIndicator": "Workspace",
+      "gps": {
+        "latitude": 11.5740646,
+        "longitude": 104.9192755,
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3296461023",
+        "method": "node"
+      },
+      "decision": "GPS + WORK, contrôles Radar en attente",
+      "gpsChecked": false,
+      "recheck": "GPS historique uniquement, pas de nouvelle validation.",
+      "searchResults": []
+    },
+    {
+      "pr": 51,
+      "name": "Sinaka Angkor Hotel",
+      "workSource": "https://www.sinakaangkorhotel.com/facilities/meetings/",
+      "workIndicator": "Meetings",
+      "gps": {
+        "latitude": 13.3594774,
+        "longitude": 103.8616509,
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/2216721828",
+        "method": "node"
+      },
+      "decision": "Salle avec projecteur et Wi-Fi confirmée. Le point OSM porte le même nom mais le domaine historique Golden Dynasty correspond aussi à Hotel 20th Street. Vérifier avant activation.",
+      "gpsChecked": false,
+      "recheck": "GPS historique uniquement, pas de nouvelle validation.",
+      "searchResults": []
+    },
+    {
+      "pr": 51,
+      "name": "Royal Angkor Resort",
+      "workSource": "https://www.royalangkorresort.com/meeting-event.html",
+      "workIndicator": "Meeting",
+      "gps": {
+        "latitude": 13.3804502,
+        "longitude": 103.8297055,
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5023362512",
+        "method": "node"
+      },
+      "decision": "GPS + WORK, contrôles Radar en attente",
+      "gpsChecked": false,
+      "recheck": "GPS historique uniquement, pas de nouvelle validation.",
+      "searchResults": []
+    },
+    {
+      "pr": 51,
+      "name": "J7 Hotel",
+      "workSource": "https://www.j7hotel.com/in-house-experiences/",
+      "workIndicator": "meeting",
+      "gps": null,
+      "decision": "Pas de point OSM attribuable avec certitude",
+      "gpsChecked": false,
+      "recheck": "Pas de correspondance sûre par nom. Villa Grange Phnom Penh hors cible pour The Grange Siem Reap.",
+      "searchResults": [
+        "https://www.j7hotel.com/",
+        "https://www.northstarmeetingsgroup.com/Meeting-Event-Venues/Siem-Reap-Cambodia/Convention-Hotel/J7-Hotel-p54413200",
+        "https://krorma.com/site/wp-content/uploads/2026/02/KrormamagazineREP12.pdf#page=2"
+      ]
+    },
+    {
+      "pr": 51,
+      "name": "Angkor Howard Hotel",
+      "workSource": "https://angkorhowardhotel.com/meetings-events/",
+      "workIndicator": "Meetings",
+      "gps": {
+        "latitude": 13.3818863,
+        "longitude": 103.8241234,
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/567338359",
+        "method": "node"
+      },
+      "decision": "GPS + WORK, contrôles Radar en attente",
+      "gpsChecked": false,
+      "recheck": "GPS historique uniquement, pas de nouvelle validation.",
+      "searchResults": []
+    },
+    {
+      "pr": 51,
+      "name": "Ta Prohm Hotel",
+      "workSource": "https://www.taprohmhotel.com/facilities.html",
+      "workIndicator": "Conference",
+      "gps": {
+        "latitude": 13.35316305,
+        "longitude": 103.85423990000001,
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/222045636",
+        "method": "bbox centre"
+      },
+      "decision": "DOUBLON, voir #51",
+      "gpsChecked": false,
+      "canonicalId": "bcedbef8-c963-4b14-9130-2b1be0f2f177",
+      "recheck": "GPS historique uniquement, pas de nouvelle validation.",
+      "searchResults": []
+    },
+    {
+      "pr": 51,
+      "name": "New York Hotel Phnom Penh",
+      "workSource": "https://www.newyorkhotel.com.kh/",
+      "workIndicator": "MEETING",
+      "gps": {
+        "latitude": 11.564834300000001,
+        "longitude": 104.91956160000001,
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/404360310",
+        "method": "bbox centre"
+      },
+      "decision": "GPS + WORK, contrôles Radar en attente",
+      "gpsChecked": false,
+      "recheck": "GPS historique uniquement, pas de nouvelle validation.",
+      "searchResults": []
+    },
+    {
+      "pr": 51,
+      "name": "Wyndham Grand Phnom Penh Capital",
+      "workSource": "https://www.wyndhamgrandphnompenhcapital.com/en/meeting",
+      "workIndicator": "MEETING",
+      "gps": {
+        "latitude": 11.5832043,
+        "longitude": 104.91692230000001,
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/620755376",
+        "method": "bbox centre"
+      },
+      "decision": "GPS + WORK, contrôles Radar en attente",
+      "gpsChecked": false,
+      "recheck": "GPS historique uniquement, pas de nouvelle validation.",
+      "searchResults": []
+    },
+    {
+      "pr": 51,
+      "name": "Penh House",
+      "workSource": "https://penhhouse.asia/",
+      "workIndicator": "Meetings",
+      "gps": {
+        "latitude": 11.56033165,
+        "longitude": 104.92997735,
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/997312761",
+        "method": "bbox centre"
+      },
+      "decision": "GPS + WORK, vérifier voisin Planta avant toute activation",
+      "gpsChecked": false,
+      "recheck": "GPS historique uniquement, pas de nouvelle validation.",
+      "searchResults": []
+    },
+    {
+      "pr": 51,
+      "name": "Indra Hotel",
+      "workSource": "https://www.indrahotel.asia/",
+      "workIndicator": null,
+      "gps": null,
+      "decision": "Pas de point OSM attribuable avec certitude",
+      "gpsChecked": false,
+      "recheck": "Pas de correspondance sûre par nom. Villa Grange Phnom Penh hors cible pour The Grange Siem Reap.",
+      "searchResults": [
+        "https://www.indrahotel.asia/contact-us.html",
+        "https://www.indrahotel.asia/location.html",
+        "https://www.indrahotel.asia/"
+      ]
+    },
+    {
+      "pr": 51,
+      "name": "Ohana Phnom Penh Palace Hotel",
+      "workSource": "https://ohanahotelpp.com/meetings-and-events/",
+      "workIndicator": "meeting",
+      "gps": {
+        "latitude": 11.5695962,
+        "longitude": 104.9297234,
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/8345641793",
+        "method": "node"
+      },
+      "decision": "DOUBLON • 2026-12-31-emails-1, retiré de la proposition #51",
+      "gpsChecked": false,
+      "canonicalId": "68b90591-9a68-4da7-89af-1a6238d4e743",
+      "recheck": "GPS historique uniquement, pas de nouvelle validation.",
+      "searchResults": []
+    }
+  ],
+  "hotelNote": "20 dossiers #47/#51 non livrés. 15 géométries antérieures. Les doublons et conflits restent exclus.",
+  "acquisition": {
+    "cell": "8764a4ba3ffffff",
+    "status": "started",
+    "reason": "Revue partielle. Pas de preuve conjointe adresse, e-mail, WORK, dédoublonnage. Chaînes exclues en attente de contrôle opérateur.",
+    "objects": [
+      {
+        "name": "Café Amazon",
+        "latitude": 13.812142,
+        "longitude": 100.5488463,
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/3945975614",
+        "website": null,
+        "searchResults": [
+          "https://www.cafe-amazon.com/static-files/catalog_international_partnership.pdf#page=12",
+          "https://www.mixtchatuchak.com/shoplist/detail/52/%E0%B8%84%E0%B8%B2%E0%B9%80%E0%B8%9F%E0%B9%88%E0%B8%AD%E0%B9%80%E0%B8%A1%E0%B8%8B%E0%B8%AD%E0%B8%99"
+        ],
+        "status": "IDENTITÉ/ADRESSE À VÉRIFIER"
+      },
+      {
+        "name": "Bella Casa",
+        "latitude": 13.8025884,
+        "longitude": 100.539002,
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/4819936623",
+        "website": null,
+        "searchResults": [
+          "https://www.tripadvisor.com/Restaurant_Review-g293916-d3245786-Reviews-Bella_Casa-Bangkok.html",
+          "https://www.tripadvisor.com.sg/Restaurant_Review-g293916-d3245786-Reviews-Bella_Casa-Bangkok.html"
+        ],
+        "status": "IDENTITÉ/ADRESSE À VÉRIFIER"
+      },
+      {
+        "name": "Ta Mai Restaurant",
+        "latitude": 13.8100051,
+        "longitude": 100.5341284,
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/6032488085",
+        "website": null,
+        "searchResults": [
+          "https://bangkok.biz/business/taamjai-cafe",
+          "https://www.mixtchatuchak.com/shoplist/detail/599/ML5Cafe%26Coffee"
+        ],
+        "status": "IDENTITÉ/ADRESSE À VÉRIFIER"
+      },
+      {
+        "name": "Garlic",
+        "latitude": 13.8169651,
+        "longitude": 100.537112,
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/7417168286",
+        "website": null,
+        "searchResults": [
+          "https://www.tripadvisor.com/Restaurant_Review-g293916-d24871619-Reviews-Kaarom_Specialty_Coffee-Bangkok.html",
+          "https://www.tripadvisor.com.my/Restaurant_Review-g293916-d24871619-Reviews-Kaarom_Specialty_Coffee-Bangkok.html"
+        ],
+        "status": "IDENTITÉ/ADRESSE À VÉRIFIER"
+      },
+      {
+        "name": "GOJIRO RAMEN",
+        "latitude": 13.8063038,
+        "longitude": 100.5313304,
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/10548654109",
+        "website": "https://web.facebook.com/gojiroramen",
+        "searchResults": [
+          "https://www.wongnai.com/restaurants/2097101WA-gojiro-ramen-%E0%B9%82%E0%B8%81%E0%B8%88%E0%B8%B4%E0%B9%82%E0%B8%A3%E0%B9%88-%E0%B8%A3%E0%B8%B2%E0%B9%80%E0%B8%A1%E0%B9%87%E0%B8%87-gojiro-ramen",
+          "https://www.openrice.com/th/bangkok/restaurants?districtId=19005&tabIndex=2"
+        ],
+        "status": "IDENTITÉ/ADRESSE À VÉRIFIER"
+      },
+      {
+        "name": "หัวโค้ง คาเฟ่",
+        "latitude": 13.803258,
+        "longitude": 100.5391261,
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/10836313202",
+        "website": null,
+        "searchResults": [
+          "https://bkkbrew.com/shop/old-hand-specialty-coffee-lat-phrao",
+          "https://bkkbrew.com/shop/selah-coffee-co-phahon-yothin"
+        ],
+        "status": "IDENTITÉ/ADRESSE À VÉRIFIER"
+      },
+      {
+        "name": "Café Amazon",
+        "latitude": 13.8244933,
+        "longitude": 100.5375062,
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/11094174706",
+        "website": null,
+        "searchResults": [
+          "https://www.cafe-amazon.com/static-files/catalog_international_partnership.pdf#page=12",
+          "https://www.mixtchatuchak.com/shoplist/detail/52/%E0%B8%84%E0%B8%B2%E0%B9%80%E0%B8%9F%E0%B9%88%E0%B8%AD%E0%B9%80%E0%B8%A1%E0%B8%8B%E0%B8%AD%E0%B8%99"
+        ],
+        "status": "IDENTITÉ/ADRESSE À VÉRIFIER"
+      },
+      {
+        "name": "Mahasan Cafe",
+        "latitude": 13.8056956,
+        "longitude": 100.5420237,
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12179474932",
+        "website": null,
+        "searchResults": [
+          "https://mahasan.co.th/en/contact/",
+          "https://mahasan.co.th/en/"
+        ],
+        "status": "IDENTITÉ/ADRESSE À VÉRIFIER"
+      },
+      {
+        "name": "Yap Cafe",
+        "latitude": 13.805663,
+        "longitude": 100.5421148,
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12179474933",
+        "website": null,
+        "searchResults": [
+          "https://www.trip.com/restaurant/thailand/bangkok/detail/yap-cafe-136324914/",
+          "https://restaurantguru.com/YAP-Cafe-Bangkok"
+        ],
+        "status": "IDENTITÉ/ADRESSE À VÉRIFIER"
+      },
+      {
+        "name": "Café Amazon",
+        "latitude": 13.818263,
+        "longitude": 100.5354511,
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12609751514",
+        "website": null,
+        "searchResults": [
+          "https://www.cafe-amazon.com/static-files/catalog_international_partnership.pdf#page=12",
+          "https://www.mixtchatuchak.com/shoplist/detail/52/%E0%B8%84%E0%B8%B2%E0%B9%80%E0%B8%9F%E0%B9%88%E0%B8%AD%E0%B9%80%E0%B8%A1%E0%B8%8B%E0%B8%AD%E0%B8%99"
+        ],
+        "status": "IDENTITÉ/ADRESSE À VÉRIFIER"
+      },
+      {
+        "name": "Pizza Hut",
+        "latitude": 13.8074568,
+        "longitude": 100.530747,
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12889024161",
+        "website": "https://www.pizzahut.co.th/",
+        "searchResults": [],
+        "status": "IDENTITÉ/ADRESSE À VÉRIFIER"
+      },
+      {
+        "name": "Café Amazon",
+        "latitude": 13.8086691,
+        "longitude": 100.5485755,
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13347727948",
+        "website": null,
+        "searchResults": [
+          "https://www.cafe-amazon.com/static-files/catalog_international_partnership.pdf#page=12",
+          "https://www.mixtchatuchak.com/shoplist/detail/52/%E0%B8%84%E0%B8%B2%E0%B9%80%E0%B8%9F%E0%B9%88%E0%B8%AD%E0%B9%80%E0%B8%A1%E0%B8%8B%E0%B8%AD%E0%B8%99"
+        ],
+        "status": "IDENTITÉ/ADRESSE À VÉRIFIER"
+      },
+      {
+        "name": "Starbucks",
+        "latitude": 13.8060622,
+        "longitude": 100.5376773,
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/14083699761",
+        "website": null,
+        "searchResults": [],
+        "status": "IDENTITÉ/ADRESSE À VÉRIFIER"
+      },
+      {
+        "name": "Café Amazon",
+        "latitude": 13.8051495,
+        "longitude": 100.5374327,
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/14083699762",
+        "website": null,
+        "searchResults": [
+          "https://www.cafe-amazon.com/static-files/catalog_international_partnership.pdf#page=12",
+          "https://www.mixtchatuchak.com/shoplist/detail/52/%E0%B8%84%E0%B8%B2%E0%B9%80%E0%B8%9F%E0%B9%88%E0%B8%AD%E0%B9%80%E0%B8%A1%E0%B8%8B%E0%B8%AD%E0%B8%99"
+        ],
+        "status": "IDENTITÉ/ADRESSE À VÉRIFIER"
+      }
+    ]
+  },
+  "newImports": 0,
+  "updatesInRadar": 0,
+  "rollback": "Revert des commits du 02/01 de suivi #65 jusqu’au previousHead. Index et main inchangés."
+}

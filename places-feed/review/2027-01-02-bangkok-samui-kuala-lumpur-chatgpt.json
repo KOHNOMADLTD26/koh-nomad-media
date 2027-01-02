@@ -1,0 +1,797 @@
+{
+  "version": 1,
+  "command": "social_saved_sync",
+  "requestedBy": "ChatGPT",
+  "generatedAt": "2027-01-02T07:22:40.387Z",
+  "items": [
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.madein.city/bangkok/en/places/la-mesa-coffee-co-jb9t5i6t0dl3948w66exldhy/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "La Mesa Coffee Co. and COspace",
+        "aliases": [
+          "La Mesa COspace"
+        ],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bang Na",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "7/2 Soi Sophon (Sukhumvit 68), Bang Na, Bangkok 10260",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.lamesacoffee.com/pages/about-us",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.lamesacoffee.com/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "The operator confirms free Wi-Fi and a dedicated upstairs coworking area; verify day access.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.thaithurkic.com/blue-dye-cafe-094-156-6166",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Blue Dye Cafe Bang Na",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bang Na",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "20 Soi Wachirathammasathit 6, Bang Na Tai, Bangkok 10260",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://bangkok.biz/business/blue-dye-cafe",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Directory describes Wi-Fi and plugs, limited seats; no assumption of long sessions.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://punnawithi.com/places/alcove-cafe-udom-suk",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Alcove Cafe Udom Suk",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Bang Na",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "51/8 Udomsuk Road, Bang Na, Bangkok 10260",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://thesmartlocal.co.th/alcove-cafe-udom-suk/",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "A guide describes work seating, outlets and air conditioning; verify current opening and capacity.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.wongnai.com/restaurants/420180an-%E0%B8%81%E0%B8%B2%E0%B9%81%E0%B8%9F%E0%B8%A5%E0%B8%B2%E0%B8%A7-%E0%B8%9A%E0%B8%B2%E0%B8%A2-toms-and-tact",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Toms and Tact Kaffee",
+        "aliases": [
+          "Tac a cup",
+          "Cafe Laow by Toms and Tact"
+        ],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Lat Phrao",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "2 Soi Lat Phrao Wang Hin 24, Lat Phrao, Bangkok 10230",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://bangkokgotme.com/venues/toms-and-tact-kaffee",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Free Wi-Fi and outdoor tables reported, indoor space limited.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.wongnai.com/restaurants/hariocafebkk",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Hario Cafe Bangkok Chokchai 4",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Lat Phrao",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "291 Chok Chai 4 Road, Lat Phrao, Bangkok 10230",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://tapmap.net/en/p/hario-cafe-bangkok-chokchai-4-s-sf4j4k",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Guide describes laptop seating; different branch from Sukhumvit 33. Wi-Fi and sockets unconfirmed.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.wongnai.com/restaurants/983174eL-black-diamond-cafe",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Black Diamond Cafe",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Lat Phrao",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "538/1 Sukhonthasawat Road, Lat Phrao, Bangkok 10230",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://blackdiamondcafe.gotoeat.net/",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Local review describes a work meetup and directory identifies spacious seating; confirm sockets and Wi-Fi.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://restaurantguru.com/Cafe-Smallhours-Bangkok",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Cafe Smallhours",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Wang Thonglang",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "262 Lat Phrao 87, Khlong Chaokhun Sing, Wang Thonglang, Bangkok 10310",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://bangkokgotme.com/venues/cafe-smallhours",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Work guide reports free Wi-Fi and students working on laptops; confirm seating availability.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Bangkok",
+        "url": "https://www.foodyas.com/TH/Bangkok/110776120792974/Masonia-Tree-%26-Coffee-Cafe",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Masonia Tree & Coffee Cafe",
+        "aliases": [],
+        "city": "Bangkok",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Thon Buri",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "1114 Thoet Thai 26, Talat Phlu, Thon Buri, Bangkok 10140",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://remoto.cafe/venues/masonia-tree-coffee-cafe",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Reviews describe quiet laptop work and Wi-Fi; verify present conditions.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://samui-map.info/listing/wave-of-samui/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Wave of Samui Cafe",
+        "aliases": [],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Nathon",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "310/2, Thesaban Nakhon Ko Samui, Ang Thong, Koh Samui, Surat Thani 84140",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://wanderlog.com/place/details/16299155/wave-of-samui",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Visitor reports repeat laptop work, indoor seating; confirm Wi-Fi and outlets.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://www.myguidekohsamui.com/shopping/coucou",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "COUCOU",
+        "aliases": [],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Taling Ngam",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "143/3, Tambon Taling Ngam, Koh Samui, Surat Thani 84140",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://kohsamuieats.com/venues/coucou-e6cd575ed/",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Review analysis mentions laptop work; exact connectivity, sockets and policies unconfirmed.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Koh Samui",
+        "url": "https://samui-map.info/listing/a-slow-bar-just-another-coffee/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "A Slow Bar: Just Another Coffee",
+        "aliases": [],
+        "city": "Koh Samui",
+        "country": "Thailand",
+        "timezone": "Asia/Bangkok",
+        "area": "Chaweng",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Khao Hua Jook Road, Bo Put, Koh Samui, Surat Thani 84320",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://www.samuibeachclub.com/venues/a-slow-bar-just-another-coffee",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Quiet working stop identified in local guide; small shop, verify power outlets.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://worldcafemap.com/en/malaysia/setapak/near/taman-setapak-ria",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Garasi Cafe",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Setapak",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "71-G, Block D, KL Traders Square, Jalan Gombak, Setapak, Kuala Lumpur 53000",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://workcafe.my/kuala-lumpur/setapak/",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Review compilation describes good Wi-Fi and quiet; opening-hours uncertainty.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://worldcafemap.com/en/malaysia/setapak/near/taman-setapak-ria",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "MEW HAUS COFFEE BAR",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Setapak",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "1st Floor above Silver Cut, 5-1 Jalan Prima Setapak 3, off Jalan Genting Kelang, Setapak, Kuala Lumpur 53300",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://workcafe.my/kuala-lumpur/setapak/",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Included in work café guide; quiet setting reported, Wi-Fi and sockets unconfirmed.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://jomyumcha.com/cafes/hattori-the-book-cafe-klts-setapak",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Hattori The Book Cafe KLTS Setapak",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Setapak",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "No. 16, KL Traders Square, Setapak, Kuala Lumpur 53000",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://workcafe.my/kuala-lumpur/setapak/",
+        "coordinatesSourceUrl": null,
+        "website": "https://hattorithebookcafe.com/en/branches/setapak",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Reviews describe extended work sessions and outlets; no Wi-Fi reported, check unit and bring mobile data.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://jomyumcha.com/cafes/hattori-the-book-cafe-sentul",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Hattori The Book Cafe Sentul",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Sentul",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "G-23A Maxim Citylights, Jalan Sentul Pasar, Taman Pelangi, Kuala Lumpur 51000",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://hattorithebookcafe.com/en/branches/sentul",
+        "coordinatesSourceUrl": null,
+        "website": "https://hattorithebookcafe.com/en/branches/sentul",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Operator lists Wi-Fi, power sockets and rentable meeting room.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://bayangcoffee.com/our-outlets/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Bayang Coffee Sentul Point",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Sentul",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "AG-17 No. 8 Sentul Point, Jalan Sentul Pasar, Kuala Lumpur 51000",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://workcafe.my/kuala-lumpur/",
+        "coordinatesSourceUrl": null,
+        "website": "https://bayangcoffee.com/our-outlets/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Operator lists outlet; review guide reports sockets and Wi-Fi. Different location from TTDI and Tun Razak.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.todaysbydalton.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Today's by Dalton D7 Sentul",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Sentul",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "D7, Jalan Sentul, Sentul, Kuala Lumpur 51000",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://workcafe.my/kuala-lumpur/sentul/",
+        "coordinatesSourceUrl": null,
+        "website": "https://www.todaysbydalton.com/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Operator confirms cafe; work guide reports quiet but seating limited and Wi-Fi unconfirmed.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://zuscoffee.com/2024/12/06/zus-coffee-lsh33-sentul/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "ZUS Coffee LSH33 Sentul",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Sentul",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "G-11, Laman Seri Harmoni (LSH33), 3 Jalan Batu Muda Tambahan 3, Sentul, Kuala Lumpur 51100",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://workcafe.my/kuala-lumpur/sentul/",
+        "coordinatesSourceUrl": null,
+        "website": "https://zuscoffee.com/2024/12/06/zus-coffee-lsh33-sentul/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Work guide reports good Wi-Fi and quiet; official branch exact address.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://zuscoffee.com/2022/06/16/sentul-point/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "ZUS Coffee Sentul Point Suites Apartment",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Sentul",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "BC-G-08 Sentul Point Suite Apartments, Jalan Sentul Pasar, Sentul, Kuala Lumpur 51000",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://workcafe.my/kuala-lumpur/sentul/",
+        "coordinatesSourceUrl": null,
+        "website": "https://zuscoffee.com/2022/06/16/sentul-point/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Work guide reports sockets, quiet; Wi-Fi unconfirmed.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://zuscoffee.com/2024/10/07/zus-coffee-wangsa-walk-mall/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "ZUS Coffee Wangsa Walk Mall",
+        "aliases": [
+          "ZUS Coffee Sunway Wangsa Mall"
+        ],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Wangsa Maju",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "GL-03A, FL-03A, GL-05, FL-05, BL-03A, BL-05 Wangsa Walk Mall, Wangsa Permai, Kuala Lumpur 53300",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://workcafe.my/kuala-lumpur/wangsa-maju/",
+        "coordinatesSourceUrl": null,
+        "website": "https://zuscoffee.com/2024/10/07/zus-coffee-wangsa-walk-mall/",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Work guide reports sockets and quiet; check whether mall seating remains available.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://carimakanhalal.com/restoran/zus-coffee-danau-kota-suite-zuspresso-m-sdn-bhd-comp-20210622-202530",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "ZUS Coffee Danau Kota Suite",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Setapak",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Lot 1-3 Danau Kota Komesial, No. 1 Jalan 6A/6, Taman Setapak Indah, Kuala Lumpur 53300",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://workcafe.my/kuala-lumpur/setapak/",
+        "coordinatesSourceUrl": null,
+        "website": "https://shop.zuscoffee.com/pages/zus-ngupi-gifting-box-available-outlet-list",
+        "email": null,
+        "officialInstagram": null,
+        "description": "Work guide reports good Wi-Fi and quiet; operator outlet-list confirms branch.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.therakyatpost.com/trpbm/makan-makan/2024/08/15/yellow-brick-road-monet-serta-7-lagi-lokasi-sekitar-kl-selangor-untuk-penuhi-keinginan-tiramisu-anda/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "118 Grinder",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Wangsa Maju",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "65 Ground Floor, Jalan Wangsa Delima 5, Pusat Bandar Wangsa Maju, Kuala Lumpur 53300",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://workcafe.my/kuala-lumpur/wangsa-maju/",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Work guide reports quiet, and a reviewer was asked to reorder after five hours. Check connectivity.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://worldcafemap.com/en/malaysia/wangsa-maju",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "BLVCK+ Wangsa Maju",
+        "aliases": [
+          "Blvck Plus"
+        ],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Wangsa Maju",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "G-15 Sunway Avila Avenue, Taman Sri Rampai, Wangsa Maju, Kuala Lumpur 53300",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://workcafe.my/kuala-lumpur/wangsa-maju/",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Work guide includes it as a quiet work or study lead; Wi-Fi, plugs unconfirmed.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://worldcafemap.com/en/malaysia/wangsa-maju",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Penganan & Kopi",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Wangsa Maju",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "G-01 Residensi Fera, Jalan 34/26, Wangsa Maju, Kuala Lumpur 53300",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://workcafe.my/kuala-lumpur/wangsa-maju/",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Work guide reports quiet setting; verify outlets and Wi-Fi.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://worldcafemap.com/en/malaysia/wangsa-maju/new",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Twelve O Two Coffee",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Wangsa Maju",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "3-1 Seksyen 5, Jalan Wangsa Delima 2A, Wangsa Maju, Kuala Lumpur 53300",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://workcafe.my/kuala-lumpur/wangsa-maju/",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Listed in the work guide as quiet; Wi-Fi and sockets unconfirmed.",
+        "confidence": "MEDIUM"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Kuala Lumpur",
+        "url": "https://www.waze.com/live-map/directions/my/wilayah-persekutuan-kuala-lumpur/kuala-lumpur/ebony-and-ivory-coffee?to=place.ChIJ89TYsM81zDERvfOpmHOYbOA",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Ebony & Ivory Coffee",
+        "aliases": [],
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "timezone": "Asia/Kuala_Lumpur",
+        "area": "Cheras",
+        "category": "cafe",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "4A Block P/E, Taman Cheras, Kuala Lumpur 56100",
+        "latitude": null,
+        "longitude": null,
+        "verificationUrl": "https://jomyumcha.com/blog/laptop-friendly-cafes-kl-remote-work",
+        "coordinatesSourceUrl": null,
+        "website": null,
+        "email": null,
+        "officialInstagram": null,
+        "description": "Work guide reports Wi-Fi and workspace suitability; check sockets.",
+        "confidence": "MEDIUM"
+      }
+    }
+  ]
+}

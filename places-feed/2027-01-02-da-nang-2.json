@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "command": "social_saved_sync",
+  "requestedBy": "Founder",
+  "generatedAt": "2027-01-02T02:40:00.000Z",
+  "items": [
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Da Nang",
+        "url": "https://acecoworking.vn",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "ACE Coworking",
+        "aliases": [],
+        "city": "Da Nang",
+        "country": "Vietnam",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "area": "Bac My An",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "12 Tran Van Du, Bac My An, Ngu Hanh Son, Da Nang",
+        "latitude": 16.0404339,
+        "longitude": 108.2429068,
+        "verificationUrl": "https://acecoworking.vn",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13294206501",
+        "website": "https://acecoworking.vn",
+        "officialInstagram": "https://www.instagram.com/ace_coworking",
+        "email": null,
+        "description": "Coworking near the beach with a weekday 4pm tea break for members.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Da Nang",
+        "url": "https://enostaspace.com/co-working/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Enosta Space",
+        "aliases": [],
+        "city": "Da Nang",
+        "country": "Vietnam",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "area": "Son Tra",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "16-18 An Nhon 3, Son Tra, Da Nang",
+        "latitude": 16.0693218,
+        "longitude": 108.2338885,
+        "verificationUrl": "https://enostaspace.com/co-working/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/10753363505",
+        "website": "https://enostaspace.com/co-working/",
+        "officialInstagram": "https://www.instagram.com/enosta.space/",
+        "email": null,
+        "description": "Coworking, offices, café and event space (formerly Enouvo Space), Mon-Sat.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Da Nang",
+        "url": "https://circo.co/en/locations/circo-da-nang-city-centre",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "cirCO Da Nang City Centre",
+        "aliases": [],
+        "city": "Da Nang",
+        "country": "Vietnam",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "area": "Hai Chau",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "30th floor, Crowne Plaza, 17 Quang Trung, Hai Chau, Da Nang",
+        "latitude": 16.0748404,
+        "longitude": 108.2218384,
+        "verificationUrl": "https://circo.co/en/locations/circo-da-nang-city-centre",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1472741992",
+        "website": "https://circo.co/en/locations/circo-da-nang-city-centre",
+        "officialInstagram": "https://www.instagram.com/circo.co/",
+        "email": "info@circo.co",
+        "description": "Premium coworking on the 30th floor with city and river views in central Da Nang.",
+        "confidence": "HIGH"
+      }
+    }
+  ]
+}

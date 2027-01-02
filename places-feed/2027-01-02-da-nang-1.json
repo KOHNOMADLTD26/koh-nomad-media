@@ -1,0 +1,671 @@
+{
+  "version": 1,
+  "command": "social_saved_sync",
+  "requestedBy": "Founder",
+  "generatedAt": "2027-01-02T02:35:00.000Z",
+  "items": [
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Da Nang",
+        "url": "https://brillianthotel.vn",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Brilliant Hotel Da Nang",
+        "aliases": [
+          "Brilliant Hotel"
+        ],
+        "city": "Da Nang",
+        "country": "Vietnam",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "area": "Hai Chau",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "162 Bach Dang, Hai Chau, Da Nang",
+        "latitude": 16.0666727,
+        "longitude": 108.2247119,
+        "verificationUrl": "https://brillianthotel.vn",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/2987527833",
+        "website": "https://brillianthotel.vn",
+        "officialInstagram": null,
+        "email": "info@brillianthotel.vn",
+        "description": "Riverside hotel on Bach Dang Street in Hai Chau.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Da Nang",
+        "url": "https://dananggoldenbay.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Wyndham Danang Golden Bay",
+        "aliases": [
+          "Danang Golden Bay"
+        ],
+        "city": "Da Nang",
+        "country": "Vietnam",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "area": "Son Tra",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "01 Le Van Duyet, Son Tra, Da Nang",
+        "latitude": 16.0980621,
+        "longitude": 108.2243797,
+        "verificationUrl": "https://dananggoldenbay.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/12816183324",
+        "website": "https://dananggoldenbay.com/",
+        "officialInstagram": null,
+        "email": "info@dananggoldenbay.com",
+        "description": "Hotel on Le Van Duyet Street in Son Tra.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Da Nang",
+        "url": "https://v-hotel.com.vn/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "V-Hotel Da Nang Beach",
+        "aliases": [
+          "V-Hotel"
+        ],
+        "city": "Da Nang",
+        "country": "Vietnam",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "area": "Ngu Hanh Son",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "510 Vo Nguyen Giap, Khue My, Ngu Hanh Son, Da Nang",
+        "latitude": 16.0378297,
+        "longitude": 108.2502389,
+        "verificationUrl": "https://v-hotel.com.vn/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/13426851201",
+        "website": "https://v-hotel.com.vn/",
+        "officialInstagram": null,
+        "email": "info@v-hotel.vn",
+        "description": "Hotel on the Vo Nguyen Giap beach road.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Da Nang",
+        "url": "https://furamavietnam.com",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Furama Resort Danang",
+        "aliases": [
+          "Furama Resort"
+        ],
+        "city": "Da Nang",
+        "country": "Vietnam",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "area": "Ngu Hanh Son",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "103-105 Vo Nguyen Giap, Ngu Hanh Son, Da Nang",
+        "latitude": 16.0397489,
+        "longitude": 108.2513386,
+        "verificationUrl": "https://furamavietnam.com",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/485212452",
+        "website": "https://furamavietnam.com",
+        "officialInstagram": null,
+        "email": "reservation@furamavietnam.com",
+        "description": "Beach resort on Vo Nguyen Giap.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Da Nang",
+        "url": "https://www.pullman-danang.com",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Pullman Danang Beach Resort",
+        "aliases": [
+          "Pullman Beach Resort"
+        ],
+        "city": "Da Nang",
+        "country": "Vietnam",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "area": "Ngu Hanh Son",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "101 Vo Nguyen Giap, Ngu Hanh Son, Da Nang",
+        "latitude": 16.0403077,
+        "longitude": 108.2501359,
+        "verificationUrl": "https://www.pullman-danang.com",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/118614290",
+        "website": "https://www.pullman-danang.com",
+        "officialInstagram": null,
+        "email": "h8838@accor.com",
+        "description": "Beach resort on Vo Nguyen Giap.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Da Nang",
+        "url": "https://yarraoceansuitesdanang.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Yarra Ocean Suites Danang",
+        "aliases": [],
+        "city": "Da Nang",
+        "country": "Vietnam",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "area": "Ngu Hanh Son",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "304 Vo Nguyen Giap, Ngu Hanh Son, Da Nang",
+        "latitude": 16.0489671,
+        "longitude": 108.2486727,
+        "verificationUrl": "https://yarraoceansuitesdanang.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/630836302",
+        "website": "https://yarraoceansuitesdanang.com/",
+        "officialInstagram": null,
+        "email": "info@yarraoceansuitesdanang.com",
+        "description": "Suites on the Vo Nguyen Giap beach road.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Da Nang",
+        "url": "https://grandtouranehotel.com",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Grand Tourane Hotel Danang",
+        "aliases": [
+          "Grand Tourane Hotel"
+        ],
+        "city": "Da Nang",
+        "country": "Vietnam",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "area": "My Khe",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "252 Vo Nguyen Giap, An Hai, Da Nang",
+        "latitude": 16.0617123,
+        "longitude": 108.2459032,
+        "verificationUrl": "https://grandtouranehotel.com",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/630840063",
+        "website": "https://grandtouranehotel.com",
+        "officialInstagram": null,
+        "email": "reservations@grandtouranehotel.com",
+        "description": "Hotel on the Vo Nguyen Giap beach road.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Da Nang",
+        "url": "https://balconahotel.com",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Balcona Hotel Danang",
+        "aliases": [
+          "Balcona Hotel"
+        ],
+        "city": "Da Nang",
+        "country": "Vietnam",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "area": "Ngu Hanh Son",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "288 Vo Nguyen Giap, My An, Ngu Hanh Son, Da Nang",
+        "latitude": 16.0515496,
+        "longitude": 108.2479741,
+        "verificationUrl": "https://balconahotel.com",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/699752877",
+        "website": "https://balconahotel.com",
+        "officialInstagram": null,
+        "email": "info@balconahotel.com",
+        "description": "Hotel on the Vo Nguyen Giap beach road.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Da Nang",
+        "url": "https://paracelbeachhotel.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Paracel Beach Hotel",
+        "aliases": [
+          "Paracel Hotel"
+        ],
+        "city": "Da Nang",
+        "country": "Vietnam",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "area": "My Khe",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "204 Vo Nguyen Giap, Phuoc My, Son Tra, Da Nang",
+        "latitude": 16.0684265,
+        "longitude": 108.2447418,
+        "verificationUrl": "https://paracelbeachhotel.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/693395849",
+        "website": "https://paracelbeachhotel.com/",
+        "officialInstagram": null,
+        "email": "sm@paracelbeachhotel.com",
+        "description": "Hotel on the Vo Nguyen Giap beach road.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Da Nang",
+        "url": "https://www.sekonghoteldanang.com",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Sekong Hotel Da Nang Beach",
+        "aliases": [
+          "Sekong Hotel"
+        ],
+        "city": "Da Nang",
+        "country": "Vietnam",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "area": "My Khe",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "160 Vo Nguyen Giap, Phuoc My, Son Tra, Da Nang",
+        "latitude": 16.0747438,
+        "longitude": 108.2446356,
+        "verificationUrl": "https://www.sekonghoteldanang.com",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/693395848",
+        "website": "https://www.sekonghoteldanang.com",
+        "officialInstagram": null,
+        "email": "sm@sekonghoteldanang.com",
+        "description": "Hotel on the Vo Nguyen Giap beach road.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Da Nang",
+        "url": "https://luxurydanang.muongthanh.com",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Muong Thanh Luxury Da Nang",
+        "aliases": [
+          "Mường Thanh Luxury Đà Nẵng"
+        ],
+        "city": "Da Nang",
+        "country": "Vietnam",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "area": "Ngu Hanh Son",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "270 Vo Nguyen Giap, Ngu Hanh Son, Da Nang",
+        "latitude": 16.0537171,
+        "longitude": 108.2473364,
+        "verificationUrl": "https://luxurydanang.muongthanh.com",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/693059133",
+        "website": "https://luxurydanang.muongthanh.com",
+        "officialInstagram": null,
+        "email": "info@luxurydanang.muongthanh.com",
+        "description": "Hotel on the Vo Nguyen Giap beach road.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Da Nang",
+        "url": "https://theoceanvillas.com.vn",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "The Ocean Villas Da Nang",
+        "aliases": [
+          "The Ocean Resort",
+          "Ocean Villas Resort Danang"
+        ],
+        "city": "Da Nang",
+        "country": "Vietnam",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "area": "Ngu Hanh Son",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Truong Sa Street, Ngu Hanh Son, Da Nang",
+        "latitude": 15.9759951,
+        "longitude": 108.2813459,
+        "verificationUrl": "https://theoceanvillas.com.vn",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/549190143",
+        "website": "https://theoceanvillas.com.vn",
+        "officialInstagram": null,
+        "email": "reservations@theoceanvillas.com.vn",
+        "description": "Villa resort on Truong Sa Street.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Da Nang",
+        "url": "https://g8luxury.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "G8 Luxury Hotel & Spa Da Nang",
+        "aliases": [
+          "G8 Luxury"
+        ],
+        "city": "Da Nang",
+        "country": "Vietnam",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "area": "Hai Chau",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "59 Le Duan, Hai Chau, Da Nang",
+        "latitude": 16.0707617,
+        "longitude": 108.2172574,
+        "verificationUrl": "https://g8luxury.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1331399604",
+        "website": "https://g8luxury.com/",
+        "officialInstagram": null,
+        "email": "dmg1@g8group.vn",
+        "description": "Hotel on Le Duan Street in Hai Chau.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Da Nang",
+        "url": "https://seponblue.com/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Sepon Blue Hotel",
+        "aliases": [],
+        "city": "Da Nang",
+        "country": "Vietnam",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "area": "Son Tra",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "157-159 Vo Van Kiet, Son Tra, Da Nang",
+        "latitude": 16.061807,
+        "longitude": 108.2378752,
+        "verificationUrl": "https://seponblue.com/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/5950397485",
+        "website": "https://seponblue.com/",
+        "officialInstagram": null,
+        "email": "sales@seponblue.com",
+        "description": "Hotel on Vo Van Kiet Street.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Da Nang",
+        "url": "https://dlghoteldanang.com",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "DLG Hotel Danang",
+        "aliases": [
+          "DLG Hotel"
+        ],
+        "city": "Da Nang",
+        "country": "Vietnam",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "area": "My Khe",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "258 Vo Nguyen Giap, An Hai, Da Nang",
+        "latitude": 16.0579365,
+        "longitude": 108.2461526,
+        "verificationUrl": "https://dlghoteldanang.com",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/693369267",
+        "website": "https://dlghoteldanang.com",
+        "officialInstagram": null,
+        "email": "info@dlghoteldanang.com",
+        "description": "Hotel on the Vo Nguyen Giap beach road.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Da Nang",
+        "url": "https://sunnyoceanhotel.com",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Sunny Ocean Hotel & Spa",
+        "aliases": [
+          "Sunny Ocean Hotel"
+        ],
+        "city": "Da Nang",
+        "country": "Vietnam",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "area": "My An",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "90-94 Tran Bach Dang, My An, Ngu Hanh Son, Da Nang",
+        "latitude": 16.0552292,
+        "longitude": 108.2457543,
+        "verificationUrl": "https://sunnyoceanhotel.com",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1314684508",
+        "website": "https://sunnyoceanhotel.com",
+        "officialInstagram": null,
+        "email": "info@sunnyoceanhotel.com",
+        "description": "Hotel on Tran Bach Dang Street in My An.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Da Nang",
+        "url": "https://rosamiahotel.com",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Rosamia Da Nang Hotel",
+        "aliases": [
+          "Rosamia Hotel"
+        ],
+        "city": "Da Nang",
+        "country": "Vietnam",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "area": "Ngu Hanh Son",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "282 Vo Nguyen Giap, Ngu Hanh Son, Da Nang",
+        "latitude": 16.0526467,
+        "longitude": 108.2476882,
+        "verificationUrl": "https://rosamiahotel.com",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/693058158",
+        "website": "https://rosamiahotel.com",
+        "officialInstagram": null,
+        "email": "info@rosamiahotel.com",
+        "description": "Hotel on the Vo Nguyen Giap beach road.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Da Nang",
+        "url": "https://edendananghotel.com",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Eden Ocean View Hotel Da Nang",
+        "aliases": [
+          "Eden Hotel"
+        ],
+        "city": "Da Nang",
+        "country": "Vietnam",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "area": "Ngu Hanh Son",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "294 Vo Nguyen Giap, My An, Ngu Hanh Son, Da Nang",
+        "latitude": 16.0509701,
+        "longitude": 108.2481284,
+        "verificationUrl": "https://edendananghotel.com",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/699752876",
+        "website": "https://edendananghotel.com",
+        "officialInstagram": null,
+        "email": "infodn@edenhotel.com.vn",
+        "description": "Hotel on the Vo Nguyen Giap beach road.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Da Nang",
+        "url": "https://tmshotel.vn/",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "TMS Hotel Da Nang Beach",
+        "aliases": [],
+        "city": "Da Nang",
+        "country": "Vietnam",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "area": "Ngu Hanh Son",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "292 Vo Nguyen Giap, Da Nang",
+        "latitude": 16.051152,
+        "longitude": 108.2480701,
+        "verificationUrl": "https://tmshotel.vn/",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1181331955",
+        "website": "https://tmshotel.vn/",
+        "officialInstagram": null,
+        "email": "info@tmshotel.vn",
+        "description": "Hotel on the Vo Nguyen Giap beach road.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Da Nang",
+        "url": "https://www.radissonhotels.com/vi-vn/hotels/radisson-red-danang/contact",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Radisson RED Danang",
+        "aliases": [],
+        "city": "Da Nang",
+        "country": "Vietnam",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "area": "Son Tra",
+        "category": "hotel",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "Le Boi Street, Son Tra, Da Nang",
+        "latitude": 16.0808774,
+        "longitude": 108.246766,
+        "verificationUrl": "https://www.radissonhotels.com/vi-vn/hotels/radisson-red-danang/contact",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/way/1279557693",
+        "website": "https://www.radissonhotels.com/en-us/hotels/radisson-red-danang",
+        "officialInstagram": null,
+        "email": "info.danang@radissonred.com",
+        "description": "Hotel in Son Tra, close to the beach.",
+        "confidence": "HIGH"
+      }
+    },
+    {
+      "source": {
+        "platform": "other",
+        "collection": "Da Nang",
+        "url": "https://tiktak.com.vn",
+        "creator": null,
+        "postKind": "OTHER"
+      },
+      "candidate": {
+        "name": "Tiktak 6 Coworking",
+        "aliases": [],
+        "city": "Da Nang",
+        "country": "Vietnam",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "area": "Hai Chau",
+        "category": "coworking",
+        "mode": "WORK",
+        "track": "discovery",
+        "address": "21/4 Le Hong Phong, Hai Chau, Da Nang",
+        "latitude": 16.0635188,
+        "longitude": 108.2216269,
+        "verificationUrl": "https://tiktak.com.vn",
+        "coordinatesSourceUrl": "https://www.openstreetmap.org/node/14348993402",
+        "website": "https://tiktak.com.vn",
+        "officialInstagram": null,
+        "email": "booking@tiktak.com.vn",
+        "description": "Small Tiktak coworking space in central Hai Chau.",
+        "confidence": "HIGH"
+      }
+    }
+  ]
+}

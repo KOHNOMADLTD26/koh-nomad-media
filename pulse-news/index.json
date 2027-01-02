@@ -2,6 +2,97 @@
   "updated": "2027-01-01T05:44:53Z",
   "articles": [
     {
+      "slug": "news-2027-01-03-da-nang-next-destination",
+      "published": "2027-01-03",
+      "reviewed": "2 January 2027",
+      "title": "Da Nang is our next destination: what to know before March",
+      "description": "KOH NOMAD flies to Da Nang, Vietnam, on 12 March 2027. Weather, flights, e-visa and four places to open a laptop.",
+      "intro": "After two months in Phnom Penh, the next line on our departures board says DAD. Here is why, and what to check before you come.",
+      "image": "https://images.pexels.com/photos/34035463/pexels-photo-34035463.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "sections": [
+        {
+          "heading": "Why Da Nang, why March",
+          "paragraphs": [
+            "Da Nang puts a long beach and a real working city side by side. The travel blog Nomadic Notes describes My An, next to My Khe Beach, as the nomad neighbourhood of the city, with more and more cafés made for laptops.",
+            "March is a good month to arrive. Weather Spark gives an average high of about 28 °C and only two days with rain. The wetter season usually starts in the middle of August."
+          ]
+        },
+        {
+          "heading": "Getting there from Phnom Penh",
+          "paragraphs": [
+            "Air Cambodia brought the direct flight back in January 2026. In December, FlightConnections listed two Cambodian airlines on the route and a flight of about 1 hour 40. Flight days change with the season, so check March before you plan around it."
+          ]
+        },
+        {
+          "heading": "The e-visa in short",
+          "paragraphs": [
+            "Viet Nam’s e-visa can be valid for up to 90 days. The government lists $25 for a single entry and $50 for multiple entries, and the fee is not returned if the visa is refused. Some passports can enter without a visa for a shorter stay.",
+            "Apply only on the official government portal, and check the rule for your own passport. An e-visa is an entry document: it does not settle questions about work or tax."
+          ]
+        },
+        {
+          "heading": "Four places on our shortlist",
+          "paragraphs": [
+            "Coworking Danang, in Khue My, has a garden, two call booths and a day pass at 250,000 VND. cirCO works from the 30th floor of the Crowne Plaza in the centre, with flexible desks from 150,000 VND a day.",
+            "Green Co-Working, in Son Tra, shares its space with a café and a library, and opens Monday to Friday. Enosta Space, also in Son Tra, has desks from 110,000 VND a day and rooms for events. Prices come from their own websites on 2 January 2027. We have not visited them yet."
+          ],
+          "links": [
+            {
+              "label": "Open the Da Nang shortlist",
+              "href": "/world?scout=da-nang"
+            },
+            {
+              "label": "Reserve your free window seat",
+              "href": "/next-destination"
+            }
+          ]
+        }
+      ],
+      "checklist": [
+        "Check the visa rule for your passport",
+        "Look at flight days for the week you want",
+        "Try one place for a day before you pay for a month"
+      ],
+      "sources": [
+        {
+          "label": "Weather Spark – Average weather in Da Nang",
+          "href": "https://weatherspark.com/y/119966/Average-Weather-in-Da-Nang-Vietnam-Year-Round"
+        },
+        {
+          "label": "Viet Nam News – Air Cambodia resumes Phnom Penh–Đà Nẵng flights",
+          "href": "https://vietnamnews.vn/Economy/1763300/air-cambodia-resumes-phnom-penh-da-nang-flights.html"
+        },
+        {
+          "label": "FlightConnections – Phnom Penh to Da Nang",
+          "href": "https://www.flightconnections.com/flights-from-kti-to-dad"
+        },
+        {
+          "label": "Viet Nam Government News – Understanding Viet Nam’s e-visa",
+          "href": "https://en.baochinhphu.vn/understanding-viet-nams-e-visa-111250218154519057.htm"
+        },
+        {
+          "label": "Nomadic Notes – Da Nang, digital nomad hub",
+          "href": "https://www.nomadicnotes.com/da-nang-digital-nomad-hub-of-southeast-asia"
+        },
+        {
+          "label": "Coworking Danang",
+          "href": "https://coworkingdanang.com/"
+        },
+        {
+          "label": "cirCO Da Nang City Centre",
+          "href": "https://circo.co/en/locations/circo-da-nang-city-centre"
+        },
+        {
+          "label": "Green Co-Working",
+          "href": "https://coworkingspacedanang.com"
+        },
+        {
+          "label": "Enosta Space",
+          "href": "https://enostaspace.com/co-working/"
+        }
+      ]
+    },
+    {
       "slug": "news-2027-01-01-turn-off-gemini-google-docs",
       "published": "2027-01-01",
       "reviewed": "1 January 2027",

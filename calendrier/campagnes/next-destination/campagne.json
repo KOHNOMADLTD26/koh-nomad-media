@@ -3,11 +3,11 @@
  "prix": "gratuit (Passport)",
  "lancement": "2026-12-18",
  "lancement_prevu": "2026-12-18",
- "condition": "Poster seulement quand https://koh-nomad.app/next-destination affiche le hublot (PR koh-nomad 621 fusionnée + Publish Lovable). Ne JAMAIS écrire le nom de la ville avant le 1er février 2027. (vérifié en ligne le 25/12/2026 : page active.)",
+ "condition": "TERMINÉE le 02/01/2027 : Da Nang est publique, ne plus publier aucun visuel « ??? ». Suite : campagnes/da-nang.",
  "liens": {
   "lien": "https://koh-nomad.app/next-destination?utm_source={canal}&utm_campaign=next_destination"
  },
- "revelation": "2027-02-01 09:00 Phnom Penh",
+ "revelation": "2027-01-02 (avancée par Tania)",
  "posts": [
   {
    "j": 0,
@@ -106,41 +106,6 @@
     "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/next-destination/tiktok-03-clue2.jpg"
    ],
    "texte": "Clue 02: a coffee culture with its own way of brewing ☕ Still guessing? 👇 #digitalnomad #remotework #southeastasia #travel2027 #kohnomad"
-  },
-  {
-   "j": 21,
-   "heure": "17:00",
-   "canaux": [
-    "TikTok"
-   ],
-   "media": [
-    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/next-destination/tiktok-04-clue3.jpg"
-   ],
-   "texte": "Clue 03: one short flight from Phnom Penh ✈️ Last chance to guess 👇 #digitalnomad #remotework #southeastasia #travel2027 #kohnomad"
-  },
-  {
-   "j": 28,
-   "heure": "17:00",
-   "canaux": [
-    "TikTok",
-    "YouTube Shorts"
-   ],
-   "media": [
-    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/next-destination/reel-next-destination.mp4"
-   ],
-   "texte": "Revealed on 1 February. Reserve your free window seat before the doors close ✈️ link in bio #digitalnomad #remotework #southeastasia #travel2027 #kohnomad"
-  },
-  {
-   "j": 35,
-   "heure": "09:00",
-   "canaux": [
-    "Pinterest"
-   ],
-   "media": [
-    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/next-destination/pin-01-next-destination.jpg"
-   ],
-   "texte": "Next destination ??? Revealed 1 February 2027",
-   "note": "Réépingle, tableau Southeast Asia"
   }
  ]
 }

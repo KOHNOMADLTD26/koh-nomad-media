@@ -1,0 +1,97 @@
+{
+ "produit": "Next destination: Da Nang (Passport)",
+ "prix": "gratuit (Passport)",
+ "lancement": "2027-01-04",
+ "lancement_prevu": "2027-01-04",
+ "condition": "Da Nang est publique depuis le 02/01/2027 (décision de Tania). Poster seulement quand https://koh-nomad.app/next-destination affiche « Next stop: Da Nang » (PR koh-nomad 860 + Publish Lovable). Si la page montre encore ???, attendre.",
+ "liens": {
+  "lien": "https://koh-nomad.app/next-destination?utm_source={canal}&utm_campaign=da_nang"
+ },
+ "posts": [
+  {
+   "j": 0,
+   "heure": "17:00",
+   "canaux": [
+    "TikTok",
+    "YouTube Shorts"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/da-nang/reel-da-nang.mp4"
+   ],
+   "texte": "Next stop: Da Nang 🇻🇳✈️ We fly on 12 March.\nWho's coming? Reserve your free window seat: link in bio\n#danang #vietnam #digitalnomad #remotework #kohnomad"
+  },
+  {
+   "j": 0,
+   "heure": "09:00",
+   "canaux": [
+    "Pinterest"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/da-nang/pin-01-da-nang.jpg"
+   ],
+   "texte": "Da Nang, Vietnam: KOH NOMAD's next destination for people who work from a laptop",
+   "note": "Tableau Southeast Asia, lien = https://koh-nomad.app/next-destination?utm_source=pinterest&utm_campaign=da_nang"
+  },
+  {
+   "j": 1,
+   "heure": "17:00",
+   "canaux": [
+    "LinkedIn"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/da-nang/pin-01-da-nang.jpg"
+   ],
+   "texte": "After Bangkok, Koh Samui, Kuala Lumpur and Cambodia, KOH NOMAD flies to Da Nang, Vietnam, on 12 March 2027.\n\nA long city beach, a busy centre across the river and plenty of desks. Our first shortlist of coworkings is open.\n\nReserve your window seat. It is your free Passport, not a plane ticket.\n\n👉 https://koh-nomad.app/next-destination?utm_source=linkedin&utm_campaign=da_nang\n\n#danang #vietnam #digitalnomad #remotework #kohnomad"
+  },
+  {
+   "j": 3,
+   "heure": "12:00",
+   "canaux": [
+    "TikTok (photo mode)"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/da-nang/tiktok-01-hook.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/da-nang/tiktok-02-work.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/da-nang/tiktok-03-weather.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/da-nang/tiktok-04-visa.jpg",
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/da-nang/tiktok-05-cta.jpg"
+   ],
+   "texte": "Working from Da Nang in March: desks, weather, e-visa 👇\nSave it for later 💾 Free window seat: link in bio\n#danang #vietnam #digitalnomad #remotework #kohnomad"
+  },
+  {
+   "j": 4,
+   "heure": "09:00",
+   "canaux": [
+    "Pinterest"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/da-nang/pin-02-good-to-know.jpg"
+   ],
+   "texte": "Da Nang in March: weather, flight from Phnom Penh and e-visa for digital nomads",
+   "note": "Tableau Southeast Asia, lien = https://koh-nomad.app/guides/news-2027-01-03-da-nang-next-destination?utm_source=pinterest&utm_campaign=da_nang"
+  },
+  {
+   "j": 11,
+   "heure": "09:00",
+   "canaux": [
+    "Pinterest"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/da-nang/pin-03-window-seat.jpg"
+   ],
+   "texte": "Reserve your window seat to Da Nang with a free KOH NOMAD Passport",
+   "note": "Tableau Digital nomad life, lien = https://koh-nomad.app/next-destination?utm_source=pinterest&utm_campaign=da_nang"
+  },
+  {
+   "j": 18,
+   "heure": "17:00",
+   "canaux": [
+    "TikTok"
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/kohnomadltd26/koh-nomad-media/main/calendrier/campagnes/da-nang/tiktok-02-work.jpg"
+   ],
+   "texte": "Beach side or city centre: where would you open your laptop in Da Nang? 👇\n#danang #vietnam #digitalnomad #remotework #kohnomad"
+  }
+ ]
+}

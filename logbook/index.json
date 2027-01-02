@@ -1,5 +1,13 @@
 {
   "steps": [
+    { "id": "pulse-remote-international-jobs", "date": "2027-01-02", "topic": "community",
+      "title": "Remote jobs from around the world",
+      "body": "Pulse Remote now shows international remote jobs next to the ones companies post with us. Each one names its source, and applying is always free.",
+      "link": { "href": "/talent", "label": "See remote jobs" } },
+    { "id": "goals-2027-in-public", "date": "2027-01-02", "topic": "company",
+      "title": "Our 2027 goals are public",
+      "body": "We wrote down what we are aiming for this year, quarter by quarter, and put it where everyone can follow it. They are goals, not promises, and the real figures sit next to them.",
+      "link": { "href": "/journey#goals", "label": "See the goals" } },
     { "id": "one-thousand-members", "date": "2027-01-02", "topic": "community",
       "title": "More than 1,000 members",
       "body": "In mid-December, we were two. On 2 January 2027, the community passed 1,000 members. Thank you to everyone who came on board while everything is still being built.",

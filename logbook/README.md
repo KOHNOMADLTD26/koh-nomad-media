@@ -10,5 +10,5 @@
 ```
 
 - `topic` : community, app, places, books, pulse ou company. `image` (un fichier du site) et `link` (une page du site) sont facultatifs. `"status": "building"` pour un travail en cours.
-- Seulement ce qui est arrivé et en ligne, vérifié. Jamais une correction interne, un outil privé, une réunion, un nom sans accord, un chiffre de vente, ni la ville après Phnom Penh avant sa révélation.
+- Seulement ce qui est arrivé et en ligne, vérifié. Jamais une correction interne, un outil privé, une réunion, un nom sans accord, ni un chiffre de vente.
 - Ajouter en haut de la liste, ne jamais effacer une étape.
